@@ -150,8 +150,8 @@ const singleLayers = {
     description: '按 Human Reference Atlas 女性体模的原始位置浏览生殖器官、乳腺和脊髓。',
   }, zonesFor(['female']).filter(zone => zone.subgroups.length)),
   review: {
-    title: '交付预览', en: 'Delivered model preview', subject: '交付模型', reference: true, preview: true,
-    description: '按系统浏览交付模型，点选一项即可独立查看。每个条目都标明配准或参考状态。',
+    title: '搜索', en: 'Search anatomical references', subject: '参考结构', reference: true, preview: true,
+    description: '按系统、名称或编号查找参考结构，点选后可查看独立模型及其来源。',
   },
 };
 

@@ -18,7 +18,7 @@ const layers = [
   ['layered', '叠加', Layers3],
 ];
 const overlayChoices = layers.slice(0, -1);
-const anatomyLayers = [...overlayChoices, ['female', '女性参考', Heart], ['review', '交付预览', Layers3]];
+const anatomyLayers = [...overlayChoices, ['female', '女性参考', Heart], ['review', '搜索', Search]];
 const layerNames = new Map(anatomyLayers.map(([id, name]) => [id, name]));
 const layerIcons = new Map(anatomyLayers.map(([id, , Icon]) => [id, Icon]));
 const cutaways = [['axial', '横断'], ['coronal', '冠状'], ['sagittal', '矢状']];
@@ -86,8 +86,11 @@ function Catalog({ profile, layer, setLayer, overlayLayers, onToggleLayer, scope
           </button>
         )}
         {hasDeliveryReview && layer === 'organ' && !organGroup && (
-          <button type="button" className="organ-back" onClick={() => setLayer('review')}>
-            <ChevronRight size={15} aria-hidden="true" />交付预览
+          <button type="button" className="organ-back" onClick={() => {
+            setLayer('review');
+            searchRef.current?.focus();
+          }}>
+            <Search size={15} aria-hidden="true" />搜索
           </button>
         )}
         {profile.reference && (
@@ -185,8 +188,8 @@ function Inspector({ profile, bone, scope, isolated, onIsolate, onChoose, onClea
     && other.baseName === bone.baseName && other.side !== bone.side);
   const readyCount = visibleItems.filter(item => item.hasMesh).length;
   const previewSelection = profile.preview || bone?.layer === 'review' || (bone?.layer === 'female' && !profile.reference);
-  const readyLabel = previewSelection ? '预览已加载' : bone?.locationReference ? '已定位参考' : '已锁定';
-  const viewCredit = profile.preview ? '3D 模型 · 交付资产' : profile.reference ? '3D 模型 · Human Reference Atlas' : '3D 模型 · BodyParts3D';
+  const readyLabel = previewSelection ? '模型已加载' : bone?.locationReference ? '已定位参考' : '已锁定';
+  const viewCredit = profile.preview ? '3D 模型 · 独立参考' : profile.reference ? '3D 模型 · Human Reference Atlas' : '3D 模型 · BodyParts3D';
   const credit = bone?.supplementarySource ?? viewSource;
   const missing = '该结构已收录，当前没有经核验的同空间网格。';
   return (
@@ -719,7 +722,7 @@ function App() {
         {anatomyLayers.map(([id, name]) => {
           const items = catalogs[id];
           if (id === 'female') return <p key={id}>女性参考含 {items.length} 项，可在器官入口打开。</p>;
-          if (id === 'review') return <p key={id}>交付预览含 {items.length} 项。各条目独立显示，详情记录配准与来源状态。</p>;
+          if (id === 'review') return <p key={id}>搜索入口含 {items.length} 项参考结构。各条目独立显示，详情记录配准与来源状态。</p>;
           const meshes = items.filter(item => item.hasMesh && !item.locationReference).length;
           const locationReferences = items.filter(item => item.locationReference).length;
           return <p key={id}>{name}目录含 {items.length} 项，其中 {meshes} 项有可定位网格{locationReferences > 0 && `，另有 ${locationReferences} 项位置参考`}。</p>;

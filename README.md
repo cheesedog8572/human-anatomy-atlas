@@ -49,7 +49,7 @@ npm run dev
 
 从「器官」进入「女性参考」，可独立浏览 HRA 原位资料。左右输卵管的峡部和壶腹内腔面可以分开点选，宫颈管内腔面保留 HRA 源曲面。卵巢整体、子宫分区、阴道表面、卵泡建模和脊髓分段都注明了来源范围。[女性参考资产](public/anatomy/female-reference/manifest.json)
 
-从「器官 → 交付预览」可按系统、名称或编号查看仍需独立核对的 B 机 v22 交付。已经补到主图的编号可直接在器官细部查找。LY-011、LY-012 共用一份双侧肺内淋巴结参考。左右初级视觉皮层带和语言网络复合模型可在大脑的「外形分区」独立查看。[v22 接入记录](reference/anatomy/b-v22-intake-summary.json)
+从「器官 → 搜索」可按系统、名称或编号查看独立参考结构。已经补到主图的编号可直接在器官细部查找。LY-011、LY-012 共用一份双侧肺内淋巴结参考。左右初级视觉皮层带和语言网络复合模型可在大脑的「外形分区」独立查看。[v22 接入记录](reference/anatomy/b-v22-intake-summary.json)
 
 男性主图和女性参考均可在「背部 → 中枢神经系统」打开脊髓。主图使用 HRA 男性脊髓，按 BodyParts3D 椎管对位，供查看与椎骨的相对位置。女性参考使用 HRA 女性体模的原位模型。[主图脊髓对位记录](reference/anatomy/hra-male-spinal-cord-registration.json)
 
