@@ -55,7 +55,7 @@ function BoneRow({ bone, active, onChoose }) {
   );
 }
 
-function Catalog({ profile, layer, setLayer, overlayLayers, onToggleLayer, scope, setScope, query, setQuery, results, selectedId, onChoose, organGroup, organView, onOrganView, organSection, onOrganSection, spinalContinuous, onSpinalMode, onBackToOrgan, hasFemaleReference, hasDeliveryReview }) {
+function Catalog({ profile, layer, setLayer, overlayLayers, onToggleLayer, scope, setScope, query, setQuery, results, selectedId, onChoose, organGroup, organView, onOrganView, organSection, onOrganSection, spinalContinuous, onSpinalMode, onBackToOrgan, hasFemaleReference, hasDeliveryReview, organDirectoryPending }) {
   const [expanded, setExpanded] = useState({});
   const searchRef = useRef(null);
   const listing = bone => <BoneRow key={bone.id} bone={bone} active={bone.id === selectedId} onChoose={onChoose} />;
@@ -145,8 +145,11 @@ function Catalog({ profile, layer, setLayer, overlayLayers, onToggleLayer, scope
           </>
         ) : <>
         <div className="catalog-title"><h2>{searchActive ? '搜索结果' : organGroup ? `${organGroup.label}细部` : '解剖目录'}</h2><span>{locatable === results.length ? results.length : `${locatable} / ${results.length}`} {unit}</span></div>
-        {results.length === 0 ? <p className="no-results">{organGroup && !searchActive
-          ? `${organGroup.label}细部待补。` : `当前范围内没有匹配的${subject}。`}</p> : searchActive || organGroup ? (
+        {results.length === 0 ? (
+          organDirectoryPending ? <p className="no-results" role="status">正在加载器官目录…</p> :
+            <p className="no-results">{organGroup && !searchActive
+              ? `${organGroup.label}细部待补。` : `当前范围内没有匹配的${subject}。`}</p>
+        ) : searchActive || organGroup ? (
           results.map(listing)
         ) : (
           profile.zones.filter(zone => scope === 'all' || zone.id === scope).map(zone => {
@@ -273,7 +276,10 @@ function App() {
   const allItems = useMemo(() => Object.values(catalogs).flat(), [catalogs]);
   const itemsById = useMemo(() => new Map(allItems.map(item => [item.id, item])), [allItems]);
   const activeLayers = useMemo(() => layer === 'layered' ? overlayLayers : [layer], [layer, overlayLayers]);
-  const activeItems = useMemo(() => activeLayers.flatMap(id => catalogs[id]), [activeLayers, catalogs]);
+  const organDirectoryPending = activeLayers.includes('organ') && !manifests.organ && !manifestErrors.has('organ');
+  const activeItems = useMemo(() => activeLayers
+    .filter(id => id !== 'organ' || !organDirectoryPending)
+    .flatMap(id => catalogs[id]), [activeLayers, catalogs, organDirectoryPending]);
   const organGroup = activeLayers.includes('organ') ? overviews.find(group => group.id === organGroupId) : null;
   const spinalContinuous = organGroup?.overviewId === 'NE-113' && organView === 'inside' && !spinalReference;
   const organSection = organGroup?.insideSets?.find(section => section.id === organSectionId) ?? organGroup?.insideSets?.[0];
@@ -654,7 +660,7 @@ function App() {
           organGroup={organGroup} organView={organView} onOrganView={showOrganView} onBackToOrgan={returnToOrganOverview} hasFemaleReference={Boolean(manifests.female?.models.length)}
           organSection={organSection} onOrganSection={showOrganSection}
           spinalContinuous={spinalContinuous} onSpinalMode={showSpinalMode}
-          hasDeliveryReview={Boolean(manifests.review?.models.length)} />
+          hasDeliveryReview={Boolean(manifests.review?.models.length)} organDirectoryPending={organDirectoryPending} />
         <section className="viewport" aria-label={`${viewTitle}三维模型`}>
           <div className="model-host" ref={host} hidden={spinalContinuous} />
           {spinalContinuous ? <SpinalExplorer onInspect={setSpinalCurrent} /> : <>
