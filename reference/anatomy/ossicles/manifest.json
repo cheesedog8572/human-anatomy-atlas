@@ -1,0 +1,241 @@
+{
+  "contractVersion": "1.0",
+  "owner": "A",
+  "frame": "Z-Anatomy-FBX-native-metres",
+  "coverage": {
+    "planned": 6,
+    "available": 6,
+    "missing": 0
+  },
+  "supplementarySources": {
+    "z-anatomy-skeleton": {
+      "name": "Z-Anatomy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/blob/PC-Version/Resources/Models/FBX/SkeletalSystem100.fbx",
+      "sourceArchiveUrl": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/blob/PC-Version/Resources/Models/FBX/SkeletalSystem100.fbx",
+      "attribution": "Z-Anatomy – The libre 3D atlas of anatomy – CC BY-SA 4.0. BodyParts3D – The Database Center for Life Science – CC BY-SA 2.1 Japan.",
+      "changes": "Converted exact named source meshes to GLB in their original assembly after unit conversion."
+    }
+  },
+  "assets": [
+    {
+      "path": "native-ossicles.glb",
+      "sha256": "d4ac2852430a97d7d8644c4d8667a27a01133f2ede2df928a709a0b3b78591fb",
+      "byteLength": 1046940,
+      "modelCount": 6
+    }
+  ],
+  "models": [
+    {
+      "id": "BO-023",
+      "nodeId": "BO-023",
+      "asset": "native-ossicles.glb",
+      "nameZh": "锤骨",
+      "nameEn": "Left Malleus",
+      "side": "左",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "native-source",
+      "sourceKey": "z-anatomy-skeleton",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。",
+      "vertexCount": 11946,
+      "triangleCount": 3982,
+      "bounds": {
+        "min": [
+          0.0463711875778982,
+          1.5780486722435423,
+          -0.005365878489481904
+        ],
+        "max": [
+          0.05000808340939216,
+          1.5862274407859174,
+          -0.0024904832066031403
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Malleusl",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 3982
+        }
+      ]
+    },
+    {
+      "id": "BO-024",
+      "nodeId": "BO-024",
+      "asset": "native-ossicles.glb",
+      "nameZh": "砧骨",
+      "nameEn": "Left Incus",
+      "side": "左",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "native-source",
+      "sourceKey": "z-anatomy-skeleton",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。",
+      "vertexCount": 7596,
+      "triangleCount": 2532,
+      "bounds": {
+        "min": [
+          0.04497437322509739,
+          1.5795689018451073,
+          -0.009651119218369746
+        ],
+        "max": [
+          0.04919544876619857,
+          1.5858008317101575,
+          -0.004758756407254169
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Incusl",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 2532
+        }
+      ]
+    },
+    {
+      "id": "BO-025",
+      "nodeId": "BO-025",
+      "asset": "native-ossicles.glb",
+      "nameZh": "镫骨",
+      "nameEn": "Left Stapes",
+      "side": "左",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "native-source",
+      "sourceKey": "z-anatomy-skeleton",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。",
+      "vertexCount": 13026,
+      "triangleCount": 4342,
+      "bounds": {
+        "min": [
+          0.04095377426843949,
+          1.5798338916038672,
+          -0.0059625016101058775
+        ],
+        "max": [
+          0.0450077561707723,
+          1.582264973206712,
+          -0.0029108118111300235
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Stapesl",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 4342
+        }
+      ]
+    },
+    {
+      "id": "BO-026",
+      "nodeId": "BO-026",
+      "asset": "native-ossicles.glb",
+      "nameZh": "锤骨",
+      "nameEn": "Right Malleus",
+      "side": "右",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "native-source",
+      "sourceKey": "z-anatomy-skeleton",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。",
+      "vertexCount": 11946,
+      "triangleCount": 3982,
+      "bounds": {
+        "min": [
+          -0.05000810546311068,
+          1.5780486721998768,
+          -0.005365878394058051
+        ],
+        "max": [
+          -0.04637120963161672,
+          1.5862274408022343,
+          -0.002490483324982063
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Malleusr",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 3982
+        }
+      ]
+    },
+    {
+      "id": "BO-027",
+      "nodeId": "BO-027",
+      "asset": "native-ossicles.glb",
+      "nameZh": "砧骨",
+      "nameEn": "Right Incus",
+      "side": "右",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "native-source",
+      "sourceKey": "z-anatomy-skeleton",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。",
+      "vertexCount": 7596,
+      "triangleCount": 2532,
+      "bounds": {
+        "min": [
+          -0.04919547081991709,
+          1.5795689019365433,
+          -0.009651119245179177
+        ],
+        "max": [
+          -0.04497439527881591,
+          1.5858008317401764,
+          -0.004758756554168118
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Incusr",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 2532
+        }
+      ]
+    },
+    {
+      "id": "BO-028",
+      "nodeId": "BO-028",
+      "asset": "native-ossicles.glb",
+      "nameZh": "镫骨",
+      "nameEn": "Right Stapes",
+      "side": "右",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "native-source",
+      "sourceKey": "z-anatomy-skeleton",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。",
+      "vertexCount": 13026,
+      "triangleCount": 4342,
+      "bounds": {
+        "min": [
+          -0.04500777822449082,
+          1.5798338916140657,
+          -0.005962501607620482
+        ],
+        "max": [
+          -0.04095379632215801,
+          1.5822649731811917,
+          -0.0029108118072074026
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Stapesr",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 4342
+        }
+      ]
+    }
+  ]
+}

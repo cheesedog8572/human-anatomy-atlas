@@ -1,0 +1,437 @@
+{
+  "frame": "SPINAL-AXIAL-DISPLAY-v1",
+  "coverage": {
+    "planned": 4,
+    "available": 4,
+    "missing": 0
+  },
+  "assets": [
+    {
+      "path": "thoracic-t6-cross-section.glb",
+      "region": "背部",
+      "sha256": "023cc9ece56ca6e7b6a7bef032c0ca63e90769da78603b826564e6337c90c4b4",
+      "byteLength": 18876,
+      "modelCount": 2,
+      "sourceKey": "pam50-spinal-section",
+      "representation": "probabilistic-template-section",
+      "license": "MIT"
+    },
+    {
+      "path": "lumbar-l3-cross-section.glb",
+      "region": "背部",
+      "sha256": "27f25503eabe329a7b2f1e9027b5a2fb6fd24faf5278a7207cd26f41b9b4ff92",
+      "byteLength": 24084,
+      "modelCount": 2,
+      "sourceKey": "pam50-spinal-section",
+      "representation": "probabilistic-template-section",
+      "license": "MIT"
+    }
+  ],
+  "models": [
+    {
+      "id": "NE-SPINAL-T6-GRAY",
+      "nameZh": "脊髓灰质（胸髓 T6 节段）",
+      "nameEn": "Spinal cord gray matter (T6 spinal segment)",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "不分侧",
+      "nodeId": "NE-SPINAL-T6-GRAY",
+      "asset": "thoracic-t6-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "gray matter",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_gm.nii.gz",
+          "sourceSha256": "1da7b9584ee9a3bfe2dad32625683e80fc9ca320ab3e32590c77a57efd8bf520",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "white matter",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_wm.nii.gz",
+          "sourceSha256": "9c4a73de4966022ed31706e3f9f1c074ae0d0645f1913ab11249a6ccd8387a0f",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "whole cord",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_cord.nii.gz",
+          "sourceSha256": "5934efd3c833b068bf160f80f870f501dd264670fb6adadd63301fa5338b641d",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "estimated spinal segment midpoint",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_midpoint.nii.gz",
+          "sourceSha256": "ee5a1c94c83d3a16dc22d43d8e2557acedf31ba2ab232c01aeb237f7a1d5fb14",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "estimated spinal segment labels",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_levels.nii.gz",
+          "sourceSha256": "96ce9ee4d3acbb2c289a43b954c8a54c258e3aa7c24e2cd5db95d26bdc8871bc",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        }
+      ],
+      "triangleCount": 148,
+      "vertexCount": 228,
+      "bounds": {
+        "min": [
+          -0.0029177970718592405,
+          1.4132200479507446,
+          0.06868299096822739
+        ],
+        "max": [
+          0.001429589930921793,
+          1.4148199558258057,
+          0.07165887951850891
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-T6-GRAY",
+        "T6",
+        "胸髓 T6 节段",
+        "脊髓灰质"
+      ],
+      "description": "胸髓 T6 节段的 PAM50 人群概率图谱切面。灰质取 0.5 等值轮廓。图谱组织概率由既有灰白质图谱配准并延伸形成。仅用于切面参考，显示位置不表示对应椎骨或体模原位。",
+      "representation": "probabilistic-template-section",
+      "registration": "section-display-only",
+      "sourceKey": "pam50-spinal-section",
+      "color": 10117483,
+      "crossSection": "t6",
+      "geometryProvenance": "PAM50 interpolated 0.5 gray probability contour",
+      "sectionOnly": true
+    },
+    {
+      "id": "NE-SPINAL-T6-WHITE",
+      "nameZh": "脊髓白质（胸髓 T6 节段）",
+      "nameEn": "Spinal cord white matter (T6 spinal segment)",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "不分侧",
+      "nodeId": "NE-SPINAL-T6-WHITE",
+      "asset": "thoracic-t6-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "gray matter",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_gm.nii.gz",
+          "sourceSha256": "1da7b9584ee9a3bfe2dad32625683e80fc9ca320ab3e32590c77a57efd8bf520",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "white matter",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_wm.nii.gz",
+          "sourceSha256": "9c4a73de4966022ed31706e3f9f1c074ae0d0645f1913ab11249a6ccd8387a0f",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "whole cord",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_cord.nii.gz",
+          "sourceSha256": "5934efd3c833b068bf160f80f870f501dd264670fb6adadd63301fa5338b641d",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "estimated spinal segment midpoint",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_midpoint.nii.gz",
+          "sourceSha256": "ee5a1c94c83d3a16dc22d43d8e2557acedf31ba2ab232c01aeb237f7a1d5fb14",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "estimated spinal segment labels",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_levels.nii.gz",
+          "sourceSha256": "96ce9ee4d3acbb2c289a43b954c8a54c258e3aa7c24e2cd5db95d26bdc8871bc",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        }
+      ],
+      "triangleCount": 244,
+      "vertexCount": 366,
+      "bounds": {
+        "min": [
+          -0.004494103603065014,
+          1.4132200479507446,
+          0.06710982322692871
+        ],
+        "max": [
+          0.0030058964621275663,
+          1.4148199558258057,
+          0.07310982048511505
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-T6-WHITE",
+        "T6",
+        "胸髓 T6 节段",
+        "脊髓白质"
+      ],
+      "description": "胸髓 T6 节段的 PAM50 人群概率图谱切面。白质为脊髓整体轮廓减去灰质，体素分类与源白质概率图 0.5 阈值一致。图谱组织概率由既有灰白质图谱配准并延伸形成。仅用于切面参考，显示位置不表示对应椎骨或体模原位。",
+      "representation": "probabilistic-template-section",
+      "registration": "section-display-only",
+      "sourceKey": "pam50-spinal-section",
+      "color": 14337957,
+      "crossSection": "t6",
+      "geometryProvenance": "PAM50 binary cord contour with 0.5 gray probability contour removed",
+      "sectionOnly": true
+    },
+    {
+      "id": "NE-SPINAL-L3-GRAY",
+      "nameZh": "脊髓灰质（腰髓 L3 节段）",
+      "nameEn": "Spinal cord gray matter (L3 spinal segment)",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "不分侧",
+      "nodeId": "NE-SPINAL-L3-GRAY",
+      "asset": "lumbar-l3-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "gray matter",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_gm.nii.gz",
+          "sourceSha256": "1da7b9584ee9a3bfe2dad32625683e80fc9ca320ab3e32590c77a57efd8bf520",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "white matter",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_wm.nii.gz",
+          "sourceSha256": "9c4a73de4966022ed31706e3f9f1c074ae0d0645f1913ab11249a6ccd8387a0f",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "whole cord",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_cord.nii.gz",
+          "sourceSha256": "5934efd3c833b068bf160f80f870f501dd264670fb6adadd63301fa5338b641d",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "estimated spinal segment midpoint",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_midpoint.nii.gz",
+          "sourceSha256": "ee5a1c94c83d3a16dc22d43d8e2557acedf31ba2ab232c01aeb237f7a1d5fb14",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "estimated spinal segment labels",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_levels.nii.gz",
+          "sourceSha256": "96ce9ee4d3acbb2c289a43b954c8a54c258e3aa7c24e2cd5db95d26bdc8871bc",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        }
+      ],
+      "triangleCount": 212,
+      "vertexCount": 324,
+      "bounds": {
+        "min": [
+          -0.0035145042929798365,
+          1.4132200479507446,
+          0.06775595992803574
+        ],
+        "max": [
+          0.002026297152042389,
+          1.4148199558258057,
+          0.0716068297624588
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-L3-GRAY",
+        "L3",
+        "腰髓 L3 节段",
+        "脊髓灰质"
+      ],
+      "description": "腰髓 L3 节段的 PAM50 人群概率图谱切面。灰质取 0.5 等值轮廓。图谱组织概率由既有灰白质图谱配准并延伸形成。仅用于切面参考，显示位置不表示对应椎骨或体模原位。",
+      "representation": "probabilistic-template-section",
+      "registration": "section-display-only",
+      "sourceKey": "pam50-spinal-section",
+      "color": 10117483,
+      "crossSection": "l3",
+      "geometryProvenance": "PAM50 interpolated 0.5 gray probability contour",
+      "sectionOnly": true
+    },
+    {
+      "id": "NE-SPINAL-L3-WHITE",
+      "nameZh": "脊髓白质（腰髓 L3 节段）",
+      "nameEn": "Spinal cord white matter (L3 spinal segment)",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "不分侧",
+      "nodeId": "NE-SPINAL-L3-WHITE",
+      "asset": "lumbar-l3-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "gray matter",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_gm.nii.gz",
+          "sourceSha256": "1da7b9584ee9a3bfe2dad32625683e80fc9ca320ab3e32590c77a57efd8bf520",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "white matter",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_wm.nii.gz",
+          "sourceSha256": "9c4a73de4966022ed31706e3f9f1c074ae0d0645f1913ab11249a6ccd8387a0f",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "whole cord",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_cord.nii.gz",
+          "sourceSha256": "5934efd3c833b068bf160f80f870f501dd264670fb6adadd63301fa5338b641d",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "estimated spinal segment midpoint",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_midpoint.nii.gz",
+          "sourceSha256": "ee5a1c94c83d3a16dc22d43d8e2557acedf31ba2ab232c01aeb237f7a1d5fb14",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        },
+        {
+          "nameEn": "estimated spinal segment labels",
+          "archive": "PAM50-r20250730.zip",
+          "sourceFile": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_levels.nii.gz",
+          "sourceSha256": "96ce9ee4d3acbb2c289a43b954c8a54c258e3aa7c24e2cd5db95d26bdc8871bc",
+          "sourceUrl": "https://osf.io/download/zchkp/"
+        }
+      ],
+      "triangleCount": 304,
+      "vertexCount": 456,
+      "bounds": {
+        "min": [
+          -0.0049941036850214005,
+          1.4132200479507446,
+          0.06660982221364975
+        ],
+        "max": [
+          0.003505896544083953,
+          1.4148199558258057,
+          0.07260981947183609
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-L3-WHITE",
+        "L3",
+        "腰髓 L3 节段",
+        "脊髓白质"
+      ],
+      "description": "腰髓 L3 节段的 PAM50 人群概率图谱切面。白质为脊髓整体轮廓减去灰质，体素分类与源白质概率图 0.5 阈值一致。图谱组织概率由既有灰白质图谱配准并延伸形成。仅用于切面参考，显示位置不表示对应椎骨或体模原位。",
+      "representation": "probabilistic-template-section",
+      "registration": "section-display-only",
+      "sourceKey": "pam50-spinal-section",
+      "color": 14337957,
+      "crossSection": "l3",
+      "geometryProvenance": "PAM50 binary cord contour with 0.5 gray probability contour removed",
+      "sectionOnly": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "t6",
+      "level": "T6",
+      "levelType": "estimated spinal segment",
+      "levelLabel": "胸髓 T6 节段",
+      "sourceSliceRAS": 521,
+      "sourceMidpointVoxelRAS": [
+        70,
+        70,
+        521
+      ],
+      "donor": "PAM50 population template",
+      "displayAnchorMm": [
+        -0.7441035606673077,
+        1414.0200018882751,
+        69.85982268092545
+      ],
+      "displayScale": 1,
+      "displaySlabThicknessMm": 1.6,
+      "nativeAreasMm2": {
+        "cord": 32.875,
+        "gray": 6.836128819025535,
+        "white": 26.038871180974464
+      },
+      "sourceVoxelClassAgreementFraction": 1,
+      "camera": {
+        "direction": [
+          0,
+          -1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "defaultVisibleIds": [
+        "NE-SPINAL-T6-GRAY",
+        "NE-SPINAL-T6-WHITE"
+      ]
+    },
+    {
+      "id": "l3",
+      "level": "L3",
+      "levelType": "estimated spinal segment",
+      "levelLabel": "腰髓 L3 节段",
+      "sourceSliceRAS": 149,
+      "sourceMidpointVoxelRAS": [
+        70,
+        70,
+        149
+      ],
+      "donor": "PAM50 population template",
+      "displayAnchorMm": [
+        -0.7441035606673077,
+        1414.0200018882751,
+        69.85982268092545
+      ],
+      "displayScale": 1,
+      "displaySlabThicknessMm": 1.6,
+      "nativeAreasMm2": {
+        "cord": 37.375,
+        "gray": 13.245512959602415,
+        "white": 24.129487040397578
+      },
+      "sourceVoxelClassAgreementFraction": 1,
+      "camera": {
+        "direction": [
+          0,
+          -1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "defaultVisibleIds": [
+        "NE-SPINAL-L3-GRAY",
+        "NE-SPINAL-L3-WHITE"
+      ]
+    }
+  ],
+  "supplementarySources": {
+    "pam50-spinal-section": {
+      "name": "PAM50 spinal cord template and probabilistic tissue maps",
+      "license": "MIT",
+      "sourceUrl": "https://osf.io/download/zchkp/",
+      "licenseUrl": "https://api.osf.io/v2/nodes/6zbyf/",
+      "paperUrl": "https://doi.org/10.1016/j.neuroimage.2017.10.041",
+      "attribution": "PAM50, De Leener et al.; copyright (c) 2014 École Polytechnique, Université de Montréal, MIT",
+      "sourceCommit": "609a18235d9143dad0d6bf5bb35e2bff9e55196f",
+      "method": "Population MRI-based template combined with registered and extended probabilistic gray/white matter maps."
+    }
+  },
+  "sourceReleaseSha256": "8347c7a240a54e7c44ecd9cc43ef7c3c650784757bf9ed8c8bb2f8587dfc8846",
+  "sourceVoxelSpacingMm": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "sourceLimitations": "T6/L3 are estimated spinal cord segments, not vertebral levels. The tissue maps are registered and extended probabilistic atlas maps, not measured individual segments. The numeric presentation origin is shared with the cervical view strictly to simplify visual comparison. These files must only be rendered inside their active axial section view."
+}

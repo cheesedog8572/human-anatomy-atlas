@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "CV-001",
+    "nameZh": "前交通动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "正中"
+  },
+  {
+    "id": "CV-002",
+    "nameZh": "后交通动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "左",
+    "aliases": [
+      "左侧后交通动脉"
+    ]
+  },
+  {
+    "id": "CV-003",
+    "nameZh": "后交通动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "右",
+    "aliases": [
+      "右侧后交通动脉"
+    ]
+  },
+  {
+    "id": "CV-004",
+    "nameZh": "肠系膜下动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "腹部内脏动脉",
+    "side": "正中"
+  },
+  {
+    "id": "CV-005",
+    "nameZh": "胃左动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "腹部内脏动脉 / 腹腔干",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-006",
+    "nameZh": "肝总动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "腹部内脏动脉 / 腹腔干",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-007",
+    "nameZh": "肱深动脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧肱深动脉"
+    ]
+  },
+  {
+    "id": "CV-008",
+    "nameZh": "肱深动脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧肱深动脉"
+    ]
+  },
+  {
+    "id": "CV-009",
+    "nameZh": "掌浅弓",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧掌浅弓"
+    ]
+  },
+  {
+    "id": "CV-010",
+    "nameZh": "掌浅弓",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧掌浅弓"
+    ]
+  },
+  {
+    "id": "CV-011",
+    "nameZh": "掌深弓",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧掌深弓"
+    ]
+  },
+  {
+    "id": "CV-012",
+    "nameZh": "掌深弓",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧掌深弓"
+    ]
+  },
+  {
+    "id": "CV-013",
+    "nameZh": "腓动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧腓动脉"
+    ]
+  },
+  {
+    "id": "CV-014",
+    "nameZh": "腓动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧腓动脉"
+    ]
+  },
+  {
+    "id": "CV-015",
+    "nameZh": "桡静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "左",
+    "aliases": [
+      "左侧桡静脉"
+    ]
+  },
+  {
+    "id": "CV-016",
+    "nameZh": "桡静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "右",
+    "aliases": [
+      "右侧桡静脉"
+    ]
+  },
+  {
+    "id": "CV-017",
+    "nameZh": "尺静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "左",
+    "aliases": [
+      "左侧尺静脉"
+    ]
+  },
+  {
+    "id": "CV-018",
+    "nameZh": "尺静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "右",
+    "aliases": [
+      "右侧尺静脉"
+    ]
+  },
+  {
+    "id": "CV-019",
+    "nameZh": "肱静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "左",
+    "aliases": [
+      "左侧肱静脉"
+    ]
+  },
+  {
+    "id": "CV-020",
+    "nameZh": "肱静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "右",
+    "aliases": [
+      "右侧肱静脉"
+    ]
+  },
+  {
+    "id": "CV-021",
+    "nameZh": "贵要静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "左",
+    "aliases": [
+      "左侧贵要静脉"
+    ]
+  },
+  {
+    "id": "CV-022",
+    "nameZh": "贵要静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "右",
+    "aliases": [
+      "右侧贵要静脉"
+    ]
+  },
+  {
+    "id": "CV-023",
+    "nameZh": "肘正中静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "左",
+    "aliases": [
+      "左侧肘正中静脉"
+    ]
+  },
+  {
+    "id": "CV-024",
+    "nameZh": "肘正中静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "右",
+    "aliases": [
+      "右侧肘正中静脉"
+    ]
+  },
+  {
+    "id": "CV-042",
+    "nameZh": "升主动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "主动脉各段",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-043",
+    "nameZh": "主动脉弓",
+    "region": "胸腹与盆底",
+    "subgroup": "主动脉各段",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-044",
+    "nameZh": "胸主动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "主动脉各段",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-045",
+    "nameZh": "腹主动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "主动脉各段",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-046",
+    "nameZh": "头臂干",
+    "region": "胸腹与盆底",
+    "subgroup": "主动脉弓分支",
+    "side": "右",
+    "aliases": [
+      "右侧头臂干"
+    ]
+  },
+  {
+    "id": "CV-047",
+    "nameZh": "颈总动脉",
+    "region": "头颈",
+    "subgroup": "头颈动脉",
+    "side": "左",
+    "aliases": [
+      "左侧颈总动脉"
+    ]
+  },
+  {
+    "id": "CV-048",
+    "nameZh": "颈总动脉",
+    "region": "头颈",
+    "subgroup": "头颈动脉",
+    "side": "右",
+    "aliases": [
+      "右侧颈总动脉"
+    ]
+  },
+  {
+    "id": "CV-049",
+    "nameZh": "颈外动脉",
+    "region": "头颈",
+    "subgroup": "头颈动脉",
+    "side": "左",
+    "aliases": [
+      "左侧颈外动脉"
+    ]
+  },
+  {
+    "id": "CV-050",
+    "nameZh": "颈外动脉",
+    "region": "头颈",
+    "subgroup": "头颈动脉",
+    "side": "右",
+    "aliases": [
+      "右侧颈外动脉"
+    ]
+  },
+  {
+    "id": "CV-051",
+    "nameZh": "颈内动脉",
+    "region": "头颈",
+    "subgroup": "头颈动脉",
+    "side": "左",
+    "aliases": [
+      "左侧颈内动脉"
+    ]
+  },
+  {
+    "id": "CV-052",
+    "nameZh": "颈内动脉",
+    "region": "头颈",
+    "subgroup": "头颈动脉",
+    "side": "右",
+    "aliases": [
+      "右侧颈内动脉"
+    ]
+  },
+  {
+    "id": "CV-053",
+    "nameZh": "椎动脉",
+    "region": "头颈",
+    "subgroup": "头颈动脉",
+    "side": "左",
+    "aliases": [
+      "左侧椎动脉"
+    ]
+  },
+  {
+    "id": "CV-054",
+    "nameZh": "椎动脉",
+    "region": "头颈",
+    "subgroup": "头颈动脉",
+    "side": "右",
+    "aliases": [
+      "右侧椎动脉"
+    ]
+  },
+  {
+    "id": "CV-055",
+    "nameZh": "基底动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "正中"
+  },
+  {
+    "id": "CV-056",
+    "nameZh": "大脑前动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "左",
+    "aliases": [
+      "左侧大脑前动脉"
+    ]
+  },
+  {
+    "id": "CV-057",
+    "nameZh": "大脑前动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "右",
+    "aliases": [
+      "右侧大脑前动脉"
+    ]
+  },
+  {
+    "id": "CV-058",
+    "nameZh": "大脑中动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "左",
+    "aliases": [
+      "左侧大脑中动脉"
+    ]
+  },
+  {
+    "id": "CV-059",
+    "nameZh": "大脑中动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "右",
+    "aliases": [
+      "右侧大脑中动脉"
+    ]
+  },
+  {
+    "id": "CV-060",
+    "nameZh": "大脑后动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "左",
+    "aliases": [
+      "左侧大脑后动脉"
+    ]
+  },
+  {
+    "id": "CV-061",
+    "nameZh": "大脑后动脉",
+    "region": "头颈",
+    "subgroup": "脑动脉",
+    "side": "右",
+    "aliases": [
+      "右侧大脑后动脉"
+    ]
+  },
+  {
+    "id": "CV-062",
+    "nameZh": "锁骨下动脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧锁骨下动脉"
+    ]
+  },
+  {
+    "id": "CV-063",
+    "nameZh": "锁骨下动脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧锁骨下动脉"
+    ]
+  },
+  {
+    "id": "CV-064",
+    "nameZh": "腋动脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧腋动脉"
+    ]
+  },
+  {
+    "id": "CV-065",
+    "nameZh": "腋动脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧腋动脉"
+    ]
+  },
+  {
+    "id": "CV-066",
+    "nameZh": "肱动脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧肱动脉"
+    ]
+  },
+  {
+    "id": "CV-067",
+    "nameZh": "肱动脉",
+    "nameEn": "Right brachial artery",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧肱动脉"
+    ]
+  },
+  {
+    "id": "CV-068",
+    "nameZh": "桡动脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧桡动脉"
+    ]
+  },
+  {
+    "id": "CV-069",
+    "nameZh": "桡动脉",
+    "nameEn": "Right radial artery",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧桡动脉"
+    ]
+  },
+  {
+    "id": "CV-070",
+    "nameZh": "尺动脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧尺动脉"
+    ]
+  },
+  {
+    "id": "CV-071",
+    "nameZh": "尺动脉",
+    "nameEn": "Right ulnar artery",
+    "region": "肩带与上肢",
+    "subgroup": "上肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧尺动脉"
+    ]
+  },
+  {
+    "id": "CV-072",
+    "nameZh": "腹腔干",
+    "region": "胸腹与盆底",
+    "subgroup": "腹部内脏动脉",
+    "side": "正中"
+  },
+  {
+    "id": "CV-073",
+    "nameZh": "肠系膜上动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "腹部内脏动脉",
+    "side": "正中"
+  },
+  {
+    "id": "CV-074",
+    "nameZh": "脾动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "腹部内脏动脉 / 腹腔干",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-075",
+    "nameZh": "肾动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "腹部内脏动脉",
+    "side": "左",
+    "aliases": [
+      "左侧肾动脉"
+    ]
+  },
+  {
+    "id": "CV-076",
+    "nameZh": "肾动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "腹部内脏动脉",
+    "side": "右",
+    "aliases": [
+      "右侧肾动脉"
+    ]
+  },
+  {
+    "id": "CV-077",
+    "nameZh": "髂总动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧髂总动脉"
+    ]
+  },
+  {
+    "id": "CV-078",
+    "nameZh": "髂总动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧髂总动脉"
+    ]
+  },
+  {
+    "id": "CV-079",
+    "nameZh": "髂内动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧髂内动脉"
+    ]
+  },
+  {
+    "id": "CV-080",
+    "nameZh": "髂内动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧髂内动脉"
+    ]
+  },
+  {
+    "id": "CV-081",
+    "nameZh": "髂外动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧髂外动脉"
+    ]
+  },
+  {
+    "id": "CV-082",
+    "nameZh": "髂外动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧髂外动脉"
+    ]
+  },
+  {
+    "id": "CV-083",
+    "nameZh": "股动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧股动脉"
+    ]
+  },
+  {
+    "id": "CV-084",
+    "nameZh": "股动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧股动脉"
+    ]
+  },
+  {
+    "id": "CV-085",
+    "nameZh": "腘动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧腘动脉"
+    ]
+  },
+  {
+    "id": "CV-086",
+    "nameZh": "腘动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧腘动脉"
+    ]
+  },
+  {
+    "id": "CV-087",
+    "nameZh": "胫前动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧胫前动脉"
+    ]
+  },
+  {
+    "id": "CV-088",
+    "nameZh": "胫前动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧胫前动脉"
+    ]
+  },
+  {
+    "id": "CV-089",
+    "nameZh": "胫后动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧胫后动脉"
+    ]
+  },
+  {
+    "id": "CV-090",
+    "nameZh": "胫后动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧胫后动脉"
+    ]
+  },
+  {
+    "id": "CV-091",
+    "nameZh": "足背动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "左",
+    "aliases": [
+      "左侧足背动脉"
+    ]
+  },
+  {
+    "id": "CV-092",
+    "nameZh": "足背动脉",
+    "region": "盆带与下肢",
+    "subgroup": "盆部与下肢动脉",
+    "side": "右",
+    "aliases": [
+      "右侧足背动脉"
+    ]
+  },
+  {
+    "id": "CV-093",
+    "nameZh": "肺动脉干",
+    "region": "胸腹与盆底",
+    "subgroup": "肺动脉",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-094",
+    "nameZh": "肺动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "肺动脉 / 肺动脉干分支",
+    "side": "左",
+    "aliases": [
+      "左侧肺动脉"
+    ]
+  },
+  {
+    "id": "CV-095",
+    "nameZh": "肺动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "肺动脉 / 肺动脉干分支",
+    "side": "右",
+    "aliases": [
+      "右侧肺动脉"
+    ]
+  },
+  {
+    "id": "CV-096",
+    "nameZh": "冠状动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "冠状动脉",
+    "side": "左",
+    "aliases": [
+      "左侧冠状动脉"
+    ]
+  },
+  {
+    "id": "CV-097",
+    "nameZh": "冠状动脉",
+    "region": "胸腹与盆底",
+    "subgroup": "冠状动脉",
+    "side": "右",
+    "aliases": [
+      "右侧冠状动脉"
+    ]
+  },
+  {
+    "id": "CV-098",
+    "nameZh": "前室间支",
+    "region": "胸腹与盆底",
+    "subgroup": "冠状动脉 / 左冠状动脉",
+    "side": "左",
+    "aliases": [
+      "左侧前室间支"
+    ]
+  },
+  {
+    "id": "CV-099",
+    "nameZh": "旋支",
+    "region": "胸腹与盆底",
+    "subgroup": "冠状动脉 / 左冠状动脉",
+    "side": "左",
+    "aliases": [
+      "左侧旋支"
+    ]
+  },
+  {
+    "id": "CV-100",
+    "nameZh": "上腔静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "腔静脉",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-101",
+    "nameZh": "下腔静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "腔静脉",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-102",
+    "nameZh": "颈内静脉",
+    "region": "头颈",
+    "subgroup": "头颈与胸部静脉",
+    "side": "左",
+    "aliases": [
+      "左侧颈内静脉"
+    ]
+  },
+  {
+    "id": "CV-103",
+    "nameZh": "颈内静脉",
+    "region": "头颈",
+    "subgroup": "头颈与胸部静脉",
+    "side": "右",
+    "aliases": [
+      "右侧颈内静脉"
+    ]
+  },
+  {
+    "id": "CV-104",
+    "nameZh": "头臂静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "头颈与胸部静脉",
+    "side": "左",
+    "aliases": [
+      "左侧头臂静脉"
+    ]
+  },
+  {
+    "id": "CV-105",
+    "nameZh": "头臂静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "头颈与胸部静脉",
+    "side": "右",
+    "aliases": [
+      "右侧头臂静脉"
+    ]
+  },
+  {
+    "id": "CV-106",
+    "nameZh": "锁骨下静脉",
+    "region": "肩带与上肢",
+    "subgroup": "头颈与胸部静脉",
+    "side": "左",
+    "aliases": [
+      "左侧锁骨下静脉"
+    ]
+  },
+  {
+    "id": "CV-107",
+    "nameZh": "锁骨下静脉",
+    "region": "肩带与上肢",
+    "subgroup": "头颈与胸部静脉",
+    "side": "右",
+    "aliases": [
+      "右侧锁骨下静脉"
+    ]
+  },
+  {
+    "id": "CV-108",
+    "nameZh": "奇静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "头颈与胸部静脉",
+    "side": "右",
+    "aliases": [
+      "右侧奇静脉"
+    ]
+  },
+  {
+    "id": "CV-109",
+    "nameZh": "腋静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "左",
+    "aliases": [
+      "左侧腋静脉"
+    ]
+  },
+  {
+    "id": "CV-110",
+    "nameZh": "腋静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "右",
+    "aliases": [
+      "右侧腋静脉"
+    ]
+  },
+  {
+    "id": "CV-111",
+    "nameZh": "头静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "左",
+    "aliases": [
+      "左侧头静脉"
+    ]
+  },
+  {
+    "id": "CV-112",
+    "nameZh": "头静脉",
+    "region": "肩带与上肢",
+    "subgroup": "上肢静脉",
+    "side": "右",
+    "aliases": [
+      "右侧头静脉"
+    ]
+  },
+  {
+    "id": "CV-113",
+    "nameZh": "肝门静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "肝门静脉系统",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-114",
+    "nameZh": "肠系膜上静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "肝门静脉系统",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-115",
+    "nameZh": "肾静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "体循环腹盆部静脉",
+    "side": "左",
+    "aliases": [
+      "左侧肾静脉"
+    ]
+  },
+  {
+    "id": "CV-116",
+    "nameZh": "肾静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "体循环腹盆部静脉",
+    "side": "右",
+    "aliases": [
+      "右侧肾静脉"
+    ]
+  },
+  {
+    "id": "CV-117",
+    "nameZh": "髂总静脉",
+    "region": "盆带与下肢",
+    "subgroup": "体循环腹盆部静脉",
+    "side": "左",
+    "aliases": [
+      "左侧髂总静脉"
+    ]
+  },
+  {
+    "id": "CV-118",
+    "nameZh": "髂总静脉",
+    "region": "盆带与下肢",
+    "subgroup": "体循环腹盆部静脉",
+    "side": "右",
+    "aliases": [
+      "右侧髂总静脉"
+    ]
+  },
+  {
+    "id": "CV-119",
+    "nameZh": "髂外静脉",
+    "region": "盆带与下肢",
+    "subgroup": "体循环腹盆部静脉",
+    "side": "左",
+    "aliases": [
+      "左侧髂外静脉"
+    ]
+  },
+  {
+    "id": "CV-120",
+    "nameZh": "髂外静脉",
+    "region": "盆带与下肢",
+    "subgroup": "体循环腹盆部静脉",
+    "side": "右",
+    "aliases": [
+      "右侧髂外静脉"
+    ]
+  },
+  {
+    "id": "CV-121",
+    "nameZh": "股静脉",
+    "region": "盆带与下肢",
+    "subgroup": "下肢静脉",
+    "side": "左",
+    "aliases": [
+      "左侧股静脉"
+    ]
+  },
+  {
+    "id": "CV-122",
+    "nameZh": "股静脉",
+    "region": "盆带与下肢",
+    "subgroup": "下肢静脉",
+    "side": "右",
+    "aliases": [
+      "右侧股静脉"
+    ]
+  },
+  {
+    "id": "CV-123",
+    "nameZh": "大隐静脉",
+    "region": "盆带与下肢",
+    "subgroup": "下肢静脉",
+    "side": "左",
+    "aliases": [
+      "左侧大隐静脉"
+    ]
+  },
+  {
+    "id": "CV-124",
+    "nameZh": "大隐静脉",
+    "region": "盆带与下肢",
+    "subgroup": "下肢静脉",
+    "side": "右",
+    "aliases": [
+      "右侧大隐静脉"
+    ]
+  },
+  {
+    "id": "CV-125",
+    "nameZh": "上肺静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "肺静脉",
+    "side": "左",
+    "aliases": [
+      "左侧上肺静脉"
+    ]
+  },
+  {
+    "id": "CV-126",
+    "nameZh": "上肺静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "肺静脉",
+    "side": "右",
+    "aliases": [
+      "右侧上肺静脉"
+    ]
+  },
+  {
+    "id": "CV-127",
+    "nameZh": "下肺静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "肺静脉",
+    "side": "左",
+    "aliases": [
+      "左侧下肺静脉"
+    ]
+  },
+  {
+    "id": "CV-128",
+    "nameZh": "下肺静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "肺静脉",
+    "side": "右",
+    "aliases": [
+      "右侧下肺静脉"
+    ]
+  },
+  {
+    "id": "CV-129",
+    "nameZh": "冠状窦",
+    "region": "胸腹与盆底",
+    "subgroup": "心静脉",
+    "side": "不分侧"
+  },
+  {
+    "id": "CV-130",
+    "nameZh": "心大静脉",
+    "region": "胸腹与盆底",
+    "subgroup": "心静脉",
+    "side": "不分侧"
+  }
+]

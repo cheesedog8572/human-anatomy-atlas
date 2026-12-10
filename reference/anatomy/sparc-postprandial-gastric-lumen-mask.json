@@ -1,0 +1,149 @@
+{
+  "subject": "sub-C1-112",
+  "experiment": "perf-C1-112-fed",
+  "sequence": "T1w_1",
+  "frameIndexMATLAB": 1,
+  "maskShape": [
+    192,
+    192,
+    80
+  ],
+  "maskVoxelCount": 49960,
+  "maskMarginMinPerAxis": [
+    30,
+    24,
+    14
+  ],
+  "maskComponents6Connected": 1,
+  "voxelSpacingMm": [
+    1.875,
+    1.875,
+    1.899999976158142
+  ],
+  "niftiSformVoxelToRasMm": [
+    [
+      -1.8749885559082031,
+      0.0,
+      -0.006632237695157528,
+      191.02394104003906
+    ],
+    [
+      0.006544971372932196,
+      0.0,
+      -1.8999884128570557,
+      70.66038513183594
+    ],
+    [
+      0.0,
+      1.875,
+      0.0,
+      -680.510009765625
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "rasToAtlasDirectionRows": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "displayOriginAtlasDirectionMm": [
+    25.958325780151355,
+    -419.9436661827373,
+    -2.956959804083297
+  ],
+  "axisNames": {
+    "x": "subject left",
+    "y": "superior",
+    "z": "anterior"
+  },
+  "maskVolumeMl": 333.71718171753804,
+  "inputs": {
+    "img_mc_surface.mat": {
+      "name": "img_mc_surface.mat",
+      "path": "files/derivative/sub-C1-112/perf-C1-112-fed/T1w_1/img_mc_surface.mat",
+      "size": 15636122,
+      "fileType": "MAT",
+      "uri": "s3://sparc-prod-aod-discover-publish50-use1/258/files/derivative/sub-C1-112/perf-C1-112-fed/T1w_1/img_mc_surface.mat",
+      "packageType": "HDF5",
+      "icon": "Matlab",
+      "sourcePackageId": "N:package:a40ef77d-a340-46d3-8a10-260b8a997037",
+      "createdAt": "2023-12-15T02:41:08.199441Z",
+      "s3Version": "Od.XQxIpR.Wubn8xEyjdBzxmNGv1sEmG",
+      "sha256": "T/g2qREkvf6/ToAnjPXxXmRp6ccd/HYXwEyZtW8RTGM=",
+      "type": "File",
+      "url": "https://sparc-prod-aod-discover-publish50-use1.s3.amazonaws.com/258/files/derivative/sub-C1-112/perf-C1-112-fed/T1w_1/img_mc_surface.mat?versionId=Od.XQxIpR.Wubn8xEyjdBzxmNGv1sEmG",
+      "sha256Hex": "4ff836a91124bdfebf4e80278cf5f15e6469e9c71dfc7617c04c99b56f114c63"
+    },
+    "T1w_1.nii.gz": {
+      "name": "T1w_1.nii.gz",
+      "path": "files/primary/sub-C1-112/perf-C1-112-fed/T1w_1.nii.gz",
+      "size": 325167750,
+      "fileType": "NIFTI",
+      "uri": "s3://sparc-prod-aod-discover-publish50-use1/258/files/primary/sub-C1-112/perf-C1-112-fed/T1w_1.nii.gz",
+      "packageType": "MRI",
+      "icon": "ClinicalImageBrain",
+      "sourcePackageId": "N:package:65acdb0c-4084-42a6-9707-a991f6368141",
+      "createdAt": "2023-12-15T02:41:08.199441Z",
+      "s3Version": "nxipjDDX32D.DbpH4r9O7CDs13wxPy3_",
+      "sha256": "lfha0T/kPKkndNDUdqIVC9DhocEFGpHNOE04k6hTbuU=",
+      "type": "File",
+      "headerBytesSHA256": "0cfe78748763deb9da65140a07bb6de78b57603626f794258caf0516f87acd67",
+      "gzipByteRange": "bytes=0-16383",
+      "url": "https://sparc-prod-aod-discover-publish50-use1.s3.amazonaws.com/258/files/primary/sub-C1-112/perf-C1-112-fed/T1w_1.nii.gz?versionId=nxipjDDX32D.DbpH4r9O7CDs13wxPy3_",
+      "sha256Hex": "95f85ad13fe43ca92774d0d476a2150bd0e1a1c1051a91cd384d3893a8536ee5"
+    },
+    "img_mc_seg.mat": {
+      "name": "img_mc_seg.mat",
+      "path": "files/derivative/sub-C1-112/perf-C1-112-fed/T1w_1/img_mc_seg.mat",
+      "size": 15057491,
+      "fileType": "MAT",
+      "uri": "s3://sparc-prod-aod-discover-publish50-use1/258/files/derivative/sub-C1-112/perf-C1-112-fed/T1w_1/img_mc_seg.mat",
+      "packageType": "HDF5",
+      "icon": "Matlab",
+      "sourcePackageId": "N:package:536ff936-6e30-40f7-9e13-4efc3fe0cc43",
+      "createdAt": "2023-12-15T02:41:08.199441Z",
+      "s3Version": "eG_py5JnYCH.WTHDqqE_V4A5XLB5MiJL",
+      "sha256": "potM6C2IM7IwjJ/a9b5gI0J00/Zu6nOKv5kq69VYVOw=",
+      "type": "File",
+      "url": "https://sparc-prod-aod-discover-publish50-use1.s3.amazonaws.com/258/files/derivative/sub-C1-112/perf-C1-112-fed/T1w_1/img_mc_seg.mat?versionId=eG_py5JnYCH.WTHDqqE_V4A5XLB5MiJL",
+      "sha256Hex": "a68b4ce82d8833b2308c9fdaf5be60234274d3f66eea738abf992aebd55854ec"
+    }
+  },
+  "sourceCohort": "Healthy",
+  "geometryMethod": "Lewiner marching cubes, original binary mask at level 0.5",
+  "skimageVersion": "0.26.0",
+  "extraSmoothing": false,
+  "decimation": false,
+  "boundaryEdges": 0,
+  "nonManifoldEdges": 0,
+  "triangulatedLumenVolumeMl": 333.097084072033,
+  "relativeVolumeDifference": 0.001858153189217265,
+  "boundsSizeMm": [
+    176.31524663232267,
+    110.625,
+    97.12848305376247
+  ],
+  "sourceSmoothComparison": {
+    "volumeMl": 590.2881515678482,
+    "modelUsedForDisplay": false,
+    "sameOriginAsDerivedMaskGlb": true
+  },
+  "limitation": "One postprandial lumen mask, about 1.9 mm voxel spacing. Fine rugae and histological layers are not resolved. No registration to BodyParts3D."
+}

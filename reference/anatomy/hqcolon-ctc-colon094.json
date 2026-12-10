@@ -1,0 +1,217 @@
+{
+  "case": {
+    "InstanceUID": "1.3.6.1.4.1.9328.50.4.575375",
+    "Sex": "M",
+    "Position": "prone",
+    "subject_id": "sub134",
+    "number": 94,
+    "nnunet_image_file": "colon_094_0000.mha",
+    "nnunet_label_file": "colon_094.mha"
+  },
+  "caseSelection": "Selected case 094 from four checked cases for contiguous full/gas masks and clear gas/liquid difference.",
+  "datasetMetadata": {
+    "url": "https://osf.io/download/8w6q7/",
+    "sha256": "158bd6b4551c07f60ba3d32c7702ef67165b03308a5e1b5fa9e943598dd77693",
+    "format": "JSON Lines"
+  },
+  "masks": {
+    "fill": {
+      "path": "Segmentation Air and Fluid/colon_094.mha",
+      "crc32": "7cbdb1b9",
+      "compressedBytes": 684461,
+      "uncompressedBytes": 154927481,
+      "offset": 89,
+      "url": "https://osf.io/download/d4sc3/",
+      "length": 214537517,
+      "sha256": "99c0986b03291dbd0d4d973dc35bc5900e575fdb2f9ac9ea584381a5b12240bc",
+      "dataByteRange": [
+        191,
+        684651
+      ],
+      "metaImage": {
+        "sha256": "3470a874e2cadb4b41cf6d6a59a2acf7ca2fbc830dbe741ae2fb67f1130d33d2",
+        "sizeXYZ": [
+          512,
+          512,
+          591
+        ],
+        "spacingMmXYZ": [
+          0.671875,
+          0.671875,
+          0.7999999998305085
+        ],
+        "originLpsMmXYZ": [
+          -159.958845,
+          47.2469254,
+          -55.6000061
+        ],
+        "directionLps": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "anatomicalOrientation": "RPS",
+        "pixelType": "MET_UCHAR"
+      }
+    },
+    "gas": {
+      "path": "Segmentation Air/colon_094.mha",
+      "crc32": "dd61a677",
+      "compressedBytes": 656661,
+      "uncompressedBytes": 154927481,
+      "offset": 53911827,
+      "url": "https://osf.io/download/y3ad2/",
+      "length": 208576256,
+      "sha256": "04bcb14aec9c4734756853f7c4b439b7de3c4a2ee30cedf482939a633cd4d840",
+      "dataByteRange": [
+        53911919,
+        54568579
+      ],
+      "metaImage": {
+        "sha256": "0fece1703f9b418a1d76f9aa82bb88d07f5a37b55fe6f5c7d5afa0d3820c9be2",
+        "sizeXYZ": [
+          512,
+          512,
+          591
+        ],
+        "spacingMmXYZ": [
+          0.671875,
+          0.671875,
+          0.7999999998305085
+        ],
+        "originLpsMmXYZ": [
+          -159.958845,
+          47.2469254,
+          -55.6000061
+        ],
+        "directionLps": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "anatomicalOrientation": "RPS",
+        "pixelType": "MET_UCHAR"
+      }
+    }
+  },
+  "sameImageGeometry": true,
+  "indexSpace": "MHA array stored x-fastest and read as ZYX; original image coordinates are LPS millimetres.",
+  "cropStartZYX": [
+    19,
+    171,
+    44
+  ],
+  "cropShapeZYX": [
+    498,
+    257,
+    429
+  ],
+  "displayCenterLpsMm": [
+    13.384905000000003,
+    -153.6436996,
+    -269.60000605466104
+  ],
+  "LpsMillimetresToDisplayMetres": [
+    [
+      0.001,
+      0.0,
+      0.0,
+      -0.013384905000000004
+    ],
+    [
+      0.0,
+      0.0,
+      0.001,
+      0.26960000605466106
+    ],
+    [
+      0.0,
+      -0.001,
+      0.0,
+      -0.1536436996
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "maskStatistics": {
+    "fill": {
+      "voxelCount": 9378748,
+      "components26": 1,
+      "largestFiveVoxelCounts": [
+        9378748
+      ],
+      "largestComponentFraction": 1.0
+    },
+    "gas": {
+      "voxelCount": 8529437,
+      "components26": 1,
+      "largestFiveVoxelCounts": [
+        8529437
+      ],
+      "largestComponentFraction": 1.0
+    },
+    "sharedVoxels": 8529437,
+    "fillOnlyVoxels": 849311,
+    "gasOnlyVoxels": 0,
+    "fillOnlyFraction": 0.09055696986420789
+  },
+  "meshStatistics": {
+    "fill": {
+      "fullResolutionIsosurfaceTriangles": 2139344,
+      "displaySamplingStrideVoxels": 3,
+      "outputTriangles": 232810,
+      "outputVertices": 116089,
+      "fullResolutionSurfaceVolumeMillilitres": 3386.507389696189,
+      "displaySurfaceVolumeMillilitres": 3382.8869730623824,
+      "boundaryEdgeCount": 0,
+      "nonManifoldEdgeCount": 0,
+      "sourceMaskVolumeMillilitres": 3386.973642251171
+    },
+    "gas": {
+      "fullResolutionIsosurfaceTriangles": 2051356,
+      "displaySamplingStrideVoxels": 3,
+      "outputTriangles": 220440,
+      "outputVertices": 109874,
+      "fullResolutionSurfaceVolumeMillilitres": 3079.8056884424177,
+      "displaySurfaceVolumeMillilitres": 3076.3435834054876,
+      "boundaryEdgeCount": 0,
+      "nonManifoldEdgeCount": 0,
+      "sourceMaskVolumeMillilitres": 3080.259572198965
+    }
+  },
+  "geometry": "Closed 0.5 isosurface of the published binary masks sampled every third original voxel and transformed using original spacing, origin and direction. Each display mesh was checked for closed two-face edge incidence and preserved full-resolution 0.5 isosurface volume within 0.2 percent.",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0"
+  },
+  "limit": "Lumen space boundary from a single insufflated, prone individual. No tissue layers or regional/valve annotations."
+}

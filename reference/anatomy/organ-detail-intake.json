@@ -1,0 +1,506 @@
+{
+  "overviews": [
+    {
+      "group": "heart",
+      "name": "心脏",
+      "primaryDetailCount": 7,
+      "independentDetailCount": 10,
+      "internalDetailCount": 12,
+      "overviewMesh": true
+    },
+    {
+      "group": "cerebellum",
+      "name": "小脑",
+      "primaryDetailCount": 3,
+      "independentDetailCount": 1,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "trachea",
+      "name": "气管",
+      "primaryDetailCount": 3,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "tongue",
+      "name": "舌",
+      "primaryDetailCount": 3,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "esophagus",
+      "name": "食管",
+      "primaryDetailCount": 4,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "stomach",
+      "name": "胃",
+      "primaryDetailCount": 8,
+      "independentDetailCount": 0,
+      "internalDetailCount": 3,
+      "overviewMesh": true
+    },
+    {
+      "group": "duodenum",
+      "name": "十二指肠",
+      "primaryDetailCount": 5,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "gallbladder",
+      "name": "胆囊",
+      "primaryDetailCount": 4,
+      "independentDetailCount": 1,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "pancreas",
+      "name": "胰",
+      "primaryDetailCount": 6,
+      "independentDetailCount": 1,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "left-kidney",
+      "name": "左肾",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 3,
+      "internalDetailCount": 5,
+      "overviewMesh": true
+    },
+    {
+      "group": "right-kidney",
+      "name": "右肾",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 3,
+      "internalDetailCount": 5,
+      "overviewMesh": true
+    },
+    {
+      "group": "left-ureter",
+      "name": "左输尿管",
+      "primaryDetailCount": 3,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "right-ureter",
+      "name": "右输尿管",
+      "primaryDetailCount": 3,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "urinary-bladder",
+      "name": "膀胱",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 1,
+      "internalDetailCount": 3,
+      "overviewMesh": true
+    },
+    {
+      "group": "pituitary",
+      "name": "垂体",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "left-adrenal",
+      "name": "左肾上腺",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "right-adrenal",
+      "name": "右肾上腺",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "left-epididymis",
+      "name": "左附睾",
+      "primaryDetailCount": 4,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "right-epididymis",
+      "name": "右附睾",
+      "primaryDetailCount": 4,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "corpora-cavernosa",
+      "name": "阴茎海绵体",
+      "primaryDetailCount": 3,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "right-lung",
+      "name": "右肺",
+      "primaryDetailCount": 25,
+      "independentDetailCount": 4,
+      "internalDetailCount": 14,
+      "overviewMesh": true
+    },
+    {
+      "group": "left-lung",
+      "name": "左肺",
+      "primaryDetailCount": 23,
+      "independentDetailCount": 2,
+      "internalDetailCount": 14,
+      "overviewMesh": true
+    },
+    {
+      "group": "brain",
+      "name": "大脑",
+      "primaryDetailCount": 35,
+      "independentDetailCount": 7,
+      "internalDetailCount": 24,
+      "overviewMesh": true
+    },
+    {
+      "group": "brainstem",
+      "name": "脑干",
+      "primaryDetailCount": 4,
+      "independentDetailCount": 0,
+      "internalDetailCount": 1,
+      "overviewMesh": true
+    },
+    {
+      "group": "spinal-cord",
+      "name": "脊髓",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "liver",
+      "name": "肝",
+      "primaryDetailCount": 13,
+      "independentDetailCount": 6,
+      "internalDetailCount": 7,
+      "overviewMesh": true
+    },
+    {
+      "group": "eye-l",
+      "name": "左眼球",
+      "primaryDetailCount": 8,
+      "independentDetailCount": 2,
+      "internalDetailCount": 8,
+      "overviewMesh": true
+    },
+    {
+      "group": "eye-r",
+      "name": "右眼球",
+      "primaryDetailCount": 8,
+      "independentDetailCount": 2,
+      "internalDetailCount": 8,
+      "overviewMesh": true
+    },
+    {
+      "group": "thyroid",
+      "name": "甲状腺",
+      "primaryDetailCount": 5,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "small-intestine",
+      "name": "小肠",
+      "primaryDetailCount": 4,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "large-intestine",
+      "name": "大肠",
+      "primaryDetailCount": 9,
+      "independentDetailCount": 3,
+      "internalDetailCount": 4,
+      "overviewMesh": true
+    },
+    {
+      "group": "prostate",
+      "name": "前列腺",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 4,
+      "internalDetailCount": 4,
+      "overviewMesh": true
+    },
+    {
+      "group": "spleen",
+      "name": "脾",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "thymus-ly-002",
+      "name": "胸腺",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "pineal-en-003",
+      "name": "松果体",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "testis-rp-001",
+      "name": "左睾丸",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "testis-rp-002",
+      "name": "右睾丸",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "salivary-di-040",
+      "name": "左下颌下腺",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "salivary-di-041",
+      "name": "左舌下腺",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "salivary-di-043",
+      "name": "右下颌下腺",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "salivary-di-044",
+      "name": "右舌下腺",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "seminal-rp-013",
+      "name": "左精囊腺",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "seminal-rp-015",
+      "name": "右精囊腺",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 0,
+      "internalDetailCount": 2,
+      "overviewMesh": true
+    },
+    {
+      "group": "left-ear",
+      "name": "左耳",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 8,
+      "internalDetailCount": 6,
+      "overviewMesh": false
+    },
+    {
+      "group": "right-ear",
+      "name": "右耳",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 8,
+      "internalDetailCount": 6,
+      "overviewMesh": false
+    },
+    {
+      "group": "larynx",
+      "name": "喉",
+      "primaryDetailCount": 2,
+      "independentDetailCount": 5,
+      "internalDetailCount": 7,
+      "overviewMesh": false
+    },
+    {
+      "group": "uterus",
+      "name": "子宫",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 6,
+      "internalDetailCount": 2,
+      "overviewMesh": false
+    },
+    {
+      "group": "left-ovary",
+      "name": "左卵巢",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 2,
+      "internalDetailCount": 1,
+      "overviewMesh": false
+    },
+    {
+      "group": "right-ovary",
+      "name": "右卵巢",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 2,
+      "internalDetailCount": 1,
+      "overviewMesh": false
+    },
+    {
+      "group": "left-uterine-tube",
+      "name": "左输卵管",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 5,
+      "internalDetailCount": 1,
+      "overviewMesh": false
+    },
+    {
+      "group": "right-uterine-tube",
+      "name": "右输卵管",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 5,
+      "internalDetailCount": 1,
+      "overviewMesh": false
+    },
+    {
+      "group": "vagina",
+      "name": "阴道",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 2,
+      "internalDetailCount": 1,
+      "overviewMesh": false
+    },
+    {
+      "group": "urethra",
+      "name": "尿道",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 5,
+      "internalDetailCount": 5,
+      "overviewMesh": false
+    },
+    {
+      "group": "nasal-cavity",
+      "name": "鼻腔与鼻窦",
+      "primaryDetailCount": 0,
+      "independentDetailCount": 18,
+      "internalDetailCount": 18,
+      "overviewMesh": false
+    }
+  ],
+  "newModelCount": 182,
+  "representations": {
+    "anatomy-schematic": 70,
+    "atlas-derived-region": 27,
+    "source-mesh": 48,
+    "atlas-location-reference": 37
+  },
+  "movedFromDeliveryPreview": [
+    "DI-073",
+    "DI-074",
+    "DI-075",
+    "DI-078",
+    "DI-079",
+    "DI-085",
+    "DI-086",
+    "EN-004",
+    "EN-005",
+    "EN-006",
+    "NE-069",
+    "NE-070",
+    "NE-071",
+    "NE-072",
+    "NE-073",
+    "NE-074",
+    "NE-086",
+    "NE-087",
+    "NE-088",
+    "NE-089",
+    "NE-090",
+    "NE-091",
+    "NE-092",
+    "NE-093",
+    "NE-094",
+    "NE-095",
+    "NE-096",
+    "NE-097",
+    "NE-098",
+    "NE-099",
+    "NE-108",
+    "NE-109",
+    "NE-110",
+    "NE-111",
+    "NE-112",
+    "SE-015",
+    "SE-016",
+    "SE-017",
+    "SE-018",
+    "UR-016"
+  ],
+  "verifiedSourceBundles": {
+    "brain-intake.json": {
+      "partofZipSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+      "isaZipETag": "\"881b153-6613cce719e43\"",
+      "isaZipUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "validation": [
+        {
+          "asset": "A-cerebrum-bodyparts3d-v01.glb",
+          "modelCount": 23,
+          "zeroKhronosErrors": true,
+          "zeroKhronosWarnings": true
+        },
+        {
+          "asset": "A-deep-brain-isa-v01.glb",
+          "modelCount": 10,
+          "zeroKhronosErrors": true,
+          "zeroKhronosWarnings": true
+        }
+      ]
+    }
+  }
+}

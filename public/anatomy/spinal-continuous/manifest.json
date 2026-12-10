@@ -1,0 +1,6295 @@
+{
+  "frame": "PAM50-STRAIGHTENED-CORD-DISPLAY-v1",
+  "registration": "independent straightened template",
+  "source": {
+    "data": "PAM50-r20250730",
+    "archiveUrl": "https://osf.io/download/zchkp/",
+    "archiveSha256": "8347c7a240a54e7c44ecd9cc43ef7c3c650784757bf9ed8c8bb2f8587dfc8846",
+    "license": "MIT",
+    "licenseUrl": "https://api.osf.io/v2/nodes/6zbyf/",
+    "attribution": "PAM50, De Leener et al.; copyright (c) 2014 École Polytechnique, Université de Montréal, MIT",
+    "paperUrl": "https://doi.org/10.1016/j.neuroimage.2017.10.041",
+    "documentationUrl": "https://spinalcordtoolbox.com/7.3/overview/concepts/pam50.html",
+    "files": [
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_cord.nii.gz",
+        "sha256": "5934efd3c833b068bf160f80f870f501dd264670fb6adadd63301fa5338b641d"
+      },
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_gm.nii.gz",
+        "sha256": "1da7b9584ee9a3bfe2dad32625683e80fc9ca320ab3e32590c77a57efd8bf520"
+      },
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_wm.nii.gz",
+        "sha256": "9c4a73de4966022ed31706e3f9f1c074ae0d0645f1913ab11249a6ccd8387a0f"
+      },
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_levels.nii.gz",
+        "sha256": "96ce9ee4d3acbb2c289a43b954c8a54c258e3aa7c24e2cd5db95d26bdc8871bc"
+      },
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_midpoint.nii.gz",
+        "sha256": "ee5a1c94c83d3a16dc22d43d8e2557acedf31ba2ab232c01aeb237f7a1d5fb14"
+      }
+    ]
+  },
+  "grid": {
+    "lateralOriginMm": -7.5,
+    "anteriorOriginMm": -5.0,
+    "superiorOriginMm": 0.0,
+    "lateralCount": 31,
+    "anteriorCount": 24,
+    "sliceCount": 945,
+    "spacingMm": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "lateralPositive": "subject-left",
+    "anteriorPositive": "anterior",
+    "slicePositive": "superior",
+    "sourceRasStartIndex": 40,
+    "sourceRasEndIndex": 984
+  },
+  "sections": [
+    {
+      "sliceIndex": 0,
+      "positionMm": 0.0,
+      "segment": "S5",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 1,
+      "positionMm": 0.5,
+      "segment": "S5",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 2,
+      "positionMm": 1.0,
+      "segment": "S5",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 3,
+      "positionMm": 1.5,
+      "segment": "S5",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 4,
+      "positionMm": 2.0,
+      "segment": "S5",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 5,
+      "positionMm": 2.5,
+      "segment": "S5",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 6,
+      "positionMm": 3.0,
+      "segment": "S5",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 7,
+      "positionMm": 3.5,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 8,
+      "positionMm": 4.0,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 9,
+      "positionMm": 4.5,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 10,
+      "positionMm": 5.0,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 11,
+      "positionMm": 5.5,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 12,
+      "positionMm": 6.0,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 13,
+      "positionMm": 6.5,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 14,
+      "positionMm": 7.0,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 15,
+      "positionMm": 7.5,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 16,
+      "positionMm": 8.0,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 17,
+      "positionMm": 8.5,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 18,
+      "positionMm": 9.0,
+      "segment": "S4",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 19,
+      "positionMm": 9.5,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 20,
+      "positionMm": 10.0,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 21,
+      "positionMm": 10.5,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 22,
+      "positionMm": 11.0,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 23,
+      "positionMm": 11.5,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 24,
+      "positionMm": 12.0,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 25,
+      "positionMm": 12.5,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 26,
+      "positionMm": 13.0,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 27,
+      "positionMm": 13.5,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 28,
+      "positionMm": 14.0,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 29,
+      "positionMm": 14.5,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 30,
+      "positionMm": 15.0,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 31,
+      "positionMm": 15.5,
+      "segment": "S3",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 32,
+      "positionMm": 16.0,
+      "segment": "S2",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 33,
+      "positionMm": 16.5,
+      "segment": "S2",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 34,
+      "positionMm": 17.0,
+      "segment": "S2",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 35,
+      "positionMm": 17.5,
+      "segment": "S2",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 36,
+      "positionMm": 18.0,
+      "segment": "S2",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 37,
+      "positionMm": 18.5,
+      "segment": "S2",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 38,
+      "positionMm": 19.0,
+      "segment": "S2",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 39,
+      "positionMm": 19.5,
+      "segment": "S2",
+      "hasInterior": false
+    },
+    {
+      "sliceIndex": 40,
+      "positionMm": 20.0,
+      "segment": "S2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 41,
+      "positionMm": 20.5,
+      "segment": "S2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 42,
+      "positionMm": 21.0,
+      "segment": "S2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 43,
+      "positionMm": 21.5,
+      "segment": "S2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 44,
+      "positionMm": 22.0,
+      "segment": "S2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 45,
+      "positionMm": 22.5,
+      "segment": "S2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 46,
+      "positionMm": 23.0,
+      "segment": "S2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 47,
+      "positionMm": 23.5,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 48,
+      "positionMm": 24.0,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 49,
+      "positionMm": 24.5,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 50,
+      "positionMm": 25.0,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 51,
+      "positionMm": 25.5,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 52,
+      "positionMm": 26.0,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 53,
+      "positionMm": 26.5,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 54,
+      "positionMm": 27.0,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 55,
+      "positionMm": 27.5,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 56,
+      "positionMm": 28.0,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 57,
+      "positionMm": 28.5,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 58,
+      "positionMm": 29.0,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 59,
+      "positionMm": 29.5,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 60,
+      "positionMm": 30.0,
+      "segment": "S1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 61,
+      "positionMm": 30.5,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 62,
+      "positionMm": 31.0,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 63,
+      "positionMm": 31.5,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 64,
+      "positionMm": 32.0,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 65,
+      "positionMm": 32.5,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 66,
+      "positionMm": 33.0,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 67,
+      "positionMm": 33.5,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 68,
+      "positionMm": 34.0,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 69,
+      "positionMm": 34.5,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 70,
+      "positionMm": 35.0,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 71,
+      "positionMm": 35.5,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 72,
+      "positionMm": 36.0,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 73,
+      "positionMm": 36.5,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 74,
+      "positionMm": 37.0,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 75,
+      "positionMm": 37.5,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 76,
+      "positionMm": 38.0,
+      "segment": "L5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 77,
+      "positionMm": 38.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 78,
+      "positionMm": 39.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 79,
+      "positionMm": 39.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 80,
+      "positionMm": 40.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 81,
+      "positionMm": 40.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 82,
+      "positionMm": 41.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 83,
+      "positionMm": 41.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 84,
+      "positionMm": 42.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 85,
+      "positionMm": 42.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 86,
+      "positionMm": 43.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 87,
+      "positionMm": 43.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 88,
+      "positionMm": 44.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 89,
+      "positionMm": 44.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 90,
+      "positionMm": 45.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 91,
+      "positionMm": 45.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 92,
+      "positionMm": 46.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 93,
+      "positionMm": 46.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 94,
+      "positionMm": 47.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 95,
+      "positionMm": 47.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 96,
+      "positionMm": 48.0,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 97,
+      "positionMm": 48.5,
+      "segment": "L4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 98,
+      "positionMm": 49.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 99,
+      "positionMm": 49.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 100,
+      "positionMm": 50.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 101,
+      "positionMm": 50.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 102,
+      "positionMm": 51.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 103,
+      "positionMm": 51.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 104,
+      "positionMm": 52.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 105,
+      "positionMm": 52.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 106,
+      "positionMm": 53.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 107,
+      "positionMm": 53.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 108,
+      "positionMm": 54.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 109,
+      "positionMm": 54.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 110,
+      "positionMm": 55.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 111,
+      "positionMm": 55.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 112,
+      "positionMm": 56.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 113,
+      "positionMm": 56.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 114,
+      "positionMm": 57.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 115,
+      "positionMm": 57.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 116,
+      "positionMm": 58.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 117,
+      "positionMm": 58.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 118,
+      "positionMm": 59.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 119,
+      "positionMm": 59.5,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 120,
+      "positionMm": 60.0,
+      "segment": "L3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 121,
+      "positionMm": 60.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 122,
+      "positionMm": 61.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 123,
+      "positionMm": 61.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 124,
+      "positionMm": 62.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 125,
+      "positionMm": 62.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 126,
+      "positionMm": 63.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 127,
+      "positionMm": 63.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 128,
+      "positionMm": 64.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 129,
+      "positionMm": 64.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 130,
+      "positionMm": 65.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 131,
+      "positionMm": 65.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 132,
+      "positionMm": 66.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 133,
+      "positionMm": 66.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 134,
+      "positionMm": 67.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 135,
+      "positionMm": 67.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 136,
+      "positionMm": 68.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 137,
+      "positionMm": 68.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 138,
+      "positionMm": 69.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 139,
+      "positionMm": 69.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 140,
+      "positionMm": 70.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 141,
+      "positionMm": 70.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 142,
+      "positionMm": 71.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 143,
+      "positionMm": 71.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 144,
+      "positionMm": 72.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 145,
+      "positionMm": 72.5,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 146,
+      "positionMm": 73.0,
+      "segment": "L2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 147,
+      "positionMm": 73.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 148,
+      "positionMm": 74.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 149,
+      "positionMm": 74.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 150,
+      "positionMm": 75.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 151,
+      "positionMm": 75.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 152,
+      "positionMm": 76.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 153,
+      "positionMm": 76.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 154,
+      "positionMm": 77.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 155,
+      "positionMm": 77.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 156,
+      "positionMm": 78.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 157,
+      "positionMm": 78.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 158,
+      "positionMm": 79.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 159,
+      "positionMm": 79.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 160,
+      "positionMm": 80.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 161,
+      "positionMm": 80.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 162,
+      "positionMm": 81.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 163,
+      "positionMm": 81.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 164,
+      "positionMm": 82.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 165,
+      "positionMm": 82.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 166,
+      "positionMm": 83.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 167,
+      "positionMm": 83.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 168,
+      "positionMm": 84.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 169,
+      "positionMm": 84.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 170,
+      "positionMm": 85.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 171,
+      "positionMm": 85.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 172,
+      "positionMm": 86.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 173,
+      "positionMm": 86.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 174,
+      "positionMm": 87.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 175,
+      "positionMm": 87.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 176,
+      "positionMm": 88.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 177,
+      "positionMm": 88.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 178,
+      "positionMm": 89.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 179,
+      "positionMm": 89.5,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 180,
+      "positionMm": 90.0,
+      "segment": "L1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 181,
+      "positionMm": 90.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 182,
+      "positionMm": 91.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 183,
+      "positionMm": 91.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 184,
+      "positionMm": 92.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 185,
+      "positionMm": 92.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 186,
+      "positionMm": 93.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 187,
+      "positionMm": 93.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 188,
+      "positionMm": 94.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 189,
+      "positionMm": 94.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 190,
+      "positionMm": 95.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 191,
+      "positionMm": 95.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 192,
+      "positionMm": 96.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 193,
+      "positionMm": 96.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 194,
+      "positionMm": 97.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 195,
+      "positionMm": 97.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 196,
+      "positionMm": 98.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 197,
+      "positionMm": 98.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 198,
+      "positionMm": 99.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 199,
+      "positionMm": 99.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 200,
+      "positionMm": 100.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 201,
+      "positionMm": 100.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 202,
+      "positionMm": 101.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 203,
+      "positionMm": 101.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 204,
+      "positionMm": 102.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 205,
+      "positionMm": 102.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 206,
+      "positionMm": 103.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 207,
+      "positionMm": 103.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 208,
+      "positionMm": 104.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 209,
+      "positionMm": 104.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 210,
+      "positionMm": 105.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 211,
+      "positionMm": 105.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 212,
+      "positionMm": 106.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 213,
+      "positionMm": 106.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 214,
+      "positionMm": 107.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 215,
+      "positionMm": 107.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 216,
+      "positionMm": 108.0,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 217,
+      "positionMm": 108.5,
+      "segment": "T12",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 218,
+      "positionMm": 109.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 219,
+      "positionMm": 109.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 220,
+      "positionMm": 110.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 221,
+      "positionMm": 110.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 222,
+      "positionMm": 111.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 223,
+      "positionMm": 111.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 224,
+      "positionMm": 112.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 225,
+      "positionMm": 112.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 226,
+      "positionMm": 113.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 227,
+      "positionMm": 113.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 228,
+      "positionMm": 114.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 229,
+      "positionMm": 114.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 230,
+      "positionMm": 115.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 231,
+      "positionMm": 115.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 232,
+      "positionMm": 116.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 233,
+      "positionMm": 116.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 234,
+      "positionMm": 117.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 235,
+      "positionMm": 117.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 236,
+      "positionMm": 118.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 237,
+      "positionMm": 118.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 238,
+      "positionMm": 119.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 239,
+      "positionMm": 119.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 240,
+      "positionMm": 120.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 241,
+      "positionMm": 120.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 242,
+      "positionMm": 121.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 243,
+      "positionMm": 121.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 244,
+      "positionMm": 122.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 245,
+      "positionMm": 122.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 246,
+      "positionMm": 123.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 247,
+      "positionMm": 123.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 248,
+      "positionMm": 124.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 249,
+      "positionMm": 124.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 250,
+      "positionMm": 125.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 251,
+      "positionMm": 125.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 252,
+      "positionMm": 126.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 253,
+      "positionMm": 126.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 254,
+      "positionMm": 127.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 255,
+      "positionMm": 127.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 256,
+      "positionMm": 128.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 257,
+      "positionMm": 128.5,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 258,
+      "positionMm": 129.0,
+      "segment": "T11",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 259,
+      "positionMm": 129.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 260,
+      "positionMm": 130.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 261,
+      "positionMm": 130.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 262,
+      "positionMm": 131.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 263,
+      "positionMm": 131.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 264,
+      "positionMm": 132.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 265,
+      "positionMm": 132.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 266,
+      "positionMm": 133.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 267,
+      "positionMm": 133.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 268,
+      "positionMm": 134.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 269,
+      "positionMm": 134.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 270,
+      "positionMm": 135.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 271,
+      "positionMm": 135.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 272,
+      "positionMm": 136.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 273,
+      "positionMm": 136.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 274,
+      "positionMm": 137.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 275,
+      "positionMm": 137.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 276,
+      "positionMm": 138.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 277,
+      "positionMm": 138.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 278,
+      "positionMm": 139.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 279,
+      "positionMm": 139.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 280,
+      "positionMm": 140.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 281,
+      "positionMm": 140.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 282,
+      "positionMm": 141.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 283,
+      "positionMm": 141.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 284,
+      "positionMm": 142.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 285,
+      "positionMm": 142.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 286,
+      "positionMm": 143.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 287,
+      "positionMm": 143.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 288,
+      "positionMm": 144.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 289,
+      "positionMm": 144.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 290,
+      "positionMm": 145.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 291,
+      "positionMm": 145.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 292,
+      "positionMm": 146.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 293,
+      "positionMm": 146.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 294,
+      "positionMm": 147.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 295,
+      "positionMm": 147.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 296,
+      "positionMm": 148.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 297,
+      "positionMm": 148.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 298,
+      "positionMm": 149.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 299,
+      "positionMm": 149.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 300,
+      "positionMm": 150.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 301,
+      "positionMm": 150.5,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 302,
+      "positionMm": 151.0,
+      "segment": "T10",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 303,
+      "positionMm": 151.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 304,
+      "positionMm": 152.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 305,
+      "positionMm": 152.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 306,
+      "positionMm": 153.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 307,
+      "positionMm": 153.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 308,
+      "positionMm": 154.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 309,
+      "positionMm": 154.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 310,
+      "positionMm": 155.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 311,
+      "positionMm": 155.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 312,
+      "positionMm": 156.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 313,
+      "positionMm": 156.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 314,
+      "positionMm": 157.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 315,
+      "positionMm": 157.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 316,
+      "positionMm": 158.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 317,
+      "positionMm": 158.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 318,
+      "positionMm": 159.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 319,
+      "positionMm": 159.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 320,
+      "positionMm": 160.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 321,
+      "positionMm": 160.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 322,
+      "positionMm": 161.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 323,
+      "positionMm": 161.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 324,
+      "positionMm": 162.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 325,
+      "positionMm": 162.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 326,
+      "positionMm": 163.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 327,
+      "positionMm": 163.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 328,
+      "positionMm": 164.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 329,
+      "positionMm": 164.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 330,
+      "positionMm": 165.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 331,
+      "positionMm": 165.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 332,
+      "positionMm": 166.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 333,
+      "positionMm": 166.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 334,
+      "positionMm": 167.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 335,
+      "positionMm": 167.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 336,
+      "positionMm": 168.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 337,
+      "positionMm": 168.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 338,
+      "positionMm": 169.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 339,
+      "positionMm": 169.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 340,
+      "positionMm": 170.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 341,
+      "positionMm": 170.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 342,
+      "positionMm": 171.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 343,
+      "positionMm": 171.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 344,
+      "positionMm": 172.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 345,
+      "positionMm": 172.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 346,
+      "positionMm": 173.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 347,
+      "positionMm": 173.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 348,
+      "positionMm": 174.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 349,
+      "positionMm": 174.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 350,
+      "positionMm": 175.0,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 351,
+      "positionMm": 175.5,
+      "segment": "T9",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 352,
+      "positionMm": 176.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 353,
+      "positionMm": 176.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 354,
+      "positionMm": 177.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 355,
+      "positionMm": 177.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 356,
+      "positionMm": 178.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 357,
+      "positionMm": 178.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 358,
+      "positionMm": 179.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 359,
+      "positionMm": 179.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 360,
+      "positionMm": 180.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 361,
+      "positionMm": 180.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 362,
+      "positionMm": 181.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 363,
+      "positionMm": 181.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 364,
+      "positionMm": 182.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 365,
+      "positionMm": 182.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 366,
+      "positionMm": 183.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 367,
+      "positionMm": 183.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 368,
+      "positionMm": 184.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 369,
+      "positionMm": 184.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 370,
+      "positionMm": 185.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 371,
+      "positionMm": 185.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 372,
+      "positionMm": 186.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 373,
+      "positionMm": 186.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 374,
+      "positionMm": 187.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 375,
+      "positionMm": 187.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 376,
+      "positionMm": 188.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 377,
+      "positionMm": 188.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 378,
+      "positionMm": 189.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 379,
+      "positionMm": 189.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 380,
+      "positionMm": 190.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 381,
+      "positionMm": 190.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 382,
+      "positionMm": 191.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 383,
+      "positionMm": 191.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 384,
+      "positionMm": 192.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 385,
+      "positionMm": 192.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 386,
+      "positionMm": 193.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 387,
+      "positionMm": 193.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 388,
+      "positionMm": 194.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 389,
+      "positionMm": 194.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 390,
+      "positionMm": 195.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 391,
+      "positionMm": 195.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 392,
+      "positionMm": 196.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 393,
+      "positionMm": 196.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 394,
+      "positionMm": 197.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 395,
+      "positionMm": 197.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 396,
+      "positionMm": 198.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 397,
+      "positionMm": 198.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 398,
+      "positionMm": 199.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 399,
+      "positionMm": 199.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 400,
+      "positionMm": 200.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 401,
+      "positionMm": 200.5,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 402,
+      "positionMm": 201.0,
+      "segment": "T8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 403,
+      "positionMm": 201.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 404,
+      "positionMm": 202.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 405,
+      "positionMm": 202.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 406,
+      "positionMm": 203.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 407,
+      "positionMm": 203.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 408,
+      "positionMm": 204.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 409,
+      "positionMm": 204.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 410,
+      "positionMm": 205.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 411,
+      "positionMm": 205.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 412,
+      "positionMm": 206.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 413,
+      "positionMm": 206.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 414,
+      "positionMm": 207.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 415,
+      "positionMm": 207.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 416,
+      "positionMm": 208.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 417,
+      "positionMm": 208.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 418,
+      "positionMm": 209.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 419,
+      "positionMm": 209.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 420,
+      "positionMm": 210.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 421,
+      "positionMm": 210.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 422,
+      "positionMm": 211.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 423,
+      "positionMm": 211.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 424,
+      "positionMm": 212.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 425,
+      "positionMm": 212.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 426,
+      "positionMm": 213.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 427,
+      "positionMm": 213.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 428,
+      "positionMm": 214.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 429,
+      "positionMm": 214.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 430,
+      "positionMm": 215.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 431,
+      "positionMm": 215.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 432,
+      "positionMm": 216.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 433,
+      "positionMm": 216.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 434,
+      "positionMm": 217.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 435,
+      "positionMm": 217.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 436,
+      "positionMm": 218.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 437,
+      "positionMm": 218.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 438,
+      "positionMm": 219.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 439,
+      "positionMm": 219.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 440,
+      "positionMm": 220.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 441,
+      "positionMm": 220.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 442,
+      "positionMm": 221.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 443,
+      "positionMm": 221.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 444,
+      "positionMm": 222.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 445,
+      "positionMm": 222.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 446,
+      "positionMm": 223.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 447,
+      "positionMm": 223.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 448,
+      "positionMm": 224.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 449,
+      "positionMm": 224.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 450,
+      "positionMm": 225.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 451,
+      "positionMm": 225.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 452,
+      "positionMm": 226.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 453,
+      "positionMm": 226.5,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 454,
+      "positionMm": 227.0,
+      "segment": "T7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 455,
+      "positionMm": 227.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 456,
+      "positionMm": 228.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 457,
+      "positionMm": 228.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 458,
+      "positionMm": 229.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 459,
+      "positionMm": 229.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 460,
+      "positionMm": 230.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 461,
+      "positionMm": 230.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 462,
+      "positionMm": 231.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 463,
+      "positionMm": 231.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 464,
+      "positionMm": 232.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 465,
+      "positionMm": 232.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 466,
+      "positionMm": 233.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 467,
+      "positionMm": 233.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 468,
+      "positionMm": 234.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 469,
+      "positionMm": 234.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 470,
+      "positionMm": 235.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 471,
+      "positionMm": 235.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 472,
+      "positionMm": 236.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 473,
+      "positionMm": 236.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 474,
+      "positionMm": 237.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 475,
+      "positionMm": 237.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 476,
+      "positionMm": 238.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 477,
+      "positionMm": 238.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 478,
+      "positionMm": 239.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 479,
+      "positionMm": 239.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 480,
+      "positionMm": 240.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 481,
+      "positionMm": 240.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 482,
+      "positionMm": 241.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 483,
+      "positionMm": 241.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 484,
+      "positionMm": 242.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 485,
+      "positionMm": 242.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 486,
+      "positionMm": 243.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 487,
+      "positionMm": 243.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 488,
+      "positionMm": 244.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 489,
+      "positionMm": 244.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 490,
+      "positionMm": 245.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 491,
+      "positionMm": 245.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 492,
+      "positionMm": 246.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 493,
+      "positionMm": 246.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 494,
+      "positionMm": 247.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 495,
+      "positionMm": 247.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 496,
+      "positionMm": 248.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 497,
+      "positionMm": 248.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 498,
+      "positionMm": 249.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 499,
+      "positionMm": 249.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 500,
+      "positionMm": 250.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 501,
+      "positionMm": 250.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 502,
+      "positionMm": 251.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 503,
+      "positionMm": 251.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 504,
+      "positionMm": 252.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 505,
+      "positionMm": 252.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 506,
+      "positionMm": 253.0,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 507,
+      "positionMm": 253.5,
+      "segment": "T6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 508,
+      "positionMm": 254.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 509,
+      "positionMm": 254.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 510,
+      "positionMm": 255.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 511,
+      "positionMm": 255.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 512,
+      "positionMm": 256.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 513,
+      "positionMm": 256.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 514,
+      "positionMm": 257.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 515,
+      "positionMm": 257.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 516,
+      "positionMm": 258.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 517,
+      "positionMm": 258.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 518,
+      "positionMm": 259.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 519,
+      "positionMm": 259.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 520,
+      "positionMm": 260.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 521,
+      "positionMm": 260.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 522,
+      "positionMm": 261.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 523,
+      "positionMm": 261.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 524,
+      "positionMm": 262.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 525,
+      "positionMm": 262.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 526,
+      "positionMm": 263.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 527,
+      "positionMm": 263.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 528,
+      "positionMm": 264.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 529,
+      "positionMm": 264.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 530,
+      "positionMm": 265.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 531,
+      "positionMm": 265.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 532,
+      "positionMm": 266.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 533,
+      "positionMm": 266.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 534,
+      "positionMm": 267.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 535,
+      "positionMm": 267.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 536,
+      "positionMm": 268.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 537,
+      "positionMm": 268.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 538,
+      "positionMm": 269.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 539,
+      "positionMm": 269.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 540,
+      "positionMm": 270.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 541,
+      "positionMm": 270.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 542,
+      "positionMm": 271.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 543,
+      "positionMm": 271.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 544,
+      "positionMm": 272.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 545,
+      "positionMm": 272.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 546,
+      "positionMm": 273.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 547,
+      "positionMm": 273.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 548,
+      "positionMm": 274.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 549,
+      "positionMm": 274.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 550,
+      "positionMm": 275.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 551,
+      "positionMm": 275.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 552,
+      "positionMm": 276.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 553,
+      "positionMm": 276.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 554,
+      "positionMm": 277.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 555,
+      "positionMm": 277.5,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 556,
+      "positionMm": 278.0,
+      "segment": "T5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 557,
+      "positionMm": 278.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 558,
+      "positionMm": 279.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 559,
+      "positionMm": 279.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 560,
+      "positionMm": 280.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 561,
+      "positionMm": 280.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 562,
+      "positionMm": 281.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 563,
+      "positionMm": 281.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 564,
+      "positionMm": 282.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 565,
+      "positionMm": 282.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 566,
+      "positionMm": 283.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 567,
+      "positionMm": 283.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 568,
+      "positionMm": 284.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 569,
+      "positionMm": 284.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 570,
+      "positionMm": 285.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 571,
+      "positionMm": 285.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 572,
+      "positionMm": 286.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 573,
+      "positionMm": 286.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 574,
+      "positionMm": 287.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 575,
+      "positionMm": 287.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 576,
+      "positionMm": 288.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 577,
+      "positionMm": 288.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 578,
+      "positionMm": 289.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 579,
+      "positionMm": 289.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 580,
+      "positionMm": 290.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 581,
+      "positionMm": 290.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 582,
+      "positionMm": 291.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 583,
+      "positionMm": 291.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 584,
+      "positionMm": 292.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 585,
+      "positionMm": 292.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 586,
+      "positionMm": 293.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 587,
+      "positionMm": 293.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 588,
+      "positionMm": 294.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 589,
+      "positionMm": 294.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 590,
+      "positionMm": 295.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 591,
+      "positionMm": 295.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 592,
+      "positionMm": 296.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 593,
+      "positionMm": 296.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 594,
+      "positionMm": 297.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 595,
+      "positionMm": 297.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 596,
+      "positionMm": 298.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 597,
+      "positionMm": 298.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 598,
+      "positionMm": 299.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 599,
+      "positionMm": 299.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 600,
+      "positionMm": 300.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 601,
+      "positionMm": 300.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 602,
+      "positionMm": 301.0,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 603,
+      "positionMm": 301.5,
+      "segment": "T4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 604,
+      "positionMm": 302.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 605,
+      "positionMm": 302.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 606,
+      "positionMm": 303.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 607,
+      "positionMm": 303.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 608,
+      "positionMm": 304.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 609,
+      "positionMm": 304.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 610,
+      "positionMm": 305.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 611,
+      "positionMm": 305.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 612,
+      "positionMm": 306.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 613,
+      "positionMm": 306.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 614,
+      "positionMm": 307.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 615,
+      "positionMm": 307.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 616,
+      "positionMm": 308.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 617,
+      "positionMm": 308.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 618,
+      "positionMm": 309.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 619,
+      "positionMm": 309.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 620,
+      "positionMm": 310.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 621,
+      "positionMm": 310.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 622,
+      "positionMm": 311.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 623,
+      "positionMm": 311.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 624,
+      "positionMm": 312.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 625,
+      "positionMm": 312.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 626,
+      "positionMm": 313.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 627,
+      "positionMm": 313.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 628,
+      "positionMm": 314.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 629,
+      "positionMm": 314.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 630,
+      "positionMm": 315.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 631,
+      "positionMm": 315.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 632,
+      "positionMm": 316.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 633,
+      "positionMm": 316.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 634,
+      "positionMm": 317.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 635,
+      "positionMm": 317.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 636,
+      "positionMm": 318.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 637,
+      "positionMm": 318.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 638,
+      "positionMm": 319.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 639,
+      "positionMm": 319.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 640,
+      "positionMm": 320.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 641,
+      "positionMm": 320.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 642,
+      "positionMm": 321.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 643,
+      "positionMm": 321.5,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 644,
+      "positionMm": 322.0,
+      "segment": "T3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 645,
+      "positionMm": 322.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 646,
+      "positionMm": 323.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 647,
+      "positionMm": 323.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 648,
+      "positionMm": 324.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 649,
+      "positionMm": 324.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 650,
+      "positionMm": 325.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 651,
+      "positionMm": 325.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 652,
+      "positionMm": 326.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 653,
+      "positionMm": 326.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 654,
+      "positionMm": 327.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 655,
+      "positionMm": 327.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 656,
+      "positionMm": 328.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 657,
+      "positionMm": 328.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 658,
+      "positionMm": 329.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 659,
+      "positionMm": 329.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 660,
+      "positionMm": 330.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 661,
+      "positionMm": 330.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 662,
+      "positionMm": 331.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 663,
+      "positionMm": 331.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 664,
+      "positionMm": 332.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 665,
+      "positionMm": 332.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 666,
+      "positionMm": 333.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 667,
+      "positionMm": 333.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 668,
+      "positionMm": 334.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 669,
+      "positionMm": 334.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 670,
+      "positionMm": 335.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 671,
+      "positionMm": 335.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 672,
+      "positionMm": 336.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 673,
+      "positionMm": 336.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 674,
+      "positionMm": 337.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 675,
+      "positionMm": 337.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 676,
+      "positionMm": 338.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 677,
+      "positionMm": 338.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 678,
+      "positionMm": 339.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 679,
+      "positionMm": 339.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 680,
+      "positionMm": 340.0,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 681,
+      "positionMm": 340.5,
+      "segment": "T2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 682,
+      "positionMm": 341.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 683,
+      "positionMm": 341.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 684,
+      "positionMm": 342.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 685,
+      "positionMm": 342.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 686,
+      "positionMm": 343.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 687,
+      "positionMm": 343.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 688,
+      "positionMm": 344.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 689,
+      "positionMm": 344.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 690,
+      "positionMm": 345.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 691,
+      "positionMm": 345.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 692,
+      "positionMm": 346.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 693,
+      "positionMm": 346.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 694,
+      "positionMm": 347.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 695,
+      "positionMm": 347.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 696,
+      "positionMm": 348.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 697,
+      "positionMm": 348.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 698,
+      "positionMm": 349.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 699,
+      "positionMm": 349.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 700,
+      "positionMm": 350.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 701,
+      "positionMm": 350.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 702,
+      "positionMm": 351.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 703,
+      "positionMm": 351.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 704,
+      "positionMm": 352.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 705,
+      "positionMm": 352.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 706,
+      "positionMm": 353.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 707,
+      "positionMm": 353.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 708,
+      "positionMm": 354.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 709,
+      "positionMm": 354.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 710,
+      "positionMm": 355.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 711,
+      "positionMm": 355.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 712,
+      "positionMm": 356.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 713,
+      "positionMm": 356.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 714,
+      "positionMm": 357.0,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 715,
+      "positionMm": 357.5,
+      "segment": "T1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 716,
+      "positionMm": 358.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 717,
+      "positionMm": 358.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 718,
+      "positionMm": 359.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 719,
+      "positionMm": 359.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 720,
+      "positionMm": 360.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 721,
+      "positionMm": 360.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 722,
+      "positionMm": 361.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 723,
+      "positionMm": 361.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 724,
+      "positionMm": 362.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 725,
+      "positionMm": 362.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 726,
+      "positionMm": 363.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 727,
+      "positionMm": 363.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 728,
+      "positionMm": 364.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 729,
+      "positionMm": 364.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 730,
+      "positionMm": 365.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 731,
+      "positionMm": 365.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 732,
+      "positionMm": 366.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 733,
+      "positionMm": 366.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 734,
+      "positionMm": 367.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 735,
+      "positionMm": 367.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 736,
+      "positionMm": 368.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 737,
+      "positionMm": 368.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 738,
+      "positionMm": 369.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 739,
+      "positionMm": 369.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 740,
+      "positionMm": 370.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 741,
+      "positionMm": 370.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 742,
+      "positionMm": 371.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 743,
+      "positionMm": 371.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 744,
+      "positionMm": 372.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 745,
+      "positionMm": 372.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 746,
+      "positionMm": 373.0,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 747,
+      "positionMm": 373.5,
+      "segment": "C8",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 748,
+      "positionMm": 374.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 749,
+      "positionMm": 374.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 750,
+      "positionMm": 375.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 751,
+      "positionMm": 375.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 752,
+      "positionMm": 376.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 753,
+      "positionMm": 376.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 754,
+      "positionMm": 377.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 755,
+      "positionMm": 377.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 756,
+      "positionMm": 378.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 757,
+      "positionMm": 378.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 758,
+      "positionMm": 379.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 759,
+      "positionMm": 379.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 760,
+      "positionMm": 380.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 761,
+      "positionMm": 380.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 762,
+      "positionMm": 381.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 763,
+      "positionMm": 381.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 764,
+      "positionMm": 382.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 765,
+      "positionMm": 382.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 766,
+      "positionMm": 383.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 767,
+      "positionMm": 383.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 768,
+      "positionMm": 384.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 769,
+      "positionMm": 384.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 770,
+      "positionMm": 385.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 771,
+      "positionMm": 385.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 772,
+      "positionMm": 386.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 773,
+      "positionMm": 386.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 774,
+      "positionMm": 387.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 775,
+      "positionMm": 387.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 776,
+      "positionMm": 388.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 777,
+      "positionMm": 388.5,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 778,
+      "positionMm": 389.0,
+      "segment": "C7",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 779,
+      "positionMm": 389.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 780,
+      "positionMm": 390.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 781,
+      "positionMm": 390.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 782,
+      "positionMm": 391.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 783,
+      "positionMm": 391.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 784,
+      "positionMm": 392.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 785,
+      "positionMm": 392.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 786,
+      "positionMm": 393.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 787,
+      "positionMm": 393.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 788,
+      "positionMm": 394.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 789,
+      "positionMm": 394.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 790,
+      "positionMm": 395.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 791,
+      "positionMm": 395.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 792,
+      "positionMm": 396.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 793,
+      "positionMm": 396.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 794,
+      "positionMm": 397.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 795,
+      "positionMm": 397.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 796,
+      "positionMm": 398.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 797,
+      "positionMm": 398.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 798,
+      "positionMm": 399.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 799,
+      "positionMm": 399.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 800,
+      "positionMm": 400.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 801,
+      "positionMm": 400.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 802,
+      "positionMm": 401.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 803,
+      "positionMm": 401.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 804,
+      "positionMm": 402.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 805,
+      "positionMm": 402.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 806,
+      "positionMm": 403.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 807,
+      "positionMm": 403.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 808,
+      "positionMm": 404.0,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 809,
+      "positionMm": 404.5,
+      "segment": "C6",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 810,
+      "positionMm": 405.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 811,
+      "positionMm": 405.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 812,
+      "positionMm": 406.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 813,
+      "positionMm": 406.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 814,
+      "positionMm": 407.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 815,
+      "positionMm": 407.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 816,
+      "positionMm": 408.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 817,
+      "positionMm": 408.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 818,
+      "positionMm": 409.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 819,
+      "positionMm": 409.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 820,
+      "positionMm": 410.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 821,
+      "positionMm": 410.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 822,
+      "positionMm": 411.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 823,
+      "positionMm": 411.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 824,
+      "positionMm": 412.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 825,
+      "positionMm": 412.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 826,
+      "positionMm": 413.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 827,
+      "positionMm": 413.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 828,
+      "positionMm": 414.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 829,
+      "positionMm": 414.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 830,
+      "positionMm": 415.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 831,
+      "positionMm": 415.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 832,
+      "positionMm": 416.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 833,
+      "positionMm": 416.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 834,
+      "positionMm": 417.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 835,
+      "positionMm": 417.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 836,
+      "positionMm": 418.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 837,
+      "positionMm": 418.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 838,
+      "positionMm": 419.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 839,
+      "positionMm": 419.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 840,
+      "positionMm": 420.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 841,
+      "positionMm": 420.5,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 842,
+      "positionMm": 421.0,
+      "segment": "C5",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 843,
+      "positionMm": 421.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 844,
+      "positionMm": 422.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 845,
+      "positionMm": 422.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 846,
+      "positionMm": 423.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 847,
+      "positionMm": 423.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 848,
+      "positionMm": 424.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 849,
+      "positionMm": 424.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 850,
+      "positionMm": 425.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 851,
+      "positionMm": 425.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 852,
+      "positionMm": 426.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 853,
+      "positionMm": 426.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 854,
+      "positionMm": 427.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 855,
+      "positionMm": 427.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 856,
+      "positionMm": 428.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 857,
+      "positionMm": 428.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 858,
+      "positionMm": 429.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 859,
+      "positionMm": 429.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 860,
+      "positionMm": 430.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 861,
+      "positionMm": 430.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 862,
+      "positionMm": 431.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 863,
+      "positionMm": 431.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 864,
+      "positionMm": 432.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 865,
+      "positionMm": 432.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 866,
+      "positionMm": 433.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 867,
+      "positionMm": 433.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 868,
+      "positionMm": 434.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 869,
+      "positionMm": 434.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 870,
+      "positionMm": 435.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 871,
+      "positionMm": 435.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 872,
+      "positionMm": 436.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 873,
+      "positionMm": 436.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 874,
+      "positionMm": 437.0,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 875,
+      "positionMm": 437.5,
+      "segment": "C4",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 876,
+      "positionMm": 438.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 877,
+      "positionMm": 438.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 878,
+      "positionMm": 439.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 879,
+      "positionMm": 439.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 880,
+      "positionMm": 440.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 881,
+      "positionMm": 440.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 882,
+      "positionMm": 441.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 883,
+      "positionMm": 441.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 884,
+      "positionMm": 442.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 885,
+      "positionMm": 442.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 886,
+      "positionMm": 443.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 887,
+      "positionMm": 443.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 888,
+      "positionMm": 444.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 889,
+      "positionMm": 444.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 890,
+      "positionMm": 445.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 891,
+      "positionMm": 445.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 892,
+      "positionMm": 446.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 893,
+      "positionMm": 446.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 894,
+      "positionMm": 447.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 895,
+      "positionMm": 447.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 896,
+      "positionMm": 448.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 897,
+      "positionMm": 448.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 898,
+      "positionMm": 449.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 899,
+      "positionMm": 449.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 900,
+      "positionMm": 450.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 901,
+      "positionMm": 450.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 902,
+      "positionMm": 451.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 903,
+      "positionMm": 451.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 904,
+      "positionMm": 452.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 905,
+      "positionMm": 452.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 906,
+      "positionMm": 453.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 907,
+      "positionMm": 453.5,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 908,
+      "positionMm": 454.0,
+      "segment": "C3",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 909,
+      "positionMm": 454.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 910,
+      "positionMm": 455.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 911,
+      "positionMm": 455.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 912,
+      "positionMm": 456.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 913,
+      "positionMm": 456.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 914,
+      "positionMm": 457.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 915,
+      "positionMm": 457.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 916,
+      "positionMm": 458.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 917,
+      "positionMm": 458.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 918,
+      "positionMm": 459.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 919,
+      "positionMm": 459.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 920,
+      "positionMm": 460.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 921,
+      "positionMm": 460.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 922,
+      "positionMm": 461.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 923,
+      "positionMm": 461.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 924,
+      "positionMm": 462.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 925,
+      "positionMm": 462.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 926,
+      "positionMm": 463.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 927,
+      "positionMm": 463.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 928,
+      "positionMm": 464.0,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 929,
+      "positionMm": 464.5,
+      "segment": "C2",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 930,
+      "positionMm": 465.0,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 931,
+      "positionMm": 465.5,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 932,
+      "positionMm": 466.0,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 933,
+      "positionMm": 466.5,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 934,
+      "positionMm": 467.0,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 935,
+      "positionMm": 467.5,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 936,
+      "positionMm": 468.0,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 937,
+      "positionMm": 468.5,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 938,
+      "positionMm": 469.0,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 939,
+      "positionMm": 469.5,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 940,
+      "positionMm": 470.0,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 941,
+      "positionMm": 470.5,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 942,
+      "positionMm": 471.0,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 943,
+      "positionMm": 471.5,
+      "segment": "C1",
+      "hasInterior": true
+    },
+    {
+      "sliceIndex": 944,
+      "positionMm": 472.0,
+      "segment": "C1",
+      "hasInterior": true
+    }
+  ],
+  "segments": [
+    {
+      "id": "C1",
+      "fromSlice": 930,
+      "toSlice": 944,
+      "midpointSlice": 937,
+      "fromMm": 465.0,
+      "toMm": 472.0,
+      "midpointMm": 468.5,
+      "interiorSliceCount": 15
+    },
+    {
+      "id": "C2",
+      "fromSlice": 909,
+      "toSlice": 929,
+      "midpointSlice": 919,
+      "fromMm": 454.5,
+      "toMm": 464.5,
+      "midpointMm": 459.5,
+      "interiorSliceCount": 21
+    },
+    {
+      "id": "C3",
+      "fromSlice": 876,
+      "toSlice": 908,
+      "midpointSlice": 892,
+      "fromMm": 438.0,
+      "toMm": 454.0,
+      "midpointMm": 446.0,
+      "interiorSliceCount": 33
+    },
+    {
+      "id": "C4",
+      "fromSlice": 843,
+      "toSlice": 875,
+      "midpointSlice": 859,
+      "fromMm": 421.5,
+      "toMm": 437.5,
+      "midpointMm": 429.5,
+      "interiorSliceCount": 33
+    },
+    {
+      "id": "C5",
+      "fromSlice": 810,
+      "toSlice": 842,
+      "midpointSlice": 826,
+      "fromMm": 405.0,
+      "toMm": 421.0,
+      "midpointMm": 413.0,
+      "interiorSliceCount": 33
+    },
+    {
+      "id": "C6",
+      "fromSlice": 779,
+      "toSlice": 809,
+      "midpointSlice": 794,
+      "fromMm": 389.5,
+      "toMm": 404.5,
+      "midpointMm": 397.0,
+      "interiorSliceCount": 31
+    },
+    {
+      "id": "C7",
+      "fromSlice": 748,
+      "toSlice": 778,
+      "midpointSlice": 763,
+      "fromMm": 374.0,
+      "toMm": 389.0,
+      "midpointMm": 381.5,
+      "interiorSliceCount": 31
+    },
+    {
+      "id": "C8",
+      "fromSlice": 716,
+      "toSlice": 747,
+      "midpointSlice": 732,
+      "fromMm": 358.0,
+      "toMm": 373.5,
+      "midpointMm": 366.0,
+      "interiorSliceCount": 32
+    },
+    {
+      "id": "T1",
+      "fromSlice": 682,
+      "toSlice": 715,
+      "midpointSlice": 699,
+      "fromMm": 341.0,
+      "toMm": 357.5,
+      "midpointMm": 349.5,
+      "interiorSliceCount": 34
+    },
+    {
+      "id": "T2",
+      "fromSlice": 645,
+      "toSlice": 681,
+      "midpointSlice": 663,
+      "fromMm": 322.5,
+      "toMm": 340.5,
+      "midpointMm": 331.5,
+      "interiorSliceCount": 37
+    },
+    {
+      "id": "T3",
+      "fromSlice": 604,
+      "toSlice": 644,
+      "midpointSlice": 624,
+      "fromMm": 302.0,
+      "toMm": 322.0,
+      "midpointMm": 312.0,
+      "interiorSliceCount": 41
+    },
+    {
+      "id": "T4",
+      "fromSlice": 557,
+      "toSlice": 603,
+      "midpointSlice": 580,
+      "fromMm": 278.5,
+      "toMm": 301.5,
+      "midpointMm": 290.0,
+      "interiorSliceCount": 47
+    },
+    {
+      "id": "T5",
+      "fromSlice": 508,
+      "toSlice": 556,
+      "midpointSlice": 532,
+      "fromMm": 254.0,
+      "toMm": 278.0,
+      "midpointMm": 266.0,
+      "interiorSliceCount": 49
+    },
+    {
+      "id": "T6",
+      "fromSlice": 455,
+      "toSlice": 507,
+      "midpointSlice": 481,
+      "fromMm": 227.5,
+      "toMm": 253.5,
+      "midpointMm": 240.5,
+      "interiorSliceCount": 53
+    },
+    {
+      "id": "T7",
+      "fromSlice": 403,
+      "toSlice": 454,
+      "midpointSlice": 429,
+      "fromMm": 201.5,
+      "toMm": 227.0,
+      "midpointMm": 214.5,
+      "interiorSliceCount": 52
+    },
+    {
+      "id": "T8",
+      "fromSlice": 352,
+      "toSlice": 402,
+      "midpointSlice": 377,
+      "fromMm": 176.0,
+      "toMm": 201.0,
+      "midpointMm": 188.5,
+      "interiorSliceCount": 51
+    },
+    {
+      "id": "T9",
+      "fromSlice": 303,
+      "toSlice": 351,
+      "midpointSlice": 327,
+      "fromMm": 151.5,
+      "toMm": 175.5,
+      "midpointMm": 163.5,
+      "interiorSliceCount": 49
+    },
+    {
+      "id": "T10",
+      "fromSlice": 259,
+      "toSlice": 302,
+      "midpointSlice": 281,
+      "fromMm": 129.5,
+      "toMm": 151.0,
+      "midpointMm": 140.5,
+      "interiorSliceCount": 44
+    },
+    {
+      "id": "T11",
+      "fromSlice": 218,
+      "toSlice": 258,
+      "midpointSlice": 238,
+      "fromMm": 109.0,
+      "toMm": 129.0,
+      "midpointMm": 119.0,
+      "interiorSliceCount": 41
+    },
+    {
+      "id": "T12",
+      "fromSlice": 181,
+      "toSlice": 217,
+      "midpointSlice": 199,
+      "fromMm": 90.5,
+      "toMm": 108.5,
+      "midpointMm": 99.5,
+      "interiorSliceCount": 37
+    },
+    {
+      "id": "L1",
+      "fromSlice": 147,
+      "toSlice": 180,
+      "midpointSlice": 164,
+      "fromMm": 73.5,
+      "toMm": 90.0,
+      "midpointMm": 82.0,
+      "interiorSliceCount": 34
+    },
+    {
+      "id": "L2",
+      "fromSlice": 121,
+      "toSlice": 146,
+      "midpointSlice": 134,
+      "fromMm": 60.5,
+      "toMm": 73.0,
+      "midpointMm": 67.0,
+      "interiorSliceCount": 26
+    },
+    {
+      "id": "L3",
+      "fromSlice": 98,
+      "toSlice": 120,
+      "midpointSlice": 109,
+      "fromMm": 49.0,
+      "toMm": 60.0,
+      "midpointMm": 54.5,
+      "interiorSliceCount": 23
+    },
+    {
+      "id": "L4",
+      "fromSlice": 77,
+      "toSlice": 97,
+      "midpointSlice": 87,
+      "fromMm": 38.5,
+      "toMm": 48.5,
+      "midpointMm": 43.5,
+      "interiorSliceCount": 21
+    },
+    {
+      "id": "L5",
+      "fromSlice": 61,
+      "toSlice": 76,
+      "midpointSlice": 69,
+      "fromMm": 30.5,
+      "toMm": 38.0,
+      "midpointMm": 34.5,
+      "interiorSliceCount": 16
+    },
+    {
+      "id": "S1",
+      "fromSlice": 47,
+      "toSlice": 60,
+      "midpointSlice": 54,
+      "fromMm": 23.5,
+      "toMm": 30.0,
+      "midpointMm": 27.0,
+      "interiorSliceCount": 14
+    },
+    {
+      "id": "S2",
+      "fromSlice": 32,
+      "toSlice": 46,
+      "midpointSlice": 39,
+      "fromMm": 16.0,
+      "toMm": 23.0,
+      "midpointMm": 19.5,
+      "interiorSliceCount": 7
+    },
+    {
+      "id": "S3",
+      "fromSlice": 19,
+      "toSlice": 31,
+      "midpointSlice": 25,
+      "fromMm": 9.5,
+      "toMm": 15.5,
+      "midpointMm": 12.5,
+      "interiorSliceCount": 0
+    },
+    {
+      "id": "S4",
+      "fromSlice": 7,
+      "toSlice": 18,
+      "midpointSlice": 13,
+      "fromMm": 3.5,
+      "toMm": 9.0,
+      "midpointMm": 6.5,
+      "interiorSliceCount": 0
+    },
+    {
+      "id": "S5",
+      "fromSlice": 0,
+      "toSlice": 6,
+      "midpointSlice": 2,
+      "fromMm": 0.0,
+      "toMm": 3.0,
+      "midpointMm": 1.0,
+      "interiorSliceCount": 0
+    }
+  ],
+  "interiorCoverage": {
+    "fromSlice": 40,
+    "toSlice": 944,
+    "fromMm": 20.0,
+    "toMm": 472.0,
+    "pairedSliceCount": 905,
+    "outlineOnlySliceCount": 40,
+    "whiteMatterSourceAgreementDice": 0.9986838326792381
+  },
+  "fieldsAsset": {
+    "path": "axial-fields.bin",
+    "sha256": "17007827dd48c1ea7fc6957ced69a1566ef99484586a994f8540ba31e5364f9c",
+    "byteLength": 1406160,
+    "encoding": "two interleaved unsigned bytes per voxel, C order slice/anterior/lateral/channel",
+    "channels": [
+      "cord occupancy field",
+      "gray probability field"
+    ],
+    "thresholdByte": 128,
+    "lookupOffset": "((sliceIndex * anteriorCount + anteriorIndex) * lateralCount + lateralIndex) * 2 + channel",
+    "interpolation": "linear between slices with matching coverage; no interpolation of gray across unsupported boundary"
+  },
+  "contoursAsset": {
+    "path": "sections.json",
+    "sha256": "f5cde718e7ef364d003feef34bf052f53e1a3f410b79c2396857f1eb84392b96",
+    "byteLength": 1346576
+  },
+  "tractsAsset": {
+    "path": "tract-fields.bin",
+    "sha256": "eafb1274a29634c3a8fda8e186712af2d00e118b36b6f0c4b31aec60e5e4e347",
+    "byteLength": 2109240,
+    "encoding": "three interleaved unsigned bytes per voxel in base-grid order",
+    "channels": [
+      {
+        "id": "lateral-corticospinal-l",
+        "nameZh": "左皮质脊髓侧束",
+        "atlasIds": [
+          4
+        ]
+      },
+      {
+        "id": "lateral-corticospinal-r",
+        "nameZh": "右皮质脊髓侧束",
+        "atlasIds": [
+          5
+        ]
+      },
+      {
+        "id": "dorsal-columns",
+        "nameZh": "后索",
+        "atlasIds": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "combinedAtlasId": 53
+      }
+    ],
+    "probabilityScale": 255,
+    "sourceFiles": [
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/atlas/PAM50_atlas_04.nii.gz",
+        "sha256": "323f82979b47c0980cdabbf48fd939f0e0fdcd5c4b508929de533f4537e68c50",
+        "atlasId": 4
+      },
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/atlas/PAM50_atlas_05.nii.gz",
+        "sha256": "c4f370d9c11817bcaab7638faa979397273e7c93f4c1a8abffed827e5e9d3c2b",
+        "atlasId": 5
+      },
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/atlas/PAM50_atlas_00.nii.gz",
+        "sha256": "2c1c64e8146e3fdc9490cc8d9df3579af21b228e68b3258115b7d0b00fa498cd",
+        "atlasId": 0
+      },
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/atlas/PAM50_atlas_01.nii.gz",
+        "sha256": "471a22e2c311d511972930931105509bcab83e36eb634ef7d033ca2fcfbaeeff",
+        "atlasId": 1
+      },
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/atlas/PAM50_atlas_02.nii.gz",
+        "sha256": "a5026fed274fc7cbdc108aba631e38fd1ece89fa6d5fbd8d4e463c20a0960c7d",
+        "atlasId": 2
+      },
+      {
+        "path": "spinalcordtoolbox-PAM50-3144364/atlas/PAM50_atlas_03.nii.gz",
+        "sha256": "28204d66167aa57cfb2dcc9c97b6ee9329249e5dbe97a538643361a8786185cb",
+        "atlasId": 3
+      }
+    ],
+    "lookupOffset": "((sliceIndex * anteriorCount + anteriorIndex) * lateralCount + lateralIndex) * 3 + channel",
+    "limitations": "PAM50 概率图谱中的体素占比，作为独立显示层。后索沿用图谱合并标签，包含两侧薄束和楔束。边界取决于显示阈值。"
+  },
+  "meshAsset": {
+    "path": "spinal-continuous.glb",
+    "sha256": "9c761d519a87acc7ba266d8613c7126edb2688a15221740b978ccce064dd22ba",
+    "byteLength": 8264060
+  },
+  "models": [
+    {
+      "id": "SPINAL-CORD-OUTLINE",
+      "nameZh": "脊髓外形",
+      "nameEn": "Spinal cord outline",
+      "region": "背部",
+      "subgroup": "脊髓连续分层",
+      "side": "不分侧",
+      "nodeId": "SPINAL-CORD-OUTLINE",
+      "asset": "spinal-continuous.glb",
+      "sourceParts": [
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_cord.nii.gz",
+          "sha256": "5934efd3c833b068bf160f80f870f501dd264670fb6adadd63301fa5338b641d"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_gm.nii.gz",
+          "sha256": "1da7b9584ee9a3bfe2dad32625683e80fc9ca320ab3e32590c77a57efd8bf520"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_wm.nii.gz",
+          "sha256": "9c4a73de4966022ed31706e3f9f1c074ae0d0645f1913ab11249a6ccd8387a0f"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_levels.nii.gz",
+          "sha256": "96ce9ee4d3acbb2c289a43b954c8a54c258e3aa7c24e2cd5db95d26bdc8871bc"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_midpoint.nii.gz",
+          "sha256": "ee5a1c94c83d3a16dc22d43d8e2557acedf31ba2ab232c01aeb237f7a1d5fb14"
+        }
+      ],
+      "triangleCount": 115876,
+      "vertexCount": 57940,
+      "bounds": {
+        "min": [
+          -0.0062500000931322575,
+          -0.00017228195792995393,
+          -0.003750000149011612
+        ],
+        "max": [
+          0.0062500000931322575,
+          0.47219952940940857,
+          0.00519507797434926
+        ]
+      }
+    },
+    {
+      "id": "SPINAL-CORD-GRAY",
+      "nameZh": "脊髓灰质",
+      "nameEn": "Spinal cord gray matter",
+      "region": "背部",
+      "subgroup": "脊髓连续分层",
+      "side": "不分侧",
+      "nodeId": "SPINAL-CORD-GRAY",
+      "asset": "spinal-continuous.glb",
+      "sourceParts": [
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_cord.nii.gz",
+          "sha256": "5934efd3c833b068bf160f80f870f501dd264670fb6adadd63301fa5338b641d"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_gm.nii.gz",
+          "sha256": "1da7b9584ee9a3bfe2dad32625683e80fc9ca320ab3e32590c77a57efd8bf520"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_wm.nii.gz",
+          "sha256": "9c4a73de4966022ed31706e3f9f1c074ae0d0645f1913ab11249a6ccd8387a0f"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_levels.nii.gz",
+          "sha256": "96ce9ee4d3acbb2c289a43b954c8a54c258e3aa7c24e2cd5db95d26bdc8871bc"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_midpoint.nii.gz",
+          "sha256": "ee5a1c94c83d3a16dc22d43d8e2557acedf31ba2ab232c01aeb237f7a1d5fb14"
+        }
+      ],
+      "triangleCount": 82760,
+      "vertexCount": 41362,
+      "bounds": {
+        "min": [
+          -0.0037658344954252243,
+          0.019765319302678108,
+          -0.002140865195542574
+        ],
+        "max": [
+          0.0037658349610865116,
+          0.47219952940940857,
+          0.0036315014585852623
+        ]
+      }
+    },
+    {
+      "id": "SPINAL-CORD-WHITE",
+      "nameZh": "脊髓白质",
+      "nameEn": "Spinal cord white matter",
+      "region": "背部",
+      "subgroup": "脊髓连续分层",
+      "side": "不分侧",
+      "nodeId": "SPINAL-CORD-WHITE",
+      "asset": "spinal-continuous.glb",
+      "sourceParts": [
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_cord.nii.gz",
+          "sha256": "5934efd3c833b068bf160f80f870f501dd264670fb6adadd63301fa5338b641d"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_gm.nii.gz",
+          "sha256": "1da7b9584ee9a3bfe2dad32625683e80fc9ca320ab3e32590c77a57efd8bf520"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_wm.nii.gz",
+          "sha256": "9c4a73de4966022ed31706e3f9f1c074ae0d0645f1913ab11249a6ccd8387a0f"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_levels.nii.gz",
+          "sha256": "96ce9ee4d3acbb2c289a43b954c8a54c258e3aa7c24e2cd5db95d26bdc8871bc"
+        },
+        {
+          "path": "spinalcordtoolbox-PAM50-3144364/template/PAM50_spinal_midpoint.nii.gz",
+          "sha256": "ee5a1c94c83d3a16dc22d43d8e2557acedf31ba2ab232c01aeb237f7a1d5fb14"
+        }
+      ],
+      "triangleCount": 195284,
+      "vertexCount": 97598,
+      "bounds": {
+        "min": [
+          -0.0062500000931322575,
+          0.019763600081205368,
+          -0.003750000149011612
+        ],
+        "max": [
+          0.0062500000931322575,
+          0.47219952940940857,
+          0.00519507797434926
+        ]
+      }
+    }
+  ],
+  "display": {
+    "meshCoordinates": [
+      "lateral metres",
+      "superior metres",
+      "anterior metres"
+    ],
+    "axialViewDirection": [
+      0,
+      -1,
+      0
+    ],
+    "axialViewUp": [
+      0,
+      0,
+      1
+    ],
+    "axialScreenLeft": "subject-right",
+    "axialScreenTop": "anterior",
+    "positionDisplay": "millimetres from the caudal end of the PAM50 labeled cord"
+  },
+  "method": {
+    "smoothing": "Gaussian standard deviations 0.45/0.45/0.60 native voxels with threshold class preserved at all source voxels.",
+    "isoThreshold": 0.5,
+    "whiteMatter": "Within available tissue range, white matter is the cord field minus gray matter; audited against released PAM50 white matter field.",
+    "topology": "Lewiner marching cubes. Each closed output mesh must have two triangle faces per edge.",
+    "limitations": "人群概率图谱，灰白质为已有图谱配准后延伸获得。脊髓被拉直，独立坐标仅用于图谱查看。尾端缺少灰白质资料的切面仅显示脊髓外形。节段由图谱估算，与椎骨位置不同。边界平滑用于显示，原始体素分类未改变。"
+  }
+}

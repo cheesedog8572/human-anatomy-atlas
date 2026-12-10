@@ -1,0 +1,322 @@
+[
+  {
+    "id": "IN-021",
+    "nameZh": "头皮",
+    "nameEn": "Scalp",
+    "region": "头颈",
+    "subgroup": "头颈及躯干皮肤",
+    "side": "跨中线",
+    "aliases": [
+      "颅顶皮肤",
+      "头部皮肤"
+    ]
+  },
+  {
+    "id": "IN-022",
+    "nameZh": "面部皮肤",
+    "nameEn": "Facial skin",
+    "region": "头颈",
+    "subgroup": "头颈及躯干皮肤",
+    "side": "跨中线",
+    "aliases": [
+      "脸部皮肤",
+      "脸部",
+      "面部"
+    ]
+  },
+  {
+    "id": "IN-023",
+    "nameZh": "颈项部皮肤",
+    "nameEn": "Skin of the neck",
+    "region": "头颈",
+    "subgroup": "头颈及躯干皮肤",
+    "side": "跨中线",
+    "aliases": [
+      "颈部皮肤",
+      "颈部",
+      "项部皮肤"
+    ]
+  },
+  {
+    "id": "IN-024",
+    "nameZh": "胸部皮肤",
+    "nameEn": "Chest skin",
+    "region": "胸腹与盆底",
+    "subgroup": "头颈及躯干皮肤",
+    "side": "跨中线",
+    "aliases": [
+      "胸壁皮肤",
+      "胸前皮肤"
+    ]
+  },
+  {
+    "id": "IN-025",
+    "nameZh": "腹部皮肤",
+    "nameEn": "Abdominal skin",
+    "region": "胸腹与盆底",
+    "subgroup": "头颈及躯干皮肤",
+    "side": "跨中线",
+    "aliases": [
+      "腹壁皮肤",
+      "前腹皮肤"
+    ]
+  },
+  {
+    "id": "IN-026",
+    "nameZh": "背腰部皮肤",
+    "nameEn": "Skin of the back and lumbar region",
+    "region": "背部",
+    "subgroup": "头颈及躯干皮肤",
+    "side": "跨中线",
+    "aliases": [
+      "背部皮肤",
+      "腰背皮肤",
+      "后背皮肤",
+      "腰部皮肤"
+    ]
+  },
+  {
+    "id": "IN-027",
+    "nameZh": "会阴部皮肤",
+    "nameEn": "Perineal skin",
+    "region": "胸腹与盆底",
+    "subgroup": "头颈及躯干皮肤",
+    "side": "跨中线",
+    "aliases": [
+      "会阴皮肤",
+      "会阴"
+    ]
+  },
+  {
+    "id": "IN-028",
+    "nameZh": "肩及上臂皮肤",
+    "nameEn": "Left shoulder and upper arm skin",
+    "region": "肩带与上肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "左",
+    "aliases": [
+      "左肩及上臂皮肤",
+      "左侧肩及上臂皮肤",
+      "肩部皮肤",
+      "上臂皮肤",
+      "左肩部皮肤",
+      "左上臂皮肤"
+    ]
+  },
+  {
+    "id": "IN-029",
+    "nameZh": "前臂皮肤",
+    "nameEn": "Left forearm skin",
+    "region": "肩带与上肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "左",
+    "aliases": [
+      "左前臂皮肤",
+      "左侧前臂皮肤",
+      "小臂皮肤",
+      "左小臂皮肤"
+    ]
+  },
+  {
+    "id": "IN-030",
+    "nameZh": "手部皮肤",
+    "nameEn": "Left hand skin",
+    "region": "肩带与上肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "左",
+    "aliases": [
+      "左手部皮肤",
+      "左侧手部皮肤",
+      "手皮肤",
+      "手背皮肤",
+      "手掌皮肤",
+      "指尖皮肤",
+      "左手皮肤",
+      "左手背皮肤",
+      "左手掌皮肤",
+      "左指尖皮肤"
+    ]
+  },
+  {
+    "id": "IN-031",
+    "nameZh": "臀部皮肤",
+    "nameEn": "Left gluteal skin",
+    "region": "盆带与下肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "左",
+    "aliases": [
+      "左臀部皮肤",
+      "左侧臀部皮肤",
+      "臀区皮肤",
+      "臀部",
+      "左臀区皮肤",
+      "左臀部"
+    ]
+  },
+  {
+    "id": "IN-032",
+    "nameZh": "大腿皮肤",
+    "nameEn": "Left thigh skin",
+    "region": "盆带与下肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "左",
+    "aliases": [
+      "左大腿皮肤",
+      "左侧大腿皮肤",
+      "股部皮肤",
+      "左股部皮肤"
+    ]
+  },
+  {
+    "id": "IN-033",
+    "nameZh": "小腿皮肤",
+    "nameEn": "Left lower leg skin",
+    "region": "盆带与下肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "左",
+    "aliases": [
+      "左小腿皮肤",
+      "左侧小腿皮肤",
+      "小腿",
+      "胫部皮肤",
+      "左小腿",
+      "左胫部皮肤"
+    ]
+  },
+  {
+    "id": "IN-034",
+    "nameZh": "足部皮肤",
+    "nameEn": "Left foot skin",
+    "region": "盆带与下肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "左",
+    "aliases": [
+      "左足部皮肤",
+      "左侧足部皮肤",
+      "脚部皮肤",
+      "足背皮肤",
+      "足底皮肤",
+      "趾尖皮肤",
+      "左脚部皮肤",
+      "左足背皮肤",
+      "左足底皮肤",
+      "左趾尖皮肤"
+    ]
+  },
+  {
+    "id": "IN-035",
+    "nameZh": "肩及上臂皮肤",
+    "nameEn": "Right shoulder and upper arm skin",
+    "region": "肩带与上肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "右",
+    "aliases": [
+      "右肩及上臂皮肤",
+      "右侧肩及上臂皮肤",
+      "肩部皮肤",
+      "上臂皮肤",
+      "右肩部皮肤",
+      "右上臂皮肤"
+    ]
+  },
+  {
+    "id": "IN-036",
+    "nameZh": "前臂皮肤",
+    "nameEn": "Right forearm skin",
+    "region": "肩带与上肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "右",
+    "aliases": [
+      "右前臂皮肤",
+      "右侧前臂皮肤",
+      "小臂皮肤",
+      "右小臂皮肤"
+    ]
+  },
+  {
+    "id": "IN-037",
+    "nameZh": "手部皮肤",
+    "nameEn": "Right hand skin",
+    "region": "肩带与上肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "右",
+    "aliases": [
+      "右手部皮肤",
+      "右侧手部皮肤",
+      "手皮肤",
+      "手背皮肤",
+      "手掌皮肤",
+      "指尖皮肤",
+      "右手皮肤",
+      "右手背皮肤",
+      "右手掌皮肤",
+      "右指尖皮肤"
+    ]
+  },
+  {
+    "id": "IN-038",
+    "nameZh": "臀部皮肤",
+    "nameEn": "Right gluteal skin",
+    "region": "盆带与下肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "右",
+    "aliases": [
+      "右臀部皮肤",
+      "右侧臀部皮肤",
+      "臀区皮肤",
+      "臀部",
+      "右臀区皮肤",
+      "右臀部"
+    ]
+  },
+  {
+    "id": "IN-039",
+    "nameZh": "大腿皮肤",
+    "nameEn": "Right thigh skin",
+    "region": "盆带与下肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "右",
+    "aliases": [
+      "右大腿皮肤",
+      "右侧大腿皮肤",
+      "股部皮肤",
+      "右股部皮肤"
+    ]
+  },
+  {
+    "id": "IN-040",
+    "nameZh": "小腿皮肤",
+    "nameEn": "Right lower leg skin",
+    "region": "盆带与下肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "右",
+    "aliases": [
+      "右小腿皮肤",
+      "右侧小腿皮肤",
+      "小腿",
+      "胫部皮肤",
+      "右小腿",
+      "右胫部皮肤"
+    ]
+  },
+  {
+    "id": "IN-041",
+    "nameZh": "足部皮肤",
+    "nameEn": "Right foot skin",
+    "region": "盆带与下肢",
+    "subgroup": "肩臀及四肢皮肤",
+    "side": "右",
+    "aliases": [
+      "右足部皮肤",
+      "右侧足部皮肤",
+      "脚部皮肤",
+      "足背皮肤",
+      "足底皮肤",
+      "趾尖皮肤",
+      "右脚部皮肤",
+      "右足背皮肤",
+      "右足底皮肤",
+      "右趾尖皮肤"
+    ]
+  }
+]

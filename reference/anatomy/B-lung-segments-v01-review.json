@@ -1,0 +1,1363 @@
+{
+  "batchId": "B-lung-segments-v01",
+  "incomingRegistrationStatus": "pending",
+  "acceptedNativeReferences": 0,
+  "acceptedMainAtlasModels": 18,
+  "nativeSourceVerification": {
+    "frame": "HRA-VHFemale-native-metres",
+    "sourceVersion": "Pinned HRA VH_Female v1.2, commit f1a3a63f110e27ff0736047d52d04dba5d3087f9",
+    "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Lung.glb",
+    "sourceFile": "VH_F_Lung.glb",
+    "sourceSha256": "a6a81718f4d0974bcbab47c6dc38efc941ad5c7f5f256bf7ff112c710a7fd932",
+    "asset": "hra-female-lung-segments.glb",
+    "assetSha256": "508674640f1415603e7208ba98fd0eedb13bd9c192307e9127dc04a401246bc3",
+    "sourceMeshCount": 20,
+    "selectableModelCount": 18,
+    "rightModelCount": 10,
+    "leftModelCount": 8,
+    "combinedTaskIds": [
+      "RE-045",
+      "RE-050"
+    ],
+    "vertexCount": 14193,
+    "triangleCount": 26368,
+    "registration": "Original HRA reference coordinates. All selected node chains have identity transforms.",
+    "changes": [
+      "Selected 20 source nodes.",
+      "Grouped two pairs of left lung segments without welding or other remeshing.",
+      "Assigned colors for distinguishing segments."
+    ],
+    "incomingAssetSha256": "a05572a548010996fa7013aab623ce3473416385b1eeb5d16b9fcc75079330d8",
+    "incomingAudit": [
+      {
+        "taskId": "RE-035",
+        "verifiedOfficialSourceVertexCount": 625,
+        "verifiedOfficialSourceTriangleCount": 1176,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9573338262453035e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-036",
+        "verifiedOfficialSourceVertexCount": 656,
+        "verifiedOfficialSourceTriangleCount": 1224,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9392323281670656e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-037",
+        "verifiedOfficialSourceVertexCount": 1425,
+        "verifiedOfficialSourceTriangleCount": 2744,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9586107603593064e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-038",
+        "verifiedOfficialSourceVertexCount": 612,
+        "verifiedOfficialSourceTriangleCount": 1134,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9582553113557424e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-039",
+        "verifiedOfficialSourceVertexCount": 1024,
+        "verifiedOfficialSourceTriangleCount": 1950,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.958785131987554e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-040",
+        "verifiedOfficialSourceVertexCount": 1131,
+        "verifiedOfficialSourceTriangleCount": 2158,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9446012556918504e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-041",
+        "verifiedOfficialSourceVertexCount": 250,
+        "verifiedOfficialSourceTriangleCount": 434,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.87277466657099e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-042",
+        "verifiedOfficialSourceVertexCount": 1164,
+        "verifiedOfficialSourceTriangleCount": 2202,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.954515192030385e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-043",
+        "verifiedOfficialSourceVertexCount": 450,
+        "verifiedOfficialSourceTriangleCount": 784,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9349368086714094e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-044",
+        "verifiedOfficialSourceVertexCount": 852,
+        "verifiedOfficialSourceTriangleCount": 1602,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.955974313742729e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-045",
+        "verifiedOfficialSourceVertexCount": 821,
+        "verifiedOfficialSourceTriangleCount": 1486,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.951790704727955e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-046",
+        "verifiedOfficialSourceVertexCount": 588,
+        "verifiedOfficialSourceTriangleCount": 1024,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9490838699716164e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-047",
+        "verifiedOfficialSourceVertexCount": 738,
+        "verifiedOfficialSourceTriangleCount": 1312,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.960328119947178e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-048",
+        "verifiedOfficialSourceVertexCount": 614,
+        "verifiedOfficialSourceTriangleCount": 1142,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9591875878339806e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-049",
+        "verifiedOfficialSourceVertexCount": 721,
+        "verifiedOfficialSourceTriangleCount": 1359,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9314736233773147e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-050",
+        "verifiedOfficialSourceVertexCount": 1289,
+        "verifiedOfficialSourceTriangleCount": 2347,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.959132365340736e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-051",
+        "verifiedOfficialSourceVertexCount": 350,
+        "verifiedOfficialSourceTriangleCount": 616,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9589986722841104e-08,
+        "deliveredIndicesMatch": true
+      },
+      {
+        "taskId": "RE-052",
+        "verifiedOfficialSourceVertexCount": 883,
+        "verifiedOfficialSourceTriangleCount": 1674,
+        "deliveredPositionMaxAbsoluteDifferenceMetres": 5.9586279910206486e-08,
+        "deliveredIndicesMatch": true
+      }
+    ]
+  },
+  "mainAtlasPlacementReview": {
+    "batchId": "B-lung-segments-v01",
+    "license": "CC BY 4.0",
+    "HraNativeSourceFile": "VH_F_Lung.glb",
+    "HraNativeSourceSha256": "a6a81718f4d0974bcbab47c6dc38efc941ad5c7f5f256bf7ff112c710a7fd932",
+    "BDeliverySha256": "a05572a548010996fa7013aab623ce3473416385b1eeb5d16b9fcc75079330d8",
+    "bp3dPartOfArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "bp3dPartOfElementListSha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+    "BDeliveryFrameTransform": [
+      [
+        1.0802856570591965,
+        0.021059688744060483,
+        0.02018946832608171,
+        0.00027556354094790576
+      ],
+      [
+        -0.024082339254614844,
+        1.0658480905947287,
+        0.17679398937945603,
+        0.7432800910427905
+      ],
+      [
+        -0.0164671204924297,
+        -0.1771794662331978,
+        1.065928936025809,
+        0.2626410084740202
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "method": "Compared both ways with the declared-transform positions from the 20 official HRA names using exact nearest-neighbor distance between vertices. BP3D comparison used its official PART-OF FMA element list and 5000 area-weighted surface samples per mesh. BP3D volume is the signed volume of the aggregated closed fragments, and convex hull volume is supplied for scale context only.",
+    "referenceSummary": {
+      "FMA7310": {
+        "side": "Left",
+        "partOfElementCategoriesByConceptMembership": {
+          "airway": 45,
+          "vessel": 79
+        },
+        "signedVolumeMl": 83.7,
+        "convexHullVolumeMl": 1375.9,
+        "targetNativeBoundsXyzMm": [
+          [
+            19.65,
+            1123.11,
+            20.31
+          ],
+          [
+            125.43,
+            1355.94,
+            177.87
+          ]
+        ],
+        "HraDeliveryBoundsXyzMm": [
+          [
+            20.887,
+            1109.383,
+            11.801
+          ],
+          [
+            137.803,
+            1355.783,
+            175.839
+          ]
+        ]
+      },
+      "FMA7309": {
+        "side": "Right",
+        "partOfElementCategoriesByConceptMembership": {
+          "vessel": 103,
+          "airway": 53
+        },
+        "signedVolumeMl": 87.4,
+        "convexHullVolumeMl": 2121.9,
+        "targetNativeBoundsXyzMm": [
+          [
+            -116.54,
+            1014.59,
+            20.94
+          ],
+          [
+            4.83,
+            1348.02,
+            173.81
+          ]
+        ],
+        "HraDeliveryBoundsXyzMm": [
+          [
+            -133.946,
+            1125.417,
+            17.407
+          ],
+          [
+            11.224,
+            1355.622,
+            184.254
+          ]
+        ]
+      }
+    },
+    "placementDecision": "The HRA source has the 20 named segment surfaces needed for all 18 selectable IDs, while the corresponding BP3D PART-OF entries aggregate small closed elements rather than a full parenchymal envelope. Comparison to those fragment surfaces is not evidence that the HRA lung segment borders coincide with this BP3D donor. Display in the HRA native reference frame.",
+    "items": [
+      {
+        "id": "RE-035",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_apical_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 625,
+        "triangleCount": 1176,
+        "nativeBoundsXyzMm": [
+          [
+            -103.521,
+            524.954,
+            -115.527
+          ],
+          [
+            -19.672,
+            587.365,
+            -40.305
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -101.625,
+            1290.496,
+            40.248
+          ],
+          [
+            -11.144,
+            1355.622,
+            124.169
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7338"
+        ],
+        "bp3dFragmentObjCount": 22,
+        "bp3dFragmentSignedVolumeMl": 6.8,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          16.92,
+          53.62
+        ]
+      },
+      {
+        "id": "RE-036",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_posterior_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 656,
+        "triangleCount": 1224,
+        "nativeBoundsXyzMm": [
+          [
+            -126.381,
+            477.435,
+            -131.346
+          ],
+          [
+            -27.27,
+            568.898,
+            -66.861
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -127.478,
+            1242.936,
+            29.597
+          ],
+          [
+            -19.723,
+            1330.773,
+            108.71
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 5.9e-05,
+        "bp3dFragmentFmas": [
+          "FMA7339"
+        ],
+        "bp3dFragmentObjCount": 19,
+        "bp3dFragmentSignedVolumeMl": 8.3,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          18.2,
+          40.5
+        ]
+      },
+      {
+        "id": "RE-037",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_anterior_bronchopulmonary_segm"
+        ],
+        "nativeVertexCount": 1425,
+        "triangleCount": 2744,
+        "nativeBoundsXyzMm": [
+          [
+            -126.381,
+            447.064,
+            -85.633
+          ],
+          [
+            0.726,
+            553.672,
+            -4.374
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -127.478,
+            1217.943,
+            74.968
+          ],
+          [
+            11.224,
+            1321.83,
+            175.02
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.05404,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7359"
+        ],
+        "bp3dFragmentObjCount": 20,
+        "bp3dFragmentSignedVolumeMl": 7.0,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          28.62,
+          49.97
+        ]
+      },
+      {
+        "id": "RE-038",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_lateral_bronchopulmonary_segmennt"
+        ],
+        "nativeVertexCount": 612,
+        "triangleCount": 1134,
+        "nativeBoundsXyzMm": [
+          [
+            -126.094,
+            401.701,
+            -102.515
+          ],
+          [
+            -55.948,
+            497.66,
+            -11.767
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -127.285,
+            1170.96,
+            67.037
+          ],
+          [
+            -51.263,
+            1260.026,
+            176.188
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7361"
+        ],
+        "bp3dFragmentObjCount": 14,
+        "bp3dFragmentSignedVolumeMl": 11.5,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          19.36,
+          32.18
+        ]
+      },
+      {
+        "id": "RE-039",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_medial_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 1024,
+        "triangleCount": 1950,
+        "nativeBoundsXyzMm": [
+          [
+            -101.173,
+            387.39,
+            -83.013
+          ],
+          [
+            -28.309,
+            482.448,
+            -5.471
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -100.897,
+            1155.266,
+            91.369
+          ],
+          [
+            -21.347,
+            1247.819,
+            184.254
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7360"
+        ],
+        "bp3dFragmentObjCount": 11,
+        "bp3dFragmentSignedVolumeMl": 10.1,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          15.8,
+          40.78
+        ]
+      },
+      {
+        "id": "RE-040",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_superior_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 1131,
+        "triangleCount": 2158,
+        "nativeBoundsXyzMm": [
+          [
+            -119.933,
+            459.434,
+            -152.713
+          ],
+          [
+            -18.086,
+            563.542,
+            -90.852
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -121.035,
+            1207.633,
+            17.407
+          ],
+          [
+            -9.752,
+            1325.525,
+            77.796
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7366"
+        ],
+        "bp3dFragmentObjCount": 24,
+        "bp3dFragmentSignedVolumeMl": 10.5,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          17.12,
+          37.31
+        ]
+      },
+      {
+        "id": "RE-041",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_medial_basal_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 250,
+        "triangleCount": 434,
+        "nativeBoundsXyzMm": [
+          [
+            -42.182,
+            401.087,
+            -104.653
+          ],
+          [
+            -14.222,
+            464.71,
+            -50.737
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -37.211,
+            1152.843,
+            72.405
+          ],
+          [
+            -8.041,
+            1226.175,
+            132.645
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 5.9e-05,
+        "bp3dFragmentFmas": [
+          "FMA7365"
+        ],
+        "bp3dFragmentObjCount": 4,
+        "bp3dFragmentSignedVolumeMl": 0.6,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          19.34,
+          38.22
+        ]
+      },
+      {
+        "id": "RE-042",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_anterior_basal_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 1164,
+        "triangleCount": 2202,
+        "nativeBoundsXyzMm": [
+          [
+            -130.284,
+            385.833,
+            -112.214
+          ],
+          [
+            -40.16,
+            495.026,
+            -17.923
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -133.175,
+            1153.062,
+            59.593
+          ],
+          [
+            -35.792,
+            1255.979,
+            175.132
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7364"
+        ],
+        "bp3dFragmentObjCount": 8,
+        "bp3dFragmentSignedVolumeMl": 5.5,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          46.25,
+          74.02
+        ]
+      },
+      {
+        "id": "RE-043",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_lateral_basal_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 450,
+        "triangleCount": 784,
+        "nativeBoundsXyzMm": [
+          [
+            -130.529,
+            399.877,
+            -134.824
+          ],
+          [
+            -31.344,
+            481.897,
+            -76.397
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -133.946,
+            1149.74,
+            37.262
+          ],
+          [
+            -27.025,
+            1239.916,
+            111.545
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 5.9e-05,
+        "bp3dFragmentFmas": [
+          "FMA7363"
+        ],
+        "bp3dFragmentObjCount": 12,
+        "bp3dFragmentSignedVolumeMl": 6.6,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          17.52,
+          38.53
+        ]
+      },
+      {
+        "id": "RE-044",
+        "side": "Right",
+        "nativeNodes": [
+          "VH_F_right_posterior_basal_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 852,
+        "triangleCount": 1602,
+        "nativeBoundsXyzMm": [
+          [
+            -119.074,
+            381.871,
+            -155.065
+          ],
+          [
+            -14.222,
+            473.943,
+            -99.828
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            -122.375,
+            1125.417,
+            19.358
+          ],
+          [
+            -8.041,
+            1230.724,
+            82.398
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7362"
+        ],
+        "bp3dFragmentObjCount": 21,
+        "bp3dFragmentSignedVolumeMl": 11.7,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          12.57,
+          39.17
+        ]
+      },
+      {
+        "id": "RE-045",
+        "side": "Left",
+        "nativeNodes": [
+          "VH_F_left_apical_bronchopulmonary_segment",
+          "VH_F_left_posterior_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 821,
+        "triangleCount": 1486,
+        "nativeBoundsXyzMm": [
+          [
+            9.888,
+            515.314,
+            -139.189
+          ],
+          [
+            106.91,
+            590.109,
+            -53.174
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            20.887,
+            1268.668,
+            16.12
+          ],
+          [
+            125.194,
+            1355.783,
+            104.333
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7385",
+          "FMA7386"
+        ],
+        "bp3dFragmentObjCount": 30,
+        "bp3dFragmentSignedVolumeMl": 11.3,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          28.74,
+          40.44
+        ]
+      },
+      {
+        "id": "RE-046",
+        "side": "Left",
+        "nativeNodes": [
+          "VH_F_left_anterior_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 588,
+        "triangleCount": 1024,
+        "nativeBoundsXyzMm": [
+          [
+            12.43,
+            476.971,
+            -122.005
+          ],
+          [
+            118.22,
+            570.11,
+            -20.935
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            24.362,
+            1232.289,
+            39.742
+          ],
+          [
+            136.221,
+            1340.628,
+            146.23
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7373"
+        ],
+        "bp3dFragmentObjCount": 19,
+        "bp3dFragmentSignedVolumeMl": 10.3,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          39.32,
+          61.12
+        ]
+      },
+      {
+        "id": "RE-047",
+        "side": "Left",
+        "nativeNodes": [
+          "VH_F_lingula_superior_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 738,
+        "triangleCount": 1312,
+        "nativeBoundsXyzMm": [
+          [
+            12.43,
+            463.648,
+            -93.656
+          ],
+          [
+            119.732,
+            536.332,
+            -4.533
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            24.362,
+            1221.236,
+            75.979
+          ],
+          [
+            137.803,
+            1309.256,
+            172.168
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7374"
+        ],
+        "bp3dFragmentObjCount": 10,
+        "bp3dFragmentSignedVolumeMl": 5.7,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          40.7,
+          70.53
+        ]
+      },
+      {
+        "id": "RE-048",
+        "side": "Left",
+        "nativeNodes": [
+          "VH_F_lingula_inferior_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 614,
+        "triangleCount": 1142,
+        "nativeBoundsXyzMm": [
+          [
+            31.502,
+            437.035,
+            -83.904
+          ],
+          [
+            119.732,
+            497.918,
+            -3.816
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            44.235,
+            1200.552,
+            88.537
+          ],
+          [
+            137.803,
+            1261.516,
+            175.839
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7375"
+        ],
+        "bp3dFragmentObjCount": 6,
+        "bp3dFragmentSignedVolumeMl": 12.1,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          29.18,
+          51.92
+        ]
+      },
+      {
+        "id": "RE-049",
+        "side": "Left",
+        "nativeNodes": [
+          "VH_F_left_superior_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 721,
+        "triangleCount": 1359,
+        "nativeBoundsXyzMm": [
+          [
+            14.962,
+            472.616,
+            -153.3
+          ],
+          [
+            107.964,
+            548.493,
+            -102.465
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            25.23,
+            1218.523,
+            11.801
+          ],
+          [
+            125.152,
+            1302.7,
+            61.327
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 5.9e-05,
+        "bp3dFragmentFmas": [
+          "FMA7376"
+        ],
+        "bp3dFragmentObjCount": 14,
+        "bp3dFragmentSignedVolumeMl": 5.8,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          20.48,
+          30.44
+        ]
+      },
+      {
+        "id": "RE-050",
+        "side": "Left",
+        "nativeNodes": [
+          "VH_F_left_anterior_basal_bronchopulmonary_segment",
+          "VH_F_left_medial_basal_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 1289,
+        "triangleCount": 2347,
+        "nativeBoundsXyzMm": [
+          [
+            34.494,
+            402.7,
+            -125.702
+          ],
+          [
+            120.162,
+            515.761,
+            -34.746
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            44.384,
+            1153.31,
+            40.683
+          ],
+          [
+            137.155,
+            1272.757,
+            146.708
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7377",
+          "FMA7378"
+        ],
+        "bp3dFragmentObjCount": 14,
+        "bp3dFragmentSignedVolumeMl": 15.9,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          19.57,
+          39.57
+        ]
+      },
+      {
+        "id": "RE-051",
+        "side": "Left",
+        "nativeNodes": [
+          "VH_F_left_lateral_basal_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 350,
+        "triangleCount": 616,
+        "nativeBoundsXyzMm": [
+          [
+            59.651,
+            390.407,
+            -149.623
+          ],
+          [
+            120.606,
+            487.493,
+            -91.288
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            71.126,
+            1132.049,
+            18.141
+          ],
+          [
+            137.186,
+            1238.317,
+            91.949
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7379"
+        ],
+        "bp3dFragmentObjCount": 12,
+        "bp3dFragmentSignedVolumeMl": 9.9,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          18.64,
+          35.74
+        ]
+      },
+      {
+        "id": "RE-052",
+        "side": "Left",
+        "nativeNodes": [
+          "VH_F_left_posterior_basal_bronchopulmonary_segment"
+        ],
+        "nativeVertexCount": 883,
+        "triangleCount": 1674,
+        "nativeBoundsXyzMm": [
+          [
+            21.81,
+            367.073,
+            -156.421
+          ],
+          [
+            99.426,
+            502.171,
+            -92.244
+          ]
+        ],
+        "deliveryBoundsXyzMm": [
+          [
+            31.309,
+            1109.383,
+            14.573
+          ],
+          [
+            113.066,
+            1258.993,
+            91.147
+          ]
+        ],
+        "oppositeHalfSpaceDeliveryVertexFraction": 0.0,
+        "bakedVertexPositionMaxResidualMm": 6e-05,
+        "bp3dFragmentFmas": [
+          "FMA7380"
+        ],
+        "bp3dFragmentObjCount": 16,
+        "bp3dFragmentSignedVolumeMl": 11.5,
+        "deliveryToBp3dFragmentSurfaceMedianP95Mm": [
+          15.27,
+          32.85
+        ]
+      }
+    ]
+  },
+  "validatorVersion": "2.0.0-dev.3.10",
+  "items": [
+    {
+      "taskId": "RE-035",
+      "modelId": "RE-035",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-036",
+      "modelId": "RE-036",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-037",
+      "modelId": "RE-037",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-038",
+      "modelId": "RE-038",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-039",
+      "modelId": "RE-039",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-040",
+      "modelId": "RE-040",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-041",
+      "modelId": "RE-041",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-042",
+      "modelId": "RE-042",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-043",
+      "modelId": "RE-043",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-044",
+      "modelId": "RE-044",
+      "side": "右",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 右肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-045",
+      "modelId": "RE-045",
+      "side": "左",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 左肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-046",
+      "modelId": "RE-046",
+      "side": "左",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 左肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-047",
+      "modelId": "RE-047",
+      "side": "左",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 左肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-048",
+      "modelId": "RE-048",
+      "side": "左",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 左肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-049",
+      "modelId": "RE-049",
+      "side": "左",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 左肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-050",
+      "modelId": "RE-050",
+      "side": "左",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 左肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-051",
+      "modelId": "RE-051",
+      "side": "左",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 左肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    },
+    {
+      "taskId": "RE-052",
+      "modelId": "RE-052",
+      "side": "左",
+      "acceptance": "已接入主图器官",
+      "entry": "器官 → 胸腹与盆底 → 左肺",
+      "note": "HRA 肺段，使用对位后的主图器官网格。"
+    }
+  ],
+  "bLedger": {
+    "version": "v11",
+    "totalTasks": 578,
+    "inputSha256": "35dd43cbe3a58b8804ecb1f85b1bc6c7d2b59601bca216a0452a2c5dd8b26603"
+  },
+  "initialNativeReview": [
+    {
+      "taskId": "RE-035",
+      "modelId": "HRA-RE-035",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-036",
+      "modelId": "HRA-RE-036",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-037",
+      "modelId": "HRA-RE-037",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-038",
+      "modelId": "HRA-RE-038",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-039",
+      "modelId": "HRA-RE-039",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-040",
+      "modelId": "HRA-RE-040",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-041",
+      "modelId": "HRA-RE-041",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-042",
+      "modelId": "HRA-RE-042",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-043",
+      "modelId": "HRA-RE-043",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-044",
+      "modelId": "HRA-RE-044",
+      "side": "右",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-045",
+      "modelId": "HRA-RE-045",
+      "side": "左",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-046",
+      "modelId": "HRA-RE-046",
+      "side": "左",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-047",
+      "modelId": "HRA-RE-047",
+      "side": "左",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-048",
+      "modelId": "HRA-RE-048",
+      "side": "左",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-049",
+      "modelId": "HRA-RE-049",
+      "side": "左",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-050",
+      "modelId": "HRA-RE-050",
+      "side": "左",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-051",
+      "modelId": "HRA-RE-051",
+      "side": "左",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    },
+    {
+      "taskId": "RE-052",
+      "modelId": "HRA-RE-052",
+      "side": "左",
+      "acceptance": "原位参考已接入",
+      "entry": "器官 → 肺段参考",
+      "note": "保留 HRA 女性体模原始坐标。当前主图肺部资料缺少完整肺实质边界，主图配准待复核。"
+    }
+  ],
+  "acceptedMainAtlasOrganOverviews": 2,
+  "activeRegistrationEvidence": "reference/anatomy/organ-hra-lungs-registration.json"
+}

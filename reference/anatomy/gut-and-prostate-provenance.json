@@ -1,0 +1,246 @@
+{
+  "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+  "anatomyReference": "OpenStax Anatomy and Physiology 2e, 23.5",
+  "modelingMethod": "Individually named bowel wall pieces are displaced inward using robust local normals. Offsetting is reduced where the local face orientation would invert; isolated unstable faces are omitted.",
+  "models": {
+    "ORG-SMALL-INTESTINE": {
+      "sourceFiles": [
+        "FJ2573.obj",
+        "FJ2606.obj",
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2617.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj",
+        "FJ2628.obj",
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2585.obj",
+        "FJ2586.obj",
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2596.obj",
+        "FJ2597.obj",
+        "FJ2598.obj",
+        "FJ2599.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj"
+      ],
+      "modeledInwardOffsetMm": [],
+      "triangles": 16058
+    },
+    "ORG-JEJUNUM-LUMEN": {
+      "sourceFiles": [
+        "FJ2606.obj",
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2617.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj",
+        "FJ2628.obj"
+      ],
+      "modeledInwardOffsetMm": [
+        0.7688,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        1.24,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        0.7688,
+        2.0,
+        2.0,
+        1.24,
+        0.7688,
+        1.24,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "triangles": 6023
+    },
+    "ORG-ILEUM-LUMEN": {
+      "sourceFiles": [
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2585.obj",
+        "FJ2586.obj",
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2596.obj",
+        "FJ2597.obj",
+        "FJ2598.obj",
+        "FJ2599.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj"
+      ],
+      "modeledInwardOffsetMm": [
+        1.116,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.116,
+        1.8,
+        1.8,
+        1.8,
+        1.116,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.8,
+        1.116
+      ],
+      "triangles": 8168
+    },
+    "ORG-LARGE-INTESTINE": {
+      "sourceFiles": [
+        "FJ2566.obj",
+        "FJ2572.obj",
+        "FJ2567.obj",
+        "FJ2571.obj"
+      ],
+      "modeledInwardOffsetMm": [],
+      "triangles": 14488
+    },
+    "ORG-ASCENDING-COLON-LUMEN": {
+      "sourceFiles": [
+        "FJ2566.obj"
+      ],
+      "modeledInwardOffsetMm": [
+        2.108
+      ],
+      "triangles": 3298
+    },
+    "ORG-TRANSVERSE-COLON-LUMEN": {
+      "sourceFiles": [
+        "FJ2572.obj"
+      ],
+      "modeledInwardOffsetMm": [
+        2.108
+      ],
+      "triangles": 3455
+    },
+    "ORG-DESCENDING-COLON-LUMEN": {
+      "sourceFiles": [
+        "FJ2567.obj"
+      ],
+      "modeledInwardOffsetMm": [
+        2.108
+      ],
+      "triangles": 5581
+    },
+    "ORG-RECTUM-LUMEN": {
+      "sourceFiles": [
+        "FJ2571.obj"
+      ],
+      "modeledInwardOffsetMm": [
+        0.8103152
+      ],
+      "triangles": 2114
+    },
+    "ORG-PROSTATE": {
+      "sourceFiles": [
+        "FJ3139.obj"
+      ],
+      "modeledInwardOffsetMm": [],
+      "triangles": 442
+    }
+  }
+}

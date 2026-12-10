@@ -1,0 +1,1264 @@
+{
+  "frame": "BP3D4-GLB-v1",
+  "asset": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+  "threeRevision": "187",
+  "sourceFile": "CardioVascular41.fbx",
+  "sourceUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/CardioVascular41.fbx",
+  "sourceSha256": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680",
+  "sourceGitBlob": "aa5bbcb63ae6e9ace8051111b3a85ea87f00c4f3",
+  "sourceKey": "z-anatomy-arterial-recovery",
+  "inputs": {
+    "fittedSkeletonFbx": {
+      "path": "SkeletalSystem100.fbx",
+      "sha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea"
+    },
+    "targetSkeleton": {
+      "path": "public/anatomy/skeleton/full-skeleton.glb",
+      "sha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71"
+    }
+  },
+  "supplementarySource": {
+    "name": "Z-Anatomy · 核验血管主干",
+    "sourceUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/CardioVascular41.fbx",
+    "sourceArchiveUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/CardioVascular41.fbx",
+    "sourceSha256": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceLicenseUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/master/License.txt",
+    "attribution": "BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan · Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0",
+    "registrationEvidence": "reference/anatomy/z-artery-registration.json",
+    "changes": "Baked regional similarity transforms to atlas metres, kept whole original fibular main trunks, and retained only audited proximal-to-middle external carotid triangles."
+  },
+  "anatomicalReferences": [
+    {
+      "name": "Arterial supply of the lower extremities",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK27342/"
+    },
+    {
+      "name": "Anatomy, Head and Neck, Anterior: Common Carotid Arteries",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK546613/"
+    }
+  ],
+  "methodologicalNotes": [
+    "Regional proper similarities fitted on corresponding selected bone surface samples. Trimmed bidirectional iterative closest points used 85th percentile residual rejection. Separately drawn surface samples and listed held-out bones measured using nearest sampled point distance. These are geometric residuals, not vascular registration accuracy.",
+    "Branches were independently identified using the named, co-located arteries in the same Z-Anatomy FBX. Validation distances between selected branch termini and neighboring artery meshes are vertex-sample minima, not clinical anatomical distances.",
+    "The bipartite source meshes are symmetrical source references. The two lower-limb sides received independent transformations and the neck received a shared multibone fit. Different-source BodyParts3D arteries provide regional context and do not imply continuity with these Z-Anatomy surfaces.",
+    "Compared bone crossings for legacy preview and independent local fits. For approved external carotid scope, raw source triangle ordinals were retained only when all transformed vertices are at or below 1.474 m superior coordinate; this leaves an open boundary and omits the terminal fork.",
+    "The final GLB was independently compared with the selected source triangles, correcting winding for reflected source actors. Adjacent sample set tested vertices, edge midpoints and face centres against each listed bone. No released sample was inside those meshes; this check does not rule out arbitrarily small local triangle intersections."
+  ],
+  "selections": [
+    {
+      "id": "CV-013",
+      "sourceNode": "Fibular_arteryl",
+      "nameEn": "Left fibular artery",
+      "region": "l",
+      "sourceTriangleCount": 2597,
+      "sourceToFrame": [
+        [
+          0.0100944780546549,
+          -0.000026860061856598535,
+          0.0018815406335145036,
+          0.004179244688333514
+        ],
+        [
+          0.00001717665405776103,
+          0.010268210456042344,
+          0.00005443167622487693,
+          -0.08330773905249393
+        ],
+        [
+          -0.0018816539482711771,
+          -0.00005036250488537429,
+          0.010094367035701431,
+          0.12825953455275754
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scope": "original-main-trunk",
+      "detailStatus": "主干源分段 · 区域对位参考",
+      "aliases": [
+        "左腓动脉",
+        "腓动脉主干"
+      ],
+      "description": "保留 Z-Anatomy 此侧腓动脉主干的五个原始网格段，按同侧胫骨、腓骨与距骨进行区域对位。同源模型的近端分支关系已核。与主图不同来源的腘、胫后动脉仅供位置比较，分叉处未做连续配接。"
+    },
+    {
+      "id": "CV-014",
+      "sourceNode": "Fibular_arteryr",
+      "nameEn": "Right fibular artery",
+      "region": "r",
+      "sourceTriangleCount": 2597,
+      "sourceToFrame": [
+        [
+          0.010180968627582908,
+          0.000056130604142254744,
+          -0.002080241154162946,
+          -0.004910324848136582
+        ],
+        [
+          -0.000047834521657058644,
+          0.010391258175211604,
+          0.000046276286128753085,
+          -0.08422993545219475
+        ],
+        [
+          0.0020804484523132064,
+          -0.00003576298922986123,
+          0.010181018188073867,
+          0.13024014019353486
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scope": "original-main-trunk",
+      "detailStatus": "主干源分段 · 区域对位参考",
+      "aliases": [
+        "右腓动脉",
+        "腓动脉主干"
+      ],
+      "description": "保留 Z-Anatomy 此侧腓动脉主干的五个原始网格段，按同侧胫骨、腓骨与距骨进行区域对位。同源模型的近端分支关系已核。与主图不同来源的腘、胫后动脉仅供位置比较，分叉处未做连续配接。"
+    },
+    {
+      "id": "CV-049",
+      "sourceNode": "External_carotid_arteryl",
+      "nameEn": "Left external carotid artery, proximal and middle trunk",
+      "region": "neck",
+      "sourceTriangleCount": 708,
+      "sourceToFrame": [
+        [
+          0.009840257950330413,
+          -0.000007409835375544712,
+          -0.00005226887647186436,
+          0.0005300435341927747
+        ],
+        [
+          0.000012829353168563464,
+          0.009786557781866786,
+          0.001027903526615611,
+          -0.03969303669737845
+        ],
+        [
+          0.000051208874281709,
+          -0.001027956879772324,
+          0.009786426609067913,
+          0.24360895593070386
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scope": "proximal-and-middle-trunk",
+      "detailStatus": "近、中段 · 区域对位参考",
+      "aliases": [
+        "左颈外动脉近中段",
+        "颈外动脉近中段"
+      ],
+      "description": "保留 Z-Anatomy 此侧颈外动脉的近、中段，按颈椎与舌骨进行区域对位。远端及终末分叉待核，未纳入显示。与现有颈总、颈内网格来源不同，分叉未完成同一标本的配接。",
+      "maximumSuperiorMetres": 1.474
+    },
+    {
+      "id": "CV-050",
+      "sourceNode": "External_carotid_arteryr",
+      "nameEn": "Right external carotid artery, proximal and middle trunk",
+      "region": "neck",
+      "sourceTriangleCount": 708,
+      "sourceToFrame": [
+        [
+          0.009840257950330413,
+          -0.000007409835375544712,
+          -0.00005226887647186436,
+          0.0005300435341927747
+        ],
+        [
+          0.000012829353168563464,
+          0.009786557781866786,
+          0.001027903526615611,
+          -0.03969303669737845
+        ],
+        [
+          0.000051208874281709,
+          -0.001027956879772324,
+          0.009786426609067913,
+          0.24360895593070386
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scope": "proximal-and-middle-trunk",
+      "detailStatus": "近、中段 · 区域对位参考",
+      "aliases": [
+        "右颈外动脉近中段",
+        "颈外动脉近中段"
+      ],
+      "description": "保留 Z-Anatomy 此侧颈外动脉的近、中段，按颈椎与舌骨进行区域对位。远端及终末分叉待核，未纳入显示。与现有颈总、颈内网格来源不同，分叉未完成同一标本的配接。",
+      "maximumSuperiorMetres": 1.474
+    }
+  ],
+  "verification": {
+    "CV-013": {
+      "matchedBoneSampleMetrics": {
+        "Tibial": {
+          "fmaId": "FMA24478",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.216,
+            2.029,
+            4.182,
+            9.957,
+            11.799,
+            15.525
+          ]
+        },
+        "Fibulal": {
+          "fmaId": "FMA24481",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.199,
+            1.097,
+            2.28,
+            4.589,
+            5.999,
+            13.912
+          ]
+        },
+        "Talusl": {
+          "fmaId": "FMA24483",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.142,
+            0.802,
+            1.639,
+            2.507,
+            2.855,
+            3.98
+          ]
+        },
+        "Calcaneusl": {
+          "fmaId": "FMA24498",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.242,
+            1.119,
+            2.432,
+            3.881,
+            4.506,
+            6.279
+          ]
+        },
+        "Femurl": {
+          "fmaId": "FMA24475",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.294,
+            3.763,
+            7.765,
+            13.408,
+            18.362,
+            32.238
+          ]
+        }
+      },
+      "sourceAndDisplayRelations": {
+        "proximalMeanM": [
+          0.0880610244982895,
+          0.2990689941208723,
+          0.05735264142925931
+        ],
+        "distalMeanM": [
+          0.08971054233555181,
+          -0.024827762196440378,
+          0.043312984668209785
+        ],
+        "vesselAnchors": {
+          "Popliteal_arteryl": {
+            "proximalMinMm": 0.005,
+            "distalMinMm": 322.804,
+            "globalMinMm": 0.005
+          },
+          "Anterior_tibial_arteryl": {
+            "proximalMinMm": 5.911,
+            "distalMinMm": 61.478,
+            "globalMinMm": 5.911
+          },
+          "Posterior_tibial_arteryl": {
+            "proximalMinMm": 0.292,
+            "distalMinMm": 36.709,
+            "globalMinMm": 0.292
+          },
+          "Calcaneal_branches_of_fibular_arteryl": {
+            "proximalMinMm": 324.522,
+            "distalMinMm": 12.048,
+            "globalMinMm": 12.048
+          },
+          "CV-085": {
+            "proximalMinMm": 0.339,
+            "distalMinMm": 305.656,
+            "globalMinMm": 0.27
+          },
+          "CV-087": {
+            "proximalMinMm": 14.222,
+            "distalMinMm": 55.894,
+            "globalMinMm": 14.222
+          },
+          "CV-089": {
+            "proximalMinMm": 7.632,
+            "distalMinMm": 39.181,
+            "globalMinMm": 0.235
+          }
+        },
+        "new": {
+          "inside": {
+            "FMA24478": {
+              "inside": 0,
+              "near_mm": 4.865,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24481": {
+              "inside": 0,
+              "near_mm": 1.028,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24483": {
+              "inside": 0,
+              "near_mm": 11.963,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24498": {
+              "inside": 0,
+              "near_mm": 10.852,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24475": {
+              "inside": 0,
+              "near_mm": 73.483,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            }
+          },
+          "queryCount": 18179,
+          "bounds_mm": [
+            [
+              80.52,
+              -27.42,
+              33.36
+            ],
+            [
+              107.09,
+              301.75,
+              60.84
+            ]
+          ]
+        },
+        "existing": {
+          "inside": {
+            "FMA24478": {
+              "inside": 0,
+              "near_mm": 12.88,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24481": {
+              "inside": 0,
+              "near_mm": 0.762,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24483": {
+              "inside": 0,
+              "near_mm": 19.987,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24498": {
+              "inside": 0,
+              "near_mm": 20.811,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24475": {
+              "inside": 0,
+              "near_mm": 71.874,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            }
+          },
+          "queryCount": 18179,
+          "bounds_mm": [
+            [
+              90.08,
+              -17.89,
+              30.04
+            ],
+            [
+              113.49,
+              303.97,
+              56.46
+            ]
+          ]
+        }
+      },
+      "approvedReleasedGeometry": {
+        "sampleCount": 18179,
+        "connectedComponentFaceCounts": [
+          1396,
+          380,
+          348,
+          239,
+          234
+        ],
+        "boneClearanceAssessment": {
+          "FMA24478": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 4.865
+          },
+          "FMA24481": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 1.028
+          },
+          "FMA24483": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 11.963
+          },
+          "FMA24498": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 10.852
+          },
+          "FMA24475": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 73.483
+          }
+        }
+      }
+    },
+    "CV-014": {
+      "matchedBoneSampleMetrics": {
+        "Tibiar": {
+          "fmaId": "FMA24477",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.636,
+            2.053,
+            4.125,
+            7.787,
+            8.72,
+            13.07
+          ]
+        },
+        "Fibular": {
+          "fmaId": "FMA24480",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.117,
+            1.11,
+            2.342,
+            4.302,
+            5.344,
+            9.703
+          ]
+        },
+        "Talusr": {
+          "fmaId": "FMA24482",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.182,
+            0.888,
+            1.833,
+            2.814,
+            3.025,
+            4.591
+          ]
+        },
+        "Calcaneusr": {
+          "fmaId": "FMA24497",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.185,
+            1.161,
+            2.613,
+            4.047,
+            4.601,
+            6.515
+          ]
+        },
+        "Femurr": {
+          "fmaId": "FMA24474",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.484,
+            3.589,
+            7.726,
+            13.604,
+            16.962,
+            28.103
+          ]
+        }
+      },
+      "sourceAndDisplayRelations": {
+        "proximalMeanM": [
+          -0.08749896664198818,
+          0.30305880138782587,
+          0.05757530857298142
+        ],
+        "distalMeanM": [
+          -0.0898078892922458,
+          -0.024695444789964494,
+          0.042876127689410556
+        ],
+        "vesselAnchors": {
+          "Popliteal_arteryr": {
+            "proximalMinMm": 0.005,
+            "distalMinMm": 326.674,
+            "globalMinMm": 0.005
+          },
+          "Anterior_tibial_arteryr": {
+            "proximalMinMm": 5.982,
+            "distalMinMm": 62.215,
+            "globalMinMm": 5.982
+          },
+          "Posterior_tibial_arteryr": {
+            "proximalMinMm": 0.295,
+            "distalMinMm": 37.149,
+            "globalMinMm": 0.295
+          },
+          "Calcaneal_branches_of_fibular_arteryr": {
+            "proximalMinMm": 328.413,
+            "distalMinMm": 12.192,
+            "globalMinMm": 12.192
+          },
+          "CV-086": {
+            "proximalMinMm": 3.181,
+            "distalMinMm": 305.51,
+            "globalMinMm": 0.516
+          },
+          "CV-088": {
+            "proximalMinMm": 13.17,
+            "distalMinMm": 56.175,
+            "globalMinMm": 13.17
+          },
+          "CV-090": {
+            "proximalMinMm": 11.376,
+            "distalMinMm": 39.378,
+            "globalMinMm": 2.656
+          }
+        },
+        "new": {
+          "inside": {
+            "FMA24477": {
+              "inside": 0,
+              "near_mm": 5.351,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24480": {
+              "inside": 0,
+              "near_mm": 0.227,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24482": {
+              "inside": 0,
+              "near_mm": 12.224,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24497": {
+              "inside": 0,
+              "near_mm": 11.246,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24474": {
+              "inside": 0,
+              "near_mm": 69.495,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            }
+          },
+          "queryCount": 18179,
+          "bounds_mm": [
+            [
+              -106.76,
+              -27.32,
+              32.99
+            ],
+            [
+              -80.29,
+              305.78,
+              61.11
+            ]
+          ]
+        },
+        "existing": {
+          "inside": {
+            "FMA24477": {
+              "inside": 0,
+              "near_mm": 12.92,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24480": {
+              "inside": 0,
+              "near_mm": 0.74,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24482": {
+              "inside": 0,
+              "near_mm": 19.58,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24497": {
+              "inside": 0,
+              "near_mm": 20.618,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA24474": {
+              "inside": 0,
+              "near_mm": 71.779,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            }
+          },
+          "queryCount": 18179,
+          "bounds_mm": [
+            [
+              -113.61,
+              -17.98,
+              30.04
+            ],
+            [
+              -90.25,
+              303.88,
+              56.46
+            ]
+          ]
+        }
+      },
+      "approvedReleasedGeometry": {
+        "sampleCount": 18179,
+        "connectedComponentFaceCounts": [
+          1396,
+          380,
+          348,
+          239,
+          234
+        ],
+        "boneClearanceAssessment": {
+          "FMA24477": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 5.351
+          },
+          "FMA24480": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 0.227
+          },
+          "FMA24482": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 12.224
+          },
+          "FMA24497": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 11.246
+          },
+          "FMA24474": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 69.495
+          }
+        }
+      }
+    },
+    "CV-049": {
+      "matchedBoneSampleMetrics": {
+        "Vertebra_C3": {
+          "fmaId": "FMA12521",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.064,
+            0.738,
+            1.362,
+            2.333,
+            2.605,
+            4.474
+          ]
+        },
+        "Vertebra_C4": {
+          "fmaId": "FMA12522",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.112,
+            0.682,
+            1.293,
+            2.083,
+            2.304,
+            3.452
+          ]
+        },
+        "Vertebra_C5": {
+          "fmaId": "FMA12523",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.158,
+            0.792,
+            1.485,
+            2.282,
+            2.517,
+            3.563
+          ]
+        },
+        "Hyoid_bone": {
+          "fmaId": "FMA52749",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.151,
+            0.496,
+            1.146,
+            2.498,
+            2.974,
+            5.136
+          ]
+        },
+        "Vertebra_C6": {
+          "fmaId": "FMA12524",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.122,
+            0.786,
+            1.701,
+            2.965,
+            3.417,
+            6.49
+          ]
+        },
+        "Vertebra_C7": {
+          "fmaId": "FMA12525",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.155,
+            0.914,
+            1.943,
+            3.037,
+            3.404,
+            5.771
+          ]
+        },
+        "Mandible": {
+          "fmaId": "FMA52748",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.343,
+            1.833,
+            3.655,
+            6.812,
+            8.265,
+            11.779
+          ]
+        },
+        "Temporal_bonel": {
+          "fmaId": "FMA52739",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.155,
+            1.454,
+            3.351,
+            6.19,
+            7.087,
+            12.131
+          ]
+        }
+      },
+      "sourceAndDisplayRelations": {
+        "proximalMeanM": [
+          0.030507648095424035,
+          1.4146645670047875,
+          0.09045309677978024
+        ],
+        "distalMeanM": [
+          0.04109002065385358,
+          1.487854111618161,
+          0.08740356803914098
+        ],
+        "vesselAnchors": {
+          "Left_common_carotid_artery": {
+            "proximalMinMm": 1.031,
+            "distalMinMm": 73.491,
+            "globalMinMm": 1.031
+          },
+          "Internal_carotid_arteryl": {
+            "proximalMinMm": 0.485,
+            "distalMinMm": 14.388,
+            "globalMinMm": 0.359
+          },
+          "Superficial_temporal_arteryl": {
+            "proximalMinMm": 73.236,
+            "distalMinMm": 0.271,
+            "globalMinMm": 0.267
+          },
+          "Maxillary_arteryl": {
+            "proximalMinMm": 72.529,
+            "distalMinMm": 0.259,
+            "globalMinMm": 0.259
+          },
+          "CV-047": {
+            "proximalMinMm": 43.966,
+            "distalMinMm": 117.045,
+            "globalMinMm": 43.966
+          },
+          "CV-051": {
+            "proximalMinMm": 22.848,
+            "distalMinMm": 20.918,
+            "globalMinMm": 8.931
+          }
+        },
+        "new": {
+          "inside": {
+            "FMA52748": {
+              "inside": 0,
+              "near_mm": 4.531,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA52749": {
+              "inside": 0,
+              "near_mm": 11.473,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12521": {
+              "inside": 0,
+              "near_mm": 10.941,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12522": {
+              "inside": 0,
+              "near_mm": 8.277,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12523": {
+              "inside": 0,
+              "near_mm": 9.66,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA52739": {
+              "inside": 373,
+              "near_mm": 0.122,
+              "negative_y_mm": 1476.73,
+              "positive_y_mm": 1488.33
+            }
+          },
+          "queryCount": 4956,
+          "bounds_mm": [
+            [
+              26.79,
+              1414.31,
+              83.57
+            ],
+            [
+              44.58,
+              1488.42,
+              95.12
+            ]
+          ]
+        },
+        "existing": {
+          "inside": {
+            "FMA52748": {
+              "inside": 1046,
+              "near_mm": 0.231,
+              "negative_y_mm": 1455.61,
+              "positive_y_mm": 1494.87
+            },
+            "FMA52749": {
+              "inside": 0,
+              "near_mm": 10.781,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12521": {
+              "inside": 0,
+              "near_mm": 13.535,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12522": {
+              "inside": 0,
+              "near_mm": 10.682,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12523": {
+              "inside": 0,
+              "near_mm": 13.939,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA52739": {
+              "inside": 0,
+              "near_mm": 2.114,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            }
+          },
+          "queryCount": 4956,
+          "bounds_mm": [
+            [
+              27.32,
+              1419.29,
+              90.11
+            ],
+            [
+              45.5,
+              1494.87,
+              100.36
+            ]
+          ]
+        }
+      },
+      "approvedReleasedGeometry": {
+        "sampleCount": 3752,
+        "connectedComponentFaceCounts": [
+          536
+        ],
+        "boneClearanceAssessment": {
+          "FMA52748": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 6.1
+          },
+          "FMA52749": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 11.473
+          },
+          "FMA12521": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 10.941
+          },
+          "FMA12522": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 8.277
+          },
+          "FMA12523": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 9.66
+          },
+          "FMA52739": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 4.033
+          }
+        }
+      }
+    },
+    "CV-050": {
+      "matchedBoneSampleMetrics": {
+        "Vertebra_C3": {
+          "fmaId": "FMA12521",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.064,
+            0.738,
+            1.362,
+            2.333,
+            2.605,
+            4.474
+          ]
+        },
+        "Vertebra_C4": {
+          "fmaId": "FMA12522",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.112,
+            0.682,
+            1.293,
+            2.083,
+            2.304,
+            3.452
+          ]
+        },
+        "Vertebra_C5": {
+          "fmaId": "FMA12523",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.158,
+            0.792,
+            1.485,
+            2.282,
+            2.517,
+            3.563
+          ]
+        },
+        "Hyoid_bone": {
+          "fmaId": "FMA52749",
+          "role": "fit",
+          "distanceMmMinP10P50P90P95Max": [
+            0.151,
+            0.496,
+            1.146,
+            2.498,
+            2.974,
+            5.136
+          ]
+        },
+        "Vertebra_C6": {
+          "fmaId": "FMA12524",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.122,
+            0.786,
+            1.701,
+            2.965,
+            3.417,
+            6.49
+          ]
+        },
+        "Vertebra_C7": {
+          "fmaId": "FMA12525",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.155,
+            0.914,
+            1.943,
+            3.037,
+            3.404,
+            5.771
+          ]
+        },
+        "Mandible": {
+          "fmaId": "FMA52748",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.343,
+            1.833,
+            3.655,
+            6.812,
+            8.265,
+            11.779
+          ]
+        },
+        "Temporal_bonel": {
+          "fmaId": "FMA52739",
+          "role": "held-out",
+          "distanceMmMinP10P50P90P95Max": [
+            0.155,
+            1.454,
+            3.351,
+            6.19,
+            7.087,
+            12.131
+          ]
+        }
+      },
+      "sourceAndDisplayRelations": {
+        "proximalMeanM": [
+          -0.031644001376948526,
+          1.4145835345443676,
+          0.09012965723950392
+        ],
+        "distalMeanM": [
+          -0.04238486412668507,
+          1.48774527900792,
+          0.08696916840711683
+        ],
+        "vesselAnchors": {
+          "Right_common_carotid_artery": {
+            "proximalMinMm": 0.496,
+            "distalMinMm": 73.491,
+            "globalMinMm": 0.496
+          },
+          "Internal_carotid_arteryr": {
+            "proximalMinMm": 0.485,
+            "distalMinMm": 14.388,
+            "globalMinMm": 0.359
+          },
+          "Superficial_temporal_arteryr": {
+            "proximalMinMm": 73.236,
+            "distalMinMm": 0.271,
+            "globalMinMm": 0.267
+          },
+          "Maxillary_arteryr": {
+            "proximalMinMm": 72.529,
+            "distalMinMm": 0.259,
+            "globalMinMm": 0.259
+          },
+          "CV-048": {
+            "proximalMinMm": 45.803,
+            "distalMinMm": 118.409,
+            "globalMinMm": 45.803
+          },
+          "CV-052": {
+            "proximalMinMm": 22.886,
+            "distalMinMm": 22.113,
+            "globalMinMm": 8.964
+          }
+        },
+        "new": {
+          "inside": {
+            "FMA52748": {
+              "inside": 0,
+              "near_mm": 4.953,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA52749": {
+              "inside": 0,
+              "near_mm": 11.484,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12521": {
+              "inside": 0,
+              "near_mm": 10.786,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12522": {
+              "inside": 0,
+              "near_mm": 7.824,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12523": {
+              "inside": 0,
+              "near_mm": 9.265,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA52738": {
+              "inside": 416,
+              "near_mm": 0.206,
+              "negative_y_mm": 1476.76,
+              "positive_y_mm": 1488.31
+            }
+          },
+          "queryCount": 4956,
+          "bounds_mm": [
+            [
+              -45.86,
+              1414.22,
+              83.13
+            ],
+            [
+              -27.94,
+              1488.31,
+              94.78
+            ]
+          ]
+        },
+        "existing": {
+          "inside": {
+            "FMA52748": {
+              "inside": 1027,
+              "near_mm": 0.264,
+              "negative_y_mm": 1456.66,
+              "positive_y_mm": 1494.83
+            },
+            "FMA52749": {
+              "inside": 0,
+              "near_mm": 10.715,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12521": {
+              "inside": 0,
+              "near_mm": 13.702,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12522": {
+              "inside": 0,
+              "near_mm": 10.641,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA12523": {
+              "inside": 0,
+              "near_mm": 14.009,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            },
+            "FMA52738": {
+              "inside": 0,
+              "near_mm": 1.846,
+              "negative_y_mm": null,
+              "positive_y_mm": null
+            }
+          },
+          "queryCount": 4956,
+          "bounds_mm": [
+            [
+              -46.77,
+              1419.26,
+              90.12
+            ],
+            [
+              -28.52,
+              1494.83,
+              100.36
+            ]
+          ]
+        }
+      },
+      "approvedReleasedGeometry": {
+        "sampleCount": 3752,
+        "connectedComponentFaceCounts": [
+          536
+        ],
+        "boneClearanceAssessment": {
+          "FMA52748": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 6.55
+          },
+          "FMA52749": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 11.484
+          },
+          "FMA12521": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 10.786
+          },
+          "FMA12522": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 7.824
+          },
+          "FMA12523": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 9.265
+          },
+          "FMA52738": {
+            "insideSampleCount": 0,
+            "sampledNearestVertexDistanceMm": 4.208
+          }
+        }
+      }
+    }
+  },
+  "khronosGlTFValidator": {
+    "version": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "hints": 0
+  }
+}

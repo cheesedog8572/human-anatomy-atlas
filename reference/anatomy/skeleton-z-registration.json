@@ -1,0 +1,638 @@
+{
+  "frame": "BP3D4-GLB-v1",
+  "sourceUrl": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/blob/PC-Version/Resources/Models/FBX/SkeletalSystem100.fbx",
+  "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+  "referenceSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+  "loaderRevision": "187",
+  "items": [
+    {
+      "id": "BO-055",
+      "sourceNode": "Coccyx",
+      "matrix": [
+        [
+          0.008894984790941403,
+          0.00010826616283023661,
+          -0.00016658973430706126,
+          -0.011523959187256162
+        ],
+        [
+          -9.462292819850105e-05,
+          0.008868236814501766,
+          0.0007110910181151731,
+          0.052455363215134776
+        ],
+        [
+          0.00017470032355328325,
+          -0.0007091419974666238,
+          0.008867176865104746,
+          0.14085480434050945
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "region": "背部",
+      "description": "尾骨采用单独命名的参考网格，依据骶骨局部对位。骶骨下端留出表面的距离 P95 约 5 毫米。",
+      "evidence": {
+        "matrix": [
+          [
+            0.008894984790941403,
+            0.00010826616283023661,
+            -0.00016658973430706126,
+            -0.011523959187256162
+          ],
+          [
+            -9.462292819850105e-05,
+            0.008868236814501766,
+            0.0007110910181151731,
+            0.052455363215134776
+          ],
+          [
+            0.00017470032355328325,
+            -0.0007091419974666238,
+            0.008867176865104746,
+            0.14085480434050945
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "metrics": {
+          "anchorVertexCount": 2778,
+          "heldRegionPointCount": 667,
+          "allSurface": {
+            "medianMm": 2.735,
+            "p95Mm": 8.011,
+            "maxMm": 14.377
+          },
+          "excludedNearAttachment": {
+            "medianMm": 0.792,
+            "p95Mm": 5.012,
+            "maxMm": 7.922
+          },
+          "nearAttachment": {
+            "medianMm": 1.981,
+            "p95Mm": 4.623,
+            "maxMm": 7.168
+          },
+          "changedByHoldingOutMm": 5.314
+        },
+        "models": [
+          "Coccyx"
+        ],
+        "sacrococcygealSurfaceDistance": {
+          "medianMm": 3.378,
+          "p95Mm": 5.766,
+          "maxMm": 5.922
+        },
+        "sourceSacralApex": {
+          "medianMm": 5.671,
+          "p95Mm": 7.134,
+          "maxMm": 7.661
+        },
+        "boundsMm": [
+          [
+            -0.015904352990670174,
+            0.7835946481533903,
+            0.0034035371390681024
+          ],
+          [
+            0.013898241387668694,
+            0.810792259083439,
+            0.022537573095841285
+          ]
+        ]
+      }
+    },
+    {
+      "id": "BO-023",
+      "sourceNode": "Malleusl",
+      "region": "头颈",
+      "description": "锤骨柄朝向鼓膜，头部与砧骨相接。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "matrix": [
+        [
+          0.010226314892186603,
+          -2.3185291954467566e-05,
+          1.6426401419145406e-05,
+          0.003167378257334811
+        ],
+        [
+          2.3179080335072578e-05,
+          0.01022632736118855,
+          3.8846654098191525e-06,
+          -0.10838682863755912
+        ],
+        [
+          -1.643516539062407e-05,
+          -3.847418291785163e-06,
+          0.01022634043738498,
+          0.08876889712461442
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "detail": {
+        "detailStatus": "颞骨局部对位参考",
+        "representation": "atlas-location-reference"
+      },
+      "evidence": {
+        "control": "FMA52739",
+        "method": "auditoryRegistration",
+        "sameSideAssembly": true
+      }
+    },
+    {
+      "id": "BO-024",
+      "sourceNode": "Incusl",
+      "region": "头颈",
+      "description": "砧骨处在锤骨与镫骨之间。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "matrix": [
+        [
+          0.010226314892186603,
+          -2.3185291954467566e-05,
+          1.6426401419145406e-05,
+          0.003167378257334811
+        ],
+        [
+          2.3179080335072578e-05,
+          0.01022632736118855,
+          3.8846654098191525e-06,
+          -0.10838682863755912
+        ],
+        [
+          -1.643516539062407e-05,
+          -3.847418291785163e-06,
+          0.01022634043738498,
+          0.08876889712461442
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "detail": {
+        "detailStatus": "颞骨局部对位参考",
+        "representation": "atlas-location-reference"
+      },
+      "evidence": {
+        "control": "FMA52739",
+        "method": "auditoryRegistration",
+        "sameSideAssembly": true
+      }
+    },
+    {
+      "id": "BO-025",
+      "sourceNode": "Stapesl",
+      "region": "头颈",
+      "description": "镫骨底板朝向内耳卵圆窗。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "matrix": [
+        [
+          0.010226314892186603,
+          -2.3185291954467566e-05,
+          1.6426401419145406e-05,
+          0.003167378257334811
+        ],
+        [
+          2.3179080335072578e-05,
+          0.01022632736118855,
+          3.8846654098191525e-06,
+          -0.10838682863755912
+        ],
+        [
+          -1.643516539062407e-05,
+          -3.847418291785163e-06,
+          0.01022634043738498,
+          0.08876889712461442
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "detail": {
+        "detailStatus": "颞骨局部对位参考",
+        "representation": "atlas-location-reference"
+      },
+      "evidence": {
+        "control": "FMA52739",
+        "method": "auditoryRegistration",
+        "sameSideAssembly": true
+      }
+    },
+    {
+      "id": "BO-026",
+      "sourceNode": "Malleusr",
+      "region": "头颈",
+      "description": "锤骨柄朝向鼓膜，头部与砧骨相接。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "matrix": [
+        [
+          0.01023607224492282,
+          2.333789674295834e-05,
+          -2.6600693291513977e-05,
+          -0.004494362283599976
+        ],
+        [
+          -2.331763078691088e-05,
+          0.010236103863123888,
+          7.826175437101921e-06,
+          -0.10995688063247053
+        ],
+        [
+          2.6618459806289047e-05,
+          -7.765533021140473e-06,
+          0.010236095857878706,
+          0.08945558218597562
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "detail": {
+        "detailStatus": "颞骨局部对位参考",
+        "representation": "atlas-location-reference"
+      },
+      "evidence": {
+        "control": "FMA52738",
+        "method": "auditoryRegistration",
+        "sameSideAssembly": true
+      }
+    },
+    {
+      "id": "BO-027",
+      "sourceNode": "Incusr",
+      "region": "头颈",
+      "description": "砧骨处在锤骨与镫骨之间。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "matrix": [
+        [
+          0.01023607224492282,
+          2.333789674295834e-05,
+          -2.6600693291513977e-05,
+          -0.004494362283599976
+        ],
+        [
+          -2.331763078691088e-05,
+          0.010236103863123888,
+          7.826175437101921e-06,
+          -0.10995688063247053
+        ],
+        [
+          2.6618459806289047e-05,
+          -7.765533021140473e-06,
+          0.010236095857878706,
+          0.08945558218597562
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "detail": {
+        "detailStatus": "颞骨局部对位参考",
+        "representation": "atlas-location-reference"
+      },
+      "evidence": {
+        "control": "FMA52738",
+        "method": "auditoryRegistration",
+        "sameSideAssembly": true
+      }
+    },
+    {
+      "id": "BO-028",
+      "sourceNode": "Stapesr",
+      "region": "头颈",
+      "description": "镫骨底板朝向内耳卵圆窗。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "matrix": [
+        [
+          0.01023607224492282,
+          2.333789674295834e-05,
+          -2.6600693291513977e-05,
+          -0.004494362283599976
+        ],
+        [
+          -2.331763078691088e-05,
+          0.010236103863123888,
+          7.826175437101921e-06,
+          -0.10995688063247053
+        ],
+        [
+          2.6618459806289047e-05,
+          -7.765533021140473e-06,
+          0.010236095857878706,
+          0.08945558218597562
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "detail": {
+        "detailStatus": "颞骨局部对位参考",
+        "representation": "atlas-location-reference"
+      },
+      "evidence": {
+        "control": "FMA52738",
+        "method": "auditoryRegistration",
+        "sameSideAssembly": true
+      }
+    }
+  ],
+  "ossicles": [
+    {
+      "id": "BO-023",
+      "sourceNode": "Malleusl",
+      "region": "头颈",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。"
+    },
+    {
+      "id": "BO-024",
+      "sourceNode": "Incusl",
+      "region": "头颈",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。"
+    },
+    {
+      "id": "BO-025",
+      "sourceNode": "Stapesl",
+      "region": "头颈",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。"
+    },
+    {
+      "id": "BO-026",
+      "sourceNode": "Malleusr",
+      "region": "头颈",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。"
+    },
+    {
+      "id": "BO-027",
+      "sourceNode": "Incusr",
+      "region": "头颈",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。"
+    },
+    {
+      "id": "BO-028",
+      "sourceNode": "Stapesr",
+      "region": "头颈",
+      "description": "独立源网格，保留左右听骨链的同源空间。暂待颞骨局部配准。"
+    }
+  ],
+  "auditoryRegistration": {
+    "scheme": "Dense, area-weighted, 83%-trimmed surface ICP, one orientation-preserving similarity per side using the respective temporal bone. All three intact source meshes per side share that transform.",
+    "surfaceQuantiles": [
+      0.5,
+      0.85,
+      0.95
+    ],
+    "sourceSamplesPerSide": 70000,
+    "targetSamplesPerSide": 85000,
+    "heldRegion": "Independently re-fit after removing source points within 14 mm of the mean of the three ossicles; evaluated the recorded fit near the ossicles with 19 mm source and 22 mm target neighborhoods.",
+    "priorResults": "Legacy  vertex-only temporal model results retained as historical controls.",
+    "limitations": "Gross atlas location. The reduced BP3D temporal mesh fills the middle-ear cavity in this region, and parity probes classify the majority of ossicle surfaces inside the baseline temporal envelope. It does not supply the tympanic space, articular contacts or oval-window morphology required for precise registration.",
+    "crossSectionEvidence": "Viewed interpolated source and atlas intersections on four horizontal levels per side. Visible source internal structures are missing from the simplified atlas surface.",
+    "placementSource": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/blob/PC-Version/Resources/Models/FBX/SkeletalSystem100.fbx",
+    "independentSpecimenReference": "https://doi.org/10.5281/zenodo.1473724",
+    "sides": {
+      "l": {
+        "targetBone": "FMA52739",
+        "allTargetToSourceMm": [
+          0.37,
+          0.9,
+          1.67
+        ],
+        "allSourceToTargetMm": [
+          0.37,
+          1.54,
+          4.14
+        ],
+        "nearEarTargetToSourceMm": [
+          0.58,
+          1.99,
+          3.13
+        ],
+        "nearEarOmittedFromFitTargetToSourceMm": [
+          0.59,
+          2.01,
+          3.15
+        ],
+        "targetClosedSurfaceInteriorFractions": [
+          0.8093,
+          1.0,
+          1.0
+        ]
+      },
+      "r": {
+        "targetBone": "FMA52738",
+        "allTargetToSourceMm": [
+          0.37,
+          0.91,
+          1.68
+        ],
+        "allSourceToTargetMm": [
+          0.37,
+          1.55,
+          4.01
+        ],
+        "nearEarTargetToSourceMm": [
+          0.55,
+          2.14,
+          3.47
+        ],
+        "nearEarOmittedFromFitTargetToSourceMm": [
+          0.56,
+          2.15,
+          3.49
+        ],
+        "targetClosedSurfaceInteriorFractions": [
+          0.8429,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "historicalAuditoryAnchors": {
+    "l": {
+      "matrix": [
+        [
+          0.010597651193781626,
+          -0.00019501839761169832,
+          0.00042200427592493434,
+          0.028309905197345664
+        ],
+        [
+          0.00018574230718487928,
+          0.010603597416194266,
+          0.00023569522686521204,
+          -0.16978234544042947
+        ],
+        [
+          -0.00042616848737042797,
+          -0.00022807952393489111,
+          0.010596824560239785,
+          0.125085697178828
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "metrics": {
+        "anchorVertexCount": 2878,
+        "heldRegionPointCount": 1083,
+        "allSurface": {
+          "medianMm": 2.745,
+          "p95Mm": 5.946,
+          "maxMm": 8.345
+        },
+        "excludedNearAttachment": {
+          "medianMm": 4.043,
+          "p95Mm": 6.847,
+          "maxMm": 8.402
+        },
+        "nearAttachment": {
+          "medianMm": 3.87,
+          "p95Mm": 6.879,
+          "maxMm": 8.345
+        },
+        "changedByHoldingOutMm": 0.99
+      },
+      "adjoiningHeldOut": {
+        "Occipital_bone": {
+          "medianMm": 1.56,
+          "p95Mm": 2.606,
+          "maxMm": 2.974
+        },
+        "Sphenoid_bone": {
+          "medianMm": 1.267,
+          "p95Mm": 2.529,
+          "maxMm": 5.542
+        }
+      },
+      "ossiclesToTemporalSurface": {
+        "medianMm": 3.178,
+        "p95Mm": 5.227,
+        "maxMm": 6.19
+      },
+      "models": [
+        "Malleusl",
+        "Incusl",
+        "Stapesl"
+      ],
+      "boundsMm": [
+        [
+          0.04064408119362224,
+          1.5043219713072638,
+          0.0767232777593774
+        ],
+        [
+          0.05027845506835041,
+          1.512984645854185,
+          0.08446375129603442
+        ]
+      ]
+    },
+    "r": {
+      "matrix": [
+        [
+          0.010468369538023643,
+          2.815839812536559e-05,
+          -0.0007010249982163685,
+          -0.0031240843652460062
+        ],
+        [
+          -9.99090303242109e-07,
+          0.010483987488495484,
+          0.00040619585303053606,
+          -0.15050073540867093
+        ],
+        [
+          0.0007015895846774062,
+          -0.0004052199079705423,
+          0.010460523820965519,
+          0.15352695224663043
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "metrics": {
+        "anchorVertexCount": 2878,
+        "heldRegionPointCount": 1083,
+        "allSurface": {
+          "medianMm": 2.741,
+          "p95Mm": 6.047,
+          "maxMm": 8.371
+        },
+        "excludedNearAttachment": {
+          "medianMm": 4.034,
+          "p95Mm": 6.654,
+          "maxMm": 8.557
+        },
+        "nearAttachment": {
+          "medianMm": 3.671,
+          "p95Mm": 6.705,
+          "maxMm": 8.371
+        },
+        "changedByHoldingOutMm": 0.999
+      },
+      "adjoiningHeldOut": {
+        "Occipital_bone": {
+          "medianMm": 1.641,
+          "p95Mm": 3.211,
+          "maxMm": 4.008
+        },
+        "Sphenoid_bone": {
+          "medianMm": 1.178,
+          "p95Mm": 2.176,
+          "maxMm": 4.505
+        }
+      },
+      "ossiclesToTemporalSurface": {
+        "medianMm": 3.84,
+        "p95Mm": 5.58,
+        "maxMm": 6.277
+      },
+      "models": [
+        "Malleusr",
+        "Incusr",
+        "Stapesr"
+      ],
+      "boundsMm": [
+        [
+          -0.05069968257302515,
+          1.5038219140864342,
+          0.07594197461030532
+        ],
+        [
+          -0.041152235858950774,
+          1.5123209928212706,
+          0.08369876321156966
+        ]
+      ]
+    }
+  }
+}

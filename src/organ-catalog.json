@@ -1,0 +1,6976 @@
+[
+  {
+    "id": "CV-026",
+    "nameZh": "心房游离壁",
+    "nameEn": "Wall of left atrium",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-026",
+      "FMA9531"
+    ]
+  },
+  {
+    "id": "CV-027",
+    "nameZh": "心房游离壁",
+    "nameEn": "Wall of right atrium",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-027",
+      "FMA9457"
+    ]
+  },
+  {
+    "id": "CV-036",
+    "nameZh": "二尖瓣",
+    "nameEn": "Mitral valve leaflets",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-036",
+      "FMA7242",
+      "FMA7243"
+    ]
+  },
+  {
+    "id": "CV-037",
+    "nameZh": "三尖瓣",
+    "nameEn": "Tricuspid valve leaflets",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-037",
+      "FMA7238",
+      "FMA7239",
+      "FMA7240"
+    ]
+  },
+  {
+    "id": "CV-038",
+    "nameZh": "主动脉瓣",
+    "nameEn": "Aortic valve cusps",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-038",
+      "FMA7252",
+      "FMA7253",
+      "FMA7254"
+    ]
+  },
+  {
+    "id": "CV-039",
+    "nameZh": "肺动脉瓣",
+    "nameEn": "Pulmonary valve cusps",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-039",
+      "FMA7247",
+      "FMA7249",
+      "FMA7250"
+    ]
+  },
+  {
+    "id": "CV-040",
+    "nameZh": "心室侧乳头肌前外侧头",
+    "nameEn": "Anterolateral head of lateral papillary muscle of left ventricle",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-040",
+      "左前乳头肌",
+      "左心室前乳头肌",
+      "前乳头肌",
+      "FMA7265",
+      "FJ2418"
+    ]
+  },
+  {
+    "id": "DI-001",
+    "nameZh": "上颌中切牙",
+    "nameEn": "Right upper central secondary incisor tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-001",
+      "FMA55681",
+      "中切牙"
+    ]
+  },
+  {
+    "id": "DI-002",
+    "nameZh": "上颌侧切牙",
+    "nameEn": "Right upper lateral secondary incisor tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-002",
+      "FMA55680",
+      "侧切牙"
+    ]
+  },
+  {
+    "id": "DI-003",
+    "nameZh": "上颌尖牙",
+    "nameEn": "Right upper secondary canine tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-003",
+      "FMA55798",
+      "尖牙"
+    ]
+  },
+  {
+    "id": "DI-004",
+    "nameZh": "上颌第一前磨牙",
+    "nameEn": "Right upper first secondary premolar tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-004",
+      "FMA55689",
+      "第一前磨牙"
+    ]
+  },
+  {
+    "id": "DI-005",
+    "nameZh": "上颌第二前磨牙",
+    "nameEn": "Right upper second secondary premolar tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-005",
+      "FMA55688",
+      "第二前磨牙"
+    ]
+  },
+  {
+    "id": "DI-006",
+    "nameZh": "上颌第一磨牙",
+    "nameEn": "Right upper first secondary molar tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-006",
+      "FMA55698",
+      "第一磨牙"
+    ]
+  },
+  {
+    "id": "DI-007",
+    "nameZh": "上颌第二磨牙",
+    "nameEn": "Right upper second secondary molar tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-007",
+      "FMA55697",
+      "第二磨牙"
+    ]
+  },
+  {
+    "id": "DI-009",
+    "nameZh": "上颌中切牙",
+    "nameEn": "Left upper central secondary incisor tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-009",
+      "FMA55682",
+      "中切牙"
+    ]
+  },
+  {
+    "id": "DI-010",
+    "nameZh": "上颌侧切牙",
+    "nameEn": "Left upper lateral secondary incisor tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-010",
+      "FMA55683",
+      "侧切牙"
+    ]
+  },
+  {
+    "id": "DI-011",
+    "nameZh": "上颌尖牙",
+    "nameEn": "Left upper secondary canine tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-011",
+      "FMA55799",
+      "尖牙"
+    ]
+  },
+  {
+    "id": "DI-012",
+    "nameZh": "上颌第一前磨牙",
+    "nameEn": "Left upper first secondary premolar tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-012",
+      "FMA55690",
+      "第一前磨牙"
+    ]
+  },
+  {
+    "id": "DI-013",
+    "nameZh": "上颌第二前磨牙",
+    "nameEn": "Left upper second secondary premolar tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-013",
+      "FMA55691",
+      "第二前磨牙"
+    ]
+  },
+  {
+    "id": "DI-014",
+    "nameZh": "上颌第一磨牙",
+    "nameEn": "Left upper first secondary molar tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-014",
+      "FMA55699",
+      "第一磨牙"
+    ]
+  },
+  {
+    "id": "DI-015",
+    "nameZh": "上颌第二磨牙",
+    "nameEn": "Left upper second secondary molar tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "上颌恒牙",
+    "aliases": [
+      "DI-015",
+      "FMA55700",
+      "第二磨牙"
+    ]
+  },
+  {
+    "id": "DI-017",
+    "nameZh": "下颌中切牙",
+    "nameEn": "Left lower central secondary incisor tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-017",
+      "FMA57143",
+      "中切牙"
+    ]
+  },
+  {
+    "id": "DI-018",
+    "nameZh": "下颌侧切牙",
+    "nameEn": "Left lower lateral secondary incisor tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-018",
+      "FMA57141",
+      "侧切牙"
+    ]
+  },
+  {
+    "id": "DI-019",
+    "nameZh": "下颌尖牙",
+    "nameEn": "Left lower secondary canine tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-019",
+      "FMA55687",
+      "尖牙"
+    ]
+  },
+  {
+    "id": "DI-020",
+    "nameZh": "下颌第一前磨牙",
+    "nameEn": "Left lower first secondary premolar tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-020",
+      "FMA55693",
+      "第一前磨牙"
+    ]
+  },
+  {
+    "id": "DI-021",
+    "nameZh": "下颌第二前磨牙",
+    "nameEn": "Left lower second secondary premolar tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-021",
+      "FMA55692",
+      "第二前磨牙"
+    ]
+  },
+  {
+    "id": "DI-022",
+    "nameZh": "下颌第一磨牙",
+    "nameEn": "Left lower first secondary molar tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-022",
+      "FMA55704",
+      "第一磨牙"
+    ]
+  },
+  {
+    "id": "DI-023",
+    "nameZh": "下颌第二磨牙",
+    "nameEn": "Left lower second secondary molar tooth",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-023",
+      "FMA55703",
+      "第二磨牙"
+    ]
+  },
+  {
+    "id": "DI-025",
+    "nameZh": "下颌中切牙",
+    "nameEn": "Right lower central secondary incisor tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-025",
+      "FMA57142",
+      "中切牙"
+    ]
+  },
+  {
+    "id": "DI-026",
+    "nameZh": "下颌侧切牙",
+    "nameEn": "Right lower lateral secondary incisor tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-026",
+      "FMA57140",
+      "侧切牙"
+    ]
+  },
+  {
+    "id": "DI-027",
+    "nameZh": "下颌尖牙",
+    "nameEn": "Right lower secondary canine tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-027",
+      "FMA55686",
+      "尖牙"
+    ]
+  },
+  {
+    "id": "DI-028",
+    "nameZh": "下颌第一前磨牙",
+    "nameEn": "Right lower first secondary premolar tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-028",
+      "FMA55694",
+      "第一前磨牙"
+    ]
+  },
+  {
+    "id": "DI-029",
+    "nameZh": "下颌第二前磨牙",
+    "nameEn": "Right lower second secondary premolar tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-029",
+      "FMA55695",
+      "第二前磨牙"
+    ]
+  },
+  {
+    "id": "DI-030",
+    "nameZh": "下颌第一磨牙",
+    "nameEn": "Right lower first secondary molar tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-030",
+      "FMA55705",
+      "第一磨牙"
+    ]
+  },
+  {
+    "id": "DI-031",
+    "nameZh": "下颌第二磨牙",
+    "nameEn": "Right lower second secondary molar tooth",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "下颌恒牙",
+    "aliases": [
+      "DI-031",
+      "FMA55706",
+      "第二磨牙"
+    ]
+  },
+  {
+    "id": "DI-035",
+    "nameZh": "舌体",
+    "nameEn": "Body of tongue",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "口腔及咽",
+    "aliases": [
+      "DI-035"
+    ]
+  },
+  {
+    "id": "DI-036",
+    "nameZh": "舌根",
+    "nameEn": "Root of tongue",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "口腔及咽",
+    "aliases": [
+      "DI-036"
+    ]
+  },
+  {
+    "id": "DI-040",
+    "nameZh": "下颌下腺",
+    "nameEn": "Left submandibular gland",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-040",
+      "FMA59803",
+      "下颌下腺"
+    ]
+  },
+  {
+    "id": "DI-041",
+    "nameZh": "舌下腺",
+    "nameEn": "Left sublingual gland",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-041",
+      "FMA59805",
+      "舌下腺"
+    ]
+  },
+  {
+    "id": "DI-043",
+    "nameZh": "下颌下腺",
+    "nameEn": "Right submandibular gland",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-043",
+      "FMA59802",
+      "下颌下腺"
+    ]
+  },
+  {
+    "id": "DI-044",
+    "nameZh": "舌下腺",
+    "nameEn": "Right sublingual gland",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-044",
+      "FMA59804",
+      "舌下腺"
+    ]
+  },
+  {
+    "id": "DI-051",
+    "nameZh": "食管颈部",
+    "nameEn": "Cervical esophagus",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-051"
+    ]
+  },
+  {
+    "id": "DI-052",
+    "nameZh": "食管胸部",
+    "nameEn": "Thoracic esophagus",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-052"
+    ]
+  },
+  {
+    "id": "DI-053",
+    "nameZh": "食管腹部",
+    "nameEn": "Abdominal esophagus",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-053"
+    ]
+  },
+  {
+    "id": "DI-054",
+    "nameZh": "贲门部",
+    "nameEn": "Cardia of stomach",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-054"
+    ]
+  },
+  {
+    "id": "DI-055",
+    "nameZh": "胃底",
+    "nameEn": "Fundus of stomach",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-055"
+    ]
+  },
+  {
+    "id": "DI-056",
+    "nameZh": "胃体",
+    "nameEn": "Body of stomach",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-056"
+    ]
+  },
+  {
+    "id": "DI-057",
+    "nameZh": "幽门窦",
+    "nameEn": "Pyloric antrum",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-057"
+    ]
+  },
+  {
+    "id": "DI-058",
+    "nameZh": "幽门管",
+    "nameEn": "Pyloric canal",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-058"
+    ]
+  },
+  {
+    "id": "DI-059",
+    "nameZh": "十二指肠上部",
+    "nameEn": "Superior duodenum",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-059"
+    ]
+  },
+  {
+    "id": "DI-060",
+    "nameZh": "十二指肠降部",
+    "nameEn": "Descending duodenum",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-060"
+    ]
+  },
+  {
+    "id": "DI-061",
+    "nameZh": "十二指肠水平部",
+    "nameEn": "Horizontal duodenum",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-061"
+    ]
+  },
+  {
+    "id": "DI-062",
+    "nameZh": "十二指肠升部",
+    "nameEn": "Ascending duodenum",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-062"
+    ]
+  },
+  {
+    "id": "DI-063",
+    "nameZh": "空肠",
+    "nameEn": "Jejunum",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "消化道",
+    "aliases": [
+      "DI-063",
+      "FMA16981",
+      "FMA16982",
+      "FMA16983"
+    ]
+  },
+  {
+    "id": "DI-064",
+    "nameZh": "回肠",
+    "nameEn": "Ileum",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "消化道",
+    "aliases": [
+      "DI-064",
+      "FMA14964",
+      "FMA14965",
+      "FMA14966"
+    ]
+  },
+  {
+    "id": "DI-066",
+    "nameZh": "阑尾",
+    "nameEn": "Appendix",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "消化道",
+    "aliases": [
+      "DI-066",
+      "FMA14542"
+    ]
+  },
+  {
+    "id": "DI-067",
+    "nameZh": "升结肠",
+    "nameEn": "Ascending colon",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "消化道",
+    "aliases": [
+      "DI-067",
+      "FMA14545"
+    ]
+  },
+  {
+    "id": "DI-068",
+    "nameZh": "横结肠",
+    "nameEn": "Transverse colon",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "消化道",
+    "aliases": [
+      "DI-068",
+      "FMA14546"
+    ]
+  },
+  {
+    "id": "DI-069",
+    "nameZh": "降结肠",
+    "nameEn": "Descending colon",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "消化道",
+    "aliases": [
+      "DI-069",
+      "FMA14547"
+    ]
+  },
+  {
+    "id": "DI-071",
+    "nameZh": "直肠",
+    "nameEn": "Rectum",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "消化道",
+    "aliases": [
+      "DI-071",
+      "FMA14544"
+    ]
+  },
+  {
+    "id": "DI-082",
+    "nameZh": "胆囊底",
+    "nameEn": "Fundus of gallbladder",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "胆囊",
+    "aliases": [
+      "DI-082",
+      "胆囊底"
+    ]
+  },
+  {
+    "id": "DI-083",
+    "nameZh": "胆囊体",
+    "nameEn": "Body of gallbladder",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "胆囊",
+    "aliases": [
+      "DI-083",
+      "胆囊体"
+    ]
+  },
+  {
+    "id": "DI-084",
+    "nameZh": "胆囊颈",
+    "nameEn": "Neck of gallbladder",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "胆囊",
+    "aliases": [
+      "DI-084",
+      "胆囊颈"
+    ]
+  },
+  {
+    "id": "DI-090",
+    "nameZh": "胰头",
+    "nameEn": "Head of pancreas",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胰",
+    "aliases": [
+      "DI-090",
+      "胰头"
+    ]
+  },
+  {
+    "id": "DI-091",
+    "nameZh": "胰钩突",
+    "nameEn": "Uncinate process of pancreas",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胰",
+    "aliases": [
+      "DI-091",
+      "胰钩突"
+    ]
+  },
+  {
+    "id": "DI-092",
+    "nameZh": "胰颈",
+    "nameEn": "Neck of pancreas",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胰",
+    "aliases": [
+      "DI-092",
+      "胰颈"
+    ]
+  },
+  {
+    "id": "DI-093",
+    "nameZh": "胰体",
+    "nameEn": "Body of pancreas",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胰",
+    "aliases": [
+      "DI-093",
+      "胰体"
+    ]
+  },
+  {
+    "id": "DI-094",
+    "nameZh": "胰尾",
+    "nameEn": "Tail of pancreas",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胰",
+    "aliases": [
+      "DI-094",
+      "胰尾"
+    ]
+  },
+  {
+    "id": "EN-001",
+    "nameZh": "腺垂体",
+    "side": "正中",
+    "region": "头颈",
+    "subgroup": "内分泌系统",
+    "nameEn": "Adenohypophysis",
+    "aliases": [
+      "EN-001",
+      "TA2 3855",
+      "垂体前叶"
+    ],
+    "description": "显示 Z-Anatomy 划分的腺垂体表面，已与整垂体参考位置核对。两部分的分界沿用原模型。"
+  },
+  {
+    "id": "EN-002",
+    "nameZh": "神经垂体",
+    "side": "正中",
+    "region": "头颈",
+    "subgroup": "内分泌系统",
+    "nameEn": "Neurohypophysis",
+    "aliases": [
+      "EN-002",
+      "TA2 3859",
+      "垂体后叶"
+    ],
+    "description": "显示 Z-Anatomy 划分的神经垂体表面，已与整垂体参考位置核对。两部分的分界沿用原模型。"
+  },
+  {
+    "id": "EN-003",
+    "nameZh": "松果体",
+    "nameEn": "Pineal body",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "内分泌",
+    "aliases": [
+      "EN-003",
+      "FMA62033"
+    ]
+  },
+  {
+    "id": "EN-011",
+    "nameZh": "肾上腺皮质",
+    "nameEn": "Left adrenal cortex",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "肾上腺",
+    "aliases": [
+      "EN-011",
+      "肾上腺皮质"
+    ]
+  },
+  {
+    "id": "EN-012",
+    "nameZh": "肾上腺髓质",
+    "nameEn": "Left adrenal medulla",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "肾上腺",
+    "aliases": [
+      "EN-012",
+      "肾上腺髓质"
+    ]
+  },
+  {
+    "id": "EN-013",
+    "nameZh": "肾上腺皮质",
+    "nameEn": "Right adrenal cortex",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "肾上腺",
+    "aliases": [
+      "EN-013",
+      "肾上腺皮质"
+    ]
+  },
+  {
+    "id": "EN-014",
+    "nameZh": "肾上腺髓质",
+    "nameEn": "Right adrenal medulla",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "肾上腺",
+    "aliases": [
+      "EN-014",
+      "肾上腺髓质"
+    ]
+  },
+  {
+    "id": "LY-001",
+    "nameZh": "脾",
+    "nameEn": "Spleen",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "免疫器官",
+    "aliases": [
+      "LY-001",
+      "FMA7196",
+      "脾"
+    ]
+  },
+  {
+    "id": "LY-002",
+    "nameZh": "胸腺",
+    "nameEn": "Thymus",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "免疫器官",
+    "aliases": [
+      "LY-002",
+      "FMA71194",
+      "FMA71195"
+    ]
+  },
+  {
+    "id": "LY-014",
+    "nameZh": "肠系膜上淋巴结群",
+    "nameEn": "Superior mesenteric lymph nodes (central group)",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "淋巴结群",
+    "aliases": [
+      "肠系膜上中央淋巴结",
+      "系膜根部淋巴结"
+    ],
+    "description": "位置参考。显示 Z-Anatomy 中沿肠系膜上动脉的 3 个中央淋巴结模型，位置与图谱血管核对，单个淋巴结的精确位置仍待验证。"
+  },
+  {
+    "id": "NE-075",
+    "nameZh": "枕叶（整体参考）",
+    "nameEn": "Left occipital lobe",
+    "region": "头颈",
+    "subgroup": "脑",
+    "side": "左",
+    "aliases": [
+      "枕叶皮层",
+      "左枕叶皮层"
+    ],
+    "description": "BodyParts3D 的左枕叶整体，用于查看枕叶的范围和位置。"
+  },
+  {
+    "id": "NE-076",
+    "nameZh": "枕叶（整体参考）",
+    "nameEn": "Right occipital lobe",
+    "region": "头颈",
+    "subgroup": "脑",
+    "side": "右",
+    "aliases": [
+      "枕叶皮层",
+      "右枕叶皮层"
+    ],
+    "description": "BodyParts3D 的右枕叶整体，用于查看枕叶的范围和位置。"
+  },
+  {
+    "id": "NE-077",
+    "nameZh": "岛叶皮层",
+    "nameEn": "Left insula",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-077",
+      "FMA72978",
+      "岛叶",
+      "Left insular cortex"
+    ],
+    "description": "显示原资料的左侧岛叶区域表面。"
+  },
+  {
+    "id": "NE-078",
+    "nameZh": "岛叶皮层",
+    "nameEn": "Right insula",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-078",
+      "FMA72977",
+      "岛叶",
+      "Right insular cortex"
+    ],
+    "description": "显示原资料的右侧岛叶区域表面。"
+  },
+  {
+    "id": "NE-100",
+    "nameZh": "胼胝体",
+    "nameEn": "Corpus callosum",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-100",
+      "FMA86464",
+      "胼胝体"
+    ]
+  },
+  {
+    "id": "NE-101",
+    "nameZh": "视交叉",
+    "nameEn": "Optic chiasm",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑神经",
+    "aliases": [
+      "NE-101",
+      "FMA62045",
+      "视神经交叉"
+    ],
+    "description": "显示两侧视神经在颅内交会形成的视交叉。"
+  },
+  {
+    "id": "NE-102",
+    "nameZh": "中脑",
+    "nameEn": "Midbrain",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑干",
+    "aliases": [
+      "NE-102",
+      "FMA61993"
+    ]
+  },
+  {
+    "id": "NE-103",
+    "nameZh": "脑桥",
+    "nameEn": "Pons",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑干",
+    "aliases": [
+      "NE-103",
+      "FMA67943"
+    ]
+  },
+  {
+    "id": "NE-104",
+    "nameZh": "延髓",
+    "nameEn": "Medulla oblongata",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑干",
+    "aliases": [
+      "NE-104",
+      "FMA62004"
+    ]
+  },
+  {
+    "id": "NE-105",
+    "nameZh": "小脑半球",
+    "nameEn": "Left cerebellar hemisphere",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-105",
+      "小脑半球"
+    ]
+  },
+  {
+    "id": "NE-106",
+    "nameZh": "小脑半球",
+    "nameEn": "Right cerebellar hemisphere",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-106",
+      "小脑半球"
+    ]
+  },
+  {
+    "id": "NE-113",
+    "nameZh": "脊髓",
+    "nameEn": "Spinal cord",
+    "side": "正中",
+    "region": "背部",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "Spinal cord",
+      "椎管",
+      "脊髓圆锥"
+    ],
+    "description": "采用 HRA 的男性参考模型，按图谱椎管逐段对位，保留源模型的节段划分。与图谱延髓在交界处约有 14 毫米重叠。"
+  },
+  {
+    "id": "NE-116",
+    "nameZh": "视神经",
+    "nameEn": "Left optic nerve",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑神经",
+    "aliases": [
+      "NE-116",
+      "FMA50878",
+      "视神经"
+    ]
+  },
+  {
+    "id": "NE-117",
+    "nameZh": "视神经",
+    "nameEn": "Right optic nerve",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑神经",
+    "aliases": [
+      "NE-117",
+      "FMA50875",
+      "视神经"
+    ]
+  },
+  {
+    "id": "NE-120",
+    "nameZh": "滑车神经",
+    "nameEn": "Left trochlear nerve",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑神经",
+    "aliases": [
+      "NE-120",
+      "FMA50882",
+      "滑车神经"
+    ]
+  },
+  {
+    "id": "NE-121",
+    "nameZh": "滑车神经",
+    "nameEn": "Right trochlear nerve",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑神经",
+    "aliases": [
+      "NE-121",
+      "FMA50881",
+      "滑车神经"
+    ]
+  },
+  {
+    "id": "ORG-CEREBELLUM",
+    "nameZh": "小脑",
+    "nameEn": "Cerebellum",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "小脑",
+      "整小脑",
+      "FMA67944"
+    ],
+    "description": "显示原资料的两侧小脑外形，小脑蚓部没有单独标出。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-CORPORA-CAVERNOSA",
+    "nameZh": "阴茎海绵体",
+    "nameEn": "Corpus cavernosum of penis",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "阴茎海绵体",
+      "整阴茎海绵体",
+      "FMA19618"
+    ],
+    "description": "显示原资料合在一起的两侧海绵体，左右尚未拆分。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-DUODENUM",
+    "nameZh": "十二指肠",
+    "nameEn": "Duodenum",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "十二指肠",
+      "整十二指肠",
+      "FMA7206"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-ESOPHAGUS",
+    "nameZh": "食管",
+    "nameEn": "Esophagus",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "食管",
+      "整食管",
+      "FMA7131"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-GALLBLADDER",
+    "nameZh": "胆囊",
+    "nameEn": "Gallbladder",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "肝胆",
+    "aliases": [
+      "胆囊",
+      "整胆囊",
+      "FMA7202"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-HEART",
+    "nameZh": "心脏",
+    "nameEn": "Heart overview",
+    "region": "胸腹与盆底",
+    "subgroup": "心脏",
+    "side": "不分侧",
+    "aliases": [
+      "整心",
+      "完整心脏",
+      "心脏外形"
+    ],
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-LEFT-ADRENAL",
+    "nameZh": "肾上腺",
+    "nameEn": "Left adrenal gland",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "内分泌系统",
+    "aliases": [
+      "左肾上腺",
+      "整肾上腺",
+      "FMA15630"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-LEFT-EPIDIDYMIS",
+    "nameZh": "附睾",
+    "nameEn": "Left epididymis",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "左附睾",
+      "整附睾",
+      "FMA18257"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-LEFT-KIDNEY",
+    "nameZh": "肾",
+    "nameEn": "Left kidney",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "左肾",
+      "整肾",
+      "FMA7205"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-LEFT-URETER",
+    "nameZh": "输尿管",
+    "nameEn": "Left ureter",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "左输尿管",
+      "整输尿管",
+      "FMA15572"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "nameZh": "肺",
+    "nameEn": "Left lung",
+    "subgroup": "左肺",
+    "aliases": [
+      "左肺",
+      "左肺整体",
+      "呼吸系统",
+      "整肺"
+    ],
+    "description": "由 HRA 的肺段表面和肺门网格组成。点开左肺可查看 8 个肺段。",
+    "id": "ORG-LUNG-L",
+    "side": "左",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "肺",
+    "nameEn": "Right lung",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "右肺整体",
+      "呼吸系统",
+      "整肺"
+    ],
+    "description": "由 HRA 的肺段表面和肺门网格组成。点开右肺可查看 10 个肺段。",
+    "id": "ORG-LUNG-R",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "ORG-PANCREAS",
+    "nameZh": "胰",
+    "nameEn": "Pancreas",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胰",
+    "aliases": [
+      "胰",
+      "整胰",
+      "FMA7198"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-PITUITARY",
+    "nameZh": "垂体",
+    "nameEn": "Pituitary gland",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "内分泌系统",
+    "aliases": [
+      "垂体",
+      "整垂体",
+      "FMA13889"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-RIGHT-ADRENAL",
+    "nameZh": "肾上腺",
+    "nameEn": "Right adrenal gland",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "内分泌系统",
+    "aliases": [
+      "右肾上腺",
+      "整肾上腺",
+      "FMA15629"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-RIGHT-EPIDIDYMIS",
+    "nameZh": "附睾",
+    "nameEn": "Right epididymis",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "右附睾",
+      "整附睾",
+      "FMA18256"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-RIGHT-KIDNEY",
+    "nameZh": "肾",
+    "nameEn": "Right kidney",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "右肾",
+      "整肾",
+      "FMA7204"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-RIGHT-URETER",
+    "nameZh": "输尿管",
+    "nameEn": "Right ureter",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "右输尿管",
+      "整输尿管",
+      "FMA15571"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-STOMACH",
+    "nameZh": "胃",
+    "nameEn": "Stomach",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "胃",
+      "整胃",
+      "FMA7148"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-TONGUE",
+    "nameZh": "舌",
+    "nameEn": "Tongue",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "口腔及咽",
+    "aliases": [
+      "舌",
+      "整舌",
+      "FMA54640"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-TRACHEA",
+    "nameZh": "气管",
+    "nameEn": "Trachea",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "呼吸系统",
+    "aliases": [
+      "气管",
+      "整气管",
+      "FMA7394"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "ORG-URINARY-BLADDER",
+    "nameZh": "膀胱",
+    "nameEn": "Urinary bladder",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "膀胱",
+      "整膀胱",
+      "FMA15900"
+    ],
+    "description": "整体外形参考，细部见下方清单。",
+    "overviewOnly": true
+  },
+  {
+    "id": "RE-022",
+    "nameZh": "声襞（声韧带参考）",
+    "nameEn": "Left vocal ligament",
+    "region": "头颈",
+    "subgroup": "呼吸道",
+    "side": "左",
+    "aliases": [
+      "左声襞",
+      "左声韧带",
+      "声带"
+    ],
+    "description": "显示左声襞内的声韧带，用于查看其在喉部的位置。"
+  },
+  {
+    "id": "RE-024",
+    "nameZh": "声襞（声韧带参考）",
+    "nameEn": "Right vocal ligament",
+    "region": "头颈",
+    "subgroup": "呼吸道",
+    "side": "右",
+    "aliases": [
+      "右声襞",
+      "右声韧带",
+      "声带"
+    ],
+    "description": "显示右声襞内的声韧带，用于查看其在喉部的位置。"
+  },
+  {
+    "id": "RE-025",
+    "nameZh": "气管颈部",
+    "nameEn": "Cervical trachea",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "呼吸系统",
+    "aliases": [
+      "RE-025"
+    ]
+  },
+  {
+    "id": "RE-026",
+    "nameZh": "气管胸部",
+    "nameEn": "Thoracic trachea",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "呼吸系统",
+    "aliases": [
+      "RE-026"
+    ]
+  },
+  {
+    "id": "RE-027",
+    "nameZh": "主支气管",
+    "nameEn": "Left main bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "呼吸道",
+    "aliases": [
+      "RE-027",
+      "FMA7396"
+    ]
+  },
+  {
+    "id": "RE-030",
+    "nameZh": "主支气管",
+    "nameEn": "Right main bronchus proper",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "呼吸道",
+    "aliases": [
+      "RE-030",
+      "FMA68418"
+    ]
+  },
+  {
+    "nameZh": "尖段（S1）",
+    "nameEn": "Right Apical Bronchopulmonary Segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "尖段 S1",
+      "S1"
+    ],
+    "description": "右肺的尖段 S1。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-035",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "后段（S2）",
+    "nameEn": "Right Posterior Bronchopulmonary Segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "后段 S2",
+      "S2"
+    ],
+    "description": "右肺的后段 S2。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-036",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "前段（S3）",
+    "nameEn": "Right Anterior Bronchopulmonary Segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "前段 S3",
+      "S3"
+    ],
+    "description": "右肺的前段 S3。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-037",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "外侧段（S4）",
+    "nameEn": "Right Lateral Bronchopulmonary Segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "外侧段 S4",
+      "S4"
+    ],
+    "description": "右肺的外侧段 S4。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-038",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "内侧段（S5）",
+    "nameEn": "Right Medial Bronchopulmonary Segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "内侧段 S5",
+      "S5"
+    ],
+    "description": "右肺的内侧段 S5。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-039",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "背段（S6）",
+    "nameEn": "Right Superior Bronchopulmonary Segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "背段 S6",
+      "S6"
+    ],
+    "description": "右肺的背段 S6。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-040",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "内侧底段（S7）",
+    "nameEn": "Right Medial Basal Bronchopulmonary Segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "内侧底段 S7",
+      "S7"
+    ],
+    "description": "右肺的内侧底段 S7。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-041",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "前底段（S8）",
+    "nameEn": "Right anterior basal bronchopulmonary segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "前底段 S8",
+      "S8"
+    ],
+    "description": "右肺的前底段 S8。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-042",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "外侧底段（S9）",
+    "nameEn": "Right Lateral Basal Bronchopulmonary Segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "外侧底段 S9",
+      "S9"
+    ],
+    "description": "右肺的外侧底段 S9。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-043",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "后底段（S10）",
+    "nameEn": "Right Posterior Basal Bronchopulmonary Segment",
+    "subgroup": "右肺",
+    "aliases": [
+      "右肺",
+      "后底段 S10",
+      "S10"
+    ],
+    "description": "右肺的后底段 S10。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-044",
+    "side": "右",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "尖后段（S1+2）",
+    "nameEn": "Left apicoposterior bronchopulmonary segment",
+    "subgroup": "左肺",
+    "aliases": [
+      "左肺",
+      "尖后段 S1+2",
+      "S1+2"
+    ],
+    "description": "左肺的尖后段 S1+2。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-045",
+    "side": "左",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "前段（S3）",
+    "nameEn": "Left Anterior Bronchopulmonary Segment",
+    "subgroup": "左肺",
+    "aliases": [
+      "左肺",
+      "前段 S3",
+      "S3"
+    ],
+    "description": "左肺的前段 S3。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-046",
+    "side": "左",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "上舌段（S4）",
+    "nameEn": "Superior lingular bronchopulmonary segment",
+    "subgroup": "左肺",
+    "aliases": [
+      "左肺",
+      "上舌段 S4",
+      "S4"
+    ],
+    "description": "左肺的上舌段 S4。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-047",
+    "side": "左",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "下舌段（S5）",
+    "nameEn": "Inferior lingular bronchopulmonary segment",
+    "subgroup": "左肺",
+    "aliases": [
+      "左肺",
+      "下舌段 S5",
+      "S5"
+    ],
+    "description": "左肺的下舌段 S5。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-048",
+    "side": "左",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "背段（S6）",
+    "nameEn": "Left superior bronchopulmonary segment",
+    "subgroup": "左肺",
+    "aliases": [
+      "左肺",
+      "背段 S6",
+      "S6"
+    ],
+    "description": "左肺的背段 S6。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-049",
+    "side": "左",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "前内侧底段（S7+8）",
+    "nameEn": "Left anteromedial basal bronchopulmonary segment",
+    "subgroup": "左肺",
+    "aliases": [
+      "左肺",
+      "前内侧底段 S7+8",
+      "S7+8"
+    ],
+    "description": "左肺的前内侧底段 S7+8。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-050",
+    "side": "左",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "外侧底段（S9）",
+    "nameEn": "left Lateral Basal Bronchopulmonary Segment",
+    "subgroup": "左肺",
+    "aliases": [
+      "左肺",
+      "外侧底段 S9",
+      "S9"
+    ],
+    "description": "左肺的外侧底段 S9。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-051",
+    "side": "左",
+    "region": "胸腹与盆底"
+  },
+  {
+    "nameZh": "后底段（S10）",
+    "nameEn": "Left posterior basal bronchopulmonary segment",
+    "subgroup": "左肺",
+    "aliases": [
+      "左肺",
+      "后底段 S10",
+      "S10"
+    ],
+    "description": "左肺的后底段 S10。形状来自 HRA，位置经胸腔参考对位。",
+    "id": "RE-052",
+    "side": "左",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "RP-001",
+    "nameZh": "睾丸",
+    "nameEn": "Left testis",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-001",
+      "FMA7212",
+      "睾丸"
+    ]
+  },
+  {
+    "id": "RP-002",
+    "nameZh": "睾丸",
+    "nameEn": "Right testis",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-002",
+      "FMA7211",
+      "睾丸"
+    ]
+  },
+  {
+    "id": "RP-003",
+    "nameZh": "附睾头",
+    "nameEn": "Head of epididymis",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-003"
+    ]
+  },
+  {
+    "id": "RP-004",
+    "nameZh": "附睾体",
+    "nameEn": "Body of epididymis",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-004"
+    ]
+  },
+  {
+    "id": "RP-005",
+    "nameZh": "附睾尾",
+    "nameEn": "Tail of epididymis",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-005"
+    ]
+  },
+  {
+    "id": "RP-006",
+    "nameZh": "附睾头",
+    "nameEn": "Head of epididymis",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-006"
+    ]
+  },
+  {
+    "id": "RP-007",
+    "nameZh": "附睾体",
+    "nameEn": "Body of epididymis",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-007"
+    ]
+  },
+  {
+    "id": "RP-008",
+    "nameZh": "附睾尾",
+    "nameEn": "Tail of epididymis",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-008"
+    ]
+  },
+  {
+    "id": "RP-013",
+    "nameZh": "精囊腺",
+    "nameEn": "Left seminal vesicle",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-013",
+      "FMA19388",
+      "精囊腺"
+    ]
+  },
+  {
+    "id": "RP-015",
+    "nameZh": "精囊腺",
+    "nameEn": "Right seminal vesicle",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-015",
+      "FMA19387",
+      "精囊腺"
+    ]
+  },
+  {
+    "id": "RP-021",
+    "nameZh": "阴茎海绵体",
+    "nameEn": "Left corpus cavernosum",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-021"
+    ]
+  },
+  {
+    "id": "RP-022",
+    "nameZh": "阴茎海绵体",
+    "nameEn": "Right corpus cavernosum",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-022"
+    ]
+  },
+  {
+    "id": "RP-023",
+    "nameZh": "尿道海绵体（球部和体部）",
+    "nameEn": "Corpus spongiosum of penis",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-023",
+      "FMA19617",
+      "尿道海绵体（球部和体部）"
+    ]
+  },
+  {
+    "id": "RP-024",
+    "nameZh": "阴茎头",
+    "nameEn": "Glans penis",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-024",
+      "FMA18247",
+      "阴茎头"
+    ]
+  },
+  {
+    "id": "SE-001",
+    "nameZh": "角膜",
+    "nameEn": "Left cornea",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-001",
+      "FMA58240"
+    ]
+  },
+  {
+    "id": "SE-002",
+    "nameZh": "角膜",
+    "nameEn": "Right cornea",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-002",
+      "FMA58239"
+    ]
+  },
+  {
+    "id": "SE-003",
+    "nameZh": "巩膜",
+    "nameEn": "Left sclera",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-003",
+      "FMA58272"
+    ]
+  },
+  {
+    "id": "SE-004",
+    "nameZh": "巩膜",
+    "nameEn": "Right sclera",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-004",
+      "FMA58271"
+    ]
+  },
+  {
+    "id": "SE-005",
+    "nameZh": "脉络膜",
+    "nameEn": "Left choroid",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-005",
+      "FMA58300"
+    ]
+  },
+  {
+    "id": "SE-006",
+    "nameZh": "脉络膜",
+    "nameEn": "Right choroid",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-006",
+      "FMA58299"
+    ]
+  },
+  {
+    "id": "SE-009",
+    "nameZh": "虹膜",
+    "nameEn": "Left iris",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-009",
+      "FMA58237"
+    ]
+  },
+  {
+    "id": "SE-010",
+    "nameZh": "虹膜",
+    "nameEn": "Right iris",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-010",
+      "FMA58236"
+    ]
+  },
+  {
+    "id": "SE-011",
+    "nameZh": "视网膜",
+    "nameEn": "Optic part of left retina",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-011",
+      "FMA58608",
+      "视网膜"
+    ]
+  },
+  {
+    "id": "SE-012",
+    "nameZh": "视网膜",
+    "nameEn": "Optic part of right retina",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-012",
+      "FMA58607",
+      "视网膜"
+    ]
+  },
+  {
+    "id": "SE-013",
+    "nameZh": "晶状体",
+    "nameEn": "Left lens",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-013",
+      "FMA58243"
+    ]
+  },
+  {
+    "id": "SE-014",
+    "nameZh": "晶状体",
+    "nameEn": "Right lens",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-014",
+      "FMA58242"
+    ]
+  },
+  {
+    "id": "UR-001",
+    "nameZh": "肾皮质",
+    "nameEn": "Left renal cortex",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-001",
+      "肾皮质"
+    ]
+  },
+  {
+    "id": "UR-002",
+    "nameZh": "肾髓质（肾锥体总览）",
+    "nameEn": "Left renal medulla and pyramids",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-002",
+      "肾髓质（肾锥体总览）",
+      "肾锥体"
+    ]
+  },
+  {
+    "id": "UR-003",
+    "nameZh": "肾皮质",
+    "nameEn": "Right renal cortex",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-003",
+      "肾皮质"
+    ]
+  },
+  {
+    "id": "UR-004",
+    "nameZh": "肾髓质（肾锥体总览）",
+    "nameEn": "Right renal medulla and pyramids",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-004",
+      "肾髓质（肾锥体总览）",
+      "肾锥体"
+    ]
+  },
+  {
+    "id": "UR-011",
+    "nameZh": "输尿管腹部",
+    "nameEn": "Abdominal part of left ureter",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "输尿管",
+    "aliases": [
+      "UR-011",
+      "输尿管腹部"
+    ]
+  },
+  {
+    "id": "UR-012",
+    "nameZh": "输尿管盆部",
+    "nameEn": "Pelvic part of left ureter",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "输尿管",
+    "aliases": [
+      "UR-012",
+      "输尿管盆部"
+    ]
+  },
+  {
+    "id": "UR-013",
+    "nameZh": "输尿管腹部",
+    "nameEn": "Abdominal part of right ureter",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "输尿管",
+    "aliases": [
+      "UR-013",
+      "输尿管腹部"
+    ]
+  },
+  {
+    "id": "UR-014",
+    "nameZh": "输尿管盆部",
+    "nameEn": "Pelvic part of right ureter",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "输尿管",
+    "aliases": [
+      "UR-014",
+      "输尿管盆部"
+    ]
+  },
+  {
+    "id": "UR-015",
+    "nameZh": "膀胱壁",
+    "nameEn": "Urinary bladder wall",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "膀胱",
+    "aliases": [
+      "UR-015",
+      "膀胱壁"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN",
+    "nameZh": "大脑",
+    "nameEn": "Cerebrum",
+    "region": "头颈",
+    "side": "不分侧",
+    "subgroup": "脑",
+    "aliases": [
+      "ORG-BRAIN",
+      "大脑",
+      "脑",
+      "全脑",
+      "大脑半球",
+      "左右半球",
+      "Brain",
+      "Cerebral hemispheres",
+      "FMA62000"
+    ]
+  },
+  {
+    "id": "ORG-BRAINSTEM",
+    "nameZh": "脑干",
+    "nameEn": "Brainstem",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "ORG-BRAINSTEM",
+      "脑干",
+      "Brainstem",
+      "FMA79876"
+    ]
+  },
+  {
+    "id": "NE-069",
+    "nameZh": "额叶",
+    "nameEn": "Left frontal lobe",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-069",
+      "额叶"
+    ]
+  },
+  {
+    "id": "NE-070",
+    "nameZh": "额叶",
+    "nameEn": "Right frontal lobe",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-070",
+      "额叶"
+    ]
+  },
+  {
+    "id": "NE-071",
+    "nameZh": "顶叶",
+    "nameEn": "Left parietal lobe",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-071",
+      "顶叶"
+    ]
+  },
+  {
+    "id": "NE-072",
+    "nameZh": "顶叶",
+    "nameEn": "Right parietal lobe",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-072",
+      "顶叶"
+    ]
+  },
+  {
+    "id": "NE-073",
+    "nameZh": "颞叶",
+    "nameEn": "Left temporal lobe",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-073",
+      "颞叶"
+    ]
+  },
+  {
+    "id": "NE-074",
+    "nameZh": "颞叶",
+    "nameEn": "Right temporal lobe",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-074",
+      "颞叶"
+    ]
+  },
+  {
+    "id": "NE-094",
+    "nameZh": "海马",
+    "nameEn": "Left hippocampus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-094",
+      "海马"
+    ]
+  },
+  {
+    "id": "NE-095",
+    "nameZh": "海马",
+    "nameEn": "Right hippocampus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-095",
+      "海马"
+    ]
+  },
+  {
+    "id": "NE-098",
+    "nameZh": "下丘脑",
+    "nameEn": "Left hypothalamus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-098",
+      "下丘脑"
+    ]
+  },
+  {
+    "id": "NE-099",
+    "nameZh": "下丘脑",
+    "nameEn": "Right hypothalamus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-099",
+      "下丘脑"
+    ]
+  },
+  {
+    "id": "NE-108",
+    "nameZh": "侧脑室",
+    "nameEn": "Left lateral ventricle",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-108",
+      "侧脑室"
+    ]
+  },
+  {
+    "id": "NE-109",
+    "nameZh": "侧脑室",
+    "nameEn": "Right lateral ventricle",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-109",
+      "侧脑室"
+    ]
+  },
+  {
+    "id": "NE-110",
+    "nameZh": "第三脑室",
+    "nameEn": "Third ventricle",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-110",
+      "第三脑室"
+    ]
+  },
+  {
+    "id": "NE-111",
+    "nameZh": "中脑水管",
+    "nameEn": "Cerebral aqueduct",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-111",
+      "中脑水管"
+    ]
+  },
+  {
+    "id": "NE-112",
+    "nameZh": "第四脑室",
+    "nameEn": "Fourth ventricle",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-112",
+      "第四脑室"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-WHITE-L",
+    "nameZh": "大脑半球白质",
+    "nameEn": "White matter of left cerebral hemisphere",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "ORG-BRAIN-WHITE-L",
+      "大脑半球白质"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-WHITE-R",
+    "nameZh": "大脑半球白质",
+    "nameEn": "White matter of right cerebral hemisphere",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "ORG-BRAIN-WHITE-R",
+      "大脑半球白质"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-CAPSULE-L",
+    "nameZh": "内囊",
+    "nameEn": "Left internal capsule",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "ORG-BRAIN-CAPSULE-L",
+      "内囊"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-CAPSULE-R",
+    "nameZh": "内囊",
+    "nameEn": "Right internal capsule",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "ORG-BRAIN-CAPSULE-R",
+      "内囊"
+    ]
+  },
+  {
+    "id": "NE-086",
+    "nameZh": "尾状核",
+    "nameEn": "Left caudate nucleus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-086",
+      "尾状核"
+    ]
+  },
+  {
+    "id": "NE-087",
+    "nameZh": "尾状核",
+    "nameEn": "Right caudate nucleus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-087",
+      "尾状核"
+    ]
+  },
+  {
+    "id": "NE-088",
+    "nameZh": "壳核",
+    "nameEn": "Left putamen",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-088",
+      "壳核"
+    ]
+  },
+  {
+    "id": "NE-089",
+    "nameZh": "壳核",
+    "nameEn": "Right putamen",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-089",
+      "壳核"
+    ]
+  },
+  {
+    "id": "NE-090",
+    "nameZh": "苍白球",
+    "nameEn": "Left globus pallidus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-090",
+      "苍白球"
+    ]
+  },
+  {
+    "id": "NE-091",
+    "nameZh": "苍白球",
+    "nameEn": "Right globus pallidus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-091",
+      "苍白球"
+    ]
+  },
+  {
+    "id": "NE-092",
+    "nameZh": "杏仁体",
+    "nameEn": "Left amygdala",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-092",
+      "杏仁体"
+    ]
+  },
+  {
+    "id": "NE-093",
+    "nameZh": "杏仁体",
+    "nameEn": "Right amygdala",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-093",
+      "杏仁体"
+    ]
+  },
+  {
+    "id": "NE-096",
+    "nameZh": "丘脑",
+    "nameEn": "Left thalamus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-096",
+      "丘脑",
+      "背侧丘脑"
+    ]
+  },
+  {
+    "id": "NE-097",
+    "nameZh": "丘脑",
+    "nameEn": "Right thalamus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑",
+    "aliases": [
+      "NE-097",
+      "丘脑",
+      "背侧丘脑"
+    ]
+  },
+  {
+    "id": "DI-STOMACH-PYLORIC-RING",
+    "nameZh": "幽门括约肌",
+    "nameEn": "Pyloric sphincter",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-STOMACH-PYLORIC-RING",
+      "幽门括约肌"
+    ]
+  },
+  {
+    "id": "DI-STOMACH-INNER-WALL",
+    "nameZh": "胃壁内部剖开",
+    "nameEn": "Gastric wall cutaway",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-STOMACH-INNER-WALL",
+      "胃壁内部剖开"
+    ]
+  },
+  {
+    "id": "DI-ESOPHAGUS-LUMEN",
+    "nameZh": "食管管腔剖面",
+    "nameEn": "Esophageal lumen cross-sections",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-ESOPHAGUS-LUMEN",
+      "食管管腔剖面"
+    ]
+  },
+  {
+    "id": "DI-DUODENUM-FOLDS",
+    "nameZh": "十二指肠环襞",
+    "nameEn": "Duodenal circular folds",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-DUODENUM-FOLDS",
+      "十二指肠环襞"
+    ]
+  },
+  {
+    "id": "RE-TRACHEAL-CARTILAGE",
+    "nameZh": "气管软骨环",
+    "nameEn": "Tracheal cartilage rings",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "呼吸系统",
+    "aliases": [
+      "RE-TRACHEAL-CARTILAGE",
+      "气管软骨环"
+    ]
+  },
+  {
+    "id": "DI-TONGUE-LONGITUDINAL",
+    "nameZh": "舌内肌纵行纤维",
+    "nameEn": "Intrinsic longitudinal tongue muscle bundles",
+    "region": "头颈",
+    "side": "不分侧",
+    "subgroup": "口腔及咽",
+    "aliases": [
+      "DI-TONGUE-LONGITUDINAL",
+      "舌内肌纵行纤维"
+    ]
+  },
+  {
+    "id": "RP-EPIDIDYMAL-DUCT-3",
+    "nameZh": "附睾管",
+    "nameEn": "Coiled epididymal duct",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-EPIDIDYMAL-DUCT-3",
+      "附睾管"
+    ]
+  },
+  {
+    "id": "RP-EPIDIDYMAL-DUCT-6",
+    "nameZh": "附睾管",
+    "nameEn": "Coiled epididymal duct",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-EPIDIDYMAL-DUCT-6",
+      "附睾管"
+    ]
+  },
+  {
+    "id": "RP-CAVERNOSAL-ARTERIES",
+    "nameZh": "海绵体内深动脉",
+    "nameEn": "Deep arteries within corpora cavernosa",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "男性生殖器",
+    "aliases": [
+      "RP-CAVERNOSAL-ARTERIES",
+      "海绵体内深动脉"
+    ]
+  },
+  {
+    "id": "NE-CEREBELLAR-WHITE",
+    "nameZh": "小脑髓质树",
+    "nameEn": "Cerebellar white matter arbor vitae",
+    "region": "头颈",
+    "side": "不分侧",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-CEREBELLAR-WHITE",
+      "小脑髓质树"
+    ]
+  },
+  {
+    "id": "NE-BRAINSTEM-DESCENDING",
+    "nameZh": "脑干内下行纤维束",
+    "nameEn": "Descending brainstem tract schematic",
+    "region": "头颈",
+    "side": "不分侧",
+    "subgroup": "脑干",
+    "aliases": [
+      "NE-BRAINSTEM-DESCENDING",
+      "脑干内下行纤维束"
+    ]
+  },
+  {
+    "id": "DI-GALLBLADDER-CAVITY",
+    "nameZh": "胆囊腔剖开",
+    "nameEn": "Gallbladder lumen cutaway",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝胆",
+    "aliases": [
+      "DI-GALLBLADDER-CAVITY",
+      "胆囊腔剖开"
+    ]
+  },
+  {
+    "id": "UR-URETER-LUMEN-L",
+    "nameZh": "输尿管内腔面",
+    "nameEn": "Ureter luminal surface",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-URETER-LUMEN-L",
+      "输尿管内腔面"
+    ]
+  },
+  {
+    "id": "UR-URETER-LUMEN-R",
+    "nameZh": "输尿管内腔面",
+    "nameEn": "Ureter luminal surface",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-URETER-LUMEN-R",
+      "输尿管内腔面"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-GRAY",
+    "nameZh": "脊髓灰质",
+    "nameEn": "Spinal cord gray matter",
+    "region": "背部",
+    "side": "不分侧",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-GRAY",
+      "脊髓灰质",
+      "Spinal cord gray matter",
+      "灰质"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-WHITE",
+    "nameZh": "脊髓白质",
+    "nameEn": "Spinal cord white matter",
+    "region": "背部",
+    "side": "不分侧",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-WHITE",
+      "脊髓白质",
+      "Spinal cord white matter",
+      "白质"
+    ]
+  },
+  {
+    "id": "DI-073",
+    "nameZh": "肝Ⅰ段",
+    "nameEn": "Caudate lobe of liver (segment I)",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "DI-073"
+    ]
+  },
+  {
+    "id": "DI-074",
+    "nameZh": "肝Ⅱ段",
+    "nameEn": "Hepatovenous segment II",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "DI-074"
+    ]
+  },
+  {
+    "id": "DI-075",
+    "nameZh": "肝Ⅲ段",
+    "nameEn": "Hepatovenous segment III",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "DI-075"
+    ]
+  },
+  {
+    "id": "ORG-LIVER-SEG-IV",
+    "nameZh": "肝Ⅳ段整体",
+    "nameEn": "Hepatovenous segment IV",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "ORG-LIVER-SEG-IV"
+    ]
+  },
+  {
+    "id": "DI-078",
+    "nameZh": "肝Ⅴ段",
+    "nameEn": "Hepatovenous segment V",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "DI-078"
+    ]
+  },
+  {
+    "id": "DI-079",
+    "nameZh": "肝Ⅵ段",
+    "nameEn": "Hepatovenous segment VI",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "DI-079"
+    ]
+  },
+  {
+    "id": "ORG-LIVER",
+    "nameZh": "肝",
+    "nameEn": "Liver",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "ORG-LIVER",
+      "肝脏",
+      "整肝",
+      "FMA7197"
+    ]
+  },
+  {
+    "id": "DI-085",
+    "nameZh": "肝管",
+    "nameEn": "Left hepatic duct",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "肝",
+    "aliases": [
+      "DI-085"
+    ]
+  },
+  {
+    "id": "DI-086",
+    "nameZh": "肝管",
+    "nameEn": "Right hepatic duct",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "肝",
+    "aliases": [
+      "DI-086"
+    ]
+  },
+  {
+    "id": "ORG-LIVER-PORTAL-L",
+    "nameZh": "肝内左门静脉树",
+    "nameEn": "Intrahepatic left portal vein tree",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "肝",
+    "aliases": [
+      "ORG-LIVER-PORTAL-L"
+    ]
+  },
+  {
+    "id": "ORG-LIVER-PORTAL-R",
+    "nameZh": "肝内右门静脉树",
+    "nameEn": "Intrahepatic right portal vein tree",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "肝",
+    "aliases": [
+      "ORG-LIVER-PORTAL-R"
+    ]
+  },
+  {
+    "id": "ORG-LIVER-HEPATIC-VEINS",
+    "nameZh": "肝静脉及其肝内分支",
+    "nameEn": "Hepatic veins and intrahepatic tributaries",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "ORG-LIVER-HEPATIC-VEINS"
+    ]
+  },
+  {
+    "id": "ORG-LIVER-ARTERIAL-TREE",
+    "nameZh": "肝内动脉分支",
+    "nameEn": "Intrahepatic arterial branches",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "ORG-LIVER-ARTERIAL-TREE"
+    ]
+  },
+  {
+    "id": "ORG-LIVER-BILIARY-TREE",
+    "nameZh": "肝内胆管分支",
+    "nameEn": "Intrahepatic biliary branches",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "肝",
+    "aliases": [
+      "ORG-LIVER-BILIARY-TREE"
+    ]
+  },
+  {
+    "id": "ORG-EYE-L",
+    "nameZh": "眼球",
+    "nameEn": "Left eyeball",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼球",
+    "aliases": [
+      "ORG-EYE-L",
+      "左眼",
+      "左眼球",
+      "眼睛",
+      "FMA12515"
+    ]
+  },
+  {
+    "id": "SE-015",
+    "nameZh": "玻璃体",
+    "nameEn": "Left vitreous body",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-015"
+    ]
+  },
+  {
+    "id": "SE-017",
+    "nameZh": "前房",
+    "nameEn": "Left anterior chamber",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-017"
+    ]
+  },
+  {
+    "id": "ORG-EYE-R",
+    "nameZh": "眼球",
+    "nameEn": "Right eyeball",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼球",
+    "aliases": [
+      "ORG-EYE-R",
+      "右眼",
+      "右眼球",
+      "眼睛",
+      "FMA12514"
+    ]
+  },
+  {
+    "id": "SE-016",
+    "nameZh": "玻璃体",
+    "nameEn": "Right vitreous body",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-016"
+    ]
+  },
+  {
+    "id": "SE-018",
+    "nameZh": "前房",
+    "nameEn": "Right anterior chamber",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "SE-018"
+    ]
+  },
+  {
+    "id": "ORG-THYROID",
+    "nameZh": "甲状腺",
+    "nameEn": "Thyroid gland",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "甲状腺",
+    "aliases": [
+      "ORG-THYROID",
+      "甲状腺",
+      "甲状腺"
+    ]
+  },
+  {
+    "id": "EN-004",
+    "nameZh": "甲状腺侧叶",
+    "nameEn": "Left thyroid lobe region",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "甲状腺",
+    "aliases": [
+      "EN-004",
+      "甲状腺",
+      "甲状腺侧叶"
+    ]
+  },
+  {
+    "id": "EN-005",
+    "nameZh": "甲状腺侧叶",
+    "nameEn": "Right thyroid lobe region",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "甲状腺",
+    "aliases": [
+      "EN-005",
+      "甲状腺",
+      "甲状腺侧叶"
+    ]
+  },
+  {
+    "id": "EN-006",
+    "nameZh": "甲状腺峡部",
+    "nameEn": "Thyroid isthmus region",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "甲状腺",
+    "aliases": [
+      "EN-006",
+      "甲状腺",
+      "甲状腺峡部"
+    ]
+  },
+  {
+    "id": "ORG-THYROID-FOLLICLES",
+    "nameZh": "甲状腺滤泡上皮",
+    "nameEn": "Thyroid follicular epithelium",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "甲状腺",
+    "aliases": [
+      "ORG-THYROID-FOLLICLES",
+      "甲状腺滤泡上皮",
+      "甲状腺组织切面"
+    ]
+  },
+  {
+    "id": "ORG-THYROID-COLLOID",
+    "nameZh": "甲状腺滤泡腔与胶质",
+    "nameEn": "Thyroid follicular lumen and colloid",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "甲状腺",
+    "aliases": [
+      "ORG-THYROID-COLLOID",
+      "甲状腺滤泡腔与胶质",
+      "甲状腺组织切面"
+    ]
+  },
+  {
+    "id": "ORG-SMALL-INTESTINE",
+    "nameZh": "小肠",
+    "nameEn": "Small intestine",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "小肠",
+    "aliases": [
+      "ORG-SMALL-INTESTINE",
+      "小肠",
+      "小肠"
+    ]
+  },
+  {
+    "id": "ORG-JEJUNUM-LUMEN",
+    "nameZh": "空肠内腔面",
+    "nameEn": "Jejunum luminal surface",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "小肠",
+    "aliases": [
+      "ORG-JEJUNUM-LUMEN",
+      "空肠内腔面"
+    ]
+  },
+  {
+    "id": "ORG-ILEUM-LUMEN",
+    "nameZh": "回肠腔面",
+    "nameEn": "Ileal lumen surface",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "小肠",
+    "aliases": [
+      "ORG-ILEUM-LUMEN",
+      "回肠腔面",
+      "回肠腔面"
+    ]
+  },
+  {
+    "id": "ORG-LARGE-INTESTINE",
+    "nameZh": "大肠",
+    "nameEn": "Large intestine",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-LARGE-INTESTINE",
+      "大肠",
+      "结肠"
+    ]
+  },
+  {
+    "id": "ORG-ASCENDING-COLON-LUMEN",
+    "nameZh": "升结肠腔面",
+    "nameEn": "Ascending colon lumen surface",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-ASCENDING-COLON-LUMEN",
+      "升结肠腔面",
+      "升结肠腔面"
+    ]
+  },
+  {
+    "id": "ORG-TRANSVERSE-COLON-LUMEN",
+    "nameZh": "横结肠腔面",
+    "nameEn": "Transverse colon lumen surface",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-TRANSVERSE-COLON-LUMEN",
+      "横结肠腔面",
+      "横结肠腔面"
+    ]
+  },
+  {
+    "id": "ORG-DESCENDING-COLON-LUMEN",
+    "nameZh": "降结肠内腔面",
+    "nameEn": "Descending colon luminal surface",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-DESCENDING-COLON-LUMEN",
+      "降结肠内腔面"
+    ]
+  },
+  {
+    "id": "ORG-RECTUM-LUMEN",
+    "nameZh": "直肠腔面",
+    "nameEn": "Rectal lumen surface",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-RECTUM-LUMEN",
+      "直肠腔面",
+      "直肠腔面"
+    ]
+  },
+  {
+    "id": "ORG-PROSTATE",
+    "nameZh": "前列腺",
+    "nameEn": "Prostate",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "前列腺",
+    "aliases": [
+      "ORG-PROSTATE",
+      "前列腺",
+      "前列腺"
+    ]
+  },
+  {
+    "id": "UR-016",
+    "nameZh": "膀胱腔",
+    "nameEn": "Urinary bladder lumen",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "膀胱",
+    "aliases": [
+      "UR-016",
+      "膀胱腔"
+    ]
+  },
+  {
+    "id": "LY-001-RED",
+    "nameZh": "脾红髓",
+    "nameEn": "Splenic red pulp",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "脾",
+    "aliases": [
+      "LY-001-RED",
+      "脾红髓"
+    ]
+  },
+  {
+    "id": "LY-001-WHITE",
+    "nameZh": "脾白髓",
+    "nameEn": "Splenic white pulp",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "脾",
+    "aliases": [
+      "LY-001-WHITE",
+      "脾白髓"
+    ]
+  },
+  {
+    "id": "LY-002-CORTEX",
+    "nameZh": "胸腺皮质",
+    "nameEn": "Thymic cortex",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "免疫器官",
+    "aliases": [
+      "LY-002-CORTEX",
+      "胸腺皮质",
+      "胸腺"
+    ]
+  },
+  {
+    "id": "LY-002-MEDULLA",
+    "nameZh": "胸腺髓质",
+    "nameEn": "Thymic medulla",
+    "region": "胸腹与盆底",
+    "side": "正中",
+    "subgroup": "免疫器官",
+    "aliases": [
+      "LY-002-MEDULLA",
+      "胸腺髓质",
+      "胸腺"
+    ]
+  },
+  {
+    "id": "EN-003-CAPSULE",
+    "nameZh": "松果体被膜",
+    "nameEn": "Pineal connective tissue capsule",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "内分泌",
+    "aliases": [
+      "EN-003-CAPSULE",
+      "松果体被膜",
+      "松果体"
+    ]
+  },
+  {
+    "id": "EN-003-LOBULES",
+    "nameZh": "松果体实质小叶",
+    "nameEn": "Pineal parenchymal lobules",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "内分泌",
+    "aliases": [
+      "EN-003-LOBULES",
+      "松果体实质小叶",
+      "松果体"
+    ]
+  },
+  {
+    "id": "RP-001-CAPSULE",
+    "nameZh": "睾丸白膜",
+    "nameEn": "Tunica albuginea of testis",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-001-CAPSULE",
+      "睾丸白膜",
+      "左睾丸"
+    ]
+  },
+  {
+    "id": "RP-001-TUBULES",
+    "nameZh": "曲细精管",
+    "nameEn": "Seminiferous tubules",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-001-TUBULES",
+      "曲细精管",
+      "左睾丸"
+    ]
+  },
+  {
+    "id": "RP-002-CAPSULE",
+    "nameZh": "睾丸白膜",
+    "nameEn": "Tunica albuginea of testis",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-002-CAPSULE",
+      "睾丸白膜",
+      "右睾丸"
+    ]
+  },
+  {
+    "id": "RP-002-TUBULES",
+    "nameZh": "曲细精管",
+    "nameEn": "Seminiferous tubules",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-002-TUBULES",
+      "曲细精管",
+      "右睾丸"
+    ]
+  },
+  {
+    "id": "DI-040-ACINI",
+    "nameZh": "分泌腺泡与腺小管",
+    "nameEn": "Secretory adenomeres",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-040-ACINI",
+      "分泌腺泡与腺小管",
+      "左下颌下腺"
+    ]
+  },
+  {
+    "id": "DI-040-DUCTS",
+    "nameZh": "腺内导管",
+    "nameEn": "Intraglandular salivary ducts",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-040-DUCTS",
+      "腺内导管",
+      "左下颌下腺"
+    ]
+  },
+  {
+    "id": "DI-041-ACINI",
+    "nameZh": "分泌腺泡与腺小管",
+    "nameEn": "Secretory adenomeres",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-041-ACINI",
+      "分泌腺泡与腺小管",
+      "左舌下腺"
+    ]
+  },
+  {
+    "id": "DI-041-DUCTS",
+    "nameZh": "腺内导管",
+    "nameEn": "Intraglandular salivary ducts",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-041-DUCTS",
+      "腺内导管",
+      "左舌下腺"
+    ]
+  },
+  {
+    "id": "DI-043-ACINI",
+    "nameZh": "分泌腺泡与腺小管",
+    "nameEn": "Secretory adenomeres",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-043-ACINI",
+      "分泌腺泡与腺小管",
+      "右下颌下腺"
+    ]
+  },
+  {
+    "id": "DI-043-DUCTS",
+    "nameZh": "腺内导管",
+    "nameEn": "Intraglandular salivary ducts",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-043-DUCTS",
+      "腺内导管",
+      "右下颌下腺"
+    ]
+  },
+  {
+    "id": "DI-044-ACINI",
+    "nameZh": "分泌腺泡与腺小管",
+    "nameEn": "Secretory adenomeres",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-044-ACINI",
+      "分泌腺泡与腺小管",
+      "右舌下腺"
+    ]
+  },
+  {
+    "id": "DI-044-DUCTS",
+    "nameZh": "腺内导管",
+    "nameEn": "Intraglandular salivary ducts",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "唾液腺",
+    "aliases": [
+      "DI-044-DUCTS",
+      "腺内导管",
+      "右舌下腺"
+    ]
+  },
+  {
+    "id": "RP-013-WALL",
+    "nameZh": "精囊腺壁",
+    "nameEn": "Seminal vesicle wall",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-013-WALL",
+      "精囊腺壁",
+      "左精囊腺"
+    ]
+  },
+  {
+    "id": "RP-013-LUMEN",
+    "nameZh": "盘曲腺腔",
+    "nameEn": "Convoluted seminal vesicle lumen",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-013-LUMEN",
+      "盘曲腺腔",
+      "左精囊腺"
+    ]
+  },
+  {
+    "id": "RP-015-WALL",
+    "nameZh": "精囊腺壁",
+    "nameEn": "Seminal vesicle wall",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-015-WALL",
+      "精囊腺壁",
+      "右精囊腺"
+    ]
+  },
+  {
+    "id": "RP-015-LUMEN",
+    "nameZh": "盘曲腺腔",
+    "nameEn": "Convoluted seminal vesicle lumen",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "生殖器官",
+    "aliases": [
+      "RP-015-LUMEN",
+      "盘曲腺腔",
+      "右精囊腺"
+    ]
+  },
+  {
+    "id": "LUNG-R-AIRWAYS",
+    "nameZh": "肺支气管树",
+    "nameEn": "Right lung bronchial tree",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-AIRWAYS",
+      "右肺支气管树",
+      "支气管",
+      "AIRWAYS"
+    ]
+  },
+  {
+    "id": "LUNG-R-MAIN",
+    "nameZh": "主支气管",
+    "nameEn": "Right main bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-MAIN",
+      "右主支气管",
+      "支气管",
+      "MAIN"
+    ]
+  },
+  {
+    "id": "LUNG-R-UPPER",
+    "nameZh": "上叶支气管",
+    "nameEn": "Right upper lobar bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-UPPER",
+      "右上叶支气管",
+      "支气管",
+      "UPPER"
+    ]
+  },
+  {
+    "id": "LUNG-R-INTERMEDIATE",
+    "nameZh": "中间支气管",
+    "nameEn": "Right intermediate bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-INTERMEDIATE",
+      "右中间支气管",
+      "支气管",
+      "INTERMEDIATE"
+    ]
+  },
+  {
+    "id": "LUNG-R-MIDDLE",
+    "nameZh": "中叶支气管",
+    "nameEn": "Right middle lobar bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-MIDDLE",
+      "右中叶支气管",
+      "支气管",
+      "MIDDLE"
+    ]
+  },
+  {
+    "id": "LUNG-R-LOWER",
+    "nameZh": "下叶支气管",
+    "nameEn": "Right lower lobar bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-LOWER",
+      "右下叶支气管",
+      "支气管",
+      "LOWER"
+    ]
+  },
+  {
+    "id": "LUNG-R-B02",
+    "nameZh": "后段支气管（B2）",
+    "nameEn": "Right posterior segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B02",
+      "右后段支气管（B2）",
+      "支气管",
+      "B02"
+    ]
+  },
+  {
+    "id": "LUNG-R-B03",
+    "nameZh": "前段支气管（B3）",
+    "nameEn": "Right anterior segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B03",
+      "右前段支气管（B3）",
+      "支气管",
+      "B03"
+    ]
+  },
+  {
+    "id": "LUNG-R-B04",
+    "nameZh": "外侧段支气管（B4）",
+    "nameEn": "Right lateral segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B04",
+      "右外侧段支气管（B4）",
+      "支气管",
+      "B04"
+    ]
+  },
+  {
+    "id": "LUNG-R-B05",
+    "nameZh": "内侧段支气管（B5）",
+    "nameEn": "Right medial segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B05",
+      "右内侧段支气管（B5）",
+      "支气管",
+      "B05"
+    ]
+  },
+  {
+    "id": "LUNG-R-B06",
+    "nameZh": "背段支气管（B6）",
+    "nameEn": "Right superior segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B06",
+      "右背段支气管（B6）",
+      "支气管",
+      "B06"
+    ]
+  },
+  {
+    "id": "LUNG-R-B07",
+    "nameZh": "内侧基底段支气管（B7）",
+    "nameEn": "Right medial basal segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B07",
+      "右内侧基底段支气管（B7）",
+      "支气管",
+      "B07"
+    ]
+  },
+  {
+    "id": "LUNG-R-B09",
+    "nameZh": "外侧基底段支气管（B9）",
+    "nameEn": "Right lateral basal segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B09",
+      "右外侧基底段支气管（B9）",
+      "支气管",
+      "B09"
+    ]
+  },
+  {
+    "id": "LUNG-R-B10",
+    "nameZh": "后基底段支气管（B10）",
+    "nameEn": "Right posterior basal segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B10",
+      "右后基底段支气管（B10）",
+      "支气管",
+      "B10"
+    ]
+  },
+  {
+    "id": "LUNG-L-AIRWAYS",
+    "nameZh": "肺支气管树",
+    "nameEn": "Left lung bronchial tree",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-AIRWAYS",
+      "左肺支气管树",
+      "支气管",
+      "AIRWAYS"
+    ]
+  },
+  {
+    "id": "LUNG-L-MAIN",
+    "nameZh": "主支气管",
+    "nameEn": "Left main bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-MAIN",
+      "左主支气管",
+      "支气管",
+      "MAIN"
+    ]
+  },
+  {
+    "id": "LUNG-L-UPPER",
+    "nameZh": "上叶支气管",
+    "nameEn": "Left upper lobar bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-UPPER",
+      "左上叶支气管",
+      "支气管",
+      "UPPER"
+    ]
+  },
+  {
+    "id": "LUNG-L-LOWER",
+    "nameZh": "下叶支气管",
+    "nameEn": "Left lower lobar bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-LOWER",
+      "左下叶支气管",
+      "支气管",
+      "LOWER"
+    ]
+  },
+  {
+    "id": "LUNG-L-LINGULA",
+    "nameZh": "舌支支气管",
+    "nameEn": "Left lingular bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-LINGULA",
+      "左舌支支气管",
+      "支气管",
+      "LINGULA"
+    ]
+  },
+  {
+    "id": "LUNG-L-B01",
+    "nameZh": "尖段支气管（B1）",
+    "nameEn": "Left apical segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-B01",
+      "左尖段支气管（B1）",
+      "支气管",
+      "B01"
+    ]
+  },
+  {
+    "id": "LUNG-L-B03",
+    "nameZh": "前段支气管（B3）",
+    "nameEn": "Left anterior segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-B03",
+      "左前段支气管（B3）",
+      "支气管",
+      "B03"
+    ]
+  },
+  {
+    "id": "LUNG-L-B04",
+    "nameZh": "上舌段支气管（B4）",
+    "nameEn": "Left superior lingular segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-B04",
+      "左上舌段支气管（B4）",
+      "支气管",
+      "B04"
+    ]
+  },
+  {
+    "id": "LUNG-L-B05",
+    "nameZh": "下舌段支气管（B5）",
+    "nameEn": "Left inferior lingular segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-B05",
+      "左下舌段支气管（B5）",
+      "支气管",
+      "B05"
+    ]
+  },
+  {
+    "id": "LUNG-L-B06",
+    "nameZh": "背段支气管（B6）",
+    "nameEn": "Left superior segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-B06",
+      "左背段支气管（B6）",
+      "支气管",
+      "B06"
+    ]
+  },
+  {
+    "id": "LUNG-L-B07",
+    "nameZh": "内侧基底段支气管（B7）",
+    "nameEn": "Left medial basal segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-B07",
+      "左内侧基底段支气管（B7）",
+      "支气管",
+      "B07"
+    ]
+  },
+  {
+    "id": "LUNG-L-B08",
+    "nameZh": "前基底段支气管（B8）",
+    "nameEn": "Left anterior basal segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-B08",
+      "左前基底段支气管（B8）",
+      "支气管",
+      "B08"
+    ]
+  },
+  {
+    "id": "LUNG-L-B09",
+    "nameZh": "外侧基底段支气管（B9）",
+    "nameEn": "Left lateral basal segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-B09",
+      "左外侧基底段支气管（B9）",
+      "支气管",
+      "B09"
+    ]
+  },
+  {
+    "id": "LUNG-L-B10",
+    "nameZh": "后基底段支气管（B10）",
+    "nameEn": "Left posterior basal segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-B10",
+      "左后基底段支气管（B10）",
+      "支气管",
+      "B10"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-PRECENTRAL-L",
+    "nameZh": "中央前回",
+    "nameEn": "Left precentral gyrus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑回",
+    "aliases": [
+      "中央前回",
+      "FMA72662",
+      "Left precentral gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-PRECENTRAL-R",
+    "nameZh": "中央前回",
+    "nameEn": "Right precentral gyrus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑回",
+    "aliases": [
+      "中央前回",
+      "FMA72661",
+      "Right precentral gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-POSTCENTRAL-L",
+    "nameZh": "中央后回",
+    "nameEn": "Left postcentral gyrus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑回",
+    "aliases": [
+      "中央后回",
+      "FMA72666",
+      "Left postcentral gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-POSTCENTRAL-R",
+    "nameZh": "中央后回",
+    "nameEn": "Right postcentral gyrus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑回",
+    "aliases": [
+      "中央后回",
+      "FMA72665",
+      "Right postcentral gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-INF-FRONTAL-L",
+    "nameZh": "额下回",
+    "nameEn": "Left inferior frontal gyrus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑回",
+    "aliases": [
+      "额下回",
+      "FMA72658",
+      "Left inferior frontal gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-INF-FRONTAL-R",
+    "nameZh": "额下回",
+    "nameEn": "Right inferior frontal gyrus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑回",
+    "aliases": [
+      "额下回",
+      "FMA72657",
+      "Right inferior frontal gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-CINGULATE-L",
+    "nameZh": "扣带回",
+    "nameEn": "Left cingulate gyrus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑回",
+    "aliases": [
+      "扣带回",
+      "FMA72718",
+      "Left cingulate gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-CINGULATE-R",
+    "nameZh": "扣带回",
+    "nameEn": "Right cingulate gyrus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑回",
+    "aliases": [
+      "扣带回",
+      "FMA72717",
+      "Right cingulate gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-PARAHIPPOCAMPAL-L",
+    "nameZh": "海马旁回",
+    "nameEn": "Left parahippocampal gyrus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑回",
+    "aliases": [
+      "海马旁回",
+      "FMA72706",
+      "Left parahippocampal gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-PARAHIPPOCAMPAL-R",
+    "nameZh": "海马旁回",
+    "nameEn": "Right parahippocampal gyrus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑回",
+    "aliases": [
+      "海马旁回",
+      "FMA72705",
+      "Right parahippocampal gyrus"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-OPTIC-TRACT-L",
+    "nameZh": "视束",
+    "nameEn": "Left optic tract",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "视觉通路",
+    "aliases": [
+      "视束",
+      "FMA67936",
+      "Left optic tract"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-OPTIC-TRACT-R",
+    "nameZh": "视束",
+    "nameEn": "Right optic tract",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "视觉通路",
+    "aliases": [
+      "视束",
+      "FMA62382",
+      "Right optic tract"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-LGN-L",
+    "nameZh": "外侧膝状体",
+    "nameEn": "Left lateral geniculate body",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "视觉通路",
+    "aliases": [
+      "外侧膝状体",
+      "FMA73304",
+      "Left lateral geniculate body"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-LGN-R",
+    "nameZh": "外侧膝状体",
+    "nameEn": "Right lateral geniculate body",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "视觉通路",
+    "aliases": [
+      "外侧膝状体",
+      "FMA73303",
+      "Right lateral geniculate body"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-MGN-L",
+    "nameZh": "内侧膝状体",
+    "nameEn": "Left medial geniculate body",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "听觉通路",
+    "aliases": [
+      "内侧膝状体",
+      "FMA73310",
+      "Left medial geniculate body"
+    ]
+  },
+  {
+    "id": "ORG-BRAIN-MGN-R",
+    "nameZh": "内侧膝状体",
+    "nameEn": "Right medial geniculate body",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "听觉通路",
+    "aliases": [
+      "内侧膝状体",
+      "FMA73309",
+      "Right medial geniculate body"
+    ]
+  },
+  {
+    "id": "ORG-MIDBRAIN-SUP-COLLICULUS-L",
+    "nameZh": "上丘",
+    "nameEn": "Left superior colliculus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "中脑结构",
+    "aliases": [
+      "上丘",
+      "FMA73423",
+      "Left superior colliculus"
+    ]
+  },
+  {
+    "id": "ORG-MIDBRAIN-SUP-COLLICULUS-R",
+    "nameZh": "上丘",
+    "nameEn": "Right superior colliculus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "中脑结构",
+    "aliases": [
+      "上丘",
+      "FMA73422",
+      "Right superior colliculus"
+    ]
+  },
+  {
+    "id": "ORG-MIDBRAIN-INF-COLLICULUS-L",
+    "nameZh": "下丘",
+    "nameEn": "Left inferior colliculus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "中脑结构",
+    "aliases": [
+      "下丘",
+      "FMA73435",
+      "Left inferior colliculus"
+    ]
+  },
+  {
+    "id": "ORG-MIDBRAIN-INF-COLLICULUS-R",
+    "nameZh": "下丘",
+    "nameEn": "Right inferior colliculus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "中脑结构",
+    "aliases": [
+      "下丘",
+      "FMA73434",
+      "Right inferior colliculus"
+    ]
+  },
+  {
+    "id": "ORG-MIDBRAIN-INF-COLLICULUS-BRACHIUM-L",
+    "nameZh": "下丘臂",
+    "nameEn": "Brachium of left inferior colliculus",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "听觉通路",
+    "aliases": [
+      "下丘臂",
+      "FMA73464",
+      "Brachium of left inferior colliculus"
+    ]
+  },
+  {
+    "id": "ORG-MIDBRAIN-INF-COLLICULUS-BRACHIUM-R",
+    "nameZh": "下丘臂",
+    "nameEn": "Brachium of right inferior colliculus",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "听觉通路",
+    "aliases": [
+      "下丘臂",
+      "FMA73463",
+      "Brachium of right inferior colliculus"
+    ]
+  },
+  {
+    "id": "ORG-LARYNX-EPIGLOTTIS",
+    "nameZh": "会厌",
+    "nameEn": "Epiglottis",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "喉软骨",
+    "aliases": [
+      "会厌",
+      "FMA55130",
+      "Epiglottis"
+    ]
+  },
+  {
+    "id": "ORG-LARYNX-THYROID-CARTILAGE",
+    "nameZh": "甲状软骨",
+    "nameEn": "Thyroid cartilage",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "喉软骨",
+    "aliases": [
+      "甲状软骨",
+      "FMA55099",
+      "Thyroid cartilage"
+    ]
+  },
+  {
+    "id": "ORG-LARYNX-CRICOID",
+    "nameZh": "环状软骨",
+    "nameEn": "Cricoid cartilage",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "喉软骨",
+    "aliases": [
+      "环状软骨",
+      "FMA9615",
+      "Cricoid cartilage"
+    ]
+  },
+  {
+    "id": "ORG-LARYNX-ARYTENOID-L",
+    "nameZh": "杓状软骨",
+    "nameEn": "Left arytenoid cartilage",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "喉软骨",
+    "aliases": [
+      "杓状软骨",
+      "FMA55114",
+      "Left arytenoid cartilage"
+    ]
+  },
+  {
+    "id": "ORG-LARYNX-ARYTENOID-R",
+    "nameZh": "杓状软骨",
+    "nameEn": "Right arytenoid cartilage",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "喉软骨",
+    "aliases": [
+      "杓状软骨",
+      "FMA55113",
+      "Right arytenoid cartilage"
+    ]
+  },
+  {
+    "id": "ORG-LARYNX-CORNICULATE-L",
+    "nameZh": "小角软骨",
+    "nameEn": "Left corniculate cartilage",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "喉软骨",
+    "aliases": [
+      "小角软骨",
+      "FMA55116",
+      "Left corniculate cartilage"
+    ]
+  },
+  {
+    "id": "ORG-LARYNX-CORNICULATE-R",
+    "nameZh": "小角软骨",
+    "nameEn": "Right corniculate cartilage",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "喉软骨",
+    "aliases": [
+      "小角软骨",
+      "FMA55115",
+      "Right corniculate cartilage"
+    ]
+  },
+  {
+    "id": "ORG-LARYNX-CUNEIFORM-L",
+    "nameZh": "楔状软骨",
+    "nameEn": "Left cuneiform cartilage",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "喉软骨",
+    "aliases": [
+      "楔状软骨",
+      "FMA55118",
+      "Left cuneiform cartilage"
+    ]
+  },
+  {
+    "id": "ORG-LARYNX-CUNEIFORM-R",
+    "nameZh": "楔状软骨",
+    "nameEn": "Right cuneiform cartilage",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "喉软骨",
+    "aliases": [
+      "楔状软骨",
+      "FMA55117",
+      "Right cuneiform cartilage"
+    ]
+  },
+  {
+    "id": "ORG-NOSE-SEPTAL-CARTILAGE",
+    "nameZh": "鼻中隔软骨",
+    "nameEn": "Septal nasal cartilage",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "鼻软骨",
+    "aliases": [
+      "鼻中隔软骨",
+      "FMA59503",
+      "Septal nasal cartilage"
+    ]
+  },
+  {
+    "id": "ORG-NOSE-LATERAL-CARTILAGE-L",
+    "nameZh": "鼻外侧软骨",
+    "nameEn": "Left lateral nasal cartilage",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "鼻软骨",
+    "aliases": [
+      "鼻外侧软骨",
+      "FMA59513",
+      "Left lateral nasal cartilage"
+    ]
+  },
+  {
+    "id": "ORG-NOSE-LATERAL-CARTILAGE-R",
+    "nameZh": "鼻外侧软骨",
+    "nameEn": "Right lateral nasal cartilage",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "鼻软骨",
+    "aliases": [
+      "鼻外侧软骨",
+      "FMA59512",
+      "Right lateral nasal cartilage"
+    ]
+  },
+  {
+    "id": "ORG-NOSE-MAJOR-ALAR-L",
+    "nameZh": "大翼软骨",
+    "nameEn": "Left major alar cartilage",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "鼻软骨",
+    "aliases": [
+      "大翼软骨",
+      "FMA59506",
+      "Left major alar cartilage"
+    ]
+  },
+  {
+    "id": "ORG-NOSE-MAJOR-ALAR-R",
+    "nameZh": "大翼软骨",
+    "nameEn": "Right major alar cartilage",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "鼻软骨",
+    "aliases": [
+      "大翼软骨",
+      "FMA59505",
+      "Right major alar cartilage"
+    ]
+  },
+  {
+    "id": "SE-021",
+    "nameZh": "耳廓",
+    "nameEn": "Left auricle",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "外耳",
+    "aliases": [
+      "耳廓",
+      "FMA52781",
+      "Left auricle",
+      "外耳",
+      "耳郭",
+      "左耳"
+    ]
+  },
+  {
+    "id": "SE-022",
+    "nameZh": "耳廓",
+    "nameEn": "Right auricle",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "外耳",
+    "aliases": [
+      "耳廓",
+      "FMA52781",
+      "Right auricle",
+      "外耳",
+      "耳郭",
+      "右耳"
+    ]
+  },
+  {
+    "id": "UR-L-COLUMNS",
+    "nameZh": "肾柱",
+    "nameEn": "Renal columns",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-COLUMNS",
+      "肾柱"
+    ]
+  },
+  {
+    "id": "UR-L-PYRAMID-A",
+    "nameZh": "肾锥体 A",
+    "nameEn": "Renal pyramid A",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PYRAMID-A",
+      "肾锥体 A"
+    ]
+  },
+  {
+    "id": "UR-L-PYRAMID-B",
+    "nameZh": "肾锥体 B",
+    "nameEn": "Renal pyramid B",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PYRAMID-B",
+      "肾锥体 B"
+    ]
+  },
+  {
+    "id": "UR-L-PYRAMID-C",
+    "nameZh": "肾锥体 C",
+    "nameEn": "Renal pyramid C",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PYRAMID-C",
+      "肾锥体 C"
+    ]
+  },
+  {
+    "id": "UR-L-PYRAMID-D",
+    "nameZh": "肾锥体 D",
+    "nameEn": "Renal pyramid D",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PYRAMID-D",
+      "肾锥体 D"
+    ]
+  },
+  {
+    "id": "UR-L-PYRAMID-E",
+    "nameZh": "肾锥体 E",
+    "nameEn": "Renal pyramid E",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PYRAMID-E",
+      "肾锥体 E"
+    ]
+  },
+  {
+    "id": "UR-L-PYRAMID-F",
+    "nameZh": "肾锥体 F",
+    "nameEn": "Renal pyramid F",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PYRAMID-F",
+      "肾锥体 F"
+    ]
+  },
+  {
+    "id": "UR-L-PYRAMID-G",
+    "nameZh": "肾锥体 G",
+    "nameEn": "Renal pyramid G",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PYRAMID-G",
+      "肾锥体 G"
+    ]
+  },
+  {
+    "id": "UR-L-PYRAMID-H",
+    "nameZh": "肾锥体 H",
+    "nameEn": "Renal pyramid H",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PYRAMID-H",
+      "肾锥体 H"
+    ]
+  },
+  {
+    "id": "UR-L-PYRAMID-I",
+    "nameZh": "肾锥体 I",
+    "nameEn": "Renal pyramid I",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PYRAMID-I",
+      "肾锥体 I"
+    ]
+  },
+  {
+    "id": "UR-L-PAPILLA-A",
+    "nameZh": "肾乳头 A",
+    "nameEn": "Renal papilla A",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PAPILLA-A",
+      "肾乳头 A"
+    ]
+  },
+  {
+    "id": "UR-L-PAPILLA-B",
+    "nameZh": "肾乳头 B",
+    "nameEn": "Renal papilla B",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PAPILLA-B",
+      "肾乳头 B"
+    ]
+  },
+  {
+    "id": "UR-L-PAPILLA-C",
+    "nameZh": "肾乳头 C",
+    "nameEn": "Renal papilla C",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PAPILLA-C",
+      "肾乳头 C"
+    ]
+  },
+  {
+    "id": "UR-L-PAPILLA-D",
+    "nameZh": "肾乳头 D",
+    "nameEn": "Renal papilla D",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PAPILLA-D",
+      "肾乳头 D"
+    ]
+  },
+  {
+    "id": "UR-L-PAPILLA-E",
+    "nameZh": "肾乳头 E",
+    "nameEn": "Renal papilla E",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PAPILLA-E",
+      "肾乳头 E"
+    ]
+  },
+  {
+    "id": "UR-L-PAPILLA-F",
+    "nameZh": "肾乳头 F",
+    "nameEn": "Renal papilla F",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PAPILLA-F",
+      "肾乳头 F"
+    ]
+  },
+  {
+    "id": "UR-L-PAPILLA-G",
+    "nameZh": "肾乳头 G",
+    "nameEn": "Renal papilla G",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PAPILLA-G",
+      "肾乳头 G"
+    ]
+  },
+  {
+    "id": "UR-L-PAPILLA-H",
+    "nameZh": "肾乳头 H",
+    "nameEn": "Renal papilla H",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PAPILLA-H",
+      "肾乳头 H"
+    ]
+  },
+  {
+    "id": "UR-L-PAPILLA-I",
+    "nameZh": "肾乳头 I",
+    "nameEn": "Renal papilla I",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-PAPILLA-I",
+      "肾乳头 I"
+    ]
+  },
+  {
+    "id": "UR-007",
+    "nameZh": "肾盂",
+    "nameEn": "Renal pelvis",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-007",
+      "肾盂",
+      "肾盂腔"
+    ]
+  },
+  {
+    "id": "UR-006",
+    "nameZh": "肾大盏（总览）",
+    "nameEn": "Major renal calyces",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-006",
+      "肾大盏（总览）",
+      "肾大盏腔"
+    ]
+  },
+  {
+    "id": "UR-005",
+    "nameZh": "肾小盏（总览）",
+    "nameEn": "Minor renal calyces",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-005",
+      "肾小盏（总览）",
+      "肾小盏腔"
+    ]
+  },
+  {
+    "id": "UR-L-MAJOR-CALYX-A",
+    "nameZh": "肾大盏 A",
+    "nameEn": "Major renal calyx A",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MAJOR-CALYX-A",
+      "肾大盏 A"
+    ]
+  },
+  {
+    "id": "UR-L-MAJOR-CALYX-B",
+    "nameZh": "肾大盏 B",
+    "nameEn": "Major renal calyx B",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MAJOR-CALYX-B",
+      "肾大盏 B"
+    ]
+  },
+  {
+    "id": "UR-L-MAJOR-CALYX-C",
+    "nameZh": "肾大盏 C",
+    "nameEn": "Major renal calyx C",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MAJOR-CALYX-C",
+      "肾大盏 C"
+    ]
+  },
+  {
+    "id": "UR-L-MINOR-CALYX-A",
+    "nameZh": "肾小盏 A",
+    "nameEn": "Minor renal calyx A",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MINOR-CALYX-A",
+      "肾小盏 A"
+    ]
+  },
+  {
+    "id": "UR-L-MINOR-CALYX-B",
+    "nameZh": "肾小盏 B",
+    "nameEn": "Minor renal calyx B",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MINOR-CALYX-B",
+      "肾小盏 B"
+    ]
+  },
+  {
+    "id": "UR-L-MINOR-CALYX-C",
+    "nameZh": "肾小盏 C",
+    "nameEn": "Minor renal calyx C",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MINOR-CALYX-C",
+      "肾小盏 C"
+    ]
+  },
+  {
+    "id": "UR-L-MINOR-CALYX-D",
+    "nameZh": "肾小盏 D",
+    "nameEn": "Minor renal calyx D",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MINOR-CALYX-D",
+      "肾小盏 D"
+    ]
+  },
+  {
+    "id": "UR-L-MINOR-CALYX-E",
+    "nameZh": "肾小盏 E",
+    "nameEn": "Minor renal calyx E",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MINOR-CALYX-E",
+      "肾小盏 E"
+    ]
+  },
+  {
+    "id": "UR-L-MINOR-CALYX-F",
+    "nameZh": "肾小盏 F",
+    "nameEn": "Minor renal calyx F",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MINOR-CALYX-F",
+      "肾小盏 F"
+    ]
+  },
+  {
+    "id": "UR-L-MINOR-CALYX-G",
+    "nameZh": "肾小盏 G",
+    "nameEn": "Minor renal calyx G",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MINOR-CALYX-G",
+      "肾小盏 G"
+    ]
+  },
+  {
+    "id": "UR-L-MINOR-CALYX-H",
+    "nameZh": "肾小盏 H",
+    "nameEn": "Minor renal calyx H",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MINOR-CALYX-H",
+      "肾小盏 H"
+    ]
+  },
+  {
+    "id": "UR-L-MINOR-CALYX-I",
+    "nameZh": "肾小盏 I",
+    "nameEn": "Minor renal calyx I",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-L-MINOR-CALYX-I",
+      "肾小盏 I"
+    ]
+  },
+  {
+    "id": "UR-R-COLUMNS",
+    "nameZh": "肾柱",
+    "nameEn": "Renal columns",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-COLUMNS",
+      "肾柱"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-A",
+    "nameZh": "肾锥体 A",
+    "nameEn": "Renal pyramid A",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-A",
+      "肾锥体 A"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-B",
+    "nameZh": "肾锥体 B",
+    "nameEn": "Renal pyramid B",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-B",
+      "肾锥体 B"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-C",
+    "nameZh": "肾锥体 C",
+    "nameEn": "Renal pyramid C",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-C",
+      "肾锥体 C"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-D",
+    "nameZh": "肾锥体 D",
+    "nameEn": "Renal pyramid D",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-D",
+      "肾锥体 D"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-E",
+    "nameZh": "肾锥体 E",
+    "nameEn": "Renal pyramid E",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-E",
+      "肾锥体 E"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-F",
+    "nameZh": "肾锥体 F",
+    "nameEn": "Renal pyramid F",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-F",
+      "肾锥体 F"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-G",
+    "nameZh": "肾锥体 G",
+    "nameEn": "Renal pyramid G",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-G",
+      "肾锥体 G"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-H",
+    "nameZh": "肾锥体 H",
+    "nameEn": "Renal pyramid H",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-H",
+      "肾锥体 H"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-I",
+    "nameZh": "肾锥体 I",
+    "nameEn": "Renal pyramid I",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-I",
+      "肾锥体 I"
+    ]
+  },
+  {
+    "id": "UR-R-PYRAMID-J",
+    "nameZh": "肾锥体 J",
+    "nameEn": "Renal pyramid J",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PYRAMID-J",
+      "肾锥体 J"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-A",
+    "nameZh": "肾乳头 A",
+    "nameEn": "Renal papilla A",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-A",
+      "肾乳头 A"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-B",
+    "nameZh": "肾乳头 B",
+    "nameEn": "Renal papilla B",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-B",
+      "肾乳头 B"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-C",
+    "nameZh": "肾乳头 C",
+    "nameEn": "Renal papilla C",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-C",
+      "肾乳头 C"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-D",
+    "nameZh": "肾乳头 D",
+    "nameEn": "Renal papilla D",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-D",
+      "肾乳头 D"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-E",
+    "nameZh": "肾乳头 E",
+    "nameEn": "Renal papilla E",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-E",
+      "肾乳头 E"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-F",
+    "nameZh": "肾乳头 F",
+    "nameEn": "Renal papilla F",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-F",
+      "肾乳头 F"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-G",
+    "nameZh": "肾乳头 G",
+    "nameEn": "Renal papilla G",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-G",
+      "肾乳头 G"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-H",
+    "nameZh": "肾乳头 H",
+    "nameEn": "Renal papilla H",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-H",
+      "肾乳头 H"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-I",
+    "nameZh": "肾乳头 I",
+    "nameEn": "Renal papilla I",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-I",
+      "肾乳头 I"
+    ]
+  },
+  {
+    "id": "UR-R-PAPILLA-J",
+    "nameZh": "肾乳头 J",
+    "nameEn": "Renal papilla J",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-PAPILLA-J",
+      "肾乳头 J"
+    ]
+  },
+  {
+    "id": "UR-010",
+    "nameZh": "肾盂",
+    "nameEn": "Renal pelvis",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-010",
+      "肾盂",
+      "肾盂腔"
+    ]
+  },
+  {
+    "id": "UR-009",
+    "nameZh": "肾大盏（总览）",
+    "nameEn": "Major renal calyces",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-009",
+      "肾大盏（总览）",
+      "肾大盏腔"
+    ]
+  },
+  {
+    "id": "UR-008",
+    "nameZh": "肾小盏（总览）",
+    "nameEn": "Minor renal calyces",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-008",
+      "肾小盏（总览）",
+      "肾小盏腔"
+    ]
+  },
+  {
+    "id": "UR-R-MAJOR-CALYX-A",
+    "nameZh": "肾大盏 A",
+    "nameEn": "Major renal calyx A",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MAJOR-CALYX-A",
+      "肾大盏 A"
+    ]
+  },
+  {
+    "id": "UR-R-MAJOR-CALYX-B",
+    "nameZh": "肾大盏 B",
+    "nameEn": "Major renal calyx B",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MAJOR-CALYX-B",
+      "肾大盏 B"
+    ]
+  },
+  {
+    "id": "UR-R-MINOR-CALYX-A",
+    "nameZh": "肾小盏 A",
+    "nameEn": "Minor renal calyx A",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MINOR-CALYX-A",
+      "肾小盏 A"
+    ]
+  },
+  {
+    "id": "UR-R-MINOR-CALYX-B",
+    "nameZh": "肾小盏 B",
+    "nameEn": "Minor renal calyx B",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MINOR-CALYX-B",
+      "肾小盏 B"
+    ]
+  },
+  {
+    "id": "UR-R-MINOR-CALYX-C",
+    "nameZh": "肾小盏 C",
+    "nameEn": "Minor renal calyx C",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MINOR-CALYX-C",
+      "肾小盏 C"
+    ]
+  },
+  {
+    "id": "UR-R-MINOR-CALYX-D",
+    "nameZh": "肾小盏 D",
+    "nameEn": "Minor renal calyx D",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MINOR-CALYX-D",
+      "肾小盏 D"
+    ]
+  },
+  {
+    "id": "UR-R-MINOR-CALYX-E",
+    "nameZh": "肾小盏 E",
+    "nameEn": "Minor renal calyx E",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MINOR-CALYX-E",
+      "肾小盏 E"
+    ]
+  },
+  {
+    "id": "UR-R-MINOR-CALYX-F",
+    "nameZh": "肾小盏 F",
+    "nameEn": "Minor renal calyx F",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MINOR-CALYX-F",
+      "肾小盏 F"
+    ]
+  },
+  {
+    "id": "UR-R-MINOR-CALYX-G",
+    "nameZh": "肾小盏 G",
+    "nameEn": "Minor renal calyx G",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MINOR-CALYX-G",
+      "肾小盏 G"
+    ]
+  },
+  {
+    "id": "UR-R-MINOR-CALYX-H",
+    "nameZh": "肾小盏 H",
+    "nameEn": "Minor renal calyx H",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MINOR-CALYX-H",
+      "肾小盏 H"
+    ]
+  },
+  {
+    "id": "UR-R-MINOR-CALYX-I",
+    "nameZh": "肾小盏 I",
+    "nameEn": "Minor renal calyx I",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-R-MINOR-CALYX-I",
+      "肾小盏 I"
+    ]
+  },
+  {
+    "id": "DI-095",
+    "nameZh": "主胰管",
+    "nameEn": "Main pancreatic duct",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胰",
+    "aliases": [
+      "DI-095",
+      "主胰管",
+      "Wirsung 管"
+    ]
+  },
+  {
+    "id": "DI-PANCREATIC-ACCESSORY-DUCT",
+    "nameZh": "副胰管",
+    "nameEn": "Accessory pancreatic duct",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胰",
+    "aliases": [
+      "DI-PANCREATIC-ACCESSORY-DUCT",
+      "副胰管",
+      "Santorini 管"
+    ]
+  },
+  {
+    "id": "DI-HEPATOPANCREATIC-AMPULLA",
+    "nameZh": "肝胰壶腹",
+    "nameEn": "Hepatopancreatic ampulla",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-HEPATOPANCREATIC-AMPULLA",
+      "肝胰壶腹",
+      "Vater 壶腹"
+    ]
+  },
+  {
+    "id": "DI-AMPULLA-SPHINCTER",
+    "nameZh": "肝胰壶腹括约肌",
+    "nameEn": "Sphincter of the hepatopancreatic ampulla",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-AMPULLA-SPHINCTER",
+      "肝胰壶腹括约肌",
+      "Oddi 括约肌"
+    ]
+  },
+  {
+    "id": "DI-DUODENUM-MINOR-PAPILLA",
+    "nameZh": "十二指肠小乳头",
+    "nameEn": "Minor duodenal papilla",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "DI-DUODENUM-MINOR-PAPILLA",
+      "十二指肠小乳头"
+    ]
+  },
+  {
+    "id": "UR-017",
+    "nameZh": "膀胱三角",
+    "nameEn": "Trigone of urinary bladder",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-017",
+      "膀胱三角",
+      "膀胱三角区"
+    ]
+  },
+  {
+    "id": "UR-BLADDER-NECK",
+    "nameZh": "膀胱颈平滑肌",
+    "nameEn": "Smooth muscle of bladder neck",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-BLADDER-NECK",
+      "膀胱颈平滑肌"
+    ]
+  },
+  {
+    "id": "UR-URETERAL-ORIFICE-L",
+    "nameZh": "输尿管口",
+    "nameEn": "Ureteral orifice",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-URETERAL-ORIFICE-L",
+      "输尿管口"
+    ]
+  },
+  {
+    "id": "UR-URETERAL-ORIFICE-R",
+    "nameZh": "输尿管口",
+    "nameEn": "Ureteral orifice",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-URETERAL-ORIFICE-R",
+      "输尿管口"
+    ]
+  },
+  {
+    "id": "UR-BLADDER-DOME-LUMEN",
+    "nameZh": "膀胱顶部内腔面",
+    "nameEn": "Luminal surface of bladder dome",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "泌尿系统",
+    "aliases": [
+      "UR-BLADDER-DOME-LUMEN",
+      "膀胱顶部内腔面"
+    ]
+  },
+  {
+    "id": "UR-019",
+    "nameZh": "尿道前列腺部",
+    "nameEn": "Prostatic urethra",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "尿道",
+    "aliases": [
+      "UR-019",
+      "尿道前列腺部"
+    ]
+  },
+  {
+    "id": "UR-MALE-DISTAL-URETHRA",
+    "nameZh": "男性前列腺以下尿道（整体）",
+    "nameEn": "Male urethra distal to the prostatic urethra",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "尿道",
+    "aliases": [
+      "UR-MALE-DISTAL-URETHRA",
+      "男性前列腺以下尿道（整体）",
+      "尿道膜部",
+      "尿道海绵体部"
+    ]
+  },
+  {
+    "id": "UR-MALE-DISTAL-LUMEN",
+    "nameZh": "男性前列腺以下尿道内腔面",
+    "nameEn": "Luminal surface of male distal urethra",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "尿道",
+    "aliases": [
+      "UR-MALE-DISTAL-LUMEN",
+      "男性前列腺以下尿道内腔面"
+    ]
+  },
+  {
+    "id": "ORG-SIGMOID-COLON-LUMEN",
+    "nameZh": "乙状结肠内腔面",
+    "nameEn": "Sigmoid colon luminal surface",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-SIGMOID-COLON-LUMEN",
+      "乙状结肠内腔面"
+    ]
+  },
+  {
+    "id": "DI-ILEOCECAL-VALVE",
+    "nameZh": "回盲瓣",
+    "nameEn": "Ileocecal valve",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "大肠",
+    "aliases": [
+      "DI-ILEOCECAL-VALVE",
+      "回盲瓣"
+    ]
+  },
+  {
+    "id": "LUNG-R-B01",
+    "nameZh": "尖段支气管（B1）",
+    "nameEn": "Right apical segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B01",
+      "尖段支气管（B1）"
+    ]
+  },
+  {
+    "id": "LUNG-R-B08",
+    "nameZh": "前底段支气管（B8）",
+    "nameEn": "Right anterior basal segmental bronchus",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-B08",
+      "前底段支气管（B8）"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-ANTERIOR-HORN-L",
+    "nameZh": "前角",
+    "nameEn": "Left anterior horn of spinal gray matter",
+    "region": "背部",
+    "side": "左",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-ANTERIOR-HORN-L",
+      "前角",
+      "Left anterior horn of spinal gray matter",
+      "左前角",
+      "腹角",
+      "左腹角"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-ANTERIOR-HORN-R",
+    "nameZh": "前角",
+    "nameEn": "Right anterior horn of spinal gray matter",
+    "region": "背部",
+    "side": "右",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-ANTERIOR-HORN-R",
+      "前角",
+      "Right anterior horn of spinal gray matter",
+      "右前角",
+      "腹角",
+      "右腹角"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-POSTERIOR-HORN-L",
+    "nameZh": "后角",
+    "nameEn": "Left posterior horn of spinal gray matter",
+    "region": "背部",
+    "side": "左",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-POSTERIOR-HORN-L",
+      "后角",
+      "Left posterior horn of spinal gray matter",
+      "左后角",
+      "背角",
+      "左背角"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-POSTERIOR-HORN-R",
+    "nameZh": "后角",
+    "nameEn": "Right posterior horn of spinal gray matter",
+    "region": "背部",
+    "side": "右",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-POSTERIOR-HORN-R",
+      "后角",
+      "Right posterior horn of spinal gray matter",
+      "右后角",
+      "背角",
+      "右背角"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-GRAY-INTERMEDIATE",
+    "nameZh": "灰质中间区（分区参考）",
+    "nameEn": "Intermediate gray matter region (atlas subdivision)",
+    "region": "背部",
+    "side": "不分侧",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-GRAY-INTERMEDIATE",
+      "灰质中间区（分区参考）",
+      "Intermediate gray matter region (atlas subdivision)",
+      "中间灰质",
+      "灰质中间区",
+      "灰质联合"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-CENTRAL-CANAL",
+    "nameZh": "中央管",
+    "nameEn": "Central canal of spinal cord",
+    "region": "背部",
+    "side": "正中",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-CENTRAL-CANAL",
+      "中央管",
+      "Central canal of spinal cord",
+      "脊髓中央管",
+      "central canal"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-T6-GRAY",
+    "nameZh": "脊髓灰质（胸髓 T6 节段）",
+    "nameEn": "Spinal cord gray matter (T6 spinal segment)",
+    "region": "背部",
+    "side": "不分侧",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-T6-GRAY",
+      "T6",
+      "胸髓 T6 节段",
+      "脊髓灰质"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-T6-WHITE",
+    "nameZh": "脊髓白质（胸髓 T6 节段）",
+    "nameEn": "Spinal cord white matter (T6 spinal segment)",
+    "region": "背部",
+    "side": "不分侧",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-T6-WHITE",
+      "T6",
+      "胸髓 T6 节段",
+      "脊髓白质"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-L3-GRAY",
+    "nameZh": "脊髓灰质（腰髓 L3 节段）",
+    "nameEn": "Spinal cord gray matter (L3 spinal segment)",
+    "region": "背部",
+    "side": "不分侧",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-L3-GRAY",
+      "L3",
+      "腰髓 L3 节段",
+      "脊髓灰质"
+    ]
+  },
+  {
+    "id": "NE-SPINAL-L3-WHITE",
+    "nameZh": "脊髓白质（腰髓 L3 节段）",
+    "nameEn": "Spinal cord white matter (L3 spinal segment)",
+    "region": "背部",
+    "side": "不分侧",
+    "subgroup": "中枢神经系统",
+    "aliases": [
+      "NE-SPINAL-L3-WHITE",
+      "L3",
+      "腰髓 L3 节段",
+      "脊髓白质"
+    ]
+  },
+  {
+    "id": "SPARC-STOMACH-MUCOSA",
+    "nameZh": "胃黏膜",
+    "nameEn": "mucosa of stomach",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃壁分层",
+    "aliases": [
+      "SPARC-STOMACH-MUCOSA",
+      "胃黏膜",
+      "UBERON:0001199",
+      "胃壁",
+      "胃壁分层",
+      "SPARC",
+      "标准形态参考"
+    ]
+  },
+  {
+    "id": "SPARC-STOMACH-SUBMUCOSA",
+    "nameZh": "胃黏膜下层",
+    "nameEn": "submucosa of stomach",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃壁分层",
+    "aliases": [
+      "SPARC-STOMACH-SUBMUCOSA",
+      "胃黏膜下层",
+      "UBERON:0001200",
+      "胃壁",
+      "胃壁分层",
+      "SPARC",
+      "标准形态参考"
+    ]
+  },
+  {
+    "id": "SPARC-STOMACH-CIRCULAR",
+    "nameZh": "胃壁环行肌层",
+    "nameEn": "circular muscle layer of stomach",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃壁分层",
+    "aliases": [
+      "SPARC-STOMACH-CIRCULAR",
+      "胃壁环行肌层",
+      "ILX:0774731",
+      "胃壁",
+      "胃壁分层",
+      "SPARC",
+      "标准形态参考"
+    ]
+  },
+  {
+    "id": "SPARC-STOMACH-LONGITUDINAL",
+    "nameZh": "胃壁纵行肌层",
+    "nameEn": "longitudinal muscle layer of stomach",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃壁分层",
+    "aliases": [
+      "SPARC-STOMACH-LONGITUDINAL",
+      "胃壁纵行肌层",
+      "ILX:0772619",
+      "胃壁",
+      "胃壁分层",
+      "SPARC",
+      "标准形态参考"
+    ]
+  },
+  {
+    "id": "CV-032",
+    "nameZh": "心房腔",
+    "nameEn": "Left cavity of left atrium",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-032",
+      "FMA9465",
+      "左心房腔",
+      "Left cavity of left atrium"
+    ]
+  },
+  {
+    "id": "CV-033",
+    "nameZh": "心房腔",
+    "nameEn": "Right cavity of right atrium",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-033",
+      "FMA11359",
+      "右心房腔",
+      "Right cavity of right atrium"
+    ]
+  },
+  {
+    "id": "CV-034",
+    "nameZh": "心室腔",
+    "nameEn": "Left cavity of left ventricle",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-034",
+      "FMA9466",
+      "左心室腔",
+      "Left cavity of left ventricle"
+    ]
+  },
+  {
+    "id": "CV-035",
+    "nameZh": "心室腔",
+    "nameEn": "Right cavity of right ventricle",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-035",
+      "FMA9291",
+      "右心室腔",
+      "Right cavity of right ventricle"
+    ]
+  },
+  {
+    "id": "ORG-HEART-RV-PAPILLARY-ANT",
+    "nameZh": "心室前乳头肌",
+    "nameEn": "Right anterior papillary muscle of right ventricle",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "心脏",
+    "aliases": [
+      "ORG-HEART-RV-PAPILLARY-ANT",
+      "FMA7260",
+      "右心室前乳头肌",
+      "Right anterior papillary muscle of right ventricle"
+    ]
+  },
+  {
+    "id": "ORG-HEART-RV-PAPILLARY-POST",
+    "nameZh": "心室后乳头肌",
+    "nameEn": "Right posterior papillary muscle of right ventricle",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "心脏",
+    "aliases": [
+      "ORG-HEART-RV-PAPILLARY-POST",
+      "FMA7261",
+      "右心室后乳头肌",
+      "Right posterior papillary muscle of right ventricle"
+    ]
+  },
+  {
+    "id": "ORG-HEART-RV-PAPILLARY-SEPT",
+    "nameZh": "心室隔乳头肌",
+    "nameEn": "Right septal papillary muscle of right ventricle",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "心脏",
+    "aliases": [
+      "ORG-HEART-RV-PAPILLARY-SEPT",
+      "FMA7262",
+      "右心室隔乳头肌",
+      "Right septal papillary muscle of right ventricle"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA",
+    "nameZh": "肺动脉肺内段",
+    "nameEn": "Right intrapulmonary part of right pulmonary artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA",
+      "FMA67994",
+      "右肺动脉肺内段",
+      "Right intrapulmonary part of right pulmonary artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA-8617",
+    "nameZh": "尖段动脉",
+    "nameEn": "right apical segmental artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA-8617",
+      "FMA8617",
+      "右尖段动脉",
+      "right apical segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA-8619",
+    "nameZh": "后段动脉",
+    "nameEn": "right posterior segmental artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA-8619",
+      "FMA8619",
+      "右后段动脉",
+      "right posterior segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA-8620",
+    "nameZh": "前段动脉",
+    "nameEn": "right anterior segmental artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA-8620",
+      "FMA8620",
+      "右前段动脉",
+      "right anterior segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA-68194",
+    "nameZh": "中叶外侧段动脉",
+    "nameEn": "Right lateral segmental artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA-68194",
+      "FMA68194",
+      "右中叶外侧段动脉",
+      "Right lateral segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA-68193",
+    "nameZh": "中叶内侧段动脉",
+    "nameEn": "Right medial segmental artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA-68193",
+      "FMA68193",
+      "右中叶内侧段动脉",
+      "Right medial segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA-8627",
+    "nameZh": "背段动脉",
+    "nameEn": "right superior segmental artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA-8627",
+      "FMA8627",
+      "右背段动脉",
+      "right superior segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA-8630",
+    "nameZh": "前底段动脉",
+    "nameEn": "right anterior basal segmental artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA-8630",
+      "FMA8630",
+      "右前底段动脉",
+      "right anterior basal segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA-8631",
+    "nameZh": "外侧底段动脉",
+    "nameEn": "right lateral basal segmental artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA-8631",
+      "FMA8631",
+      "右外侧底段动脉",
+      "right lateral basal segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PA-8632",
+    "nameZh": "后底段动脉",
+    "nameEn": "right posterior basal segmental artery",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PA-8632",
+      "FMA8632",
+      "右后底段动脉",
+      "right posterior basal segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-L-PA",
+    "nameZh": "肺动脉肺内段",
+    "nameEn": "Left intrapulmonary part of left pulmonary artery",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PA",
+      "FMA67995",
+      "左肺动脉肺内段",
+      "Left intrapulmonary part of left pulmonary artery"
+    ]
+  },
+  {
+    "id": "LUNG-L-PA-8634",
+    "nameZh": "尖段动脉",
+    "nameEn": "left apical segmental artery",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PA-8634",
+      "FMA8634",
+      "左尖段动脉",
+      "left apical segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-L-PA-8635",
+    "nameZh": "后段动脉",
+    "nameEn": "left posterior segmental artery",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PA-8635",
+      "FMA8635",
+      "左后段动脉",
+      "left posterior segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-L-PA-13279",
+    "nameZh": "前段动脉",
+    "nameEn": "left anterior segmental artery",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PA-13279",
+      "FMA13279",
+      "左前段动脉",
+      "left anterior segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-L-PA-8642",
+    "nameZh": "背段动脉",
+    "nameEn": "left superior segmental artery",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PA-8642",
+      "FMA8642",
+      "左背段动脉",
+      "left superior segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-L-PA-8644",
+    "nameZh": "内侧底段动脉",
+    "nameEn": "left medial basal segmental artery",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PA-8644",
+      "FMA8644",
+      "左内侧底段动脉",
+      "left medial basal segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-L-PA-8645",
+    "nameZh": "前底段动脉",
+    "nameEn": "left anterior basal segmental artery",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PA-8645",
+      "FMA8645",
+      "左前底段动脉",
+      "left anterior basal segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-L-PA-8646",
+    "nameZh": "外侧底段动脉",
+    "nameEn": "left lateral basal segmental artery",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PA-8646",
+      "FMA8646",
+      "左外侧底段动脉",
+      "left lateral basal segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-L-PA-8647",
+    "nameZh": "后底段动脉",
+    "nameEn": "left posterior basal segmental artery",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PA-8647",
+      "FMA8647",
+      "左后底段动脉",
+      "left posterior basal segmental artery"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-SUP",
+    "nameZh": "上肺静脉肺内段",
+    "nameEn": "Right intrapulmonary part of right superior pulmonary vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-SUP",
+      "FMA68002",
+      "右上肺静脉肺内段",
+      "Right intrapulmonary part of right superior pulmonary vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-8661",
+    "nameZh": "尖段静脉",
+    "nameEn": "right apical segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-8661",
+      "FMA8661",
+      "右尖段静脉",
+      "right apical segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-8662",
+    "nameZh": "前段静脉",
+    "nameEn": "right anterior segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-8662",
+      "FMA8662",
+      "右前段静脉",
+      "right anterior segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-8663",
+    "nameZh": "后段静脉",
+    "nameEn": "right posterior segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-8663",
+      "FMA8663",
+      "右后段静脉",
+      "right posterior segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-8664",
+    "nameZh": "中叶外侧段静脉",
+    "nameEn": "Right lateral segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-8664",
+      "FMA8664",
+      "右中叶外侧段静脉",
+      "Right lateral segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-8665",
+    "nameZh": "中叶内侧段静脉",
+    "nameEn": "Right medial segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-8665",
+      "FMA8665",
+      "右中叶内侧段静脉",
+      "Right medial segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-INF",
+    "nameZh": "下肺静脉肺内段",
+    "nameEn": "Right intrapulmonary part of right inferior pulmonary vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-INF",
+      "FMA68003",
+      "右下肺静脉肺内段",
+      "Right intrapulmonary part of right inferior pulmonary vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-8670",
+    "nameZh": "背段静脉",
+    "nameEn": "right superior segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-8670",
+      "FMA8670",
+      "右背段静脉",
+      "right superior segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-9422",
+    "nameZh": "内侧底段静脉",
+    "nameEn": "right medial basal segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-9422",
+      "FMA9422",
+      "右内侧底段静脉",
+      "right medial basal segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-8673",
+    "nameZh": "前底段静脉",
+    "nameEn": "right anterior basal segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-8673",
+      "FMA8673",
+      "右前底段静脉",
+      "right anterior basal segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-9425",
+    "nameZh": "外侧底段静脉",
+    "nameEn": "right lateral basal segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-9425",
+      "FMA9425",
+      "右外侧底段静脉",
+      "right lateral basal segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-R-PV-9428",
+    "nameZh": "后底段静脉",
+    "nameEn": "right posterior basal segmental vein",
+    "region": "胸腹与盆底",
+    "side": "右",
+    "subgroup": "右肺",
+    "aliases": [
+      "LUNG-R-PV-9428",
+      "FMA9428",
+      "右后底段静脉",
+      "right posterior basal segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-SUP",
+    "nameZh": "上肺静脉肺内段",
+    "nameEn": "Left intrapulmonary part of left superior pulmonary vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-SUP",
+      "FMA68004",
+      "左上肺静脉肺内段",
+      "Left intrapulmonary part of left superior pulmonary vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-9437",
+    "nameZh": "尖段静脉",
+    "nameEn": "left apical segmental vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-9437",
+      "FMA9437",
+      "左尖段静脉",
+      "left apical segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-9438",
+    "nameZh": "后段静脉",
+    "nameEn": "left posterior segmental vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-9438",
+      "FMA9438",
+      "左后段静脉",
+      "left posterior segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-8667",
+    "nameZh": "前段静脉",
+    "nameEn": "left anterior segmental vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-8667",
+      "FMA8667",
+      "左前段静脉",
+      "left anterior segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-8668",
+    "nameZh": "上舌段静脉",
+    "nameEn": "Left superior lingular vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-8668",
+      "FMA8668",
+      "左上舌段静脉",
+      "Left superior lingular vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-8669",
+    "nameZh": "下舌段静脉",
+    "nameEn": "Left inferior lingular vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-8669",
+      "FMA8669",
+      "左下舌段静脉",
+      "Left inferior lingular vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-INF",
+    "nameZh": "下肺静脉肺内段",
+    "nameEn": "Left intrapulmonary part of left inferior pulmonary vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-INF",
+      "FMA68005",
+      "左下肺静脉肺内段",
+      "Left intrapulmonary part of left inferior pulmonary vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-8678",
+    "nameZh": "前底段静脉",
+    "nameEn": "left anterior basal segmental vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-8678",
+      "FMA8678",
+      "左前底段静脉",
+      "left anterior basal segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-9450",
+    "nameZh": "外侧底段静脉",
+    "nameEn": "left lateral basal segmental vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-9450",
+      "FMA9450",
+      "左外侧底段静脉",
+      "left lateral basal segmental vein"
+    ]
+  },
+  {
+    "id": "LUNG-L-PV-9451",
+    "nameZh": "后底段静脉",
+    "nameEn": "left posterior basal segmental vein",
+    "region": "胸腹与盆底",
+    "side": "左",
+    "subgroup": "左肺",
+    "aliases": [
+      "LUNG-L-PV-9451",
+      "FMA9451",
+      "左后底段静脉",
+      "left posterior basal segmental vein"
+    ]
+  },
+  {
+    "id": "ORG-EYE-ZONULE-L",
+    "nameZh": "晶状体悬韧带",
+    "nameEn": "Suspensory ligament of left lens",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "晶状体悬韧带",
+      "Suspensory ligament of left lens",
+      "FMA58840",
+      "睫状小带",
+      "晶状体悬带"
+    ],
+    "description": "BodyParts3D 独立解剖表面，保留源坐标及三角面。与同侧晶状体原位相邻。"
+  },
+  {
+    "id": "ORG-EYE-ZONULE-R",
+    "nameZh": "晶状体悬韧带",
+    "nameEn": "Suspensory ligament of right lens",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "晶状体悬韧带",
+      "Suspensory ligament of right lens",
+      "FMA58839",
+      "睫状小带",
+      "晶状体悬带"
+    ],
+    "description": "BodyParts3D 独立解剖表面，保留源坐标及三角面。与同侧晶状体原位相邻。"
+  },
+  {
+    "id": "ORG-EYE-CILIARY-CORONA-L",
+    "nameZh": "睫状冠",
+    "nameEn": "Left corona ciliaris",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "眼部",
+    "aliases": [
+      "睫状冠",
+      "Left corona ciliaris",
+      "FMA58484",
+      "睫状突冠"
+    ],
+    "description": "BodyParts3D 独立解剖表面，保留源坐标及三角面。显示由睫状突形成的睫状冠。"
+  },
+  {
+    "id": "ORG-EYE-CILIARY-CORONA-R",
+    "nameZh": "睫状冠",
+    "nameEn": "Right corona ciliaris",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "眼部",
+    "aliases": [
+      "睫状冠",
+      "Right corona ciliaris",
+      "FMA58483",
+      "睫状突冠"
+    ],
+    "description": "BodyParts3D 独立解剖表面，保留源坐标及三角面。显示由睫状突形成的睫状冠。"
+  },
+  {
+    "id": "ORG-BRAIN-ANTERIOR-COMMISSURE",
+    "nameZh": "前连合",
+    "nameEn": "Anterior commissure",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑内白质纤维结构",
+    "aliases": [
+      "前连合",
+      "Anterior commissure",
+      "FMA61961",
+      "前联合"
+    ],
+    "description": "BodyParts3D 独立解剖表面，保留源坐标及三角面。"
+  },
+  {
+    "id": "ORG-BRAIN-POSTERIOR-COMMISSURE",
+    "nameZh": "后连合",
+    "nameEn": "Posterior commissure",
+    "region": "头颈",
+    "side": "正中",
+    "subgroup": "脑内白质纤维结构",
+    "aliases": [
+      "后连合",
+      "Posterior commissure",
+      "FMA62072",
+      "后联合"
+    ],
+    "description": "BodyParts3D 独立解剖表面，保留源坐标及三角面。"
+  },
+  {
+    "id": "ORG-BRAIN-FORNIX-L",
+    "nameZh": "穹隆",
+    "nameEn": "Left fornix of forebrain",
+    "region": "头颈",
+    "side": "左",
+    "subgroup": "脑内白质纤维结构",
+    "aliases": [
+      "穹隆",
+      "Left fornix of forebrain",
+      "FMA72925"
+    ],
+    "description": "BodyParts3D 独立解剖表面，保留源坐标及三角面。"
+  },
+  {
+    "id": "ORG-BRAIN-FORNIX-R",
+    "nameZh": "穹隆",
+    "nameEn": "Right fornix of forebrain",
+    "region": "头颈",
+    "side": "右",
+    "subgroup": "脑内白质纤维结构",
+    "aliases": [
+      "穹隆",
+      "Right fornix of forebrain",
+      "FMA72924"
+    ],
+    "description": "BodyParts3D 独立解剖表面，保留源坐标及三角面。"
+  },
+  {
+    "id": "HRA-LIVER-I",
+    "nameZh": "肝I段",
+    "nameEn": "Caudate lobe of liver (Couinaud I)",
+    "aliases": [
+      "HRA-LIVER-I",
+      "DI-073",
+      "肝I段",
+      "肝段",
+      "HRA 原位参考"
+    ],
+    "side": "不分侧",
+    "subgroup": "肝段",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "HRA-LIVER-II",
+    "nameZh": "肝II段",
+    "nameEn": "Left posterolateral segment of liver (Couinaud II)",
+    "aliases": [
+      "HRA-LIVER-II",
+      "DI-074",
+      "肝II段",
+      "肝段",
+      "HRA 原位参考"
+    ],
+    "side": "不分侧",
+    "subgroup": "肝段",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "HRA-LIVER-III",
+    "nameZh": "肝III段",
+    "nameEn": "Left anterolateral segment of liver (Couinaud III)",
+    "aliases": [
+      "HRA-LIVER-III",
+      "DI-075",
+      "肝III段",
+      "肝段",
+      "HRA 原位参考"
+    ],
+    "side": "不分侧",
+    "subgroup": "肝段",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "HRA-LIVER-IVA",
+    "nameZh": "肝Ⅳa段",
+    "nameEn": "Left superomedial segment of liver (Couinaud IVA)",
+    "aliases": [
+      "HRA-LIVER-IVA",
+      "DI-076",
+      "肝IVA段",
+      "肝Ⅳ段整体",
+      "ORG-LIVER-SEG-IV",
+      "肝段",
+      "HRA 原位参考"
+    ],
+    "side": "不分侧",
+    "subgroup": "肝段",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "HRA-LIVER-IVB",
+    "nameZh": "肝Ⅳb段",
+    "nameEn": "Left inferomedial segment of liver (Couinaud IVB)",
+    "aliases": [
+      "HRA-LIVER-IVB",
+      "DI-077",
+      "肝IVB段",
+      "肝Ⅳ段整体",
+      "ORG-LIVER-SEG-IV",
+      "肝段",
+      "HRA 原位参考"
+    ],
+    "side": "不分侧",
+    "subgroup": "肝段",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "HRA-LIVER-V",
+    "nameZh": "肝V段",
+    "nameEn": "Right anteroinferior segment of liver (Couinaud V)",
+    "aliases": [
+      "HRA-LIVER-V",
+      "DI-078",
+      "肝V段",
+      "肝段",
+      "HRA 原位参考"
+    ],
+    "side": "不分侧",
+    "subgroup": "肝段",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "HRA-LIVER-VI",
+    "nameZh": "肝VI段",
+    "nameEn": "Right posteroinferior segment of liver (Couinaud VI)",
+    "aliases": [
+      "HRA-LIVER-VI",
+      "DI-079",
+      "肝VI段",
+      "肝段",
+      "HRA 原位参考"
+    ],
+    "side": "不分侧",
+    "subgroup": "肝段",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "HRA-LIVER-VII",
+    "nameZh": "肝VII段",
+    "nameEn": "Right posterosuperior segment of liver (Couinaud VII)",
+    "aliases": [
+      "HRA-LIVER-VII",
+      "DI-080",
+      "肝VII段",
+      "肝段",
+      "HRA 原位参考"
+    ],
+    "side": "不分侧",
+    "subgroup": "肝段",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "HRA-LIVER-VIII",
+    "nameZh": "肝VIII段",
+    "nameEn": "Right anterosuperior segment of liver (Couinaud VIII)",
+    "aliases": [
+      "HRA-LIVER-VIII",
+      "DI-081",
+      "肝VIII段",
+      "肝段",
+      "HRA 原位参考"
+    ],
+    "side": "不分侧",
+    "subgroup": "肝段",
+    "region": "胸腹与盆底"
+  },
+  {
+    "id": "ORG-HRA-ASCENDING-COLON-LUMEN",
+    "nameZh": "升结肠内腔面",
+    "nameEn": "Ascending colon luminal surface",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-HRA-ASCENDING-COLON-LUMEN",
+      "升结肠内腔面",
+      "升结肠管腔"
+    ]
+  },
+  {
+    "id": "ORG-HEPATIC-FLEXURE-LUMEN",
+    "nameZh": "结肠肝曲内腔面",
+    "nameEn": "Hepatic flexure luminal surface",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-HEPATIC-FLEXURE-LUMEN",
+      "结肠肝曲内腔面",
+      "结肠肝曲管腔"
+    ]
+  },
+  {
+    "id": "ORG-HRA-TRANSVERSE-COLON-LUMEN",
+    "nameZh": "横结肠内腔面",
+    "nameEn": "Transverse colon luminal surface",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-HRA-TRANSVERSE-COLON-LUMEN",
+      "横结肠内腔面",
+      "横结肠管腔"
+    ]
+  },
+  {
+    "id": "ORG-SPLENIC-FLEXURE-LUMEN",
+    "nameZh": "结肠脾曲内腔面",
+    "nameEn": "Splenic flexure luminal surface",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-SPLENIC-FLEXURE-LUMEN",
+      "结肠脾曲内腔面",
+      "结肠脾曲管腔"
+    ]
+  },
+  {
+    "id": "ORG-HRA-RECTUM-LUMEN",
+    "nameZh": "直肠内腔面",
+    "nameEn": "Rectal luminal surface",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "大肠",
+    "aliases": [
+      "ORG-HRA-RECTUM-LUMEN",
+      "直肠内腔面",
+      "直肠管腔"
+    ]
+  },
+  {
+    "id": "ORG-DUODENUM-SUPERIOR-LUMEN",
+    "nameZh": "十二指肠上部内腔面",
+    "nameEn": "Superior duodenum luminal surface",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "ORG-DUODENUM-SUPERIOR-LUMEN",
+      "十二指肠上部内腔面",
+      "十二指肠上部管腔"
+    ]
+  },
+  {
+    "id": "ORG-DUODENUM-DESCENDING-LUMEN",
+    "nameZh": "十二指肠降部内腔面",
+    "nameEn": "Descending duodenum luminal surface",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "ORG-DUODENUM-DESCENDING-LUMEN",
+      "十二指肠降部内腔面",
+      "十二指肠降部管腔"
+    ]
+  },
+  {
+    "id": "ORG-DUODENUM-HORIZONTAL-LUMEN",
+    "nameZh": "十二指肠水平部内腔面",
+    "nameEn": "Horizontal duodenum luminal surface",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "ORG-DUODENUM-HORIZONTAL-LUMEN",
+      "十二指肠水平部内腔面",
+      "十二指肠水平部管腔"
+    ]
+  },
+  {
+    "id": "ORG-DUODENUM-ASCENDING-LUMEN",
+    "nameZh": "十二指肠升部内腔面",
+    "nameEn": "Ascending duodenum luminal surface",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "胃肠道",
+    "aliases": [
+      "ORG-DUODENUM-ASCENDING-LUMEN",
+      "十二指肠升部内腔面",
+      "十二指肠升部管腔"
+    ]
+  },
+  {
+    "id": "DI-CTC-COLON-094-FILL",
+    "nameZh": "全结肠腔面（气体与液体）",
+    "nameEn": "CT colonography-derived whole colon lumen (gas and fluid)",
+    "aliases": [
+      "HQColon",
+      "colon_094",
+      "CT结肠镜",
+      "结肠内腔",
+      "全结肠腔面",
+      "液体",
+      "气液"
+    ],
+    "description": "HQColon 病例 094 的俯卧充气扩张 CT 结肠镜。表面由发布的腔体分割提取，保留该病例的原始比例。显示的是腔内空间边界。肠壁各层、结肠分段、回盲瓣与阑尾开口均未单独分割。体位、充气程度及个体差异均影响形态，未与全身参考体模配准。 本模型合并同次扫描的腔内气体与液体分割。",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道"
+  },
+  {
+    "id": "DI-CTC-COLON-094-GAS",
+    "nameZh": "结肠气体腔面",
+    "nameEn": "CT colonography-derived gas-filled colon lumen",
+    "aliases": [
+      "HQColon",
+      "colon_094",
+      "CT结肠镜",
+      "结肠内腔",
+      "仅气体",
+      "气体腔面"
+    ],
+    "description": "HQColon 病例 094 的俯卧充气扩张 CT 结肠镜。表面由发布的腔体分割提取，保留该病例的原始比例。显示的是腔内空间边界。肠壁各层、结肠分段、回盲瓣与阑尾开口均未单独分割。体位、充气程度及个体差异均影响形态，未与全身参考体模配准。 本模型仅显示同次扫描的气体占据部分。",
+    "region": "胸腹与盆底",
+    "side": "不分侧",
+    "subgroup": "胃肠道"
+  },
+  {
+    "id": "DI-SPARC-MRI-GASTRIC-LUMEN-MASK",
+    "nameZh": "餐后胃腔（MRI）",
+    "nameEn": "Postprandial gastric lumen (MRI mask)",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "胃腔",
+    "aliases": [
+      "DI-SPARC-MRI-GASTRIC-LUMEN-MASK",
+      "真实胃腔",
+      "胃腔表面",
+      "餐后胃腔",
+      "胃腔内面",
+      "胃内腔",
+      "SPARC",
+      "Gastric lumen"
+    ]
+  },
+  {
+    "id": "HRA-HEART-SEPTUM",
+    "nameZh": "室间隔",
+    "nameEn": "interventricular septum",
+    "region": "胸腹与盆底",
+    "subgroup": "室间隔与心瓣",
+    "side": "不分侧",
+    "aliases": [
+      "HRA-HEART-SEPTUM",
+      "室间隔",
+      "UBERON:0002094",
+      "HRA 心内原位参考",
+      "CV-031"
+    ]
+  },
+  {
+    "id": "HRA-HEART-VO-MITRAL",
+    "nameZh": "二尖瓣",
+    "nameEn": "mitral valve",
+    "region": "胸腹与盆底",
+    "subgroup": "室间隔与心瓣",
+    "side": "不分侧",
+    "aliases": [
+      "HRA-HEART-VO-MITRAL",
+      "二尖瓣",
+      "UBERON:0002135",
+      "HRA 心内原位参考"
+    ]
+  },
+  {
+    "id": "HRA-HEART-VO-TRICUSPID",
+    "nameZh": "三尖瓣",
+    "nameEn": "tricuspid valve",
+    "region": "胸腹与盆底",
+    "subgroup": "室间隔与心瓣",
+    "side": "不分侧",
+    "aliases": [
+      "HRA-HEART-VO-TRICUSPID",
+      "三尖瓣",
+      "UBERON:0002134",
+      "HRA 心内原位参考"
+    ]
+  },
+  {
+    "id": "HRA-HEART-VO-AORTIC",
+    "nameZh": "主动脉瓣",
+    "nameEn": "aortic valve",
+    "region": "胸腹与盆底",
+    "subgroup": "室间隔与心瓣",
+    "side": "不分侧",
+    "aliases": [
+      "HRA-HEART-VO-AORTIC",
+      "主动脉瓣",
+      "UBERON:0002137",
+      "HRA 心内原位参考"
+    ]
+  },
+  {
+    "id": "HRA-HEART-VO-PULMONARY",
+    "nameZh": "肺动脉瓣",
+    "nameEn": "pulmonary valve",
+    "region": "胸腹与盆底",
+    "subgroup": "室间隔与心瓣",
+    "side": "不分侧",
+    "aliases": [
+      "HRA-HEART-VO-PULMONARY",
+      "肺动脉瓣",
+      "UBERON:0002146",
+      "HRA 心内原位参考"
+    ]
+  },
+  {
+    "id": "DI-STOMACH-RUGAE",
+    "nameZh": "胃皱襞",
+    "nameEn": "Gastric rugae",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "胃皱襞",
+    "aliases": [
+      "胃襞",
+      "胃黏膜皱襞",
+      "胃体皱襞",
+      "胃黏膜褶皱",
+      "rugae"
+    ]
+  },
+  {
+    "id": "DI-STOMACH-RUGAE-MUCOSAL-SURFACE",
+    "nameZh": "胃皱襞周围黏膜",
+    "nameEn": "Mucosa surrounding the modeled gastric rugae",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "胃皱襞",
+    "aliases": [
+      "胃皱襞旁黏膜",
+      "背侧胃内表面",
+      "胃黏膜背景",
+      "胃皱襞黏膜"
+    ]
+  },
+  {
+    "id": "CV-030",
+    "nameZh": "房间隔（真性隔参考）",
+    "nameEn": "Interatrial septal core, anatomical reference",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "心脏",
+    "aliases": [
+      "CV-030",
+      "房间隔",
+      "卵圆窝",
+      "房间隔（真性隔参考）"
+    ]
+  },
+  {
+    "id": "ORG-HEART-FO-FLOOR",
+    "nameZh": "卵圆窝底",
+    "nameEn": "Floor of the fossa ovalis",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "心脏",
+    "aliases": [
+      "ORG-HEART-FO-FLOOR",
+      "房间隔",
+      "卵圆窝",
+      "卵圆窝底"
+    ]
+  },
+  {
+    "id": "ORG-HEART-FO-BUTTRESS",
+    "nameZh": "卵圆窝前下方肌性支柱",
+    "nameEn": "Anteroinferior muscular buttress of the fossa ovalis",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "心脏",
+    "aliases": [
+      "ORG-HEART-FO-BUTTRESS",
+      "房间隔",
+      "卵圆窝",
+      "卵圆窝前下方肌性支柱"
+    ]
+  },
+  {
+    "id": "ORG-HEART-FO-RIM",
+    "nameZh": "卵圆窝缘（右房折缘）",
+    "nameEn": "Right atrial folds forming the remainder of the fossa ovalis rim",
+    "side": "不分侧",
+    "region": "胸腹与盆底",
+    "subgroup": "心脏",
+    "aliases": [
+      "ORG-HEART-FO-RIM",
+      "房间隔",
+      "卵圆窝",
+      "卵圆窝缘（右房折缘）"
+    ]
+  }
+]

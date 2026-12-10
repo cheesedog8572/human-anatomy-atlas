@@ -1,0 +1,353 @@
+{
+  "sourceRevision": "f1a3a63f110e27ff0736047d52d04dba5d3087f9",
+  "sourceGeometryPolicy": "Preserved original source positions after official node world matrices and preserved source triangle connectivity.",
+  "segments": {
+    "HRA-LIVER-I": {
+      "taskId": "DI-073",
+      "segmentCode": "I",
+      "sourceNode": "VH_M_caudate_lobe_of_liver",
+      "sourceWorldMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 1444,
+      "triangles": 2731
+    },
+    "HRA-LIVER-II": {
+      "taskId": "DI-074",
+      "segmentCode": "II",
+      "sourceNode": "VH_M_left_posterolateral_segment",
+      "sourceWorldMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 781,
+      "triangles": 1442
+    },
+    "HRA-LIVER-III": {
+      "taskId": "DI-075",
+      "segmentCode": "III",
+      "sourceNode": "VH_M_left_anterolateral_segment",
+      "sourceWorldMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 858,
+      "triangles": 1589
+    },
+    "HRA-LIVER-IVA": {
+      "taskId": "DI-076",
+      "segmentCode": "IVA",
+      "sourceNode": "VH_M_left_superiomedial_segment",
+      "sourceWorldMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 431,
+      "triangles": 755
+    },
+    "HRA-LIVER-IVB": {
+      "taskId": "DI-077",
+      "segmentCode": "IVB",
+      "sourceNode": "VH_M_left_inferomedial_segment",
+      "sourceWorldMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 304,
+      "triangles": 525
+    },
+    "HRA-LIVER-V": {
+      "taskId": "DI-078",
+      "segmentCode": "V",
+      "sourceNode": "VH_M_right_anteroinferior_segment",
+      "sourceWorldMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 1919,
+      "triangles": 3665
+    },
+    "HRA-LIVER-VI": {
+      "taskId": "DI-079",
+      "segmentCode": "VI",
+      "sourceNode": "VH_M_right_posteroinferior_segment",
+      "sourceWorldMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 1111,
+      "triangles": 2066
+    },
+    "HRA-LIVER-VII": {
+      "taskId": "DI-080",
+      "segmentCode": "VII",
+      "sourceNode": "VH_M_right_posterosuperior_segment",
+      "sourceWorldMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 1055,
+      "triangles": 1961
+    },
+    "HRA-LIVER-VIII": {
+      "taskId": "DI-081",
+      "segmentCode": "VIII",
+      "sourceNode": "VH_M_right_anterosuperior_segment",
+      "sourceWorldMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 611,
+      "triangles": 1086
+    }
+  },
+  "comparisonToMainAtlas": {
+    "applied": false,
+    "method": "proper rotation, uniform scale and translation fitted to six corresponding territory vertex centroids",
+    "measurements": [
+      {
+        "taskId": "DI-073",
+        "fitCentroidResidualMm": 5.525960595150055,
+        "heldOutCentroidResidualMm": 7.245087054051937,
+        "pooledBidirectionalNearestPointMedianMm": 5.369981297027131,
+        "pooledBidirectionalNearestPointP95Mm": 11.741337663610537
+      },
+      {
+        "taskId": "DI-074",
+        "fitCentroidResidualMm": 13.531468934734228,
+        "heldOutCentroidResidualMm": 21.721821326398217,
+        "pooledBidirectionalNearestPointMedianMm": 14.710444449121646,
+        "pooledBidirectionalNearestPointP95Mm": 25.059248723111484
+      },
+      {
+        "taskId": "DI-075",
+        "fitCentroidResidualMm": 6.594852709392202,
+        "heldOutCentroidResidualMm": 11.302128065124004,
+        "pooledBidirectionalNearestPointMedianMm": 8.96429816552191,
+        "pooledBidirectionalNearestPointP95Mm": 26.676935382750372
+      },
+      {
+        "taskId": "ORG-LIVER-SEG-IV",
+        "fitCentroidResidualMm": 25.00703972302999,
+        "heldOutCentroidResidualMm": 33.77771511891235,
+        "pooledBidirectionalNearestPointMedianMm": 22.764148993611283,
+        "pooledBidirectionalNearestPointP95Mm": 54.66983487437323
+      },
+      {
+        "taskId": "DI-078",
+        "fitCentroidResidualMm": 6.5355917606364455,
+        "heldOutCentroidResidualMm": 10.33657091220999,
+        "pooledBidirectionalNearestPointMedianMm": 4.476150971880179,
+        "pooledBidirectionalNearestPointP95Mm": 18.663519131674
+      },
+      {
+        "taskId": "DI-079",
+        "fitCentroidResidualMm": 11.293813420310945,
+        "heldOutCentroidResidualMm": 24.575171643637145,
+        "pooledBidirectionalNearestPointMedianMm": 11.28944790070485,
+        "pooledBidirectionalNearestPointP95Mm": 25.175762289544046
+      }
+    ]
+  },
+  "nomenclature": "Couinaud/Bismuth territories, including IVa and IVb; mapped by official source node names.",
+  "nomenclatureReference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6448666/"
+}

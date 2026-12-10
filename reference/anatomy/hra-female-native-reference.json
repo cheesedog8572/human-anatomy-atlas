@@ -1,0 +1,597 @@
+{
+  "deliveryBatch": "B-hra-female-v01",
+  "deliveryGLBSha256": "8d260be92364e12be1e931bffe4b3117b0aed93de8f3dd36de2545e35ac903a8",
+  "deliveryCaseFrame": "BP3D4-GLB-v1",
+  "deliveryRegistration": {
+    "landmarks": 19,
+    "scale": 1.0806795204727009,
+    "rotation": [
+      [
+        0.9996355409665467,
+        0.019487450576326965,
+        0.01868219758365609
+      ],
+      [
+        -0.022284441222760444,
+        0.9862758296081295,
+        0.16359520656237145
+      ],
+      [
+        -0.015237746418315398,
+        -0.16395190514547514,
+        0.9863506394195017
+      ]
+    ],
+    "translation": [
+      0.0002755635409479062,
+      0.7432800910427905,
+      0.2626410084740202
+    ],
+    "rms_mm": 10.154616211565473,
+    "max_mm": 17.17592165182828,
+    "residuals_mm": {
+      "thoracic_10": 10.20508162923553,
+      "thoracic_11": 10.563241997247099,
+      "thoracic_12": 9.535462842308366,
+      "thoracic_1": 13.057238300923132,
+      "thoracic_2": 15.551100466216448,
+      "cervical_3": 12.159757083272808,
+      "thoracic_3": 14.099036317336713,
+      "cervical_4": 8.325344470539434,
+      "thoracic_4": 17.17592165182828,
+      "cervical_5": 6.157276579170769,
+      "thoracic_5": 9.38258730692198,
+      "cervical_6": 2.5696832044599045,
+      "thoracic_6": 4.572367186917745,
+      "cervical_7": 8.147031690891055,
+      "thoracic_7": 2.4814992390748123,
+      "thoracic_8": 1.8767002594442732,
+      "thoracic_9": 5.723879818130411,
+      "cervical_1": 10.158453652509003,
+      "cervical_2": 12.798337072005197
+    }
+  },
+  "deliveryRows": {
+    "RP-038": {
+      "deliveryNode": "RP-038",
+      "officialNodes": [
+        "VH_F_Uterus.glb :: VH_F_fundus_of_uterus"
+      ],
+      "triangles": 3062,
+      "trianglesAtSource": 3062,
+      "symmetricVertexResidualMm": {
+        "median": 1.615895129432684e-05,
+        "p95": 2.8902261932109512e-05,
+        "max": 3.165156581607565e-05
+      }
+    },
+    "RP-039": {
+      "deliveryNode": "RP-039",
+      "officialNodes": [
+        "VH_F_Uterus.glb :: VH_F_body_of_uterus"
+      ],
+      "triangles": 5344,
+      "trianglesAtSource": 5344,
+      "symmetricVertexResidualMm": {
+        "median": 1.5814357239247185e-05,
+        "p95": 2.903780078013327e-05,
+        "max": 3.217964644933144e-05
+      }
+    },
+    "RP-040": {
+      "deliveryNode": "RP-040",
+      "officialNodes": [
+        "VH_F_Uterus.glb :: VH_F_lower_uterine_segment"
+      ],
+      "triangles": 1408,
+      "trianglesAtSource": 1408,
+      "symmetricVertexResidualMm": {
+        "median": 1.5147796012797138e-05,
+        "p95": 2.887100514507866e-05,
+        "max": 3.206918830097954e-05
+      }
+    },
+    "RP-041": {
+      "deliveryNode": "RP-041",
+      "officialNodes": [
+        "VH_F_Uterus.glb :: VH_F_cervix"
+      ],
+      "triangles": 3508,
+      "trianglesAtSource": 3508,
+      "symmetricVertexResidualMm": {
+        "median": 1.5649378886115877e-05,
+        "p95": 2.883161714052955e-05,
+        "max": 3.2209005005150316e-05
+      }
+    },
+    "RP-044": {
+      "deliveryNode": "RP-044",
+      "officialNodes": [
+        "VH_F_Vagina.glb :: VH_F_vagina"
+      ],
+      "triangles": 8780,
+      "trianglesAtSource": 8780,
+      "symmetricVertexResidualMm": {
+        "median": 1.6251942577553373e-05,
+        "p95": 2.8931065935110607e-05,
+        "max": 3.175914909663912e-05
+      }
+    },
+    "RP-026": {
+      "deliveryNode": "RP-026",
+      "officialNodes": [
+        "VH_F_Ovary_L.glb :: VH_F_left_ovary"
+      ],
+      "triangles": 424,
+      "trianglesAtSource": 424,
+      "symmetricVertexResidualMm": {
+        "median": 1.6464540909390826e-05,
+        "p95": 2.898237322098932e-05,
+        "max": 3.112214633290937e-05
+      }
+    },
+    "RP-028": {
+      "deliveryNode": "RP-028",
+      "officialNodes": [
+        "VH_F_Ovary_R.glb :: VH_F_right_ovary"
+      ],
+      "triangles": 410,
+      "trianglesAtSource": 410,
+      "symmetricVertexResidualMm": {
+        "median": 1.7110025909040393e-05,
+        "p95": 2.9370744357903242e-05,
+        "max": 3.127054821522476e-05
+      }
+    },
+    "RP-027": {
+      "deliveryNode": "RP-027",
+      "officialNodes": [
+        "VH_F_Ovary_L.glb :: VH_F_left_ovary"
+      ],
+      "triangles": 424,
+      "trianglesAtSource": 424,
+      "symmetricVertexResidualMm": {
+        "median": 1.6464540909390826e-05,
+        "p95": 2.898237322098932e-05,
+        "max": 3.112214633290937e-05
+      }
+    },
+    "RP-029": {
+      "deliveryNode": "RP-029",
+      "officialNodes": [
+        "VH_F_Ovary_R.glb :: VH_F_right_ovary"
+      ],
+      "triangles": 410,
+      "trianglesAtSource": 410,
+      "symmetricVertexResidualMm": {
+        "median": 1.7110025909040393e-05,
+        "p95": 2.9370744357903242e-05,
+        "max": 3.127054821522476e-05
+      }
+    },
+    "RP-032": {
+      "deliveryNode": "RP-032",
+      "officialNodes": [
+        "VH_F_Fallopian_Tube_L.glb :: VH_F_ampulla_of_uterine_tube_L"
+      ],
+      "triangles": 11424,
+      "trianglesAtSource": 11424,
+      "symmetricVertexResidualMm": {
+        "median": 1.584488954227707e-05,
+        "p95": 2.900700888415687e-05,
+        "max": 3.203072885743431e-05
+      }
+    },
+    "RP-036": {
+      "deliveryNode": "RP-036",
+      "officialNodes": [
+        "VH_F_Fallopian_Tube_R.glb :: VH_F_ampulla_of_uterine_tube_R"
+      ],
+      "triangles": 10440,
+      "trianglesAtSource": 10440,
+      "symmetricVertexResidualMm": {
+        "median": 1.6319207771942576e-05,
+        "p95": 2.9093033556902097e-05,
+        "max": 3.225123512737916e-05
+      }
+    },
+    "RP-031": {
+      "deliveryNode": "RP-031",
+      "officialNodes": [
+        "VH_F_Fallopian_Tube_L.glb :: VH_F_isthmus_of_fallopian_tube_L"
+      ],
+      "triangles": 1870,
+      "trianglesAtSource": 1870,
+      "symmetricVertexResidualMm": {
+        "median": 1.5921227852708786e-05,
+        "p95": 2.8711867348955055e-05,
+        "max": 3.1707402714865375e-05
+      }
+    },
+    "RP-035": {
+      "deliveryNode": "RP-035",
+      "officialNodes": [
+        "VH_F_Fallopian_Tube_R.glb :: VH_F_isthmus_of_fallopian_tube_R"
+      ],
+      "triangles": 1600,
+      "trianglesAtSource": 1600,
+      "symmetricVertexResidualMm": {
+        "median": 1.7053432599123117e-05,
+        "p95": 2.9082712177842168e-05,
+        "max": 3.2037541235417946e-05
+      }
+    },
+    "RP-033": {
+      "deliveryNode": "RP-033",
+      "officialNodes": [
+        "VH_F_Fallopian_Tube_L.glb :: VH_F_uterine_tube_infundibulum_L"
+      ],
+      "triangles": 2116,
+      "trianglesAtSource": 2116,
+      "symmetricVertexResidualMm": {
+        "median": 1.568767971116331e-05,
+        "p95": 2.8818728608926933e-05,
+        "max": 3.156154643686391e-05
+      }
+    },
+    "RP-037": {
+      "deliveryNode": "RP-037",
+      "officialNodes": [
+        "VH_F_Fallopian_Tube_R.glb :: VH_F_uterine_tube_infundibulum_R"
+      ],
+      "triangles": 2200,
+      "trianglesAtSource": 2200,
+      "symmetricVertexResidualMm": {
+        "median": 1.5707264683906663e-05,
+        "p95": 2.9211840285846572e-05,
+        "max": 3.1872930017515706e-05
+      }
+    },
+    "IN-042": {
+      "deliveryNode": "IN-042",
+      "officialNodes": [
+        "VH_F_mammary_gland_L.glb :: VH_F_mammary_lobes_L"
+      ],
+      "triangles": 13044,
+      "trianglesAtSource": 75788,
+      "symmetricVertexResidualMm": {
+        "median": 0.7104241550074568,
+        "p95": 1.1505334133066278,
+        "max": 1.6530176844236864
+      }
+    },
+    "IN-043": {
+      "deliveryNode": "IN-043",
+      "officialNodes": [
+        "VH_F_mammary_gland_R.glb :: VH_F_mammary_lobes_R"
+      ],
+      "triangles": 13220,
+      "trianglesAtSource": 75788,
+      "symmetricVertexResidualMm": {
+        "median": 0.7086646204301915,
+        "p95": 1.1501708539435376,
+        "max": 1.6890340390337544
+      }
+    },
+    "NE-113": {
+      "deliveryNode": "NE-113",
+      "officialNodes": [
+        "VH_F_Spinal_Cord.glb :: VH_F_C1_segment_of_cervical_spinal_cord",
+        "VH_F_Spinal_Cord.glb :: VH_F_C2_segment_of_cervical_spinal_cord",
+        "VH_F_Spinal_Cord.glb :: VH_F_C3_segment_of_cervical_spinal_cord",
+        "VH_F_Spinal_Cord.glb :: VH_F_C4_segment_of_cervical_spinal_cord",
+        "VH_F_Spinal_Cord.glb :: VH_F_C5_segment_of_cervical_spinal_cord",
+        "VH_F_Spinal_Cord.glb :: VH_F_C6_segment_of_cervical_spinal_cord",
+        "VH_F_Spinal_Cord.glb :: VH_F_C7_segment_of_cervical_spinal_cord",
+        "VH_F_Spinal_Cord.glb :: VH_F_C8_segment_of_cervical_spinal_cord",
+        "VH_F_Spinal_Cord.glb :: VH_F_first_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_second_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_third_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_fourth_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_fifth_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_seventh_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_eigth_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_sixth_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_ninth_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_tenth_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_eleventh_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_twelfth_thoracic_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_first_lumbar_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_second_lumbar_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_third_lumbar_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_fourth_lumbar_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_fifth_lumbar_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_first_sacral_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_second_sacral_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_third_sacral_spinal_cord_segment",
+        "VH_F_Spinal_Cord.glb :: VH_F_fourth_sacral_spinal_cord_segment"
+      ],
+      "triangles": 8755,
+      "trianglesAtSource": 288912,
+      "symmetricVertexResidualMm": {
+        "median": 0.6932609013196959,
+        "p95": 1.1398272348531477,
+        "max": 1.5340301455806586
+      }
+    }
+  },
+  "decision": "Retain B delivery for evidence. Re-extract official native geometry in an isolated HRA female frame. Centroid registration of 19 cervical/thoracic vertebrae does not verify pelvic, breast, or spinal-canal correspondence on the BodyParts3D male reference.",
+  "wholeOvArySubstitutes": {
+    "HRA-OVARY-L": [
+      "RP-026",
+      "RP-027"
+    ],
+    "HRA-OVARY-R": [
+      "RP-028",
+      "RP-029"
+    ]
+  },
+  "scopes": {
+    "uterus": "Four named HRA regional surfaces, wall layers and lumen remain unverified.",
+    "vagina": "The source whole-vagina surface is shown independently of unverified wall and lumen segmentation.",
+    "breast": "Actual native mammary-lobe surfaces, 75788 original triangles each. Other native components remain separate.",
+    "cord": "All 29 source segments in native positions under one selectable node. Source node divisions are retained. S5 and coccygeal nodes are absent, so independent completeness and physical continuity are not inferred.",
+    "tube": "The HRA model separates the infundibulum and fimbria. Both are included under RP-033 and RP-037, as required in the task scope."
+  },
+  "adjacentSpinalSegmentDistances": [
+    {
+      "upper": "VH_F_C1_segment_of_cervical_spinal_cord",
+      "lower": "VH_F_C2_segment_of_cervical_spinal_cord",
+      "minimumVertexDistanceMm": 0.01758094645720627
+    },
+    {
+      "upper": "VH_F_C2_segment_of_cervical_spinal_cord",
+      "lower": "VH_F_C3_segment_of_cervical_spinal_cord",
+      "minimumVertexDistanceMm": 0.000587612330636652
+    },
+    {
+      "upper": "VH_F_C3_segment_of_cervical_spinal_cord",
+      "lower": "VH_F_C4_segment_of_cervical_spinal_cord",
+      "minimumVertexDistanceMm": 0.0004199190865486213
+    },
+    {
+      "upper": "VH_F_C4_segment_of_cervical_spinal_cord",
+      "lower": "VH_F_C5_segment_of_cervical_spinal_cord",
+      "minimumVertexDistanceMm": 0.0011210362945664643
+    },
+    {
+      "upper": "VH_F_C5_segment_of_cervical_spinal_cord",
+      "lower": "VH_F_C6_segment_of_cervical_spinal_cord",
+      "minimumVertexDistanceMm": 0.0010989894455279933
+    },
+    {
+      "upper": "VH_F_C6_segment_of_cervical_spinal_cord",
+      "lower": "VH_F_C7_segment_of_cervical_spinal_cord",
+      "minimumVertexDistanceMm": 0.005138531267161769
+    },
+    {
+      "upper": "VH_F_C7_segment_of_cervical_spinal_cord",
+      "lower": "VH_F_C8_segment_of_cervical_spinal_cord",
+      "minimumVertexDistanceMm": 0.00033964684381603737
+    },
+    {
+      "upper": "VH_F_C8_segment_of_cervical_spinal_cord",
+      "lower": "VH_F_first_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.00031557958545480803
+    },
+    {
+      "upper": "VH_F_first_thoracic_spinal_cord_segment",
+      "lower": "VH_F_second_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0007895075646507144
+    },
+    {
+      "upper": "VH_F_second_thoracic_spinal_cord_segment",
+      "lower": "VH_F_third_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0006782918920727394
+    },
+    {
+      "upper": "VH_F_third_thoracic_spinal_cord_segment",
+      "lower": "VH_F_fourth_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0011598466400831759
+    },
+    {
+      "upper": "VH_F_fourth_thoracic_spinal_cord_segment",
+      "lower": "VH_F_fifth_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.003248866575247395
+    },
+    {
+      "upper": "VH_F_fifth_thoracic_spinal_cord_segment",
+      "lower": "VH_F_sixth_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0015947908594575943
+    },
+    {
+      "upper": "VH_F_sixth_thoracic_spinal_cord_segment",
+      "lower": "VH_F_seventh_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.00029568950912009826
+    },
+    {
+      "upper": "VH_F_seventh_thoracic_spinal_cord_segment",
+      "lower": "VH_F_eigth_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0024961224179409973
+    },
+    {
+      "upper": "VH_F_eigth_thoracic_spinal_cord_segment",
+      "lower": "VH_F_ninth_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0032511903024950435
+    },
+    {
+      "upper": "VH_F_ninth_thoracic_spinal_cord_segment",
+      "lower": "VH_F_tenth_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.004439761945484278
+    },
+    {
+      "upper": "VH_F_tenth_thoracic_spinal_cord_segment",
+      "lower": "VH_F_eleventh_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0013316388747401106
+    },
+    {
+      "upper": "VH_F_eleventh_thoracic_spinal_cord_segment",
+      "lower": "VH_F_twelfth_thoracic_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0017752211818293357
+    },
+    {
+      "upper": "VH_F_twelfth_thoracic_spinal_cord_segment",
+      "lower": "VH_F_first_lumbar_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.000172664291786511
+    },
+    {
+      "upper": "VH_F_first_lumbar_spinal_cord_segment",
+      "lower": "VH_F_second_lumbar_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.00036278363495594176
+    },
+    {
+      "upper": "VH_F_second_lumbar_spinal_cord_segment",
+      "lower": "VH_F_third_lumbar_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.00011391202061565326
+    },
+    {
+      "upper": "VH_F_third_lumbar_spinal_cord_segment",
+      "lower": "VH_F_fourth_lumbar_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0020151892360921607
+    },
+    {
+      "upper": "VH_F_fourth_lumbar_spinal_cord_segment",
+      "lower": "VH_F_fifth_lumbar_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0014408282821477079
+    },
+    {
+      "upper": "VH_F_fifth_lumbar_spinal_cord_segment",
+      "lower": "VH_F_first_sacral_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0003011975535448804
+    },
+    {
+      "upper": "VH_F_first_sacral_spinal_cord_segment",
+      "lower": "VH_F_second_sacral_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0005722977221012115
+    },
+    {
+      "upper": "VH_F_second_sacral_spinal_cord_segment",
+      "lower": "VH_F_third_sacral_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0006634893928416794
+    },
+    {
+      "upper": "VH_F_third_sacral_spinal_cord_segment",
+      "lower": "VH_F_fourth_sacral_spinal_cord_segment",
+      "minimumVertexDistanceMm": 0.0002519620247154198
+    }
+  ],
+  "official": {
+    "revision": "f1a3a63f110e27ff0736047d52d04dba5d3087f9",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/LICENSE",
+    "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "assets": {
+      "VH_F_Fallopian_Tube_L.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+        "path": "VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+        "githubBlobSha1": "560433afd71368c354d97b8e40e80cb255db04f7",
+        "bytes": 336676,
+        "sha256": "5025453048a83c26393b866bc69859a255b4c38816f34ed3a196bfe7d4f33dd1"
+      },
+      "VH_F_Fallopian_Tube_R.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+        "path": "VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+        "githubBlobSha1": "d653750c7bd1a112a6c9ed6f51be59cd2a6bc2a8",
+        "bytes": 327448,
+        "sha256": "17aef41a430e068705dc21ac8ccf746a74f14f47ffc1a31908198b0b026849df"
+      },
+      "VH_F_Ovary_L.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Ovary_L.glb",
+        "path": "VH_Female/v1.2/VH_F_Ovary_L.glb",
+        "githubBlobSha1": "1f83e9ce3a58bc0de6c5a9cc1a5126867e43dfbc",
+        "bytes": 8984,
+        "sha256": "ed91414a667dec5e4e14aeaa2f8641731f06725dbc914bc0da3dd8b5d77f5062"
+      },
+      "VH_F_Ovary_R.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Ovary_R.glb",
+        "path": "VH_Female/v1.2/VH_F_Ovary_R.glb",
+        "githubBlobSha1": "9af44606e833b9dd3a035e2a1d5698ae001302fd",
+        "bytes": 8744,
+        "sha256": "99cc2b91602feacaee08ec1771b993fc0f8b0e32a08bdd7fd6b990a6736aa53b"
+      },
+      "VH_F_Pelvis.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Pelvis.glb",
+        "path": "VH_Female/v1.2/VH_F_Pelvis.glb",
+        "githubBlobSha1": "eb6e1ae3743c1d30250f2771e7185b4324b217e5",
+        "bytes": 1593336,
+        "sha256": "155603d0c44a8ed1e0ca307f1ec3037941304f29f4187631135a9a150fab048d"
+      },
+      "VH_F_Spinal_Cord.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+        "path": "VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+        "githubBlobSha1": "b7fe688162b02c9023f7de4ca2a78636282d404c",
+        "bytes": 7656588,
+        "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8"
+      },
+      "VH_F_Uterus.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Uterus.glb",
+        "path": "VH_Female/v1.2/VH_F_Uterus.glb",
+        "githubBlobSha1": "05284300f02da90b7321a0dcf6a7d6d21e774770",
+        "bytes": 909772,
+        "sha256": "a484956788ecc2ab05ca7720d9b33d265677e238f144cc28481aad2f7a0c9a95"
+      },
+      "VH_F_Vagina.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Vagina.glb",
+        "path": "VH_Female/v1.2/VH_F_Vagina.glb",
+        "githubBlobSha1": "29cbb27146381494f0a0d618b43b3c2319b95f72",
+        "bytes": 231392,
+        "sha256": "ef334a9315ce0dd7e112bd757d22dce4bf57722c7fd0cac81a05d86209bfce34"
+      },
+      "VH_F_Vertebrae.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Vertebrae.glb",
+        "path": "VH_Female/v1.2/VH_F_Vertebrae.glb",
+        "githubBlobSha1": "69a586b82bed63fabf69ba1445a137ccc562bade",
+        "bytes": 7700856,
+        "sha256": "bdbea49a40e9e64cac1c8f0d67b6483686a3cc9617f7cae645e58159e4b02984"
+      },
+      "VH_F_mammary_gland_L.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.3/VH_F_mammary_gland_L.glb",
+        "path": "VH_Female/v1.3/VH_F_mammary_gland_L.glb",
+        "githubBlobSha1": "0f43f1cf44e179a7e00b2ab6fe1399e0360ab95e",
+        "bytes": 13727160,
+        "sha256": "5181797d8b669580d0243684ce10e61657881178c9bd56b4ba338547ecb1099e"
+      },
+      "VH_F_mammary_gland_R.glb": {
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.3/VH_F_mammary_gland_R.glb",
+        "path": "VH_Female/v1.3/VH_F_mammary_gland_R.glb",
+        "githubBlobSha1": "720c8cb9edfe1276843e4a972e2b34069f065170",
+        "bytes": 24388424,
+        "sha256": "7fb6c2dd90190a80dbcca487e3aaa27cc801d1c66a205840ea36a6c851082ff0"
+      }
+    }
+  },
+  "stagedGLBSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+  "heldOutPelvicBoneComparison": {
+    "quantileLevels": [
+      0.5,
+      0.95
+    ],
+    "method": "Compare official HRA female pelvic bone surfaces after B transform, against atlas BodyParts3D male sacrum and its registered coccyx supplement. These bones were excluded from the B cervical/thoracic centroid fit. Nearest-vertex distances are a coarse external shape test.",
+    "bones": {
+      "VH_F_sacrum": {
+        "atlasBodyParts3DNodeId": "FMA16202",
+        "centerDistanceMm": 81.09393462226002,
+        "hraTransformedToAtlasNearestVertexMm": [
+          60.827953504791424,
+          87.8739231364718
+        ],
+        "atlasToHraTransformedNearestVertexMm": [
+          64.52118747875842,
+          79.25024149974382
+        ]
+      },
+      "VH_F_coccyx": {
+        "atlasBodyParts3DNodeId": "BO-055",
+        "centerDistanceMm": 89.05203860709675,
+        "hraTransformedToAtlasNearestVertexMm": [
+          67.84145530140191,
+          98.30203260103303
+        ],
+        "atlasToHraTransformedNearestVertexMm": [
+          65.79321909031543,
+          76.99004384803334
+        ]
+      }
+    }
+  }
+}

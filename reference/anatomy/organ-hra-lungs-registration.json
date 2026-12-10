@@ -1,0 +1,1102 @@
+{
+  "method": "Independent side transforms. Matched HRA parenchyma surfaces to corresponding BodyParts3D 4.3 segments in the verified atlas frame, then refined with clearance constraints for surrounding bone and heart. Kept source faces and subdivision throughout.",
+  "targetFrameVerification": {
+    "referenceName": "BodyParts3D / Anatomography 4.3",
+    "referenceManifestUrl": "https://lifesciencedb.jp/bp3d/get-info.cgi?version=4.3&cmd=concept-objfiles-list",
+    "referenceMeshDownloadUrl": "https://lifesciencedb.jp/bp3d/download.cgi",
+    "referenceAttribution": "BodyParts3D, © The Database Center for Life Science, used for registration benchmarking.",
+    "referenceZipSha256": "14167ac43d1c1a3b2ea835d40d5eaefc043fac2e5109a709ecdd6b02295755b1",
+    "atlasSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+    "referenceToAtlasTransform": "(x, y, z) -> (x, z, -y) * 0.001",
+    "vertebraeFrameChecks": [
+      {
+        "bone": "First thoracic vertebra",
+        "atlasNodeId": "FMA9165",
+        "boundsMaxAbsoluteDifferenceMm": 5.599975594350326e-05,
+        "atlasToReferenceMedianP95Mm": [
+          2.8421266943917886e-05,
+          5.565135780420969e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          2.8421266943917886e-05,
+          5.565135780420969e-05
+        ]
+      },
+      {
+        "bone": "Second thoracic vertebra",
+        "atlasNodeId": "FMA9187",
+        "boundsMaxAbsoluteDifferenceMm": 5.8021545346065295e-05,
+        "atlasToReferenceMedianP95Mm": [
+          2.9503469173068504e-05,
+          5.697704402400492e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          2.9503469173068504e-05,
+          5.697704402400492e-05
+        ]
+      },
+      {
+        "bone": "Third thoracic vertebra",
+        "atlasNodeId": "FMA9209",
+        "boundsMaxAbsoluteDifferenceMm": 4.234313966122727e-05,
+        "atlasToReferenceMedianP95Mm": [
+          2.95310120971078e-05,
+          5.672005835365147e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          2.95310120971078e-05,
+          5.672005835365147e-05
+        ]
+      },
+      {
+        "bone": "Fourth thoracic vertebra",
+        "atlasNodeId": "FMA9248",
+        "boundsMaxAbsoluteDifferenceMm": 5.928039570335386e-05,
+        "atlasToReferenceMedianP95Mm": [
+          3.061549615129173e-05,
+          5.663672178471212e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          3.061549615129173e-05,
+          5.663672178471212e-05
+        ]
+      },
+      {
+        "bone": "Fifth thoracic vertebra",
+        "atlasNodeId": "FMA9922",
+        "boundsMaxAbsoluteDifferenceMm": 5.958557136587217e-05,
+        "atlasToReferenceMedianP95Mm": [
+          3.1006568848390255e-05,
+          5.6573079715164064e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          3.1006568848390255e-05,
+          5.6573079715164064e-05
+        ]
+      },
+      {
+        "bone": "Sixth thoracic vertebra",
+        "atlasNodeId": "FMA9945",
+        "boundsMaxAbsoluteDifferenceMm": 4.283905030710855e-05,
+        "atlasToReferenceMedianP95Mm": [
+          3.0310305760182496e-05,
+          5.652990789481847e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          3.0310305760182496e-05,
+          5.652990789481847e-05
+        ]
+      },
+      {
+        "bone": "Seventh thoracic vertebra",
+        "atlasNodeId": "FMA9968",
+        "boundsMaxAbsoluteDifferenceMm": 4.940032960476515e-05,
+        "atlasToReferenceMedianP95Mm": [
+          2.9997587039879646e-05,
+          5.6709176692565305e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          2.9997587039879646e-05,
+          5.6709176692565305e-05
+        ]
+      },
+      {
+        "bone": "Eighth thoracic vertebra",
+        "atlasNodeId": "FMA9991",
+        "boundsMaxAbsoluteDifferenceMm": 5.7220459037665705e-05,
+        "atlasToReferenceMedianP95Mm": [
+          3.121562611801852e-05,
+          5.703365529705436e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          3.121562611801852e-05,
+          5.703365529705436e-05
+        ]
+      },
+      {
+        "bone": "Ninth thoracic vertebra",
+        "atlasNodeId": "FMA10014",
+        "boundsMaxAbsoluteDifferenceMm": 5.138397241033488e-05,
+        "atlasToReferenceMedianP95Mm": [
+          2.9271623094006053e-05,
+          5.7040885326787585e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          2.9271623094006053e-05,
+          5.7040885326787585e-05
+        ]
+      },
+      {
+        "bone": "Tenth thoracic vertebra",
+        "atlasNodeId": "FMA10037",
+        "boundsMaxAbsoluteDifferenceMm": 5.0086975011964796e-05,
+        "atlasToReferenceMedianP95Mm": [
+          2.7823677162162265e-05,
+          5.6333983268448614e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          2.7823677162162265e-05,
+          5.6333983268448614e-05
+        ]
+      },
+      {
+        "bone": "Eleventh thoracic vertebra",
+        "atlasNodeId": "FMA10059",
+        "boundsMaxAbsoluteDifferenceMm": 4.741668702124002e-05,
+        "atlasToReferenceMedianP95Mm": [
+          2.9801558706503013e-05,
+          5.612290267756425e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          2.9801558706503013e-05,
+          5.612290267756425e-05
+        ]
+      },
+      {
+        "bone": "Twelfth thoracic vertebra",
+        "atlasNodeId": "FMA10081",
+        "boundsMaxAbsoluteDifferenceMm": 3.734588638337755e-05,
+        "atlasToReferenceMedianP95Mm": [
+          2.857438146187036e-05,
+          5.672004981871601e-05
+        ],
+        "referenceToAtlasMedianP95Mm": [
+          2.857438146187036e-05,
+          5.672004981871601e-05
+        ]
+      }
+    ],
+    "targetSourceByTaskId": {
+      "RE-035": [
+        {
+          "artifactId": "FJ6604",
+          "fmaId": "FMA27369",
+          "label": "Parenchyma of right apical bronchopulmonary segment",
+          "vertexCount": 5325,
+          "triangleCount": 7396
+        }
+      ],
+      "RE-036": [
+        {
+          "artifactId": "FJ6606",
+          "fmaId": "FMA27371",
+          "label": "Parenchyma of right posterior bronchopulmonary segment",
+          "vertexCount": 6672,
+          "triangleCount": 7300
+        }
+      ],
+      "RE-037": [
+        {
+          "artifactId": "FJ6607",
+          "fmaId": "FMA27373",
+          "label": "Parenchyma of right anterior bronchopulmonary segment",
+          "vertexCount": 7244,
+          "triangleCount": 9526
+        }
+      ],
+      "RE-038": [
+        {
+          "artifactId": "FJ6608",
+          "fmaId": "FMA27452",
+          "label": "Parenchyma of lateral bronchopulmonary segment",
+          "vertexCount": 6601,
+          "triangleCount": 7734
+        }
+      ],
+      "RE-039": [
+        {
+          "artifactId": "FJ6609",
+          "fmaId": "FMA27448",
+          "label": "Parenchyma of medial bronchopulmonary segment",
+          "vertexCount": 5144,
+          "triangleCount": 7784
+        }
+      ],
+      "RE-040": [
+        {
+          "artifactId": "FJ6610",
+          "fmaId": "FMA27385",
+          "label": "Parenchyma of right superior bronchopulmonary segment",
+          "vertexCount": 5590,
+          "triangleCount": 6602
+        }
+      ],
+      "RE-042": [
+        {
+          "artifactId": "FJ6611",
+          "fmaId": "FMA27391",
+          "label": "Parenchyma of right anterior basal bronchopulmonary segment",
+          "vertexCount": 6494,
+          "triangleCount": 9116
+        }
+      ],
+      "RE-043": [
+        {
+          "artifactId": "FJ6612",
+          "fmaId": "FMA27389",
+          "label": "Parenchyma of right lateral basal bronchopulmonary segment",
+          "vertexCount": 6674,
+          "triangleCount": 9506
+        }
+      ],
+      "RE-044": [
+        {
+          "artifactId": "FJ6605",
+          "fmaId": "FMA27393",
+          "label": "Parenchyma of right posterior basal bronchopulmonary segment",
+          "vertexCount": 4247,
+          "triangleCount": 6322
+        }
+      ],
+      "RE-045": [
+        {
+          "artifactId": "FJ6595",
+          "fmaId": "FMA27368",
+          "label": "Parenchyma of apicoposterior bronchopulmonary segment",
+          "vertexCount": 3145,
+          "triangleCount": 5166
+        },
+        {
+          "artifactId": "FJ6597",
+          "fmaId": "FMA27368",
+          "label": "Parenchyma of apicoposterior bronchopulmonary segment",
+          "vertexCount": 3923,
+          "triangleCount": 5126
+        }
+      ],
+      "RE-046": [
+        {
+          "artifactId": "FJ6598",
+          "fmaId": "FMA27374",
+          "label": "Parenchyma of left anterior bronchopulmonary segment",
+          "vertexCount": 6309,
+          "triangleCount": 8200
+        }
+      ],
+      "RE-047": [
+        {
+          "artifactId": "FJ6599",
+          "fmaId": "FMA27375",
+          "label": "Parenchyma of superior lingular bronchopulmonary segment",
+          "vertexCount": 5632,
+          "triangleCount": 7566
+        }
+      ],
+      "RE-048": [
+        {
+          "artifactId": "FJ6600",
+          "fmaId": "FMA27376",
+          "label": "Parenchyma of inferior lingular bronchopulmonary segment",
+          "vertexCount": 4812,
+          "triangleCount": 5824
+        }
+      ],
+      "RE-049": [
+        {
+          "artifactId": "FJ6601",
+          "fmaId": "FMA27386",
+          "label": "Parenchyma of left superior bronchopulmonary segment",
+          "vertexCount": 4909,
+          "triangleCount": 6168
+        }
+      ],
+      "RE-050": [
+        {
+          "artifactId": "FJ6602",
+          "fmaId": "FMA27392",
+          "label": "Parenchyma of left anterior basal bronchopulmonary segment",
+          "vertexCount": 8092,
+          "triangleCount": 11148
+        }
+      ],
+      "RE-051": [
+        {
+          "artifactId": "FJ6603",
+          "fmaId": "FMA27390",
+          "label": "Parenchyma of left lateral basal bronchopulmonary segment",
+          "vertexCount": 5157,
+          "triangleCount": 7690
+        }
+      ],
+      "RE-052": [
+        {
+          "artifactId": "FJ6596",
+          "fmaId": "FMA27394",
+          "label": "Parenchyma of left posterior basal bronchopulmonary segment",
+          "vertexCount": 5523,
+          "triangleCount": 8202
+        }
+      ]
+    },
+    "referenceLimitsByTaskId": {
+      "RE-041": "The official FMA7365 right S7 mapping lacks a parenchyma target.",
+      "RE-050": "The combined left S7+8 target has only the FMA7378 S8 parenchyma mesh; FMA7377 S7 lacks parenchyma."
+    }
+  },
+  "bodyParts3DControlContactAudit": {
+    "right": {
+      "triangles": 71286,
+      "areaMm2": 217044.66043737656,
+      "contactFaceAreaMm2": 4352.806841327239,
+      "contacts": {
+        "right first rib": {
+          "trianglePairs": 34,
+          "contactFaceCount": 5,
+          "contactFaceAreaMm2": 87.06256711791124
+        },
+        "right second rib": {
+          "trianglePairs": 19,
+          "contactFaceCount": 4,
+          "contactFaceAreaMm2": 93.7215481121437
+        },
+        "right fourth rib": {
+          "trianglePairs": 101,
+          "contactFaceCount": 25,
+          "contactFaceAreaMm2": 412.68059249714264
+        },
+        "right fifth rib": {
+          "trianglePairs": 23,
+          "contactFaceCount": 4,
+          "contactFaceAreaMm2": 70.7098156391535
+        },
+        "right sixth rib": {
+          "trianglePairs": 213,
+          "contactFaceCount": 115,
+          "contactFaceAreaMm2": 522.9446996880355
+        },
+        "right eighth rib": {
+          "trianglePairs": 29,
+          "contactFaceCount": 7,
+          "contactFaceAreaMm2": 85.61327893197983
+        },
+        "heart": {
+          "trianglePairs": 3632,
+          "contactFaceCount": 1269,
+          "contactFaceAreaMm2": 3080.074339340872
+        }
+      }
+    },
+    "left": {
+      "triangles": 65090,
+      "areaMm2": 199219.89429924532,
+      "contactFaceAreaMm2": 14854.52092672031,
+      "contacts": {
+        "left first rib": {
+          "trianglePairs": 126,
+          "contactFaceCount": 38,
+          "contactFaceAreaMm2": 424.8072841776153
+        },
+        "left second rib": {
+          "trianglePairs": 97,
+          "contactFaceCount": 41,
+          "contactFaceAreaMm2": 360.87221359042513
+        },
+        "left third rib": {
+          "trianglePairs": 107,
+          "contactFaceCount": 34,
+          "contactFaceAreaMm2": 652.1271619065933
+        },
+        "left fourth rib": {
+          "trianglePairs": 539,
+          "contactFaceCount": 256,
+          "contactFaceAreaMm2": 2444.083664452374
+        },
+        "left fifth rib": {
+          "trianglePairs": 413,
+          "contactFaceCount": 242,
+          "contactFaceAreaMm2": 1706.881274722874
+        },
+        "left sixth rib": {
+          "trianglePairs": 587,
+          "contactFaceCount": 279,
+          "contactFaceAreaMm2": 2187.245160200161
+        },
+        "left seventh rib": {
+          "trianglePairs": 362,
+          "contactFaceCount": 205,
+          "contactFaceAreaMm2": 1020.9668124471161
+        },
+        "left eighth rib": {
+          "trianglePairs": 240,
+          "contactFaceCount": 112,
+          "contactFaceAreaMm2": 752.8345121278196
+        },
+        "heart": {
+          "trianglePairs": 6274,
+          "contactFaceCount": 2581,
+          "contactFaceAreaMm2": 5304.702843095332
+        }
+      }
+    }
+  },
+  "localOverlap": "After the clearance adjustment, neither lung intersects the tested bone meshes. Residual heart contact and the geometric method are recorded in overlayClearanceRevision.",
+  "distribution": "Only HRA mesh geometry is distributed. BodyParts3D 4.3 data serve as a registration benchmark.",
+  "releaseAssetSha256": "4284db637f3278cc5fe9454c7223741acbf4cb120c786434079b2d5bff56f47c",
+  "targetSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+  "sourceUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/blob/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Male/v1.2/VH_M_Lung.glb",
+  "sourceSha256": "e64351b72b0bc5289a4dc32ba2b402b9c974f9ec0b1972bf06b436864f917913",
+  "sourceFile": "VH_M_Lung.glb",
+  "registrationMethod": "thoracic-organ-reference",
+  "targetFrame": "BP3D4-GLB-v1",
+  "acceptedOrgans": 2,
+  "acceptedSegments": 18,
+  "sourceStagingEvidence": {
+    "topology": {
+      "right": {
+        "measurementGridMetres": 1e-05,
+        "boundaryEdges": 0,
+        "nonmanifoldEdges": 0,
+        "duplicateFaces": 0,
+        "degenerateFaces": 0
+      },
+      "left": {
+        "measurementGridMetres": 1e-05,
+        "boundaryEdges": 4,
+        "nonmanifoldEdges": 0,
+        "duplicateFaces": 0,
+        "degenerateFaces": 0
+      }
+    },
+    "modelingNote": "The twenty named parenchymal surface patches yield eighteen selectable items. Each whole lung is the original ten parenchymal patches plus one aggregate hilum surface, without a synthetic hull or topology changes. Individual segment meshes show their delineated surfaces, not closed segment volumes.",
+    "sourceMetadataException": "RE-052 uses VH_M_left_posetrior_basal_bronchopulmonary_segment, an 800-face parenchymal patch under the left inferior lobe. It closes the whole-lung patch assembly and is distinct from the separately provided posterior basal bronchus. The embedded label and FMA:7508 on the patch describe the bronchus and are retained verbatim under sourceParts for transparency.",
+    "sourceToFrameTransforms": {
+      "right": [
+        [
+          0.8384793709710062,
+          -0.01580549816407424,
+          0.01336813315296821,
+          -0.0025577479804977515
+        ],
+        [
+          0.019034834735831223,
+          0.9244532496622224,
+          0.0008771398064462254,
+          0.7693225691004879
+        ],
+        [
+          -0.0038246640871839213,
+          -0.010358216453295137,
+          0.8857436150813338,
+          0.1053041547965007
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "left": [
+        [
+          0.7323360307352913,
+          0.06720866561353214,
+          -0.14266056785734074,
+          -0.017652121179171882
+        ],
+        [
+          -0.059288619036080535,
+          1.1209861654550815,
+          0.014063049845423805,
+          0.6673430342542921
+        ],
+        [
+          0.13469811316579441,
+          0.03489917309025031,
+          0.9165640954216567,
+          0.07740552938738175
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "originalReleaseAssetSha256": "f2e4e8b4a33c01da35efa8c8edccdb0b030f5467a27177ad8c427bbcd78af7b0",
+  "initialWholeOrganContactAudit": {
+    "right": {
+      "triangles": 9202,
+      "areaMm2": 110679.4069611904,
+      "contactFaceAreaMm2": 199.3310546751137,
+      "contacts": {
+        "heart": {
+          "trianglePairs": 121,
+          "contactFaceCount": 18,
+          "contactFaceAreaMm2": 199.3310546751137
+        }
+      }
+    },
+    "left": {
+      "triangles": 7462,
+      "areaMm2": 117305.3402023463,
+      "contactFaceAreaMm2": 10845.157365701969,
+      "contacts": {
+        "left first rib": {
+          "trianglePairs": 171,
+          "contactFaceCount": 30,
+          "contactFaceAreaMm2": 507.7393371079689
+        },
+        "left second rib": {
+          "trianglePairs": 261,
+          "contactFaceCount": 43,
+          "contactFaceAreaMm2": 1323.7286049900426
+        },
+        "left third rib": {
+          "trianglePairs": 284,
+          "contactFaceCount": 56,
+          "contactFaceAreaMm2": 2064.6950249103093
+        },
+        "left fourth rib": {
+          "trianglePairs": 62,
+          "contactFaceCount": 17,
+          "contactFaceAreaMm2": 573.062839663079
+        },
+        "left ninth rib": {
+          "trianglePairs": 23,
+          "contactFaceCount": 6,
+          "contactFaceAreaMm2": 185.94612339943592
+        },
+        "left clavicle": {
+          "trianglePairs": 38,
+          "contactFaceCount": 18,
+          "contactFaceAreaMm2": 225.04653022601107
+        },
+        "heart": {
+          "trianglePairs": 1737,
+          "contactFaceCount": 429,
+          "contactFaceAreaMm2": 5964.938905405121
+        }
+      }
+    }
+  },
+  "initialSourceToFrameTransforms": {
+    "right": [
+      [
+        0.8384793709710062,
+        -0.01580549816407424,
+        0.01336813315296821,
+        -0.0025577479804977515
+      ],
+      [
+        0.019034834735831223,
+        0.9244532496622224,
+        0.0008771398064462254,
+        0.7693225691004879
+      ],
+      [
+        -0.0038246640871839213,
+        -0.010358216453295137,
+        0.8857436150813338,
+        0.1053041547965007
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "left": [
+      [
+        0.7323360307352913,
+        0.06720866561353214,
+        -0.14266056785734074,
+        -0.017652121179171882
+      ],
+      [
+        -0.059288619036080535,
+        1.1209861654550815,
+        0.014063049845423805,
+        0.6673430342542921
+      ],
+      [
+        0.13469811316579441,
+        0.03489917309025031,
+        0.9165640954216567,
+        0.07740552938738175
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "initialFitQualityPerSide": {
+    "right": {
+      "params": [
+        -0.0011746673002670772,
+        -0.003250959426424175,
+        0.0006733821124954374,
+        0.010601738837489104,
+        -0.00026077025331679084,
+        -0.02833234794737722,
+        -0.06915468077760295,
+        0.008487672384503047,
+        -0.08380386004100546
+      ],
+      "surfaceDistanceMedianP95Mm": [
+        8.890163625115019,
+        27.268018884861693
+      ],
+      "pointClearanceMin/P01/P05/MedianMm": [
+        0.15299892520686523,
+        1.794259601647359,
+        3.5365430230722636,
+        13.444335954753944
+      ],
+      "samples": 3625,
+      "estimatedPenetrationSamples": 0,
+      "bounds": [
+        [
+          -0.11411389853653642,
+          1.1246779228592336,
+          0.019090508604220957
+        ],
+        [
+          -0.010638573525500187,
+          1.3353042491217373,
+          0.18736737318223234
+        ]
+      ]
+    },
+    "left": {
+      "params": [
+        -0.0009324594087670509,
+        -0.01456899679650606,
+        0.003957378315308902,
+        0.07521522645060252,
+        -0.07026412073894094,
+        -0.021399921911246917,
+        0.06325026259711344,
+        0.11999999999999998,
+        0.00044023785148098447
+      ],
+      "surfaceDistanceMedianP95Mm": [
+        11.300496358456343,
+        33.17667840344992
+      ],
+      "pointClearanceMin/P01/P05/MedianMm": [
+        -6.244299532535948,
+        -4.395656410993321,
+        -0.507893505015177,
+        10.976994247835469
+      ],
+      "samples": 2868,
+      "estimatedPenetrationSamples": 171,
+      "bounds": [
+        [
+          0.013896294726393487,
+          1.1031007769913388,
+          0.01796097150690284
+        ],
+        [
+          0.10906524003378366,
+          1.354053653951186,
+          0.19386677495318183
+        ]
+      ]
+    }
+  },
+  "initialHeldOutChecks": {
+    "wholeOrganVerticesAcrossAtlasMidline": {
+      "right": 0,
+      "left": 0
+    },
+    "minHilumToAtlasMainBronchusMm": {
+      "right": 0.4,
+      "left": 0.3
+    },
+    "mainBronchusSurfaceDistanceMedianP95Mm": {
+      "right": [
+        7.4,
+        13.5
+      ],
+      "left": [
+        10.0,
+        17.5
+      ]
+    }
+  },
+  "overlayClearanceRevision": {
+    "assetSha256": "4284db637f3278cc5fe9454c7223741acbf4cb120c786434079b2d5bff56f47c",
+    "referenceBoneMeshCount": 47,
+    "boneMeshes": {
+      "FMA12523": "fifth cervical vertebra",
+      "FMA12524": "sixth cervical vertebra",
+      "FMA12525": "seventh cervical vertebra",
+      "FMA9165": "first thoracic vertebra",
+      "FMA9187": "second thoracic vertebra",
+      "FMA9209": "third thoracic vertebra",
+      "FMA9248": "fourth thoracic vertebra",
+      "FMA9922": "fifth thoracic vertebra",
+      "FMA9945": "sixth thoracic vertebra",
+      "FMA9968": "seventh thoracic vertebra",
+      "FMA9991": "eighth thoracic vertebra",
+      "FMA10014": "ninth thoracic vertebra",
+      "FMA10037": "tenth thoracic vertebra",
+      "FMA10059": "eleventh thoracic vertebra",
+      "FMA10081": "twelfth thoracic vertebra",
+      "FMA13072": "first lumbar vertebra",
+      "FMA7485": "sternum",
+      "FMA7987": "left first rib",
+      "FMA7857": "right first rib",
+      "FMA8012": "left second rib",
+      "FMA7882": "right second rib",
+      "FMA8039": "left third rib",
+      "FMA7909": "right third rib",
+      "FMA8148": "left fourth rib",
+      "FMA7957": "right fourth rib",
+      "FMA8093": "left fifth rib",
+      "FMA8066": "right fifth rib",
+      "FMA8202": "left sixth rib",
+      "FMA8175": "right sixth rib",
+      "FMA8256": "left seventh rib",
+      "FMA8229": "right seventh rib",
+      "FMA8310": "left eighth rib",
+      "FMA8283": "right eighth rib",
+      "FMA8391": "left ninth rib",
+      "FMA8364": "right ninth rib",
+      "FMA8472": "left tenth rib",
+      "FMA8445": "right tenth rib",
+      "FMA8532": "left eleventh rib",
+      "FMA8531": "right eleventh rib",
+      "FMA8534": "left twelfth rib",
+      "FMA8533": "right twelfth rib",
+      "FMA13323": "left clavicle",
+      "FMA13396": "left scapula",
+      "FMA23131": "left humerus",
+      "FMA13322": "right clavicle",
+      "FMA13395": "right scapula",
+      "FMA23130": "right humerus"
+    },
+    "sameTrianglesAndSegmentWholeCoincidence": true,
+    "sides": {
+      "right": {
+        "before": {
+          "boneTrianglePairs": 0,
+          "bones": {},
+          "heart": {
+            "trianglePairs": 121,
+            "faceCount": 18,
+            "faceAreaMm2": 199.3310546751137
+          }
+        },
+        "after": {
+          "boneTrianglePairs": 0,
+          "bones": {},
+          "heart": {
+            "trianglePairs": 121,
+            "faceCount": 18,
+            "faceAreaMm2": 199.3310546751137
+          }
+        },
+        "sampledBoneVolumeOverlap": {
+          "spacingMm": 1.2,
+          "beforeEstimatedMm3": 0.0,
+          "afterEstimatedMm3": 0.0
+        },
+        "moveMeanP95MaxMm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "faceTurnP95P99MaxDegrees": [
+          1.2074182697257333e-06,
+          1.2074182697257333e-06,
+          1.2074182697257333e-06
+        ],
+        "faceAreaBelowOneEighth": 0,
+        "selfIntersectionPairsBeforeAfterNew": [
+          693,
+          693,
+          0
+        ],
+        "signedShellVolumeBeforeAfterMl": [
+          1209.015523889935,
+          1209.015523889935
+        ],
+        "normalLengthBounds": [
+          0.9999999403953552,
+          1.0
+        ],
+        "verticesAcrossMidline": 0
+      },
+      "left": {
+        "before": {
+          "boneTrianglePairs": 839,
+          "bones": {
+            "FMA7987": {
+              "name": "left first rib",
+              "trianglePairs": 171,
+              "faceCount": 30,
+              "faceAreaMm2": 507.7393371079689
+            },
+            "FMA8012": {
+              "name": "left second rib",
+              "trianglePairs": 261,
+              "faceCount": 43,
+              "faceAreaMm2": 1323.7286049900426
+            },
+            "FMA8039": {
+              "name": "left third rib",
+              "trianglePairs": 284,
+              "faceCount": 56,
+              "faceAreaMm2": 2064.6950249103093
+            },
+            "FMA8148": {
+              "name": "left fourth rib",
+              "trianglePairs": 62,
+              "faceCount": 17,
+              "faceAreaMm2": 573.062839663079
+            },
+            "FMA8391": {
+              "name": "left ninth rib",
+              "trianglePairs": 23,
+              "faceCount": 6,
+              "faceAreaMm2": 185.94612339943592
+            },
+            "FMA13323": {
+              "name": "left clavicle",
+              "trianglePairs": 38,
+              "faceCount": 18,
+              "faceAreaMm2": 225.04653022601107
+            }
+          },
+          "heart": {
+            "trianglePairs": 1737,
+            "faceCount": 429,
+            "faceAreaMm2": 5964.938905405121
+          }
+        },
+        "after": {
+          "boneTrianglePairs": 0,
+          "bones": {},
+          "heart": {
+            "trianglePairs": 1737,
+            "faceCount": 429,
+            "faceAreaMm2": 5964.779347802654
+          }
+        },
+        "sampledBoneVolumeOverlap": {
+          "spacingMm": 1.2,
+          "beforeEstimatedMm3": 17387.136,
+          "afterEstimatedMm3": 0.0
+        },
+        "moveMeanP95MaxMm": [
+          0.8596510306393207,
+          8.583323379184293,
+          18.742233224530214
+        ],
+        "faceTurnP95P99MaxDegrees": [
+          21.10883374959115,
+          30.235865452625678,
+          40.17761175776169
+        ],
+        "faceAreaBelowOneEighth": 0,
+        "selfIntersectionPairsBeforeAfterNew": [
+          332,
+          332,
+          0
+        ],
+        "signedShellVolumeBeforeAfterMl": [
+          1403.3001419755972,
+          1303.1958441035301
+        ],
+        "normalLengthBounds": [
+          0.9999999403953552,
+          1.0
+        ],
+        "verticesAcrossMidline": 0
+      }
+    },
+    "boneIntersectionPairs": 0,
+    "clearanceFit": {
+      "baselineAssetSha256": "f2e4e8b4a33c01da35efa8c8edccdb0b030f5467a27177ad8c427bbcd78af7b0",
+      "releaseAssetSha256": "4284db637f3278cc5fe9454c7223741acbf4cb120c786434079b2d5bff56f47c",
+      "method": "Left whole-lung welded surface constraints against bone signed distance, smooth displacement across its original edge graph. The same displacements are baked into each matching original segment vertex.",
+      "sdfGridMm": 0.8,
+      "targetMarginMm": 0.8,
+      "rounds": 5,
+      "inwardPivotMetres": [
+        0.06,
+        1.225,
+        0.084
+      ],
+      "inwardAxisWeights": [
+        1.0,
+        0.3,
+        1.3
+      ],
+      "edgeSmoothSlope": 0.47,
+      "landmarkPolicy": "Right lung, both sides of bone, original materials, index buffers, and segment assembly preserved.",
+      "leftBoneTrianglePairsBefore": {
+        "left first rib": 171,
+        "left second rib": 261,
+        "left third rib": 284,
+        "left fourth rib": 62,
+        "left ninth rib": 23,
+        "left clavicle": 38
+      },
+      "leftBoneTrianglePairsAfter": {},
+      "rightBoneTrianglePairs": {},
+      "leftHeartTrianglePairsBefore": {
+        "heart": 1737
+      },
+      "leftHeartTrianglePairsAfter": {
+        "heart": 1737
+      },
+      "leftDisplacementMmMedianP95Max": [
+        0.0,
+        8.687721190788228,
+        18.74223960973095
+      ],
+      "leftVerticesMovingOver1mm": 347,
+      "leftWeldedVertexCount": 3736,
+      "leftEdgeScaleMinP05MedianP95Max": [
+        0.4429543182543949,
+        0.8877906381647119,
+        1.0,
+        1.0,
+        1.224914309024207
+      ],
+      "updatedBounds": {
+        "ORG-LUNG-L": {
+          "min": [
+            0.013896294869482517,
+            1.1031007766723633,
+            0.01809060573577881
+          ],
+          "max": [
+            0.10906524211168289,
+            1.340080976486206,
+            0.1938667744398117
+          ]
+        },
+        "RE-045": {
+          "min": [
+            0.027567867189645767,
+            1.2420564889907837,
+            0.04034894332289696
+          ],
+          "max": [
+            0.10378605872392654,
+            1.340080976486206,
+            0.12559305131435394
+          ]
+        },
+        "RE-046": {
+          "min": [
+            0.014630944468080997,
+            1.2147325277328491,
+            0.06155246123671532
+          ],
+          "max": [
+            0.10693909227848053,
+            1.3090276718139648,
+            0.17847974598407745
+          ]
+        },
+        "RE-047": {
+          "min": [
+            0.013896294869482517,
+            1.1476644277572632,
+            0.06155246123671532
+          ],
+          "max": [
+            0.10693909227848053,
+            1.2567280530929565,
+            0.1938667744398117
+          ]
+        },
+        "RE-048": {
+          "min": [
+            0.04520661383867264,
+            1.1088242530822754,
+            0.08487841486930847
+          ],
+          "max": [
+            0.1021583303809166,
+            1.2314454317092896,
+            0.19344623386859894
+          ]
+        },
+        "RE-049": {
+          "min": [
+            0.029384158551692963,
+            1.174303412437439,
+            0.01812571845948696
+          ],
+          "max": [
+            0.10075417906045914,
+            1.2996779680252075,
+            0.08633890002965927
+          ]
+        },
+        "RE-050": {
+          "min": [
+            0.034598756581544876,
+            1.1343318223953247,
+            0.05229131132364273
+          ],
+          "max": [
+            0.10906524211168289,
+            1.2539058923721313,
+            0.15248079597949982
+          ]
+        },
+        "RE-051": {
+          "min": [
+            0.054169658571481705,
+            1.1173036098480225,
+            0.026696112006902695
+          ],
+          "max": [
+            0.10901129990816116,
+            1.2199345827102661,
+            0.10679091513156891
+          ]
+        },
+        "RE-052": {
+          "min": [
+            0.0319441482424736,
+            1.1031007766723633,
+            0.01809060573577881
+          ],
+          "max": [
+            0.1039557084441185,
+            1.2076585292816162,
+            0.09015825390815735
+          ]
+        }
+      },
+      "assetBytes": 784324,
+      "asset": "lung-local-apexposterior.glb"
+    },
+    "topologyCheck": {
+      "baselineSha256": "f2e4e8b4a33c01da35efa8c8edccdb0b030f5467a27177ad8c427bbcd78af7b0",
+      "candidateSha256": "4284db637f3278cc5fe9454c7223741acbf4cb120c786434079b2d5bff56f47c",
+      "selfIntersectionsBefore": 332,
+      "selfIntersectionsAfter": 332,
+      "selfIntersectionsAdded": 0,
+      "selfIntersectionsRemoved": 0,
+      "faceNormalMaxTurnDegrees": 40.17761175776169,
+      "faceAreaRatioMinP05MedianP95Max": [
+        0.24900740728037152,
+        0.7764303133291519,
+        1.0,
+        1.0,
+        1.18951497309309
+      ],
+      "reversedOrCollapsedFaceCount": 0,
+      "leftApexHeightMmBeforeAfter": [
+        1354.0536165237427,
+        1340.080976486206
+      ],
+      "rightApexHeightMm": 1335.3042602539062
+    }
+  }
+}

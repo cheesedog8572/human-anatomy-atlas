@@ -1,0 +1,2068 @@
+{
+  "contractVersion": "1.0",
+  "owner": "A",
+  "frame": "HRA-VHFemale-native-metres",
+  "kind": "native-reference",
+  "defaultVisible": false,
+  "overlayCompatible": false,
+  "coverage": {
+    "planned": 23,
+    "available": 23,
+    "missing": 0
+  },
+  "supplementarySources": {
+    "HRA-VHFemale": {
+      "name": "HRA 女性参考",
+      "sourceUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/tree/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female",
+      "sourceArchiveUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/tree/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Human Reference Atlas (HRA) 3D Reference Object Library, HuBMAP Consortium · CC BY 4.0",
+      "registrationNote": "保留 HRA 女性参考原始坐标，可独立浏览。形状范围按原资料节点标注。",
+      "registrationEvidence": "reference/anatomy/hra-female-native-reference.json"
+    },
+    "HRA-VHFemale-ovarian-schematic": {
+      "sourceUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/tree/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Human Reference Atlas (HRA) 3D Reference Object Library, HuBMAP Consortium · CC BY 4.0",
+      "name": "HRA 女性参考外形及卵泡自建示意",
+      "registrationNote": "在 HRA 女性体模原坐标内建模。卵泡的位置和大小为教学示意。"
+    },
+    "HRA-VHFemale-tubal-surface": {
+      "sourceUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/tree/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Human Reference Atlas (HRA) 3D Reference Object Library, HuBMAP Consortium · CC BY 4.0",
+      "name": "HRA 女性参考内腔表面",
+      "registrationNote": "原始内层表面，保留 HRA 女性参考原坐标。"
+    }
+  },
+  "assets": [
+    {
+      "path": "hra-female-native.glb",
+      "sha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+      "byteLength": 17193560,
+      "modelCount": 16,
+      "frame": "HRA-VHFemale-native-metres",
+      "sourceFrame": "HRA-VHFemale-native-metres",
+      "sourceVersion": "Pinned HRA commit f1a3a63f110e27ff0736047d52d04dba5d3087f9",
+      "registrationStatus": "native-reference-only",
+      "sourceToFrame": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "kind": "mesh",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Human Reference Atlas (HRA) 3D Reference Object Library, HuBMAP Consortium · CC BY 4.0",
+      "sourceUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/tree/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female",
+      "alignmentEvidence": "reference/anatomy/hra-female-native-reference.json"
+    },
+    {
+      "path": "A-hra-female-organ-interiors-v02.glb",
+      "sha256": "fecfdfaa9df3fd80d9a8a7fdd9abd9f53922163b8d1241319e19028cc8c13a80",
+      "byteLength": 321588,
+      "modelCount": 7,
+      "frame": "HRA-VHFemale-native-metres",
+      "sourceFrame": "HRA-VHFemale-native-metres",
+      "sourceVersion": "Pinned HRA commit f1a3a63f110e27ff0736047d52d04dba5d3087f9",
+      "registrationStatus": "native-reference-only",
+      "sourceToFrame": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "kind": "mesh",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Human Reference Atlas (HRA) 3D Reference Object Library, HuBMAP Consortium · CC BY 4.0",
+      "sourceUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/tree/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female",
+      "alignmentEvidence": "HRA native frame. Tubal surfaces match exactly by oriented source triangles. The cervical canal is a nested inward component verified in 42 original coordinate sections.",
+      "batchId": "A-hra-female-organ-interiors-v02"
+    }
+  ],
+  "models": [
+    {
+      "id": "HRA-OVARY-L",
+      "taskIds": [
+        "RP-026",
+        "RP-027"
+      ],
+      "nameZh": "卵巢整体",
+      "nameEn": "Left ovary",
+      "side": "左",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-026",
+        "RP-027",
+        "左卵巢"
+      ],
+      "description": "HRA 女性参考的整个卵巢外形。皮质和髓质仍待分层。",
+      "sourceFile": "VH_F_Ovary_L.glb",
+      "sourceNodes": [
+        "VH_F_left_ovary"
+      ],
+      "scope": "whole-organ-reference",
+      "nodeId": "HRA-OVARY-L",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          0.038216304033994675,
+          0.04897678270936012,
+          -0.0507369227707386
+        ],
+        "max": [
+          0.05049369856715202,
+          0.07292377203702927,
+          -0.040202751755714417
+        ]
+      },
+      "vertexCount": 214,
+      "triangleCount": 424,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_left_ovary",
+          "originalLabel": "Left ovary",
+          "ontologyId": "FMA:7214",
+          "sha256": "ed91414a667dec5e4e14aeaa2f8641731f06725dbc914bc0da3dd8b5d77f5062",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Ovary_L.glb",
+          "coordinateSha256": "40ed3e7bd8167e7202a25163d4cd3cd45f2410b644f3437deee058c92cc7a297",
+          "indicesSha256": "35a7a8283a5c6684a2eea41eed50090d21a5e78118d1018a85b0ba380a584176",
+          "triangleCount": 424,
+          "vertexCount": 214,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-031",
+      "taskIds": [
+        "RP-031"
+      ],
+      "nameZh": "输卵管峡",
+      "nameEn": "Left uterine tube isthmus",
+      "side": "左",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-031",
+        "左输卵管峡",
+        "输卵管峡"
+      ],
+      "description": "保留 HRA 女性参考原始管段模型。",
+      "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+      "sourceNodes": [
+        "VH_F_isthmus_of_fallopian_tube_L"
+      ],
+      "scope": "source-named-surface",
+      "nodeId": "HRA-RP-031",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          0.012065276503562927,
+          0.04088735580444336,
+          -0.0417814627289772
+        ],
+        "max": [
+          0.02217910625040531,
+          0.04516258090734482,
+          -0.03785453736782074
+        ]
+      },
+      "vertexCount": 976,
+      "triangleCount": 1870,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_isthmus_of_fallopian_tube_L",
+          "originalLabel": "Isthmus of left uterine tube",
+          "ontologyId": "FMA:18494",
+          "sha256": "5025453048a83c26393b866bc69859a255b4c38816f34ed3a196bfe7d4f33dd1",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+          "coordinateSha256": "b9a66e5819cbc815d402c090bf2ab1887e1e602c06e4afb55d402713cd3391e0",
+          "indicesSha256": "0a7a90e37337a53090ce4d14f26a55329601f6b7d6c8846e906add6e81d368c6",
+          "triangleCount": 1870,
+          "vertexCount": 976,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-032",
+      "taskIds": [
+        "RP-032"
+      ],
+      "nameZh": "输卵管壶腹",
+      "nameEn": "Left uterine tube ampulla",
+      "side": "左",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-032",
+        "左输卵管壶腹",
+        "输卵管壶腹"
+      ],
+      "description": "保留 HRA 女性参考原始管段模型。",
+      "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+      "sourceNodes": [
+        "VH_F_ampulla_of_uterine_tube_L"
+      ],
+      "scope": "source-named-surface",
+      "nodeId": "HRA-RP-032",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          0.02176433429121971,
+          0.0428430549800396,
+          -0.048626404255628586
+        ],
+        "max": [
+          0.05068828538060188,
+          0.08535903692245483,
+          -0.033484190702438354
+        ]
+      },
+      "vertexCount": 5752,
+      "triangleCount": 11424,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_ampulla_of_uterine_tube_L",
+          "originalLabel": "Ampulla of left uterine tube",
+          "ontologyId": "FMA:18492",
+          "sha256": "5025453048a83c26393b866bc69859a255b4c38816f34ed3a196bfe7d4f33dd1",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+          "coordinateSha256": "5d958586d941bc557987d7768f2c430fc0f3924780551ebb10f5165b7884e038",
+          "indicesSha256": "032fb4a23a6849fde27996a9ea13c15ff6413848cc91ebe724b5501020cc2297",
+          "triangleCount": 11424,
+          "vertexCount": 5752,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-033",
+      "taskIds": [
+        "RP-033"
+      ],
+      "nameZh": "输卵管漏斗和伞",
+      "nameEn": "Left uterine tube infundibulum and fimbria",
+      "side": "左",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-033",
+        "左输卵管漏斗和伞",
+        "输卵管漏斗和伞"
+      ],
+      "description": "保留 HRA 女性参考的漏斗和独立输卵管伞表面。",
+      "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+      "sourceNodes": [
+        "VH_F_uterine_tube_infundibulum_L",
+        "VH_F_fibria_of_uterine_tube_L"
+      ],
+      "scope": "source-named-surface",
+      "nodeId": "HRA-RP-033",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          0.03546544909477234,
+          0.07100818306207657,
+          -0.0520339198410511
+        ],
+        "max": [
+          0.044939689338207245,
+          0.08518481999635696,
+          -0.04378688707947731
+        ]
+      },
+      "vertexCount": 2554,
+      "triangleCount": 4987,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_uterine_tube_infundibulum_L",
+          "originalLabel": "Infundibulum of left uterine tube",
+          "ontologyId": "FMA:18490",
+          "sha256": "5025453048a83c26393b866bc69859a255b4c38816f34ed3a196bfe7d4f33dd1",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+          "coordinateSha256": "d7996974539dd23f3efa25faba66cbb4f93a9fbdada100ead4d6dabf037b8300",
+          "indicesSha256": "28ab94851378d47380c7b28490fa9fd8e17d73f566a2b8e39dc5b7fee00a7956",
+          "triangleCount": 2116,
+          "vertexCount": 1098,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 1098,
+          "triangleOffset": 2116,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_fibria_of_uterine_tube_L",
+          "originalLabel": "Fimbria of left uterine tube",
+          "ontologyId": "FMA:18498",
+          "sha256": "5025453048a83c26393b866bc69859a255b4c38816f34ed3a196bfe7d4f33dd1",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+          "coordinateSha256": "d0cfb21266eaa7f8d9381e0af4eeccb7197b0115ffc7264b5010c2f05b12f956",
+          "indicesSha256": "eca321dfa54be59191045935426a73cad546434f91c284c52d26180e1b736ec2",
+          "triangleCount": 2871,
+          "vertexCount": 1456,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-IN-042",
+      "taskIds": [
+        "IN-042"
+      ],
+      "nameZh": "乳腺腺叶",
+      "nameEn": "Left mammary lobes",
+      "side": "左",
+      "region": "胸腹与盆底",
+      "subgroup": "乳腺",
+      "aliases": [
+        "IN-042",
+        "左乳腺腺体",
+        "乳腺腺体"
+      ],
+      "description": "HRA 女性参考的同侧乳腺腺叶表面。乳管和其他分件各自在原资料中建模。",
+      "sourceFile": "VH_F_mammary_gland_L.glb",
+      "sourceNodes": [
+        "VH_F_mammary_lobes_L"
+      ],
+      "scope": "source-named-surface",
+      "nodeId": "HRA-IN-042",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          0.05829666182398796,
+          0.3581693172454834,
+          0.021339094266295433
+        ],
+        "max": [
+          0.12931106984615326,
+          0.4689192771911621,
+          0.07657963782548904
+        ]
+      },
+      "vertexCount": 151586,
+      "triangleCount": 75788,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 4,
+          "originalNode": "VH_F_mammary_lobes_L",
+          "originalLabel": "mammary lobe",
+          "ontologyId": "UBERON:0018140",
+          "sha256": "5181797d8b669580d0243684ce10e61657881178c9bd56b4ba338547ecb1099e",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.3/VH_F_mammary_gland_L.glb",
+          "coordinateSha256": "1d4c2baa99f8cccf61851bb12c463890739f6b3d4bb56b710b1fd88f23e02cac",
+          "indicesSha256": "b40601232e2a83cae31bc39d006e7edff95fab7cf70b5c6416b7a31bb8647a6b",
+          "triangleCount": 75788,
+          "vertexCount": 151586,
+          "repairedZeroNormals": 6
+        }
+      ]
+    },
+    {
+      "id": "HRA-OVARY-R",
+      "taskIds": [
+        "RP-028",
+        "RP-029"
+      ],
+      "nameZh": "卵巢整体",
+      "nameEn": "Right ovary",
+      "side": "右",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-028",
+        "RP-029",
+        "右卵巢"
+      ],
+      "description": "HRA 女性参考的整个卵巢外形。皮质和髓质仍待分层。",
+      "sourceFile": "VH_F_Ovary_R.glb",
+      "sourceNodes": [
+        "VH_F_right_ovary"
+      ],
+      "scope": "whole-organ-reference",
+      "nodeId": "HRA-OVARY-R",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.0767170712351799,
+          0.04890891909599304,
+          -0.050816573202610016
+        ],
+        "max": [
+          -0.06440738588571548,
+          0.07289581000804901,
+          -0.04018905386328697
+        ]
+      },
+      "vertexCount": 207,
+      "triangleCount": 410,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_right_ovary",
+          "originalLabel": "Right ovary",
+          "ontologyId": "FMA:7213",
+          "sha256": "99cc2b91602feacaee08ec1771b993fc0f8b0e32a08bdd7fd6b990a6736aa53b",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Ovary_R.glb",
+          "coordinateSha256": "7490b36d549a398ce3b8b53caf5c384ebc7d3c322bbdc72fe24253983261f80d",
+          "indicesSha256": "0f9cae6cca6685c6413a995e2cb5d44829455e2aad9770591036f4848fbb53dd",
+          "triangleCount": 410,
+          "vertexCount": 207,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-035",
+      "taskIds": [
+        "RP-035"
+      ],
+      "nameZh": "输卵管峡",
+      "nameEn": "Right uterine tube isthmus",
+      "side": "右",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-035",
+        "右输卵管峡",
+        "输卵管峡"
+      ],
+      "description": "保留 HRA 女性参考原始管段模型。",
+      "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+      "sourceNodes": [
+        "VH_F_isthmus_of_fallopian_tube_R"
+      ],
+      "scope": "source-named-surface",
+      "nodeId": "HRA-RP-035",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.04784681275486946,
+          0.039892785251140594,
+          -0.042316894978284836
+        ],
+        "max": [
+          -0.03932168707251549,
+          0.04442785307765007,
+          -0.03857158496975899
+        ]
+      },
+      "vertexCount": 840,
+      "triangleCount": 1600,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_isthmus_of_fallopian_tube_R",
+          "originalLabel": "Isthmus of right uterine tube",
+          "ontologyId": "FMA:18493",
+          "sha256": "17aef41a430e068705dc21ac8ccf746a74f14f47ffc1a31908198b0b026849df",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+          "coordinateSha256": "a46108be4437a5cdbc484c4b384ae80ce4f39a29c2bec6c0d5f074c7140790cd",
+          "indicesSha256": "f8cff09eef79244e4b83ac067ee4b71fadd6db3a3479fa9e25248252e10c7ea5",
+          "triangleCount": 1600,
+          "vertexCount": 840,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-036",
+      "taskIds": [
+        "RP-036"
+      ],
+      "nameZh": "输卵管壶腹",
+      "nameEn": "Right uterine tube ampulla",
+      "side": "右",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-036",
+        "右输卵管壶腹",
+        "输卵管壶腹"
+      ],
+      "description": "保留 HRA 女性参考原始管段模型。",
+      "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+      "sourceNodes": [
+        "VH_F_ampulla_of_uterine_tube_R"
+      ],
+      "scope": "source-named-surface",
+      "nodeId": "HRA-RP-036",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.07373370975255966,
+          0.04275056719779968,
+          -0.05196963995695114
+        ],
+        "max": [
+          -0.04722654074430466,
+          0.08449626713991165,
+          -0.03710786625742912
+        ]
+      },
+      "vertexCount": 5260,
+      "triangleCount": 10440,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_ampulla_of_uterine_tube_R",
+          "originalLabel": "Ampulla of right uterine tube",
+          "ontologyId": "FMA:18491",
+          "sha256": "17aef41a430e068705dc21ac8ccf746a74f14f47ffc1a31908198b0b026849df",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+          "coordinateSha256": "5d6d3346b846c6676ba8e067a41fa6b25fb62e2a53bdbeb1f7624f563f4ff8d7",
+          "indicesSha256": "33b821945534da8cc445ae15ab5d875fb798713ae21c3b0e30d4851f74b552b5",
+          "triangleCount": 10440,
+          "vertexCount": 5260,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-037",
+      "taskIds": [
+        "RP-037"
+      ],
+      "nameZh": "输卵管漏斗和伞",
+      "nameEn": "Right uterine tube infundibulum and fimbria",
+      "side": "右",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-037",
+        "右输卵管漏斗和伞",
+        "输卵管漏斗和伞"
+      ],
+      "description": "保留 HRA 女性参考的漏斗和独立输卵管伞表面。",
+      "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+      "sourceNodes": [
+        "VH_F_uterine_tube_infundibulum_R",
+        "VH_F_fibria_of_uterine_tube_R"
+      ],
+      "scope": "source-named-surface",
+      "nodeId": "HRA-RP-037",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.07247859984636307,
+          0.07094886898994446,
+          -0.05797962099313736
+        ],
+        "max": [
+          -0.06473498791456223,
+          0.08441268652677536,
+          -0.05086631700396538
+        ]
+      },
+      "vertexCount": 2925,
+      "triangleCount": 5730,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_uterine_tube_infundibulum_R",
+          "originalLabel": "Infundibulum of right uterine tube",
+          "ontologyId": "FMA:18489",
+          "sha256": "17aef41a430e068705dc21ac8ccf746a74f14f47ffc1a31908198b0b026849df",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+          "coordinateSha256": "76e9d5908fdec4f788f5b21cc93860fbbc24f20a30dc79ee6835d44974f9eb98",
+          "indicesSha256": "73be5d524112a8e67726c42340db5539fc2da482143204ae8aaf611da19c5ac9",
+          "triangleCount": 2200,
+          "vertexCount": 1140,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 1140,
+          "triangleOffset": 2200,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_fibria_of_uterine_tube_R",
+          "originalLabel": "Fimbria of right uterine tube",
+          "ontologyId": "FMA:18497",
+          "sha256": "17aef41a430e068705dc21ac8ccf746a74f14f47ffc1a31908198b0b026849df",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+          "coordinateSha256": "4f5efaa80546a8e35e241d0893d1557d0aa43ac7ce0211f72b9c35cd2bca472b",
+          "indicesSha256": "5265c1cb420b81e96a6472c8a76e8c980bdf3e94050881338b368527964fcad8",
+          "triangleCount": 3530,
+          "vertexCount": 1785,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-IN-043",
+      "taskIds": [
+        "IN-043"
+      ],
+      "nameZh": "乳腺腺叶",
+      "nameEn": "Right mammary lobes",
+      "side": "右",
+      "region": "胸腹与盆底",
+      "subgroup": "乳腺",
+      "aliases": [
+        "IN-043",
+        "右乳腺腺体",
+        "乳腺腺体"
+      ],
+      "description": "HRA 女性参考的同侧乳腺腺叶表面。乳管和其他分件各自在原资料中建模。",
+      "sourceFile": "VH_F_mammary_gland_R.glb",
+      "sourceNodes": [
+        "VH_F_mammary_lobes_R"
+      ],
+      "scope": "source-named-surface",
+      "nodeId": "HRA-IN-043",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.14147600531578064,
+          0.3600935935974121,
+          0.020707080140709877
+        ],
+        "max": [
+          -0.07043780386447906,
+          0.47070491313934326,
+          0.07620680332183838
+        ]
+      },
+      "vertexCount": 151586,
+      "triangleCount": 75788,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 4,
+          "originalNode": "VH_F_mammary_lobes_R",
+          "originalLabel": "mammary lobe",
+          "ontologyId": "UBERON:0018140",
+          "sha256": "7fb6c2dd90190a80dbcca487e3aaa27cc801d1c66a205840ea36a6c851082ff0",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.3/VH_F_mammary_gland_R.glb",
+          "coordinateSha256": "2a70f7f9c9d93d5fa2d6f6ab3229a021a415d0e7604e15dbb000aa803f7d6fa7",
+          "indicesSha256": "cc586c12ff85a3a5cb209dbc7bf3eaa6cf5aad02a8c3b43f2cb10999ad22a9ea",
+          "triangleCount": 75788,
+          "vertexCount": 151586,
+          "repairedZeroNormals": 6
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-038",
+      "taskIds": [
+        "RP-038"
+      ],
+      "nameZh": "子宫底",
+      "nameEn": "Fundus of uterus",
+      "side": "正中",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-038",
+        "子宫底壁"
+      ],
+      "description": "HRA 女性参考的原始区域模型。壁层和管腔待进一步核验。",
+      "sourceFile": "VH_F_Uterus.glb",
+      "sourceNodes": [
+        "VH_F_fundus_of_uterus"
+      ],
+      "scope": "regional-reference",
+      "nodeId": "HRA-RP-038",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.03337022662162781,
+          0.0320986732840538,
+          -0.049555204808712006
+        ],
+        "max": [
+          0.008037347346544266,
+          0.05321197211742401,
+          -0.027496622875332832
+        ]
+      },
+      "vertexCount": 1640,
+      "triangleCount": 3062,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_fundus_of_uterus",
+          "originalLabel": "Fundus of uterus",
+          "ontologyId": "FMA:17561",
+          "sha256": "a484956788ecc2ab05ca7720d9b33d265677e238f144cc28481aad2f7a0c9a95",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Uterus.glb",
+          "coordinateSha256": "652dd76dc1d270950d7faabf379bb806cf67802cafb79ad87edcc4fa50a9dbcd",
+          "indicesSha256": "d217c4a797529171b2b442d7ff8ecf3e388421e75be87545979244893be403f0",
+          "triangleCount": 3062,
+          "vertexCount": 1640,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-039",
+      "taskIds": [
+        "RP-039"
+      ],
+      "nameZh": "子宫体",
+      "nameEn": "Body of uterus",
+      "side": "正中",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-039",
+        "子宫体壁"
+      ],
+      "description": "HRA 女性参考的原始区域模型。壁层和管腔待进一步核验。",
+      "sourceFile": "VH_F_Uterus.glb",
+      "sourceNodes": [
+        "VH_F_body_of_uterus"
+      ],
+      "scope": "regional-reference",
+      "nodeId": "HRA-RP-039",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.0341830812394619,
+          0.02146206796169281,
+          -0.06569686532020569
+        ],
+        "max": [
+          0.008935680612921715,
+          0.05152751877903938,
+          -0.03804643452167511
+        ]
+      },
+      "vertexCount": 2823,
+      "triangleCount": 5344,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_body_of_uterus",
+          "originalLabel": "body of uterus",
+          "ontologyId": "UBERON:0009853",
+          "sha256": "a484956788ecc2ab05ca7720d9b33d265677e238f144cc28481aad2f7a0c9a95",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Uterus.glb",
+          "coordinateSha256": "a3a19831b8225a4709bd740795c6b4c9ab8fae77b7aec0176b4a0575a979d389",
+          "indicesSha256": "e41a2e0b6c96910bb4542ec06b6d891b3d940dd9a7facadd9511f15aa9d3c6c2",
+          "triangleCount": 5344,
+          "vertexCount": 2823,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-040",
+      "taskIds": [
+        "RP-040"
+      ],
+      "nameZh": "子宫下段",
+      "nameEn": "Lower uterine segment",
+      "side": "正中",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-040",
+        "子宫峡壁"
+      ],
+      "description": "HRA 女性参考的原始区域模型。壁层和管腔待进一步核验。",
+      "sourceFile": "VH_F_Uterus.glb",
+      "sourceNodes": [
+        "VH_F_lower_uterine_segment"
+      ],
+      "scope": "regional-reference",
+      "nodeId": "HRA-RP-040",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.020889349281787872,
+          0.017684917896986008,
+          -0.07143371552228928
+        ],
+        "max": [
+          -0.0028578233905136585,
+          0.038033902645111084,
+          -0.05686080828309059
+        ]
+      },
+      "vertexCount": 792,
+      "triangleCount": 1408,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_lower_uterine_segment",
+          "originalLabel": "Lower uterine segment",
+          "ontologyId": "FMA:17752",
+          "sha256": "a484956788ecc2ab05ca7720d9b33d265677e238f144cc28481aad2f7a0c9a95",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Uterus.glb",
+          "coordinateSha256": "391b10b66685e6b4600005a623aa1d63e4304874b919622e6183c5b923560749",
+          "indicesSha256": "09886781eb23c86d819debfe437abfbde5fc112fd13d8092bfd9441a30eba625",
+          "triangleCount": 1408,
+          "vertexCount": 792,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-041",
+      "taskIds": [
+        "RP-041"
+      ],
+      "nameZh": "子宫颈",
+      "nameEn": "Uterine cervix",
+      "side": "正中",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-041",
+        "子宫颈壁"
+      ],
+      "description": "HRA 女性参考的原始区域模型。壁层和管腔待进一步核验。",
+      "sourceFile": "VH_F_Uterus.glb",
+      "sourceNodes": [
+        "VH_F_cervix"
+      ],
+      "scope": "regional-reference",
+      "nodeId": "HRA-RP-041",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.02460305206477642,
+          0.0062188454903662205,
+          -0.08619216829538345
+        ],
+        "max": [
+          0.0026926230639219284,
+          0.03515302762389183,
+          -0.06190929189324379
+        ]
+      },
+      "vertexCount": 1825,
+      "triangleCount": 3508,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_cervix",
+          "originalLabel": "uterine cervix",
+          "ontologyId": "UBERON:0000002",
+          "sha256": "a484956788ecc2ab05ca7720d9b33d265677e238f144cc28481aad2f7a0c9a95",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Uterus.glb",
+          "coordinateSha256": "a886e66b25e712b03bc2976f4d2bb1852b859b674adef40114a1640a3c753cfe",
+          "indicesSha256": "5a6661f53f07d89be48289cd848a1a2021481984e99f4a92108ce978fb291ef3",
+          "triangleCount": 3508,
+          "vertexCount": 1825,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-RP-044",
+      "taskIds": [
+        "RP-044"
+      ],
+      "nameZh": "阴道表面",
+      "nameEn": "Vagina surface",
+      "side": "正中",
+      "region": "胸腹与盆底",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-044",
+        "阴道壁",
+        "阴道"
+      ],
+      "description": "HRA 女性参考的阴道表面。阴道壁层和腔隙待分层。",
+      "sourceFile": "VH_F_Vagina.glb",
+      "sourceNodes": [
+        "VH_F_vagina"
+      ],
+      "scope": "surface-reference",
+      "nodeId": "HRA-RP-044",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.0345090851187706,
+          -0.05208705738186836,
+          -0.0828528180718422
+        ],
+        "max": [
+          0.010017966851592064,
+          0.006452033296227455,
+          -0.05912921950221062
+        ]
+      },
+      "vertexCount": 4461,
+      "triangleCount": 8780,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_vagina",
+          "originalLabel": "vagina",
+          "ontologyId": "UBERON:0000996",
+          "sha256": "ef334a9315ce0dd7e112bd757d22dce4bf57722c7fd0cac81a05d86209bfce34",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Vagina.glb",
+          "coordinateSha256": "d5b595ef0b8652c9b189265b54fe40070481718ade78f680b5f54d5bad550b23",
+          "indicesSha256": "19eb89146988d7630b01069a02a9aca5f790ca2742afe9ab9abdfbc7a8490db1",
+          "triangleCount": 8780,
+          "vertexCount": 4461,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-NE-113",
+      "taskIds": [
+        "NE-113"
+      ],
+      "nameZh": "脊髓（HRA 分段参考）",
+      "nameEn": "Spinal cord – HRA native segments",
+      "side": "正中",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "aliases": [
+        "NE-113",
+        "脊髓"
+      ],
+      "description": "保留 HRA 女性参考的 29 个原始节段，合为一项选取。节段接面沿用源数据。",
+      "sourceFile": "VH_F_Spinal_Cord.glb",
+      "sourceNodes": [
+        "VH_F_C1_segment_of_cervical_spinal_cord",
+        "VH_F_C2_segment_of_cervical_spinal_cord",
+        "VH_F_C3_segment_of_cervical_spinal_cord",
+        "VH_F_C4_segment_of_cervical_spinal_cord",
+        "VH_F_C5_segment_of_cervical_spinal_cord",
+        "VH_F_C6_segment_of_cervical_spinal_cord",
+        "VH_F_C7_segment_of_cervical_spinal_cord",
+        "VH_F_C8_segment_of_cervical_spinal_cord",
+        "VH_F_first_thoracic_spinal_cord_segment",
+        "VH_F_second_thoracic_spinal_cord_segment",
+        "VH_F_third_thoracic_spinal_cord_segment",
+        "VH_F_fourth_thoracic_spinal_cord_segment",
+        "VH_F_fifth_thoracic_spinal_cord_segment",
+        "VH_F_sixth_thoracic_spinal_cord_segment",
+        "VH_F_seventh_thoracic_spinal_cord_segment",
+        "VH_F_eigth_thoracic_spinal_cord_segment",
+        "VH_F_ninth_thoracic_spinal_cord_segment",
+        "VH_F_tenth_thoracic_spinal_cord_segment",
+        "VH_F_eleventh_thoracic_spinal_cord_segment",
+        "VH_F_twelfth_thoracic_spinal_cord_segment",
+        "VH_F_first_lumbar_spinal_cord_segment",
+        "VH_F_second_lumbar_spinal_cord_segment",
+        "VH_F_third_lumbar_spinal_cord_segment",
+        "VH_F_fourth_lumbar_spinal_cord_segment",
+        "VH_F_fifth_lumbar_spinal_cord_segment",
+        "VH_F_first_sacral_spinal_cord_segment",
+        "VH_F_second_sacral_spinal_cord_segment",
+        "VH_F_third_sacral_spinal_cord_segment",
+        "VH_F_fourth_sacral_spinal_cord_segment"
+      ],
+      "scope": "segmented-reference",
+      "nodeId": "HRA-NE-113",
+      "asset": "hra-female-native.glb",
+      "sourceKey": "HRA-VHFemale",
+      "registration": "native-reference-only",
+      "bounds": {
+        "min": [
+          -0.016174115240573883,
+          0.30194953083992004,
+          -0.14568373560905457
+        ],
+        "max": [
+          0.0017260074382647872,
+          0.7107705473899841,
+          -0.06378345936536789
+        ]
+      },
+      "vertexCount": 147293,
+      "triangleCount": 288912,
+      "sourceParts": [
+        {
+          "vertexOffset": 0,
+          "triangleOffset": 0,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_C1_segment_of_cervical_spinal_cord",
+          "originalLabel": "C1 segment of cervical spinal cord",
+          "ontologyId": "UBERON:0006469",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "99b5e47a2ca3e8e77c1e952be6891656ec57aa9f0d9ae4e2e16e95495c2717f6",
+          "indicesSha256": "f15f42c461501fb7fce7d248001c3c3cc9d031287f77ead13e557ea8e27543b1",
+          "triangleCount": 9996,
+          "vertexCount": 5048,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 5048,
+          "triangleOffset": 9996,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_C2_segment_of_cervical_spinal_cord",
+          "originalLabel": "C2 segment of cervical spinal cord",
+          "ontologyId": "UBERON:0006489",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "b3bd54dc66326a87baac72abdfe9807f3fa399bc60c6838137666e20a35a68fa",
+          "indicesSha256": "374ce36662d714a96c590b9039c095e60f315639ac4b19b4ee7d587132755e3c",
+          "triangleCount": 10032,
+          "vertexCount": 5130,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 10178,
+          "triangleOffset": 20028,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_C3_segment_of_cervical_spinal_cord",
+          "originalLabel": "C3 segment of cervical spinal cord",
+          "ontologyId": "UBERON:0006488",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "3e92faa622f714827eb64e5ec756fb6b1e2a351e491d49edc68f95513d315c83",
+          "indicesSha256": "6fea28e8dfbe611fd959d2e94fc9c055a3a9243f3f5fa8f16fb341a536d560d5",
+          "triangleCount": 9996,
+          "vertexCount": 5096,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 15274,
+          "triangleOffset": 30024,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_C4_segment_of_cervical_spinal_cord",
+          "originalLabel": "C4 segment of cervical spinal cord",
+          "ontologyId": "UBERON:0006490",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "f0713ab2b1ce8ca230f0523d1c0bb06ba40d773813d8fc32cb84016c30813752",
+          "indicesSha256": "b9b72fefac1ba6fd1e6e7c277e5a3c552f90d03554e6330e5fe76662261d0b56",
+          "triangleCount": 9964,
+          "vertexCount": 5088,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 20362,
+          "triangleOffset": 39988,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_C5_segment_of_cervical_spinal_cord",
+          "originalLabel": "C5 segment of cervical spinal cord",
+          "ontologyId": "UBERON:0006491",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "feb26f3eb7d65d1711f258a40af89ba0e5c647da53f63ede9a24646fc6bc57b7",
+          "indicesSha256": "81a3ee95212cbebad8b2af6fc491240ea149c49e54cbb1af1c68572b446c6f86",
+          "triangleCount": 9984,
+          "vertexCount": 5096,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 25458,
+          "triangleOffset": 49972,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_C6_segment_of_cervical_spinal_cord",
+          "originalLabel": "C6 segment of cervical spinal cord",
+          "ontologyId": "UBERON:0006492",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "e8160145a041e7591dc7d59177efa2c594430563ec0e0adeb1daa3e346483ee4",
+          "indicesSha256": "b9571ca3ebb39f246c392fd613b28a37ac015b6bf5cf01b27ba3689b9830f4d5",
+          "triangleCount": 9964,
+          "vertexCount": 5088,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 30546,
+          "triangleOffset": 59936,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_C7_segment_of_cervical_spinal_cord",
+          "originalLabel": "C7 segment of cervical spinal cord",
+          "ontologyId": "UBERON:0006493",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "495b8ad1bd6bcf6896a09146f8fad5690ca64e28684be2bcd00ed41653fd48f8",
+          "indicesSha256": "feee046bb1ea3579f62e6f10c5488f9f8a4f761b6b34d633d1e8c536fa1eeac7",
+          "triangleCount": 9856,
+          "vertexCount": 5016,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 35562,
+          "triangleOffset": 69792,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_C8_segment_of_cervical_spinal_cord",
+          "originalLabel": "C8 segment of cervical spinal cord",
+          "ontologyId": "UBERON:0006470",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "82a4a8fd739495b7f0caa763e4f4818a8ca0b5ee3c35a8aa2520edae62edc1b6",
+          "indicesSha256": "78421d8fcfed6d3e1db74c65fcb857e666c044fcf3b8d6e3f8f54b3562d16160",
+          "triangleCount": 10044,
+          "vertexCount": 5115,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 40677,
+          "triangleOffset": 79836,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_first_thoracic_spinal_cord_segment",
+          "originalLabel": "first thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006457",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "6cbe085e61b3681c9db2d16342fe5550603e675a3f34653ce1294c0b56649d49",
+          "indicesSha256": "ee70554f629e825aca267c1cca954ff26d3d872982b3e08d82607ddd08498f0c",
+          "triangleCount": 10004,
+          "vertexCount": 5084,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 45761,
+          "triangleOffset": 89840,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_second_thoracic_spinal_cord_segment",
+          "originalLabel": "second thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006458",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "a6482aff8138993ad98ef32e5cf3fccdb70caba3faa302cddce8ff7c84d8a2f9",
+          "indicesSha256": "b8d2d6055f8b73359d8ec3d949890f8d5868a407607c59455998ffa1ed094001",
+          "triangleCount": 10030,
+          "vertexCount": 5100,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 50861,
+          "triangleOffset": 99870,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_third_thoracic_spinal_cord_segment",
+          "originalLabel": "third thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006459",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "e6470f7df4b394caff60f8db85b8b3ab95cf017a40754395a5a212054b5a9011",
+          "indicesSha256": "5e5a1eebb7e56e1f59d75db4148e5405155584979312f7b4cb254679cefc1808",
+          "triangleCount": 9882,
+          "vertexCount": 5022,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 55883,
+          "triangleOffset": 109752,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_fourth_thoracic_spinal_cord_segment",
+          "originalLabel": "fourth thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006452",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "0d3381df8961569711d914dd18e88bb84507eb85894698e7ff567ff0fef723b3",
+          "indicesSha256": "fd4331f8449719af3e3bedf6c34a878e24a016c084a2a663a3d069069c84f1fa",
+          "triangleCount": 10032,
+          "vertexCount": 5092,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 60975,
+          "triangleOffset": 119784,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_fifth_thoracic_spinal_cord_segment",
+          "originalLabel": "fifth thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006453",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "9036302f3b2e5260434f25e7d417daa7862b7958197a0f1729975087ce236e6a",
+          "indicesSha256": "1afd80cea8b43eee880c5eedeeb9334cbb9959cfd167241dad14e8d23998510a",
+          "triangleCount": 9984,
+          "vertexCount": 5070,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 66045,
+          "triangleOffset": 129768,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_sixth_thoracic_spinal_cord_segment",
+          "originalLabel": "sixth thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006454",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "ce10c1d803677589c40aabee64a5428413ef7781f809378642b2152fa3faf75f",
+          "indicesSha256": "caf318c799ef0e752fbb62be1b60cff325b685b0d481fde2e0dc285e9de447e1",
+          "triangleCount": 9940,
+          "vertexCount": 5041,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 71086,
+          "triangleOffset": 139708,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_seventh_thoracic_spinal_cord_segment",
+          "originalLabel": "seventh thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006455",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "544c6fce02cce959fdd78d246ee557ac30f4c4122ae0c2bed548f28b8347d9c6",
+          "indicesSha256": "4f140b33540ab84303a7bf2f794bdbc1bdbe04b9e29147372fa81f29875d089d",
+          "triangleCount": 9984,
+          "vertexCount": 5070,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 76156,
+          "triangleOffset": 149692,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_eigth_thoracic_spinal_cord_segment",
+          "originalLabel": "eighth thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006456",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "cbad38d591f10f2eb68dae6790a4823549a86846395f6ebe1cc8c172f66d6490",
+          "indicesSha256": "c88b41bf6db7d59071434c80aacf52c57c3bd79b04a5be4552db9bdf8873ee91",
+          "triangleCount": 10092,
+          "vertexCount": 5133,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 81289,
+          "triangleOffset": 159784,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_ninth_thoracic_spinal_cord_segment",
+          "originalLabel": "ninth thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006465",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "aee017412dba7ed3ef5d61e40bc5618495fe016cc22a80ba88e0d72c81007149",
+          "indicesSha256": "d690ad429a3d213c7ab2cfe3dcba4ca03cb1566569050eb4e074cc4a2d31dc52",
+          "triangleCount": 10010,
+          "vertexCount": 5082,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 86371,
+          "triangleOffset": 169794,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_tenth_thoracic_spinal_cord_segment",
+          "originalLabel": "tenth thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006466",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "ece8488087a1fd7a94bfe3ddf9e5cd8021451313d126c24d71abf81861f70a47",
+          "indicesSha256": "7b87aa64d07a128d4c49725f6514ffe03fcdb100d48e8af7f6af69b47709f723",
+          "triangleCount": 10030,
+          "vertexCount": 5100,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 91471,
+          "triangleOffset": 179824,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_eleventh_thoracic_spinal_cord_segment",
+          "originalLabel": "eleventh thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006467",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "e1684f85ad72ceff023c9fdf5d458f21c0b1ac8480964a621d1b1fca08b955dc",
+          "indicesSha256": "4384ca4c4b8381d910a8983b94f3ea2f1f202d372d4ba0f5b7dfb60793440b73",
+          "triangleCount": 9936,
+          "vertexCount": 5060,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 96531,
+          "triangleOffset": 189760,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_twelfth_thoracic_spinal_cord_segment",
+          "originalLabel": "twelfth thoracic spinal cord segment",
+          "ontologyId": "UBERON:0006468",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "aa4c2f24c0faaf51e6168df48fd6b6b21caa816727a1d81509283d304da075b6",
+          "indicesSha256": "dc7b64cc5c990e40f457fecb1f76a74361400409b998740341c5fe0232a74126",
+          "triangleCount": 9964,
+          "vertexCount": 5076,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 101607,
+          "triangleOffset": 199724,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_first_lumbar_spinal_cord_segment",
+          "originalLabel": "first lumbar spinal cord segment",
+          "ontologyId": "UBERON:0006448",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "e65008bf4263ebb6023257757e53fddd4e421f88afbe0cd8d141ad9575aff9b3",
+          "indicesSha256": "63c6be552630b197edc9e5ef45196d7a30d9b0d71c4de5e769d6c06d6d7d620d",
+          "triangleCount": 9870,
+          "vertexCount": 5040,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 106647,
+          "triangleOffset": 209594,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_second_lumbar_spinal_cord_segment",
+          "originalLabel": "second lumbar spinal cord segment",
+          "ontologyId": "UBERON:0006450",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "90d3ca7dfc7286052be78383feffd25c3fef43e10e3e790c6906f487d32f42cb",
+          "indicesSha256": "125d989b143dafc4b3ed2ea6ad8963f7ae548ac034a79c5170e4387ffa60bd0a",
+          "triangleCount": 9990,
+          "vertexCount": 5130,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 111777,
+          "triangleOffset": 219584,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_third_lumbar_spinal_cord_segment",
+          "originalLabel": "third lumbar spinal cord segment",
+          "ontologyId": "UBERON:0006449",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "065c1ae400e2f36b887479376b11a9997ff177673044daaf28fc3ba49f23b3fc",
+          "indicesSha256": "fd44c0ce470d95ef05c20d72ef74bf871a44f9d4fc8e381cf7ed16eaccd9d375",
+          "triangleCount": 9828,
+          "vertexCount": 5040,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 116817,
+          "triangleOffset": 229412,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_fourth_lumbar_spinal_cord_segment",
+          "originalLabel": "fourth lumbar spinal cord segment",
+          "ontologyId": "UBERON:0006451",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "01d9e3981d18720735b7f45e82e0d36ab90ccc4086ea54909bb7a6c8a42567d4",
+          "indicesSha256": "9eae734c4faedc74c9fc80a8cb4f918c3d625b6f6403e80cc24c3637662392b0",
+          "triangleCount": 9840,
+          "vertexCount": 5043,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 121860,
+          "triangleOffset": 239252,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_fifth_lumbar_spinal_cord_segment",
+          "originalLabel": "fifth lumbar spinal cord segment",
+          "ontologyId": "UBERON:0006447",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "2b886d4f5a6463614e7cd2a26e6b33214831d7639c7dbb7259053e0d8cb180c1",
+          "indicesSha256": "1ead55765c4f245fa097141bd2c40056cbf4294a900a2895fe41e2da6c72ec4d",
+          "triangleCount": 10008,
+          "vertexCount": 5143,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 127003,
+          "triangleOffset": 249260,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_first_sacral_spinal_cord_segment",
+          "originalLabel": "first sacral spinal cord segment",
+          "ontologyId": "UBERON:0006460",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "6d1dc8f4ca85dcbcc2a39393b1ed569e4aa771ce78cdeb6d0e42fe593d6e8be5",
+          "indicesSha256": "9e75a9130f04148a245411ce1743bc815cbd5d7377d6062c801c2c06648a48f4",
+          "triangleCount": 9906,
+          "vertexCount": 5080,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 132083,
+          "triangleOffset": 259166,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_second_sacral_spinal_cord_segment",
+          "originalLabel": "second sacral spinal cord segment",
+          "ontologyId": "UBERON:0006461",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "a6279cadbe5f1925960f920fe5e2ecbb1114d6bd71f8270b4ab152c4986d609c",
+          "indicesSha256": "cb7c2545f8a2c360a85818056d40b9544a8631da45c93626c51ea71f5b8fc414",
+          "triangleCount": 10080,
+          "vertexCount": 5166,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 137249,
+          "triangleOffset": 269246,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_third_sacral_spinal_cord_segment",
+          "originalLabel": "third sacral spinal cord segment",
+          "ontologyId": "UBERON:0006462",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "6c0b6ec669205c865d429171431f58da84eebc530b95016498d69cae02e5d1a6",
+          "indicesSha256": "792d65361126e0f89519c2d8d6e4b1b6cfe956c03956f17608a9bc9c490ec493",
+          "triangleCount": 9976,
+          "vertexCount": 5104,
+          "repairedZeroNormals": 0
+        },
+        {
+          "vertexOffset": 142353,
+          "triangleOffset": 279222,
+          "originalIndexComponentBytes": 2,
+          "originalNode": "VH_F_fourth_sacral_spinal_cord_segment",
+          "originalLabel": "fourth sacral spinal cord segment",
+          "ontologyId": "UBERON:0006463",
+          "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+          "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+          "coordinateSha256": "b27b525ed20ca52cac5780f3172e5849d4515654dc71356acf2cdacf5d4d4f22",
+          "indicesSha256": "97ea2379729c0f3fa822ee027a8c5d0f57873e3509e0d1989fac2d003ccaa1c2",
+          "triangleCount": 9690,
+          "vertexCount": 4940,
+          "repairedZeroNormals": 0
+        }
+      ]
+    },
+    {
+      "id": "HRA-OVARY-FOLLICLES-L",
+      "nodeId": "HRA-OVARY-FOLLICLES-L",
+      "nameZh": "卵巢皮质卵泡",
+      "nameEn": "Left ovarian follicles",
+      "taskIds": [
+        "HRA-OVARY-FOLLICLES-L"
+      ],
+      "region": "胸腹与盆底",
+      "side": "左",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "HRA-OVARY-FOLLICLES-L",
+        "卵巢皮质卵泡"
+      ],
+      "description": "沿女性体模卵巢外形在皮质内放置不同大小的代表性卵泡。位置、数量与发育阶段均为教学示意。",
+      "asset": "A-hra-female-organ-interiors-v02.glb",
+      "sourceKey": "HRA-VHFemale-ovarian-schematic",
+      "representation": "anatomy-schematic",
+      "registration": "native-reference-only",
+      "color": 13470344,
+      "triangleCount": 2240,
+      "vertexCount": 1134,
+      "bounds": {
+        "min": [
+          0.0391448475420475,
+          0.05050075054168701,
+          -0.04958872124552727
+        ],
+        "max": [
+          0.04963318631052971,
+          0.07160960137844086,
+          -0.041512630879879
+        ]
+      },
+      "anchorEvidence": [
+        {
+          "anchorId": "HRA-OVARY-L",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-OVARY-L",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 424,
+          "archive": "HRA"
+        }
+      ],
+      "sourceParts": [
+        {
+          "anchorId": "HRA-OVARY-L",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-OVARY-L",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 424,
+          "archive": "HRA"
+        }
+      ],
+      "anatomyReference": "https://www.ncbi.nlm.nih.gov/books/NBK278951/"
+    },
+    {
+      "id": "HRA-UTERINE-TUBE-ISTHMUS-LINING-L",
+      "nodeId": "HRA-UTERINE-TUBE-ISTHMUS-LINING-L",
+      "nameZh": "输卵管峡部内腔面",
+      "nameEn": "Left uterine tube isthmus luminal surface",
+      "taskIds": [
+        "HRA-UTERINE-TUBE-ISTHMUS-LINING-L"
+      ],
+      "region": "胸腹与盆底",
+      "side": "左",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "HRA-UTERINE-TUBE-ISTHMUS-LINING-L",
+        "输卵管峡部内腔面",
+        "左输卵管峡部内腔面",
+        "峡部管腔",
+        "Left uterine tube isthmus luminal surface"
+      ],
+      "description": "从 HRA 女性标本输卵管峡部的完整网格中辨识出的内腔侧表面。保留其原始三角面与坐标。",
+      "asset": "A-hra-female-organ-interiors-v02.glb",
+      "sourceKey": "HRA-VHFemale-tubal-surface",
+      "representation": "native-surface-reference",
+      "registration": "native-reference-only",
+      "color": 14922146,
+      "triangleCount": 902,
+      "vertexCount": 470,
+      "bounds": {
+        "min": [
+          0.012431592680513859,
+          0.04217441380023956,
+          -0.04079890996217728
+        ],
+        "max": [
+          0.021994246169924736,
+          0.044496554881334305,
+          -0.0387890599668026
+        ]
+      },
+      "anchorEvidence": [
+        {
+          "anchorId": "HRA-RP-031",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-031",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 1870,
+          "archive": "HRA"
+        }
+      ],
+      "sourceParts": [
+        {
+          "anchorId": "HRA-RP-031",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-031",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 1870,
+          "archive": "HRA",
+          "triangleCount": 902,
+          "originalSource": {
+            "vertexOffset": 0,
+            "triangleOffset": 0,
+            "originalIndexComponentBytes": 2,
+            "originalNode": "VH_F_isthmus_of_fallopian_tube_L",
+            "originalLabel": "Isthmus of left uterine tube",
+            "ontologyId": "FMA:18494",
+            "sha256": "5025453048a83c26393b866bc69859a255b4c38816f34ed3a196bfe7d4f33dd1",
+            "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+            "coordinateSha256": "b9a66e5819cbc815d402c090bf2ab1887e1e602c06e4afb55d402713cd3391e0",
+            "indicesSha256": "0a7a90e37337a53090ce4d14f26a55329601f6b7d6c8846e906add6e81d368c6",
+            "triangleCount": 1870,
+            "vertexCount": 976,
+            "repairedZeroNormals": 0
+          },
+          "sourceFaceMatch": "Exact ordered vertex coordinates in original HRA regional anchor",
+          "combinedSourceId": "HRA-UTERINE-TUBE-LINING-L",
+          "combinedSourceSha256": "03874839937fc3a648fe712bfd63d2675a58ee411fa78df3c16061184dfb41d0",
+          "combinedSourceFaceIndicesSha256": "80d6da1fde547eee61abe9d30b8b8585d62b71f546be3ee7bdee20919e17436e"
+        }
+      ],
+      "anatomyReference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877350/",
+      "componentVerification": {
+        "HRA-RP-031": {
+          "innerFaces": 902,
+          "outerFaces": 968,
+          "nestedTestSections": 21,
+          "minimumInnerAreaWithinOuterSection": 0.9999999999999996,
+          "sourcePositionTrianglesPreserved": true
+        }
+      }
+    },
+    {
+      "id": "HRA-UTERINE-TUBE-AMPULLA-LINING-L",
+      "nodeId": "HRA-UTERINE-TUBE-AMPULLA-LINING-L",
+      "nameZh": "输卵管壶腹内腔面",
+      "nameEn": "Left uterine tube ampulla luminal surface",
+      "taskIds": [
+        "HRA-UTERINE-TUBE-AMPULLA-LINING-L"
+      ],
+      "region": "胸腹与盆底",
+      "side": "左",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "HRA-UTERINE-TUBE-AMPULLA-LINING-L",
+        "输卵管壶腹内腔面",
+        "左输卵管壶腹内腔面",
+        "壶腹管腔",
+        "Left uterine tube ampulla luminal surface"
+      ],
+      "description": "从 HRA 女性标本输卵管壶腹的完整网格中辨识出的内腔侧表面。保留其原始三角面与坐标。",
+      "asset": "A-hra-female-organ-interiors-v02.glb",
+      "sourceKey": "HRA-VHFemale-tubal-surface",
+      "representation": "native-surface-reference",
+      "registration": "native-reference-only",
+      "color": 14922146,
+      "triangleCount": 5220,
+      "vertexCount": 2628,
+      "bounds": {
+        "min": [
+          0.021849021315574646,
+          0.043516140431165695,
+          -0.04760650545358658
+        ],
+        "max": [
+          0.05027393251657486,
+          0.08469981700181961,
+          -0.034001484513282776
+        ]
+      },
+      "anchorEvidence": [
+        {
+          "anchorId": "HRA-RP-032",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-032",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 11424,
+          "archive": "HRA"
+        }
+      ],
+      "sourceParts": [
+        {
+          "anchorId": "HRA-RP-032",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-032",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 11424,
+          "archive": "HRA",
+          "triangleCount": 5220,
+          "originalSource": {
+            "vertexOffset": 0,
+            "triangleOffset": 0,
+            "originalIndexComponentBytes": 2,
+            "originalNode": "VH_F_ampulla_of_uterine_tube_L",
+            "originalLabel": "Ampulla of left uterine tube",
+            "ontologyId": "FMA:18492",
+            "sha256": "5025453048a83c26393b866bc69859a255b4c38816f34ed3a196bfe7d4f33dd1",
+            "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+            "coordinateSha256": "5d958586d941bc557987d7768f2c430fc0f3924780551ebb10f5165b7884e038",
+            "indicesSha256": "032fb4a23a6849fde27996a9ea13c15ff6413848cc91ebe724b5501020cc2297",
+            "triangleCount": 11424,
+            "vertexCount": 5752,
+            "repairedZeroNormals": 0
+          },
+          "sourceFaceMatch": "Exact ordered vertex coordinates in original HRA regional anchor",
+          "combinedSourceId": "HRA-UTERINE-TUBE-LINING-L",
+          "combinedSourceSha256": "03874839937fc3a648fe712bfd63d2675a58ee411fa78df3c16061184dfb41d0",
+          "combinedSourceFaceIndicesSha256": "adab3d9f5902a0d0a231bff73d5b87dbfab330b69bb123a331c2d155e71a660e"
+        }
+      ],
+      "anatomyReference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877350/",
+      "componentVerification": {
+        "HRA-RP-032": {
+          "innerFaces": 5220,
+          "outerFaces": 6204,
+          "nestedTestSections": 21,
+          "minimumInnerAreaWithinOuterSection": 0.9999999999999993,
+          "sourcePositionTrianglesPreserved": true
+        }
+      }
+    },
+    {
+      "id": "HRA-OVARY-FOLLICLES-R",
+      "nodeId": "HRA-OVARY-FOLLICLES-R",
+      "nameZh": "卵巢皮质卵泡",
+      "nameEn": "Right ovarian follicles",
+      "taskIds": [
+        "HRA-OVARY-FOLLICLES-R"
+      ],
+      "region": "胸腹与盆底",
+      "side": "右",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "HRA-OVARY-FOLLICLES-R",
+        "卵巢皮质卵泡"
+      ],
+      "description": "沿女性体模卵巢外形在皮质内放置不同大小的代表性卵泡。位置、数量与发育阶段均为教学示意。",
+      "asset": "A-hra-female-organ-interiors-v02.glb",
+      "sourceKey": "HRA-VHFemale-ovarian-schematic",
+      "representation": "anatomy-schematic",
+      "registration": "native-reference-only",
+      "color": 13470344,
+      "triangleCount": 2240,
+      "vertexCount": 1134,
+      "bounds": {
+        "min": [
+          -0.0759430080652237,
+          0.05043727532029152,
+          -0.04964596778154373
+        ],
+        "max": [
+          -0.06534158438444138,
+          0.07157725095748901,
+          -0.04159807041287422
+        ]
+      },
+      "anchorEvidence": [
+        {
+          "anchorId": "HRA-OVARY-R",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-OVARY-R",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 410,
+          "archive": "HRA"
+        }
+      ],
+      "sourceParts": [
+        {
+          "anchorId": "HRA-OVARY-R",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-OVARY-R",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 410,
+          "archive": "HRA"
+        }
+      ],
+      "anatomyReference": "https://www.ncbi.nlm.nih.gov/books/NBK278951/"
+    },
+    {
+      "id": "HRA-UTERINE-TUBE-ISTHMUS-LINING-R",
+      "nodeId": "HRA-UTERINE-TUBE-ISTHMUS-LINING-R",
+      "nameZh": "输卵管峡部内腔面",
+      "nameEn": "Right uterine tube isthmus luminal surface",
+      "taskIds": [
+        "HRA-UTERINE-TUBE-ISTHMUS-LINING-R"
+      ],
+      "region": "胸腹与盆底",
+      "side": "右",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "HRA-UTERINE-TUBE-ISTHMUS-LINING-R",
+        "输卵管峡部内腔面",
+        "右输卵管峡部内腔面",
+        "峡部管腔",
+        "Right uterine tube isthmus luminal surface"
+      ],
+      "description": "从 HRA 女性标本输卵管峡部的完整网格中辨识出的内腔侧表面。保留其原始三角面与坐标。",
+      "asset": "A-hra-female-organ-interiors-v02.glb",
+      "sourceKey": "HRA-VHFemale-tubal-surface",
+      "representation": "native-surface-reference",
+      "registration": "native-reference-only",
+      "color": 14922146,
+      "triangleCount": 800,
+      "vertexCount": 420,
+      "bounds": {
+        "min": [
+          -0.04784681275486946,
+          0.040976446121931076,
+          -0.04109638184309006
+        ],
+        "max": [
+          -0.03958436846733093,
+          0.04409870132803917,
+          -0.03897600248456001
+        ]
+      },
+      "anchorEvidence": [
+        {
+          "anchorId": "HRA-RP-035",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-035",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 1600,
+          "archive": "HRA"
+        }
+      ],
+      "sourceParts": [
+        {
+          "anchorId": "HRA-RP-035",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-035",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 1600,
+          "archive": "HRA",
+          "triangleCount": 800,
+          "originalSource": {
+            "vertexOffset": 0,
+            "triangleOffset": 0,
+            "originalIndexComponentBytes": 2,
+            "originalNode": "VH_F_isthmus_of_fallopian_tube_R",
+            "originalLabel": "Isthmus of right uterine tube",
+            "ontologyId": "FMA:18493",
+            "sha256": "17aef41a430e068705dc21ac8ccf746a74f14f47ffc1a31908198b0b026849df",
+            "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+            "coordinateSha256": "a46108be4437a5cdbc484c4b384ae80ce4f39a29c2bec6c0d5f074c7140790cd",
+            "indicesSha256": "f8cff09eef79244e4b83ac067ee4b71fadd6db3a3479fa9e25248252e10c7ea5",
+            "triangleCount": 1600,
+            "vertexCount": 840,
+            "repairedZeroNormals": 0
+          },
+          "sourceFaceMatch": "Exact ordered vertex coordinates in original HRA regional anchor",
+          "combinedSourceId": "HRA-UTERINE-TUBE-LINING-R",
+          "combinedSourceSha256": "03874839937fc3a648fe712bfd63d2675a58ee411fa78df3c16061184dfb41d0",
+          "combinedSourceFaceIndicesSha256": "55d48197c45619fa32309730b9ffb4631f6326354f931b79cda9a721a81f39c2"
+        }
+      ],
+      "anatomyReference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877350/",
+      "componentVerification": {
+        "HRA-RP-035": {
+          "innerFaces": 800,
+          "outerFaces": 800,
+          "nestedTestSections": 21,
+          "minimumInnerAreaWithinOuterSection": 0.9999999999999993,
+          "sourcePositionTrianglesPreserved": true
+        }
+      }
+    },
+    {
+      "id": "HRA-UTERINE-TUBE-AMPULLA-LINING-R",
+      "nodeId": "HRA-UTERINE-TUBE-AMPULLA-LINING-R",
+      "nameZh": "输卵管壶腹内腔面",
+      "nameEn": "Right uterine tube ampulla luminal surface",
+      "taskIds": [
+        "HRA-UTERINE-TUBE-AMPULLA-LINING-R"
+      ],
+      "region": "胸腹与盆底",
+      "side": "右",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "HRA-UTERINE-TUBE-AMPULLA-LINING-R",
+        "输卵管壶腹内腔面",
+        "右输卵管壶腹内腔面",
+        "壶腹管腔",
+        "Right uterine tube ampulla luminal surface"
+      ],
+      "description": "从 HRA 女性标本输卵管壶腹的完整网格中辨识出的内腔侧表面。保留其原始三角面与坐标。",
+      "asset": "A-hra-female-organ-interiors-v02.glb",
+      "sourceKey": "HRA-VHFemale-tubal-surface",
+      "representation": "native-surface-reference",
+      "registration": "native-reference-only",
+      "color": 14922146,
+      "triangleCount": 5280,
+      "vertexCount": 2660,
+      "bounds": {
+        "min": [
+          -0.0733066126704216,
+          0.04320121556520462,
+          -0.051823996007442474
+        ],
+        "max": [
+          -0.047551192343235016,
+          0.08391010016202927,
+          -0.03751407563686371
+        ]
+      },
+      "anchorEvidence": [
+        {
+          "anchorId": "HRA-RP-036",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-036",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 10440,
+          "archive": "HRA"
+        }
+      ],
+      "sourceParts": [
+        {
+          "anchorId": "HRA-RP-036",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-036",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 10440,
+          "archive": "HRA",
+          "triangleCount": 5280,
+          "originalSource": {
+            "vertexOffset": 0,
+            "triangleOffset": 0,
+            "originalIndexComponentBytes": 2,
+            "originalNode": "VH_F_ampulla_of_uterine_tube_R",
+            "originalLabel": "Ampulla of right uterine tube",
+            "ontologyId": "FMA:18491",
+            "sha256": "17aef41a430e068705dc21ac8ccf746a74f14f47ffc1a31908198b0b026849df",
+            "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+            "coordinateSha256": "5d6d3346b846c6676ba8e067a41fa6b25fb62e2a53bdbeb1f7624f563f4ff8d7",
+            "indicesSha256": "33b821945534da8cc445ae15ab5d875fb798713ae21c3b0e30d4851f74b552b5",
+            "triangleCount": 10440,
+            "vertexCount": 5260,
+            "repairedZeroNormals": 0
+          },
+          "sourceFaceMatch": "Exact ordered vertex coordinates in original HRA regional anchor",
+          "combinedSourceId": "HRA-UTERINE-TUBE-LINING-R",
+          "combinedSourceSha256": "03874839937fc3a648fe712bfd63d2675a58ee411fa78df3c16061184dfb41d0",
+          "combinedSourceFaceIndicesSha256": "d9759c646acd4e2592caaa5c93231b1ca729bf3b2be9c87cc5a6b794ecc38a6a"
+        }
+      ],
+      "anatomyReference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877350/",
+      "componentVerification": {
+        "HRA-RP-036": {
+          "innerFaces": 5280,
+          "outerFaces": 5160,
+          "nestedTestSections": 21,
+          "minimumInnerAreaWithinOuterSection": 0.9999999999999996,
+          "sourcePositionTrianglesPreserved": true
+        }
+      }
+    },
+    {
+      "id": "HRA-RP-043",
+      "taskIds": [
+        "RP-043"
+      ],
+      "nameZh": "宫颈管内腔面",
+      "nameEn": "Cervical canal luminal surface",
+      "region": "胸腹与盆底",
+      "side": "正中",
+      "subgroup": "女性生殖",
+      "aliases": [
+        "RP-043",
+        "宫颈管",
+        "子宫颈管",
+        "宫颈管腔",
+        "Cervical canal"
+      ],
+      "description": "从 HRA 女性标本的宫颈区域源网格中分离内向、嵌套的原始曲面。显示宫颈管贴近管腔一侧的表面，保留原坐标与三角面。",
+      "sourceKey": "HRA-VHFemale-tubal-surface",
+      "representation": "native-surface-reference",
+      "registration": "native-reference-only",
+      "color": 14922146,
+      "anchorEvidence": [
+        {
+          "anchorId": "HRA-RP-041",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-041",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 3508,
+          "archive": "HRA"
+        }
+      ],
+      "sourceParts": [
+        {
+          "anchorId": "HRA-RP-041",
+          "sourceAsset": "hra-female-native.glb",
+          "sourceNode": "HRA-RP-041",
+          "sourceSha256": "48ad937cafacf44e9967f3075a2d5e9494d4973e49a348c3a0e7807583661696",
+          "sourceTriangleCount": 3508,
+          "archive": "HRA",
+          "triangleCount": 648,
+          "originalSource": {
+            "vertexOffset": 0,
+            "triangleOffset": 0,
+            "originalIndexComponentBytes": 2,
+            "originalNode": "VH_F_cervix",
+            "originalLabel": "uterine cervix",
+            "ontologyId": "UBERON:0000002",
+            "sha256": "a484956788ecc2ab05ca7720d9b33d265677e238f144cc28481aad2f7a0c9a95",
+            "sourceUrl": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Female/v1.2/VH_F_Uterus.glb",
+            "coordinateSha256": "a886e66b25e712b03bc2976f4d2bb1852b859b674adef40114a1640a3c753cfe",
+            "indicesSha256": "5a6661f53f07d89be48289cd848a1a2021481984e99f4a92108ce978fb291ef3",
+            "triangleCount": 3508,
+            "vertexCount": 1825,
+            "repairedZeroNormals": 0
+          },
+          "sourceFaceIndicesSha256": "79687ab298e1a7c7ba471eb7e09c5123c1d640be7b337b6d5947aa6437754fab"
+        }
+      ],
+      "componentVerification": {
+        "HRA-RP-041": {
+          "innerFaces": 648,
+          "outerFaces": 2860,
+          "innerOrientation": "inward",
+          "outerOrientation": "outward",
+          "testedAxes": {
+            "Y": {
+              "sections": 21,
+              "minimumInnerBoundaryFraction": 1.0
+            },
+            "Z": {
+              "sections": 21,
+              "minimumInnerBoundaryFraction": 1.0
+            }
+          },
+          "sourcePositionTrianglesPreserved": true
+        }
+      },
+      "asset": "A-hra-female-organ-interiors-v02.glb",
+      "nodeId": "HRA-RP-043",
+      "vertexCount": 351,
+      "triangleCount": 648,
+      "bounds": {
+        "min": [
+          -0.012399706989526749,
+          0.017205972224473953,
+          -0.07974448800086975
+        ],
+        "max": [
+          -0.008479469455778599,
+          0.025495395064353943,
+          -0.06838066130876541
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "frame": "BP3D4-GLB-v1",
+  "registration": "Same source-specific translation as the corresponding published HRA supplement.",
+  "registrationRecord": "reference/anatomy/hra-organ-interiors-registration.json",
+  "validation": "Two disjoint welded components of opposite orientation. A positive scanline test checks enclosure only where both original surfaces give closed cross-section contours. The source triangles are preserved.",
+  "limitations": "The HRA tissue model is a segmented Visible Human reference. Segment limits are the original model limits. No additional microanatomy, surface continuity at segment boundaries, or individual alignment to BodyParts3D is asserted.",
+  "organs": {
+    "ORG-LARGE-INTESTINE": {
+      "sourceFile": "SBU_M_Intestine_Large.glb",
+      "sourceVersion": "v1.2",
+      "sourceAnchorNodes": [
+        "VH_M_caecum",
+        "VH_M_ascending_colon",
+        "VH_M_transverse_colon",
+        "VH_M_descending_colon",
+        "VH_M_sigmoid_colon",
+        "VH_M_rectum"
+      ],
+      "targetId": "ORG-LARGE-INTESTINE",
+      "sourceToFrame": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.018136680126190186
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.724774356931448
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.07754881074652076
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearestVertexMedianMm": 13.916140330272691,
+      "nearestVertexP95Mm": 57.01835812214068,
+      "claim": "Organ-centered reference only. Nearest-vertex distances describe the mismatched surfaces and are not registration accuracy.",
+      "sourceSha256": "84a66fb4e2dd07dffc284435da896284c3bddc5b6eb6f8e2f8c1b9130387b66b",
+      "sections": {
+        "ORG-HRA-ASCENDING-COLON-LUMEN": {
+          "innerFaces": 3273,
+          "outerFaces": 1178,
+          "testedAxes": {
+            "x": {
+              "sampledSections": 81,
+              "closedSectionPairs": 0,
+              "minimumInnerBoundaryFraction": null,
+              "meanInnerBoundaryFraction": null
+            },
+            "y": {
+              "sampledSections": 81,
+              "closedSectionPairs": 37,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "z": {
+              "sampledSections": 81,
+              "closedSectionPairs": 28,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            }
+          },
+          "totalSourceTriangles": 4451,
+          "sourceFaceIndicesSha256": "76778bcb60c530452a29e1789f5c51eb6aff5bc4f808dfca5f948f5f03ef353d",
+          "exteriorOrientation": "positive",
+          "luminalOrientation": "negative"
+        },
+        "ORG-HEPATIC-FLEXURE-LUMEN": {
+          "innerFaces": 1726,
+          "outerFaces": 606,
+          "testedAxes": {
+            "x": {
+              "sampledSections": 81,
+              "closedSectionPairs": 1,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "y": {
+              "sampledSections": 81,
+              "closedSectionPairs": 55,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "z": {
+              "sampledSections": 81,
+              "closedSectionPairs": 0,
+              "minimumInnerBoundaryFraction": null,
+              "meanInnerBoundaryFraction": null
+            }
+          },
+          "totalSourceTriangles": 2332,
+          "sourceFaceIndicesSha256": "35a78dc3a624a791ccc945be0fc54d4e3c1de5842411d9a8438425b85042cb58",
+          "exteriorOrientation": "positive",
+          "luminalOrientation": "negative"
+        },
+        "ORG-HRA-TRANSVERSE-COLON-LUMEN": {
+          "innerFaces": 6036,
+          "outerFaces": 2852,
+          "testedAxes": {
+            "x": {
+              "sampledSections": 81,
+              "closedSectionPairs": 43,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "y": {
+              "sampledSections": 81,
+              "closedSectionPairs": 30,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "z": {
+              "sampledSections": 81,
+              "closedSectionPairs": 29,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            }
+          },
+          "totalSourceTriangles": 8888,
+          "sourceFaceIndicesSha256": "23c43b205e8e46bf3c98f34083b3bc8cc59e6f70ba161030493d3f9abb8c7c49",
+          "exteriorOrientation": "positive",
+          "luminalOrientation": "negative"
+        },
+        "ORG-SPLENIC-FLEXURE-LUMEN": {
+          "innerFaces": 1242,
+          "outerFaces": 758,
+          "testedAxes": {
+            "x": {
+              "sampledSections": 81,
+              "closedSectionPairs": 10,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "y": {
+              "sampledSections": 81,
+              "closedSectionPairs": 26,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "z": {
+              "sampledSections": 81,
+              "closedSectionPairs": 21,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            }
+          },
+          "totalSourceTriangles": 2000,
+          "sourceFaceIndicesSha256": "111326f3822f57f112a24dcab710fda47a1c49fbb82a9574ff36cdd673ca329a",
+          "exteriorOrientation": "positive",
+          "luminalOrientation": "negative"
+        },
+        "ORG-HRA-RECTUM-LUMEN": {
+          "innerFaces": 770,
+          "outerFaces": 1120,
+          "testedAxes": {
+            "x": {
+              "sampledSections": 81,
+              "closedSectionPairs": 0,
+              "minimumInnerBoundaryFraction": null,
+              "meanInnerBoundaryFraction": null
+            },
+            "y": {
+              "sampledSections": 81,
+              "closedSectionPairs": 51,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "z": {
+              "sampledSections": 81,
+              "closedSectionPairs": 74,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            }
+          },
+          "totalSourceTriangles": 1890,
+          "sourceFaceIndicesSha256": "905bcf14cec8504b8a89d3072687c508bcb51c93fd3b3c3ba1dfc3e56f04ebc9",
+          "exteriorOrientation": "positive",
+          "luminalOrientation": "negative"
+        }
+      }
+    },
+    "ORG-DUODENUM": {
+      "sourceFile": "VH_M_Small_Intestine.glb",
+      "sourceVersion": "v1.2",
+      "sourceAnchorNodes": [
+        "VH_M_duodenum_ascending",
+        "VH_M_duodenum_descending",
+        "VH_M_duodenum_horizonal",
+        "VH_M_duodenum_superior"
+      ],
+      "targetId": "ORG-DUODENUM",
+      "sourceToFrame": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.02114911749958992
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.7121466100215912
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.09157154709100723
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearestVertexMedianMm": 5.507775541190699,
+      "nearestVertexP95Mm": 19.29399147178592,
+      "claim": "Organ-centered reference only. Nearest-vertex distances describe the mismatched surfaces and are not registration accuracy.",
+      "sourceSha256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+      "sections": {
+        "ORG-DUODENUM-SUPERIOR-LUMEN": {
+          "innerFaces": 266,
+          "outerFaces": 216,
+          "testedAxes": {
+            "x": {
+              "sampledSections": 81,
+              "closedSectionPairs": 20,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "y": {
+              "sampledSections": 81,
+              "closedSectionPairs": 1,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "z": {
+              "sampledSections": 81,
+              "closedSectionPairs": 37,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            }
+          },
+          "totalSourceTriangles": 482,
+          "sourceFaceIndicesSha256": "3af21a654bee7942e6c46ef2d14f449df069405c37bd25ecd2d1b0ffbf1493d1",
+          "exteriorOrientation": "positive",
+          "luminalOrientation": "negative"
+        },
+        "ORG-DUODENUM-DESCENDING-LUMEN": {
+          "innerFaces": 382,
+          "outerFaces": 272,
+          "testedAxes": {
+            "x": {
+              "sampledSections": 81,
+              "closedSectionPairs": 22,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "y": {
+              "sampledSections": 81,
+              "closedSectionPairs": 53,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "z": {
+              "sampledSections": 81,
+              "closedSectionPairs": 0,
+              "minimumInnerBoundaryFraction": null,
+              "meanInnerBoundaryFraction": null
+            }
+          },
+          "totalSourceTriangles": 654,
+          "sourceFaceIndicesSha256": "5c5644533ca3812a019899862fbd1f9035788b20d1cfa269ad68cc6cc8fedc7c",
+          "exteriorOrientation": "positive",
+          "luminalOrientation": "negative"
+        },
+        "ORG-DUODENUM-HORIZONTAL-LUMEN": {
+          "innerFaces": 468,
+          "outerFaces": 340,
+          "testedAxes": {
+            "x": {
+              "sampledSections": 81,
+              "closedSectionPairs": 51,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "y": {
+              "sampledSections": 81,
+              "closedSectionPairs": 42,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "z": {
+              "sampledSections": 81,
+              "closedSectionPairs": 0,
+              "minimumInnerBoundaryFraction": null,
+              "meanInnerBoundaryFraction": null
+            }
+          },
+          "totalSourceTriangles": 808,
+          "sourceFaceIndicesSha256": "4915b3d33611e1d6cd8cc1ad4acba54e0ff335658c27288ea56e1ec4bf011d98",
+          "exteriorOrientation": "positive",
+          "luminalOrientation": "negative"
+        },
+        "ORG-DUODENUM-ASCENDING-LUMEN": {
+          "innerFaces": 514,
+          "outerFaces": 468,
+          "testedAxes": {
+            "x": {
+              "sampledSections": 81,
+              "closedSectionPairs": 32,
+              "minimumInnerBoundaryFraction": 1.0,
+              "meanInnerBoundaryFraction": 1.0
+            },
+            "y": {
+              "sampledSections": 81,
+              "closedSectionPairs": 57,
+              "minimumInnerBoundaryFraction": 0.9333333333333333,
+              "meanInnerBoundaryFraction": 0.9979279152385871
+            },
+            "z": {
+              "sampledSections": 81,
+              "closedSectionPairs": 0,
+              "minimumInnerBoundaryFraction": null,
+              "meanInnerBoundaryFraction": null
+            }
+          },
+          "totalSourceTriangles": 982,
+          "sourceFaceIndicesSha256": "437cffca8758981ec46f862f3a508f6a7bf88ba6f069d67c867970909053b506",
+          "exteriorOrientation": "positive",
+          "luminalOrientation": "negative"
+        }
+      }
+    }
+  }
+}

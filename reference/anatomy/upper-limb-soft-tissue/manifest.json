@@ -1,0 +1,734 @@
+{
+  "contractVersion": "1.0",
+  "owner": "A",
+  "batchId": "a-right-upper-limb-soft-tissue-01",
+  "referenceAsset": "../right-upper-limb.glb",
+  "asset": "right-upper-limb-soft-tissue.glb",
+  "dataset": "BodyParts3D 4.0 IS-A, 99% polygon-reduction distribution",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+  "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+  "sourceArchiveSha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793",
+  "sourceMappingUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt",
+  "licenseUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "frame": "BP3D4-GLB-v1",
+  "sourceFrame": "BodyParts3D 4.0 reference origin, millimetres",
+  "sourceToFrame": [
+    0.001,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.001,
+    0,
+    0,
+    -0.001,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "coordinates": {
+    "units": "metres",
+    "origin": "BodyParts3D reference origin",
+    "positiveX": "subject left",
+    "positiveY": "superior",
+    "positiveZ": "anterior"
+  },
+  "changes": "Selected right-sided source elements, wrote indexed GLB in the existing bone frame, and combined verified source parts as selectable whole units without welding.",
+  "sha256": "2ba2b92fef6e498dca142ad3f6234d93509b08698d68598679f9a2e38f6a945a",
+  "meshes": [
+    {
+      "itemId": "MU-200",
+      "node": "MU-200",
+      "fmaId": null,
+      "name": "三角肌",
+      "nameEn": "Right deltoid",
+      "layer": "muscle",
+      "region": "shoulder",
+      "side": "右",
+      "description": "三角肌覆于肩关节外侧，选中时显示锁骨部、肩峰部及肩胛冈部。",
+      "vertexCount": 5173,
+      "triangleCount": 5406,
+      "bounds": {
+        "min": [
+          -0.227228,
+          1.18775,
+          0.00272512
+        ],
+        "max": [
+          -0.08283410000000001,
+          1.35539,
+          0.12133100000000001
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA34680",
+          "sourceFile": "FJ1468.obj",
+          "nameEn": "clavicular part of right deltoid",
+          "representationId": "BP7573",
+          "triangleCount": 2206
+        },
+        {
+          "fmaId": "FMA34682",
+          "sourceFile": "FJ1467.obj",
+          "nameEn": "acromial part of right deltoid",
+          "representationId": "BP7571",
+          "triangleCount": 1300
+        },
+        {
+          "fmaId": "FMA34684",
+          "sourceFile": "FJ1513.obj",
+          "nameEn": "spinal part of right deltoid",
+          "representationId": "BP5607",
+          "triangleCount": 1900
+        }
+      ]
+    },
+    {
+      "itemId": "MU-202",
+      "node": "FMA32544",
+      "fmaId": "FMA32544",
+      "name": "冈上肌",
+      "nameEn": "Right supraspinatus",
+      "layer": "muscle",
+      "region": "shoulder",
+      "side": "右",
+      "description": "位于肩胛冈上窝，肌腱向外经过肩关节上方。",
+      "vertexCount": 843,
+      "triangleCount": 878,
+      "bounds": {
+        "min": [
+          -0.18844300000000003,
+          1.30734,
+          0.0129613
+        ],
+        "max": [
+          -0.063876,
+          1.34236,
+          0.0919013
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA32544",
+          "sourceFile": "FJ1506.obj",
+          "nameEn": "right supraspinatus",
+          "representationId": "BP4791",
+          "triangleCount": 878
+        }
+      ]
+    },
+    {
+      "itemId": "MU-204",
+      "node": "FMA32547",
+      "fmaId": "FMA32547",
+      "name": "冈下肌",
+      "nameEn": "Right infraspinatus",
+      "layer": "muscle",
+      "region": "shoulder",
+      "side": "右",
+      "description": "位于肩胛冈下窝，由肩胛骨后面向肱骨近端外侧延伸。",
+      "vertexCount": 743,
+      "triangleCount": 866,
+      "bounds": {
+        "min": [
+          -0.18905000000000002,
+          1.20653,
+          -0.00366613
+        ],
+        "max": [
+          -0.060258400000000004,
+          1.33097,
+          0.077087
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA32547",
+          "sourceFile": "FJ1500.obj",
+          "nameEn": "right infraspinatus muscle",
+          "representationId": "BP4797",
+          "triangleCount": 866
+        }
+      ]
+    },
+    {
+      "itemId": "MU-206",
+      "node": "FMA32553",
+      "fmaId": "FMA32553",
+      "name": "小圆肌",
+      "nameEn": "Right teres minor",
+      "layer": "muscle",
+      "region": "shoulder",
+      "side": "右",
+      "description": "沿肩胛骨外侧缘，位于冈下肌下方、大圆肌上方。",
+      "vertexCount": 392,
+      "triangleCount": 506,
+      "bounds": {
+        "min": [
+          -0.190554,
+          1.2205599999999999,
+          0.012406200000000001
+        ],
+        "max": [
+          -0.105409,
+          1.31692,
+          0.0803106
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA32553",
+          "sourceFile": "FJ1508.obj",
+          "nameEn": "right teres minor",
+          "representationId": "BP4793",
+          "triangleCount": 506
+        }
+      ]
+    },
+    {
+      "itemId": "MU-208",
+      "node": "FMA32551",
+      "fmaId": "FMA32551",
+      "name": "大圆肌",
+      "nameEn": "Right teres major",
+      "layer": "muscle",
+      "region": "shoulder",
+      "side": "右",
+      "description": "从肩胛骨下部延伸至肱骨近端，位置较小圆肌偏下。",
+      "vertexCount": 1044,
+      "triangleCount": 1042,
+      "bounds": {
+        "min": [
+          -0.172209,
+          1.18965,
+          -0.00155565
+        ],
+        "max": [
+          -0.0861425,
+          1.28535,
+          0.0795569
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA32551",
+          "sourceFile": "FJ1507.obj",
+          "nameEn": "right teres major",
+          "representationId": "BP4789",
+          "triangleCount": 1042
+        }
+      ]
+    },
+    {
+      "itemId": "MU-210",
+      "node": "FMA13414",
+      "fmaId": "FMA13414",
+      "name": "肩胛下肌",
+      "nameEn": "Right subscapularis",
+      "layer": "muscle",
+      "region": "shoulder",
+      "side": "右",
+      "description": "覆盖肩胛骨肋面的肩胛下窝，肌腱向肱骨近端前方延伸。",
+      "vertexCount": 2775,
+      "triangleCount": 2092,
+      "bounds": {
+        "min": [
+          -0.166117,
+          1.19516,
+          0.0027578299999999997
+        ],
+        "max": [
+          -0.06318220000000001,
+          1.3248,
+          0.09995470000000001
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA13414",
+          "sourceFile": "FJ1504.obj",
+          "nameEn": "right subscapularis",
+          "representationId": "BP4795",
+          "triangleCount": 2092
+        }
+      ]
+    },
+    {
+      "itemId": "MU-212",
+      "node": "MU-212",
+      "fmaId": null,
+      "name": "肱二头肌",
+      "nameEn": "Right biceps brachii",
+      "layer": "muscle",
+      "region": "upper-arm",
+      "side": "右",
+      "description": "位于上臂前侧，选中时显示长头和短头的源网格。",
+      "vertexCount": 2792,
+      "triangleCount": 3282,
+      "bounds": {
+        "min": [
+          -0.22986,
+          0.9940720000000001,
+          0.06780889999999999
+        ],
+        "max": [
+          -0.135237,
+          1.33942,
+          0.109292
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA37684",
+          "sourceFile": "FJ1512.obj",
+          "nameEn": "short head of right biceps brachii",
+          "representationId": "BP5558",
+          "triangleCount": 1856
+        },
+        {
+          "fmaId": "FMA37686",
+          "sourceFile": "FJ1478.obj",
+          "nameEn": "long head of right biceps brachii",
+          "representationId": "BP5566",
+          "triangleCount": 1426
+        }
+      ]
+    },
+    {
+      "itemId": "MU-214",
+      "node": "FMA37668",
+      "fmaId": "FMA37668",
+      "name": "肱肌",
+      "nameEn": "Right brachialis",
+      "layer": "muscle",
+      "region": "upper-arm",
+      "side": "右",
+      "description": "位于肱二头肌深面，从肱骨前面延伸至尺骨近端。",
+      "vertexCount": 1266,
+      "triangleCount": 1746,
+      "bounds": {
+        "min": [
+          -0.23512100000000002,
+          0.995361,
+          0.0605697
+        ],
+        "max": [
+          -0.176385,
+          1.2202000000000002,
+          0.086396
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA37668",
+          "sourceFile": "FJ1486.obj",
+          "nameEn": "right brachialis",
+          "representationId": "BP4807",
+          "triangleCount": 1746
+        }
+      ]
+    },
+    {
+      "itemId": "MU-216",
+      "node": "FMA37665",
+      "fmaId": "FMA37665",
+      "name": "喙肱肌",
+      "nameEn": "Right coracobrachialis",
+      "layer": "muscle",
+      "region": "upper-arm",
+      "side": "右",
+      "description": "从肩胛骨喙突延伸至肱骨内侧。",
+      "vertexCount": 451,
+      "triangleCount": 444,
+      "bounds": {
+        "min": [
+          -0.18942599999999998,
+          1.1701300000000001,
+          0.0668605
+        ],
+        "max": [
+          -0.13015100000000002,
+          1.3278699999999999,
+          0.106175
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA37665",
+          "sourceFile": "FJ1488.obj",
+          "nameEn": "right coracobrachialis",
+          "representationId": "BP4805",
+          "triangleCount": 444
+        }
+      ]
+    },
+    {
+      "itemId": "MU-218",
+      "node": "MU-218",
+      "fmaId": null,
+      "name": "肱三头肌",
+      "nameEn": "Right triceps brachii",
+      "layer": "muscle",
+      "region": "upper-arm",
+      "side": "右",
+      "description": "位于上臂后侧，选中时显示内侧头、外侧头和长头的源网格。",
+      "vertexCount": 3403,
+      "triangleCount": 5026,
+      "bounds": {
+        "min": [
+          -0.228005,
+          1.02935,
+          0.0187595
+        ],
+        "max": [
+          -0.134691,
+          1.30075,
+          0.07187990000000001
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA37695",
+          "sourceFile": "FJ1480.obj",
+          "nameEn": "medial head of right triceps brachii",
+          "representationId": "BP5562",
+          "triangleCount": 832
+        },
+        {
+          "fmaId": "FMA37697",
+          "sourceFile": "FJ1477.obj",
+          "nameEn": "lateral head of right triceps brachii",
+          "representationId": "BP5550",
+          "triangleCount": 2606
+        },
+        {
+          "fmaId": "FMA37699",
+          "sourceFile": "FJ1479.obj",
+          "nameEn": "long head of right triceps brachii",
+          "representationId": "BP5564",
+          "triangleCount": 1588
+        }
+      ]
+    },
+    {
+      "itemId": "MU-220",
+      "node": "FMA37705",
+      "fmaId": "FMA37705",
+      "name": "肘肌",
+      "nameEn": "Right anconeus",
+      "layer": "muscle",
+      "region": "upper-arm",
+      "side": "右",
+      "description": "小片肌位于肘后外侧，介于肱骨外上髁与尺骨近端之间。",
+      "vertexCount": 1105,
+      "triangleCount": 1278,
+      "bounds": {
+        "min": [
+          -0.22930799999999998,
+          0.9595330000000001,
+          0.0418221
+        ],
+        "max": [
+          -0.20633600000000002,
+          1.06089,
+          0.06701800000000001
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA37705",
+          "sourceFile": "FJ1485.obj",
+          "nameEn": "right anconeus",
+          "representationId": "BP4802",
+          "triangleCount": 1278
+        }
+      ]
+    },
+    {
+      "itemId": "MU-222",
+      "node": "FMA38486",
+      "fmaId": "FMA38486",
+      "name": "肱桡肌",
+      "nameEn": "Right brachioradialis",
+      "layer": "muscle",
+      "region": "forearm",
+      "side": "右",
+      "description": "沿前臂桡侧走行，从肱骨外侧向桡骨远端延伸。",
+      "vertexCount": 3270,
+      "triangleCount": 4874,
+      "bounds": {
+        "min": [
+          -0.280586,
+          0.809712,
+          0.055824399999999996
+        ],
+        "max": [
+          -0.20815899999999998,
+          1.14761,
+          0.122878
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA38486",
+          "sourceFile": "FJ1487.obj",
+          "nameEn": "right brachioradialis",
+          "representationId": "BP4833",
+          "triangleCount": 4874
+        }
+      ]
+    },
+    {
+      "itemId": "MU-224",
+      "node": "MU-224",
+      "fmaId": null,
+      "name": "旋前圆肌",
+      "nameEn": "Right pronator teres",
+      "layer": "muscle",
+      "region": "forearm",
+      "side": "右",
+      "description": "位于近端前臂前侧，选中时显示肱骨头和尺骨头的源网格。",
+      "vertexCount": 2379,
+      "triangleCount": 2886,
+      "bounds": {
+        "min": [
+          -0.257321,
+          0.916652,
+          0.0676887
+        ],
+        "max": [
+          -0.187418,
+          1.0653800000000002,
+          0.102553
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA38560",
+          "sourceFile": "FJ1474.obj",
+          "nameEn": "humeral head of right pronator teres",
+          "representationId": "BP5568",
+          "triangleCount": 1846
+        },
+        {
+          "fmaId": "FMA38562",
+          "sourceFile": "FJ1516.obj",
+          "nameEn": "ulnar head of right pronator teres",
+          "representationId": "BP5552",
+          "triangleCount": 1040
+        }
+      ]
+    },
+    {
+      "itemId": "MU-226",
+      "node": "FMA38460",
+      "fmaId": "FMA38460",
+      "name": "桡侧腕屈肌",
+      "nameEn": "Right flexor carpi radialis",
+      "layer": "muscle",
+      "region": "forearm",
+      "side": "右",
+      "description": "位于前臂掌侧偏桡侧，肌腱通向腕掌侧。",
+      "vertexCount": 819,
+      "triangleCount": 1148,
+      "bounds": {
+        "min": [
+          -0.272111,
+          0.780697,
+          0.0708677
+        ],
+        "max": [
+          -0.18436000000000002,
+          1.05748,
+          0.136406
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA38460",
+          "sourceFile": "FJ1496.obj",
+          "nameEn": "right flexor carpi radialis",
+          "representationId": "BP4841",
+          "triangleCount": 1148
+        }
+      ]
+    },
+    {
+      "itemId": "MU-228",
+      "node": "FMA38463",
+      "fmaId": "FMA38463",
+      "name": "掌长肌",
+      "nameEn": "Right palmaris longus",
+      "layer": "muscle",
+      "region": "forearm",
+      "side": "右",
+      "description": "该成人参考体有此肌，位于前臂掌侧浅层。",
+      "vertexCount": 4471,
+      "triangleCount": 4968,
+      "bounds": {
+        "min": [
+          -0.29062,
+          0.733007,
+          0.07160939999999999
+        ],
+        "max": [
+          -0.179428,
+          1.0538,
+          0.14969200000000002
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA38463",
+          "sourceFile": "FJ1502.obj",
+          "nameEn": "right palmaris longus",
+          "representationId": "BP4839",
+          "triangleCount": 4968
+        }
+      ]
+    },
+    {
+      "itemId": "MU-240",
+      "node": "FMA38495",
+      "fmaId": "FMA38495",
+      "name": "桡侧腕长伸肌",
+      "nameEn": "Right extensor carpi radialis longus",
+      "layer": "muscle",
+      "region": "forearm",
+      "side": "右",
+      "description": "位于前臂桡侧伸肌群，近端起自肱骨外侧髁上嵴。",
+      "vertexCount": 1696,
+      "triangleCount": 2474,
+      "bounds": {
+        "min": [
+          -0.277863,
+          0.7791440000000001,
+          0.0532059
+        ],
+        "max": [
+          -0.220086,
+          1.10161,
+          0.120979
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA38495",
+          "sourceFile": "FJ1490.obj",
+          "nameEn": "right extensor carpi radialis longus",
+          "representationId": "BP4831",
+          "triangleCount": 2474
+        }
+      ]
+    },
+    {
+      "itemId": "MU-242",
+      "node": "FMA38498",
+      "fmaId": "FMA38498",
+      "name": "桡侧腕短伸肌",
+      "nameEn": "Right extensor carpi radialis brevis",
+      "layer": "muscle",
+      "region": "forearm",
+      "side": "右",
+      "description": "位于桡侧腕长伸肌附近，近端起自肱骨外上髁区。",
+      "vertexCount": 1564,
+      "triangleCount": 2098,
+      "bounds": {
+        "min": [
+          -0.272638,
+          0.7760549999999999,
+          0.0502609
+        ],
+        "max": [
+          -0.228364,
+          1.07871,
+          0.115743
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA38498",
+          "sourceFile": "FJ1489.obj",
+          "nameEn": "right extensor carpi radialis brevis",
+          "representationId": "BP4823",
+          "triangleCount": 2098
+        }
+      ]
+    },
+    {
+      "itemId": "MU-250",
+      "node": "FMA38513",
+      "fmaId": "FMA38513",
+      "name": "旋后肌",
+      "nameEn": "Right supinator",
+      "layer": "muscle",
+      "region": "forearm",
+      "side": "右",
+      "description": "位于前臂近端深层，围绕桡骨近端。",
+      "vertexCount": 2368,
+      "triangleCount": 3110,
+      "bounds": {
+        "min": [
+          -0.254094,
+          0.932534,
+          0.0562606
+        ],
+        "max": [
+          -0.222361,
+          1.05638,
+          0.0905488
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA38513",
+          "sourceFile": "FJ1505.obj",
+          "nameEn": "right supinator",
+          "representationId": "BP4814",
+          "triangleCount": 3110
+        }
+      ]
+    },
+    {
+      "itemId": "JT-081",
+      "node": "FMA23707",
+      "fmaId": "FMA23707",
+      "name": "前臂骨间膜",
+      "nameEn": "Interosseous membrane of right forearm",
+      "layer": "joint",
+      "region": "forearm",
+      "side": "右",
+      "description": "连接桡骨与尺骨骨干之间的纤维性膜。",
+      "vertexCount": 1647,
+      "triangleCount": 1588,
+      "bounds": {
+        "min": [
+          -0.250676,
+          0.821472,
+          0.0701171
+        ],
+        "max": [
+          -0.228945,
+          0.9777899999999999,
+          0.11823600000000001
+        ]
+      },
+      "sourceParts": [
+        {
+          "fmaId": "FMA23707",
+          "sourceFile": "FJ1476.obj",
+          "nameEn": "interosseous membrane of right forearm",
+          "representationId": "BP4651",
+          "triangleCount": 1588
+        }
+      ]
+    }
+  ]
+}

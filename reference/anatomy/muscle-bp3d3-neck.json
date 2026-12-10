@@ -1,0 +1,572 @@
+{
+  "sourceArchiveSha256": "2125f6d761b14ead4ee64f71713f56f3f0f29982693ff20aac63474470cb92f4",
+  "registration": {
+    "kind": "Targeted anterior cervical reference alignment",
+    "targetFrame": "BP3D4-GLB-v1",
+    "targetSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+    "sides": {
+      "右": {
+        "sourceToFrame": [
+          0.0010266045072738767,
+          -0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.00011173006183615453,
+          0.0010205063486510646,
+          -0.05226024502975952,
+          0.0,
+          -0.0010205063486510646,
+          -0.0001117300618361545,
+          0.15022581972743468,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "MU-065",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46283",
+          "nameEn": "superior oblique part of right longus colli",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46283.obj",
+          "vertexCount": 2031,
+          "triangleCount": 2334
+        },
+        {
+          "fmaId": "FMA46285",
+          "nameEn": "vertical intermediate part of right longus colli",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46285.obj",
+          "vertexCount": 2715,
+          "triangleCount": 3486
+        },
+        {
+          "fmaId": "FMA46287",
+          "nameEn": "inferior oblique part of right longus colli",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46287.obj",
+          "vertexCount": 1867,
+          "triangleCount": 2234
+        }
+      ],
+      "registrationEvidence": {
+        "method": "Targeted anterior cervical and upper thoracic fit, compared against actual same-frame contralateral subdivisions",
+        "audit": {
+          "method": "C1–T3 constrained sagittal similarity, using anterior portion centroids and bbox midpoint; no translation along left/right, no yaw/roll",
+          "matrixFromBodyParts3NominalGlb": [
+            [
+              1.0266045072738768,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0205063486510646,
+              0.11173006183615453,
+              -0.05226024502975952
+            ],
+            [
+              0.0,
+              -0.1117300618361545,
+              1.0205063486510646,
+              0.15022581972743468
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "training": [
+            "C2",
+            "C4",
+            "C6",
+            "T1",
+            "T3"
+          ],
+          "trainingRmsMm": 2.42,
+          "trainingMaxMm": 3.997,
+          "heldOut": {
+            "C1": {
+              "fmaId": "FMA12519",
+              "patchAnchorResidualsMm": [
+                3.625,
+                2.958
+              ],
+              "patchBidirectionalNearestVertices": {
+                "medianMm": 2.275,
+                "p90Mm": 3.465,
+                "p95Mm": 4.049,
+                "within2mmPct": 38.5,
+                "within3mmPct": 80.0,
+                "within5mmPct": 97.5
+              }
+            },
+            "C3": {
+              "fmaId": "FMA12521",
+              "patchAnchorResidualsMm": [
+                5.658,
+                1.399
+              ],
+              "patchBidirectionalNearestVertices": {
+                "medianMm": 1.697,
+                "p90Mm": 3.089,
+                "p95Mm": 3.916,
+                "within2mmPct": 64.4,
+                "within3mmPct": 88.2,
+                "within5mmPct": 96.9
+              }
+            },
+            "C5": {
+              "fmaId": "FMA12523",
+              "patchAnchorResidualsMm": [
+                3.157,
+                1.782
+              ],
+              "patchBidirectionalNearestVertices": {
+                "medianMm": 1.217,
+                "p90Mm": 2.201,
+                "p95Mm": 2.567,
+                "within2mmPct": 83.5,
+                "within3mmPct": 97.8,
+                "within5mmPct": 99.5
+              }
+            },
+            "C7": {
+              "fmaId": "FMA12525",
+              "patchAnchorResidualsMm": [
+                3.472,
+                1.398
+              ],
+              "patchBidirectionalNearestVertices": {
+                "medianMm": 1.982,
+                "p90Mm": 3.095,
+                "p95Mm": 3.889,
+                "within2mmPct": 50.4,
+                "within3mmPct": 88.8,
+                "within5mmPct": 99.0
+              }
+            },
+            "T2": {
+              "fmaId": "FMA9187",
+              "patchAnchorResidualsMm": [
+                2.708,
+                2.913
+              ],
+              "patchBidirectionalNearestVertices": {
+                "medianMm": 2.341,
+                "p90Mm": 3.8,
+                "p95Mm": 4.127,
+                "within2mmPct": 38.8,
+                "within3mmPct": 71.1,
+                "within5mmPct": 98.1
+              }
+            }
+          },
+          "heads": {
+            "longusSuperior": {
+              "rightSourceMm": {
+                "minMm": [
+                  -25.868,
+                  1418.37,
+                  86.882
+                ],
+                "maxMm": [
+                  -3.535,
+                  1482.75,
+                  100.399
+                ],
+                "extentMm": [
+                  22.333,
+                  64.38,
+                  13.517
+                ],
+                "rightOfMidlinePct": 100.0
+              },
+              "transformedMm": {
+                "minMm": [
+                  -26.556,
+                  1405.329,
+                  76.133
+                ],
+                "maxMm": [
+                  -3.629,
+                  1471.938,
+                  87.809
+                ],
+                "extentMm": [
+                  22.927,
+                  66.608,
+                  11.676
+                ],
+                "rightOfMidlinePct": 100.0
+              },
+              "nativeLeftReflectedMm": {
+                "minMm": [
+                  -24.698,
+                  1404.84,
+                  73.953
+                ],
+                "maxMm": [
+                  0.542,
+                  1471.96,
+                  90.804
+                ],
+                "extentMm": [
+                  25.24,
+                  67.12,
+                  16.851
+                ],
+                "rightOfMidlinePct": 96.2
+              },
+              "versusSameVersionMirrored": {
+                "medianMm": 0.918,
+                "p90Mm": 1.337,
+                "p95Mm": 1.478,
+                "within2mmPct": 99.2,
+                "within3mmPct": 100.0,
+                "within5mmPct": 100.0
+              },
+              "versusAtlasMirroredNativeLeft": {
+                "medianMm": 1.494,
+                "p90Mm": 3.002,
+                "p95Mm": 3.528,
+                "within2mmPct": 67.6,
+                "within3mmPct": 89.9,
+                "within5mmPct": 100.0
+              },
+              "longitudinalThirds": [
+                {
+                  "index": 0,
+                  "yIntervalMm": [
+                    1404.84,
+                    1427.213
+                  ],
+                  "counts": [
+                    231,
+                    284
+                  ],
+                  "versusAtlasMirroredNativeLeft": {
+                    "medianMm": 1.21,
+                    "p90Mm": 2.238,
+                    "p95Mm": 2.765,
+                    "within2mmPct": 83.9,
+                    "within3mmPct": 96.1,
+                    "within5mmPct": 100.0
+                  }
+                },
+                {
+                  "index": 1,
+                  "yIntervalMm": [
+                    1427.213,
+                    1449.587
+                  ],
+                  "counts": [
+                    435,
+                    447
+                  ],
+                  "versusAtlasMirroredNativeLeft": {
+                    "medianMm": 1.504,
+                    "p90Mm": 2.611,
+                    "p95Mm": 3.009,
+                    "within2mmPct": 72.0,
+                    "within3mmPct": 94.8,
+                    "within5mmPct": 100.0
+                  }
+                },
+                {
+                  "index": 2,
+                  "yIntervalMm": [
+                    1449.587,
+                    1471.96
+                  ],
+                  "counts": [
+                    497,
+                    371
+                  ],
+                  "versusAtlasMirroredNativeLeft": {
+                    "medianMm": 1.888,
+                    "p90Mm": 3.584,
+                    "p95Mm": 4.194,
+                    "within2mmPct": 52.6,
+                    "within3mmPct": 81.2,
+                    "within5mmPct": 100.0
+                  }
+                }
+              ]
+            },
+            "longusVertical": {
+              "rightSourceMm": {
+                "minMm": [
+                  -15.047,
+                  1352.42,
+                  78.278
+                ],
+                "maxMm": [
+                  -1.856,
+                  1481.14,
+                  102.46
+                ],
+                "extentMm": [
+                  13.191,
+                  128.72,
+                  24.182
+                ],
+                "rightOfMidlinePct": 100.0
+              },
+              "transformedMm": {
+                "minMm": [
+                  -15.447,
+                  1336.647,
+                  78.997
+                ],
+                "maxMm": [
+                  -1.905,
+                  1470.425,
+                  93.541
+                ],
+                "extentMm": [
+                  13.542,
+                  133.778,
+                  14.545
+                ],
+                "rightOfMidlinePct": 100.0
+              },
+              "nativeLeftReflectedMm": {
+                "minMm": [
+                  -14.837,
+                  1333.56,
+                  75.392
+                ],
+                "maxMm": [
+                  0.331,
+                  1471.28,
+                  92.053
+                ],
+                "extentMm": [
+                  15.168,
+                  137.72,
+                  16.66
+                ],
+                "rightOfMidlinePct": 98.9
+              },
+              "versusSameVersionMirrored": {
+                "medianMm": 0.923,
+                "p90Mm": 1.407,
+                "p95Mm": 1.621,
+                "within2mmPct": 98.9,
+                "within3mmPct": 100.0,
+                "within5mmPct": 100.0
+              },
+              "versusAtlasMirroredNativeLeft": {
+                "medianMm": 1.282,
+                "p90Mm": 2.476,
+                "p95Mm": 2.811,
+                "within2mmPct": 79.5,
+                "within3mmPct": 96.1,
+                "within5mmPct": 99.6
+              },
+              "longitudinalThirds": [
+                {
+                  "index": 0,
+                  "yIntervalMm": [
+                    1333.56,
+                    1379.467
+                  ],
+                  "counts": [
+                    508,
+                    448
+                  ],
+                  "versusAtlasMirroredNativeLeft": {
+                    "medianMm": 1.214,
+                    "p90Mm": 2.885,
+                    "p95Mm": 3.505,
+                    "within2mmPct": 80.0,
+                    "within3mmPct": 91.0,
+                    "within5mmPct": 98.7
+                  }
+                },
+                {
+                  "index": 1,
+                  "yIntervalMm": [
+                    1379.467,
+                    1425.373
+                  ],
+                  "counts": [
+                    611,
+                    412
+                  ],
+                  "versusAtlasMirroredNativeLeft": {
+                    "medianMm": 1.095,
+                    "p90Mm": 1.83,
+                    "p95Mm": 2.115,
+                    "within2mmPct": 93.5,
+                    "within3mmPct": 99.8,
+                    "within5mmPct": 100.0
+                  }
+                },
+                {
+                  "index": 2,
+                  "yIntervalMm": [
+                    1425.373,
+                    1471.28
+                  ],
+                  "counts": [
+                    624,
+                    643
+                  ],
+                  "versusAtlasMirroredNativeLeft": {
+                    "medianMm": 1.524,
+                    "p90Mm": 2.586,
+                    "p95Mm": 2.767,
+                    "within2mmPct": 67.7,
+                    "within3mmPct": 96.6,
+                    "within5mmPct": 100.0
+                  }
+                }
+              ]
+            },
+            "longusInferior": {
+              "rightSourceMm": {
+                "minMm": [
+                  -24.752,
+                  1330.34,
+                  69.437
+                ],
+                "maxMm": [
+                  -4.307,
+                  1403.76,
+                  91.337
+                ],
+                "extentMm": [
+                  20.445,
+                  73.42,
+                  21.899
+                ],
+                "rightOfMidlinePct": 100.0
+              },
+              "transformedMm": {
+                "minMm": [
+                  -25.41,
+                  1313.21,
+                  72.297
+                ],
+                "maxMm": [
+                  -4.422,
+                  1390.324,
+                  87.727
+                ],
+                "extentMm": [
+                  20.989,
+                  77.114,
+                  15.43
+                ],
+                "rightOfMidlinePct": 100.0
+              },
+              "nativeLeftReflectedMm": {
+                "minMm": [
+                  -23.65,
+                  1311.78,
+                  69.217
+                ],
+                "maxMm": [
+                  -2.204,
+                  1391.37,
+                  90.16
+                ],
+                "extentMm": [
+                  21.445,
+                  79.59,
+                  20.944
+                ],
+                "rightOfMidlinePct": 100.0
+              },
+              "versusSameVersionMirrored": {
+                "medianMm": 0.939,
+                "p90Mm": 1.422,
+                "p95Mm": 1.602,
+                "within2mmPct": 98.9,
+                "within3mmPct": 100.0,
+                "within5mmPct": 100.0
+              },
+              "versusAtlasMirroredNativeLeft": {
+                "medianMm": 1.797,
+                "p90Mm": 3.474,
+                "p95Mm": 4.003,
+                "within2mmPct": 57.3,
+                "within3mmPct": 82.8,
+                "within5mmPct": 99.5
+              },
+              "longitudinalThirds": [
+                {
+                  "index": 0,
+                  "yIntervalMm": [
+                    1311.78,
+                    1338.31
+                  ],
+                  "counts": [
+                    390,
+                    339
+                  ],
+                  "versusAtlasMirroredNativeLeft": {
+                    "medianMm": 1.94,
+                    "p90Mm": 3.705,
+                    "p95Mm": 4.111,
+                    "within2mmPct": 51.7,
+                    "within3mmPct": 83.1,
+                    "within5mmPct": 98.9
+                  }
+                },
+                {
+                  "index": 1,
+                  "yIntervalMm": [
+                    1338.31,
+                    1364.84
+                  ],
+                  "counts": [
+                    273,
+                    407
+                  ],
+                  "versusAtlasMirroredNativeLeft": {
+                    "medianMm": 2.293,
+                    "p90Mm": 3.678,
+                    "p95Mm": 4.153,
+                    "within2mmPct": 40.6,
+                    "within3mmPct": 71.3,
+                    "within5mmPct": 100.0
+                  }
+                },
+                {
+                  "index": 2,
+                  "yIntervalMm": [
+                    1364.84,
+                    1391.37
+                  ],
+                  "counts": [
+                    456,
+                    236
+                  ],
+                  "versusAtlasMirroredNativeLeft": {
+                    "medianMm": 1.436,
+                    "p90Mm": 2.465,
+                    "p95Mm": 3.42,
+                    "within2mmPct": 78.9,
+                    "within3mmPct": 93.2,
+                    "within5mmPct": 98.1
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

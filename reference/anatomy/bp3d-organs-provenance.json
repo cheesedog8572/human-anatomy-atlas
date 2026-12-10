@@ -1,0 +1,154 @@
+{
+  "bodypartsArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+  "sourceToAtlas": [
+    0.001,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.001,
+    0,
+    0,
+    -0.001,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "liverSegmentVIIReview": {
+    "excludedMesh": "FJ2409.obj",
+    "sourceConcept": "FMA15745",
+    "checkedAgainstSegmentVI": "FJ2822.obj",
+    "nearestVertexMedianMm": 0.8422007599141491,
+    "nearestVertexP95Mm": 5.191187115238993,
+    "reason": "Published VII mesh overlaps inferior segment VI; retain separately identified HRA VII reference for the task."
+  },
+  "liverOverallPartNames": [
+    "FJ2816.obj",
+    "FJ2818.obj",
+    "FJ2819.obj",
+    "FJ2820.obj",
+    "FJ2821.obj",
+    "FJ2822.obj",
+    "FJ2823.obj",
+    "FJ2824.obj"
+  ],
+  "liverSegmentIVReview": "Source contains an undivided IV mesh. Leave separate HRA IVa/IVb references linked.",
+  "liverSuperiorReview": "Published VIII concept has two regional surfaces; include both in the whole overview and retain separate HRA VIII reference.",
+  "models": {
+    "DI-073": [
+      "FJ2816.obj"
+    ],
+    "DI-074": [
+      "FJ2818.obj"
+    ],
+    "DI-075": [
+      "FJ2819.obj"
+    ],
+    "ORG-LIVER-SEG-IV": [
+      "FJ2820.obj"
+    ],
+    "DI-078": [
+      "FJ2821.obj"
+    ],
+    "DI-079": [
+      "FJ2822.obj"
+    ],
+    "ORG-LIVER": [
+      "FJ2816.obj",
+      "FJ2818.obj",
+      "FJ2819.obj",
+      "FJ2820.obj",
+      "FJ2821.obj",
+      "FJ2822.obj",
+      "FJ2823.obj",
+      "FJ2824.obj"
+    ],
+    "DI-085": [
+      "FJ3096.obj"
+    ],
+    "DI-086": [
+      "FJ3123.obj"
+    ],
+    "ORG-LIVER-PORTAL-L": [
+      "FJ1893.obj",
+      "FJ2404.obj",
+      "FJ3102.obj",
+      "FJ3124.obj",
+      "FJ3125.obj",
+      "FJ3126.obj",
+      "FJ3127.obj",
+      "FJ3128.obj"
+    ],
+    "ORG-LIVER-PORTAL-R": [
+      "FJ1913.obj",
+      "FJ1914.obj",
+      "FJ2405.obj",
+      "FJ3073.obj",
+      "FJ3074.obj",
+      "FJ3111.obj",
+      "FJ3112.obj",
+      "FJ3113.obj",
+      "FJ3122.obj"
+    ],
+    "ORG-LIVER-HEPATIC-VEINS": [
+      "FJ2415.obj",
+      "FJ2416.obj",
+      "FJ3083.obj",
+      "FJ3086.obj"
+    ],
+    "ORG-LIVER-ARTERIAL-TREE": [
+      "FJ1916.obj",
+      "FJ3075.obj",
+      "FJ3076.obj",
+      "FJ3077.obj",
+      "FJ3091.obj",
+      "FJ3092.obj",
+      "FJ3093.obj",
+      "FJ3095.obj",
+      "FJ3106.obj",
+      "FJ3107.obj",
+      "FJ3114.obj",
+      "FJ3115.obj",
+      "FJ3116.obj",
+      "FJ3117.obj"
+    ],
+    "ORG-LIVER-BILIARY-TREE": [
+      "FJ1883.obj",
+      "FJ3071.obj",
+      "FJ3072.obj",
+      "FJ3088.obj",
+      "FJ3089.obj",
+      "FJ3090.obj",
+      "FJ3103.obj",
+      "FJ3104.obj",
+      "FJ3105.obj",
+      "FJ3108.obj",
+      "FJ3109.obj",
+      "FJ3110.obj"
+    ],
+    "ORG-EYE-L": [
+      "FJ1289.obj",
+      "FJ1317.obj"
+    ],
+    "SE-015": [
+      "FJ1331.obj"
+    ],
+    "SE-017": [
+      "FJ1282.obj"
+    ],
+    "ORG-EYE-R": [
+      "FJ1340.obj",
+      "FJ1368.obj"
+    ],
+    "SE-016": [
+      "FJ1382.obj"
+    ],
+    "SE-018": [
+      "FJ1332.obj"
+    ]
+  }
+}

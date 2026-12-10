@@ -1,0 +1,1910 @@
+[
+  {
+    "id": "JT-001",
+    "nameZh": "C2–C3 椎间盘",
+    "nameEn": "C2–C3 intervertebral disc",
+    "region": "背部",
+    "subgroup": "颈段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "C2–C3 intervertebral disk",
+      "C2-C3 intervertebral disc",
+      "Intervertebral disk of axis"
+    ]
+  },
+  {
+    "id": "JT-002",
+    "nameZh": "C3–C4 椎间盘",
+    "nameEn": "C3–C4 intervertebral disc",
+    "region": "背部",
+    "subgroup": "颈段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "C3–C4 intervertebral disk",
+      "C3-C4 intervertebral disc",
+      "Intervertebral disk of third cervical vertebra"
+    ]
+  },
+  {
+    "id": "JT-003",
+    "nameZh": "C4–C5 椎间盘",
+    "nameEn": "C4–C5 intervertebral disc",
+    "region": "背部",
+    "subgroup": "颈段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "C4–C5 intervertebral disk",
+      "C4-C5 intervertebral disc",
+      "Intervertebral disk of fourth cervical vertebra"
+    ]
+  },
+  {
+    "id": "JT-004",
+    "nameZh": "C5–C6 椎间盘",
+    "nameEn": "C5–C6 intervertebral disc",
+    "region": "背部",
+    "subgroup": "颈段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "C5–C6 intervertebral disk",
+      "C5-C6 intervertebral disc",
+      "Intervertebral disk of fifth cervical vertebra"
+    ]
+  },
+  {
+    "id": "JT-005",
+    "nameZh": "C6–C7 椎间盘",
+    "nameEn": "C6–C7 intervertebral disc",
+    "region": "背部",
+    "subgroup": "颈段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "C6–C7 intervertebral disk",
+      "C6-C7 intervertebral disc",
+      "Intervertebral disk of sixth cervical vertebra"
+    ]
+  },
+  {
+    "id": "JT-006",
+    "nameZh": "C7–T1 椎间盘",
+    "nameEn": "C7–T1 intervertebral disc",
+    "region": "背部",
+    "subgroup": "颈段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "C7–T1 intervertebral disk",
+      "C7-T1 intervertebral disc",
+      "Intervertebral disk of seventh cervical vertebra"
+    ]
+  },
+  {
+    "id": "JT-007",
+    "nameZh": "T1–T2 椎间盘",
+    "nameEn": "T1–T2 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T1–T2 intervertebral disk",
+      "T1-T2 intervertebral disc",
+      "Intervertebral disk of first thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-008",
+    "nameZh": "T2–T3 椎间盘",
+    "nameEn": "T2–T3 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T2–T3 intervertebral disk",
+      "T2-T3 intervertebral disc",
+      "Intervertebral disk of second thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-009",
+    "nameZh": "T3–T4 椎间盘",
+    "nameEn": "T3–T4 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T3–T4 intervertebral disk",
+      "T3-T4 intervertebral disc",
+      "Intervertebral disk of third thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-010",
+    "nameZh": "T4–T5 椎间盘",
+    "nameEn": "T4–T5 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T4–T5 intervertebral disk",
+      "T4-T5 intervertebral disc",
+      "Intervertebral disk of fourth thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-011",
+    "nameZh": "T5–T6 椎间盘",
+    "nameEn": "T5–T6 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T5–T6 intervertebral disk",
+      "T5-T6 intervertebral disc",
+      "Intervertebral disk of fifth thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-012",
+    "nameZh": "T6–T7 椎间盘",
+    "nameEn": "T6–T7 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T6–T7 intervertebral disk",
+      "T6-T7 intervertebral disc",
+      "Intervertebral disk of sixth thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-013",
+    "nameZh": "T7–T8 椎间盘",
+    "nameEn": "T7–T8 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T7–T8 intervertebral disk",
+      "T7-T8 intervertebral disc",
+      "Intervertebral disk of seventh thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-014",
+    "nameZh": "T8–T9 椎间盘",
+    "nameEn": "T8–T9 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T8–T9 intervertebral disk",
+      "T8-T9 intervertebral disc",
+      "Intervertebral disk of eighth thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-015",
+    "nameZh": "T9–T10 椎间盘",
+    "nameEn": "T9–T10 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T9–T10 intervertebral disk",
+      "T9-T10 intervertebral disc",
+      "Intervertebral disk of ninth thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-016",
+    "nameZh": "T10–T11 椎间盘",
+    "nameEn": "T10–T11 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T10–T11 intervertebral disk",
+      "T10-T11 intervertebral disc",
+      "Intervertebral disk of tenth thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-017",
+    "nameZh": "T11–T12 椎间盘",
+    "nameEn": "T11–T12 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T11–T12 intervertebral disk",
+      "T11-T12 intervertebral disc",
+      "Intervertebral disk of eleventh thoracic vertebra"
+    ]
+  },
+  {
+    "id": "JT-018",
+    "nameZh": "T12–L1 椎间盘",
+    "nameEn": "T12–L1 intervertebral disc",
+    "region": "背部",
+    "subgroup": "胸段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "T12–L1 intervertebral disk",
+      "T12-L1 intervertebral disc",
+      "Intervertebral disk"
+    ]
+  },
+  {
+    "id": "JT-019",
+    "nameZh": "L1–L2 椎间盘",
+    "nameEn": "L1–L2 intervertebral disc",
+    "region": "背部",
+    "subgroup": "腰段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "L1–L2 intervertebral disk",
+      "L1-L2 intervertebral disc",
+      "Intervertebral disk of first lumbar vertebra"
+    ]
+  },
+  {
+    "id": "JT-020",
+    "nameZh": "L2–L3 椎间盘",
+    "nameEn": "L2–L3 intervertebral disc",
+    "region": "背部",
+    "subgroup": "腰段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "L2–L3 intervertebral disk",
+      "L2-L3 intervertebral disc",
+      "Intervertebral disk of second lumbar vertebra"
+    ]
+  },
+  {
+    "id": "JT-021",
+    "nameZh": "L3–L4 椎间盘",
+    "nameEn": "L3–L4 intervertebral disc",
+    "region": "背部",
+    "subgroup": "腰段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "L3–L4 intervertebral disk",
+      "L3-L4 intervertebral disc",
+      "Intervertebral disk of third lumbar vertebra"
+    ]
+  },
+  {
+    "id": "JT-022",
+    "nameZh": "L4–L5 椎间盘",
+    "nameEn": "L4–L5 intervertebral disc",
+    "region": "背部",
+    "subgroup": "腰段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "L4–L5 intervertebral disk",
+      "L4-L5 intervertebral disc",
+      "Intervertebral disk of fourth lumbar vertebra"
+    ]
+  },
+  {
+    "id": "JT-023",
+    "nameZh": "L5–S1 椎间盘",
+    "nameEn": "L5–S1 intervertebral disc",
+    "region": "背部",
+    "subgroup": "腰段椎间盘",
+    "side": "正中",
+    "aliases": [
+      "L5–S1 intervertebral disk",
+      "L5-S1 intervertebral disc",
+      "Intervertebral disk of fifth lumbar vertebra"
+    ]
+  },
+  {
+    "id": "JT-024",
+    "nameZh": "前纵韧带",
+    "nameEn": "Anterior longitudinal ligament",
+    "region": "背部",
+    "subgroup": "脊柱韧带",
+    "side": "正中",
+    "aliases": []
+  },
+  {
+    "id": "JT-025",
+    "nameZh": "后纵韧带",
+    "nameEn": "Posterior longitudinal ligament",
+    "region": "背部",
+    "subgroup": "脊柱韧带",
+    "side": "正中",
+    "aliases": []
+  },
+  {
+    "id": "JT-026",
+    "nameZh": "棘上韧带",
+    "nameEn": "Supraspinous ligament",
+    "region": "背部",
+    "subgroup": "脊柱韧带",
+    "side": "正中",
+    "aliases": []
+  },
+  {
+    "id": "JT-027",
+    "nameZh": "项韧带",
+    "nameEn": "Nuchal ligament",
+    "region": "头颈",
+    "subgroup": "脊柱韧带",
+    "side": "正中",
+    "aliases": []
+  },
+  {
+    "id": "JT-028",
+    "nameZh": "第1肋软骨",
+    "nameEn": "Left first costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第1肋软骨",
+      "左侧第1肋软骨",
+      "First costal cartilage",
+      "Costal cartilage 1",
+      "Left first costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-029",
+    "nameZh": "第1肋软骨",
+    "nameEn": "Right first costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第1肋软骨",
+      "右侧第1肋软骨",
+      "First costal cartilage",
+      "Costal cartilage 1",
+      "Right first costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-030",
+    "nameZh": "第2肋软骨",
+    "nameEn": "Left second costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第2肋软骨",
+      "左侧第2肋软骨",
+      "Second costal cartilage",
+      "Costal cartilage 2",
+      "Left second costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-031",
+    "nameZh": "第2肋软骨",
+    "nameEn": "Right second costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第2肋软骨",
+      "右侧第2肋软骨",
+      "Second costal cartilage",
+      "Costal cartilage 2",
+      "Right second costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-032",
+    "nameZh": "第3肋软骨",
+    "nameEn": "Left third costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第3肋软骨",
+      "左侧第3肋软骨",
+      "Third costal cartilage",
+      "Costal cartilage 3",
+      "Left third costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-033",
+    "nameZh": "第3肋软骨",
+    "nameEn": "Right third costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第3肋软骨",
+      "右侧第3肋软骨",
+      "Third costal cartilage",
+      "Costal cartilage 3",
+      "Right third costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-034",
+    "nameZh": "第4肋软骨",
+    "nameEn": "Left fourth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第4肋软骨",
+      "左侧第4肋软骨",
+      "Fourth costal cartilage",
+      "Costal cartilage 4",
+      "Left fourth costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-035",
+    "nameZh": "第4肋软骨",
+    "nameEn": "Right fourth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第4肋软骨",
+      "右侧第4肋软骨",
+      "Fourth costal cartilage",
+      "Costal cartilage 4",
+      "Right fourth costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-036",
+    "nameZh": "第5肋软骨",
+    "nameEn": "Left fifth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第5肋软骨",
+      "左侧第5肋软骨",
+      "Fifth costal cartilage",
+      "Costal cartilage 5",
+      "Left fifth costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-037",
+    "nameZh": "第5肋软骨",
+    "nameEn": "Right fifth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第5肋软骨",
+      "右侧第5肋软骨",
+      "Fifth costal cartilage",
+      "Costal cartilage 5",
+      "Right fifth costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-038",
+    "nameZh": "第6肋软骨",
+    "nameEn": "Left sixth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第6肋软骨",
+      "左侧第6肋软骨",
+      "Sixth costal cartilage",
+      "Costal cartilage 6",
+      "Left sixth costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-039",
+    "nameZh": "第6肋软骨",
+    "nameEn": "Right sixth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第6肋软骨",
+      "右侧第6肋软骨",
+      "Sixth costal cartilage",
+      "Costal cartilage 6",
+      "Right sixth costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-040",
+    "nameZh": "第7肋软骨",
+    "nameEn": "Left seventh costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第7肋软骨",
+      "左侧第7肋软骨",
+      "Seventh costal cartilage",
+      "Costal cartilage 7",
+      "Left seventh costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-041",
+    "nameZh": "第7肋软骨",
+    "nameEn": "Right seventh costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第7肋软骨",
+      "右侧第7肋软骨",
+      "Seventh costal cartilage",
+      "Costal cartilage 7",
+      "Right seventh costal cartilage"
+    ]
+  },
+  {
+    "id": "JT-042",
+    "nameZh": "第8肋软骨",
+    "nameEn": "Left eighth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第8肋软骨",
+      "左侧第8肋软骨",
+      "Eighth costal cartilage",
+      "Costal cartilage 8"
+    ]
+  },
+  {
+    "id": "JT-043",
+    "nameZh": "第8肋软骨",
+    "nameEn": "Right eighth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第8肋软骨",
+      "右侧第8肋软骨",
+      "Eighth costal cartilage",
+      "Costal cartilage 8"
+    ]
+  },
+  {
+    "id": "JT-044",
+    "nameZh": "第9肋软骨",
+    "nameEn": "Left ninth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第9肋软骨",
+      "左侧第9肋软骨",
+      "Ninth costal cartilage",
+      "Costal cartilage 9"
+    ]
+  },
+  {
+    "id": "JT-045",
+    "nameZh": "第9肋软骨",
+    "nameEn": "Right ninth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第9肋软骨",
+      "右侧第9肋软骨",
+      "Ninth costal cartilage",
+      "Costal cartilage 9"
+    ]
+  },
+  {
+    "id": "JT-046",
+    "nameZh": "第10肋软骨",
+    "nameEn": "Left tenth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "左",
+    "aliases": [
+      "左第10肋软骨",
+      "左侧第10肋软骨",
+      "Tenth costal cartilage",
+      "Costal cartilage 10"
+    ]
+  },
+  {
+    "id": "JT-047",
+    "nameZh": "第10肋软骨",
+    "nameEn": "Right tenth costal cartilage",
+    "region": "胸腹与盆底",
+    "subgroup": "肋软骨",
+    "side": "右",
+    "aliases": [
+      "右第10肋软骨",
+      "右侧第10肋软骨",
+      "Tenth costal cartilage",
+      "Costal cartilage 10"
+    ]
+  },
+  {
+    "id": "JT-048",
+    "nameZh": "颞下颌关节盘",
+    "nameEn": "Left articular disc of temporomandibular joint",
+    "region": "头颈",
+    "subgroup": "颞下颌关节",
+    "side": "左",
+    "aliases": [
+      "左颞下颌关节盘",
+      "左侧颞下颌关节盘",
+      "Articular disc of temporomandibular joint",
+      "Articular disk of temporomandibular joint"
+    ]
+  },
+  {
+    "id": "JT-049",
+    "nameZh": "颞下颌关节盘",
+    "nameEn": "Right articular disc of temporomandibular joint",
+    "region": "头颈",
+    "subgroup": "颞下颌关节",
+    "side": "右",
+    "aliases": [
+      "右颞下颌关节盘",
+      "右侧颞下颌关节盘",
+      "Articular disc of temporomandibular joint",
+      "Articular disk of temporomandibular joint"
+    ]
+  },
+  {
+    "id": "JT-050",
+    "nameZh": "颞下颌关节囊",
+    "nameEn": "Left articular capsule of temporomandibular joint",
+    "region": "头颈",
+    "subgroup": "颞下颌关节",
+    "side": "左",
+    "aliases": [
+      "左颞下颌关节囊",
+      "左侧颞下颌关节囊",
+      "Articular capsule of temporomandibular joint"
+    ]
+  },
+  {
+    "id": "JT-051",
+    "nameZh": "颞下颌关节囊",
+    "nameEn": "Right articular capsule of temporomandibular joint",
+    "region": "头颈",
+    "subgroup": "颞下颌关节",
+    "side": "右",
+    "aliases": [
+      "右颞下颌关节囊",
+      "右侧颞下颌关节囊",
+      "Articular capsule of temporomandibular joint"
+    ]
+  },
+  {
+    "id": "JT-052",
+    "nameZh": "肩锁韧带",
+    "nameEn": "Left acromioclavicular ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩锁关节",
+    "side": "左",
+    "aliases": [
+      "左肩锁韧带",
+      "左侧肩锁韧带",
+      "Acromioclavicular ligament"
+    ]
+  },
+  {
+    "id": "JT-053",
+    "nameZh": "肩锁韧带",
+    "nameEn": "Right acromioclavicular ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩锁关节",
+    "side": "右",
+    "aliases": [
+      "右肩锁韧带",
+      "右侧肩锁韧带",
+      "Acromioclavicular ligament"
+    ]
+  },
+  {
+    "id": "JT-054",
+    "nameZh": "斜方韧带",
+    "nameEn": "Left trapezoid ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩锁关节",
+    "side": "左",
+    "aliases": [
+      "左斜方韧带",
+      "左侧斜方韧带",
+      "Trapezoid ligament"
+    ]
+  },
+  {
+    "id": "JT-055",
+    "nameZh": "斜方韧带",
+    "nameEn": "Right trapezoid ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩锁关节",
+    "side": "右",
+    "aliases": [
+      "右斜方韧带",
+      "右侧斜方韧带",
+      "Trapezoid ligament"
+    ]
+  },
+  {
+    "id": "JT-056",
+    "nameZh": "锥状韧带",
+    "nameEn": "Left conoid ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩锁关节",
+    "side": "左",
+    "aliases": [
+      "左锥状韧带",
+      "左侧锥状韧带",
+      "Conoid ligament"
+    ]
+  },
+  {
+    "id": "JT-057",
+    "nameZh": "锥状韧带",
+    "nameEn": "Right conoid ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩锁关节",
+    "side": "右",
+    "aliases": [
+      "右锥状韧带",
+      "右侧锥状韧带",
+      "Conoid ligament"
+    ]
+  },
+  {
+    "id": "JT-058",
+    "nameZh": "关节盂唇",
+    "nameEn": "Left glenoid labrum",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "左",
+    "aliases": [
+      "左关节盂唇",
+      "左侧关节盂唇",
+      "Glenoid labrum"
+    ]
+  },
+  {
+    "id": "JT-059",
+    "nameZh": "关节盂唇",
+    "nameEn": "Right glenoid labrum",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "右",
+    "aliases": [
+      "右关节盂唇",
+      "右侧关节盂唇",
+      "Glenoid labrum"
+    ]
+  },
+  {
+    "id": "JT-060",
+    "nameZh": "肩关节囊",
+    "nameEn": "Left articular capsule of glenohumeral joint",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "左",
+    "aliases": [
+      "左肩关节囊",
+      "左侧肩关节囊",
+      "Articular capsule of glenohumeral joint"
+    ]
+  },
+  {
+    "id": "JT-061",
+    "nameZh": "肩关节囊",
+    "nameEn": "Right articular capsule of glenohumeral joint",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "右",
+    "aliases": [
+      "右肩关节囊",
+      "右侧肩关节囊",
+      "Articular capsule of glenohumeral joint"
+    ]
+  },
+  {
+    "id": "JT-062",
+    "nameZh": "喙肩韧带",
+    "nameEn": "Left coracoacromial ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "左",
+    "aliases": [
+      "左喙肩韧带",
+      "左侧喙肩韧带",
+      "Coracoacromial ligament"
+    ]
+  },
+  {
+    "id": "JT-063",
+    "nameZh": "喙肩韧带",
+    "nameEn": "Right coracoacromial ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "右",
+    "aliases": [
+      "右喙肩韧带",
+      "右侧喙肩韧带",
+      "Coracoacromial ligament"
+    ]
+  },
+  {
+    "id": "JT-064",
+    "nameZh": "喙肱韧带",
+    "nameEn": "Left coracohumeral ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "左",
+    "aliases": [
+      "左喙肱韧带",
+      "左侧喙肱韧带",
+      "Coracohumeral ligament"
+    ]
+  },
+  {
+    "id": "JT-065",
+    "nameZh": "喙肱韧带",
+    "nameEn": "Right coracohumeral ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "右",
+    "aliases": [
+      "右喙肱韧带",
+      "右侧喙肱韧带",
+      "Coracohumeral ligament"
+    ]
+  },
+  {
+    "id": "JT-066",
+    "nameZh": "盂肱上韧带",
+    "nameEn": "Left superior glenohumeral ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "左",
+    "aliases": [
+      "左盂肱上韧带",
+      "左侧盂肱上韧带",
+      "Superior glenohumeral ligament"
+    ]
+  },
+  {
+    "id": "JT-067",
+    "nameZh": "盂肱上韧带",
+    "nameEn": "Right superior glenohumeral ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "右",
+    "aliases": [
+      "右盂肱上韧带",
+      "右侧盂肱上韧带",
+      "Superior glenohumeral ligament"
+    ]
+  },
+  {
+    "id": "JT-068",
+    "nameZh": "盂肱中韧带",
+    "nameEn": "Left middle glenohumeral ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "左",
+    "aliases": [
+      "左盂肱中韧带",
+      "左侧盂肱中韧带",
+      "Middle glenohumeral ligament"
+    ]
+  },
+  {
+    "id": "JT-069",
+    "nameZh": "盂肱中韧带",
+    "nameEn": "Right middle glenohumeral ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "右",
+    "aliases": [
+      "右盂肱中韧带",
+      "右侧盂肱中韧带",
+      "Middle glenohumeral ligament"
+    ]
+  },
+  {
+    "id": "JT-070",
+    "nameZh": "盂肱下韧带",
+    "nameEn": "Left inferior glenohumeral ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "左",
+    "aliases": [
+      "左盂肱下韧带",
+      "左侧盂肱下韧带",
+      "Inferior glenohumeral ligament"
+    ]
+  },
+  {
+    "id": "JT-071",
+    "nameZh": "盂肱下韧带",
+    "nameEn": "Right inferior glenohumeral ligament",
+    "region": "肩带与上肢",
+    "subgroup": "肩关节",
+    "side": "右",
+    "aliases": [
+      "右盂肱下韧带",
+      "右侧盂肱下韧带",
+      "Inferior glenohumeral ligament"
+    ]
+  },
+  {
+    "id": "JT-072",
+    "nameZh": "肘关节囊",
+    "nameEn": "Left articular capsule of elbow joint",
+    "region": "肩带与上肢",
+    "subgroup": "肘关节",
+    "side": "左",
+    "aliases": [
+      "左肘关节囊",
+      "左侧肘关节囊",
+      "Articular capsule of elbow joint"
+    ]
+  },
+  {
+    "id": "JT-073",
+    "nameZh": "肘关节囊",
+    "nameEn": "Right articular capsule of elbow joint",
+    "region": "肩带与上肢",
+    "subgroup": "肘关节",
+    "side": "右",
+    "aliases": [
+      "右肘关节囊",
+      "右侧肘关节囊",
+      "Articular capsule of elbow joint"
+    ]
+  },
+  {
+    "id": "JT-074",
+    "nameZh": "尺侧副韧带",
+    "nameEn": "Left ulnar collateral ligament of elbow joint",
+    "region": "肩带与上肢",
+    "subgroup": "肘关节",
+    "side": "左",
+    "aliases": [
+      "左尺侧副韧带",
+      "左侧尺侧副韧带",
+      "Ulnar collateral ligament of elbow joint"
+    ]
+  },
+  {
+    "id": "JT-075",
+    "nameZh": "尺侧副韧带",
+    "nameEn": "Right ulnar collateral ligament of elbow joint",
+    "region": "肩带与上肢",
+    "subgroup": "肘关节",
+    "side": "右",
+    "aliases": [
+      "右尺侧副韧带",
+      "右侧尺侧副韧带",
+      "Ulnar collateral ligament of elbow joint"
+    ]
+  },
+  {
+    "id": "JT-076",
+    "nameZh": "桡侧副韧带",
+    "nameEn": "Left radial collateral ligament of elbow joint",
+    "region": "肩带与上肢",
+    "subgroup": "肘关节",
+    "side": "左",
+    "aliases": [
+      "左桡侧副韧带",
+      "左侧桡侧副韧带",
+      "Radial collateral ligament of elbow joint"
+    ]
+  },
+  {
+    "id": "JT-077",
+    "nameZh": "桡侧副韧带",
+    "nameEn": "Right radial collateral ligament of elbow joint",
+    "region": "肩带与上肢",
+    "subgroup": "肘关节",
+    "side": "右",
+    "aliases": [
+      "右桡侧副韧带",
+      "右侧桡侧副韧带",
+      "Radial collateral ligament of elbow joint"
+    ]
+  },
+  {
+    "id": "JT-078",
+    "nameZh": "桡骨环状韧带",
+    "nameEn": "Left annular ligament of radius",
+    "region": "肩带与上肢",
+    "subgroup": "肘关节",
+    "side": "左",
+    "aliases": [
+      "左桡骨环状韧带",
+      "左侧桡骨环状韧带",
+      "Annular ligament of radius"
+    ]
+  },
+  {
+    "id": "JT-079",
+    "nameZh": "桡骨环状韧带",
+    "nameEn": "Right annular ligament of radius",
+    "region": "肩带与上肢",
+    "subgroup": "肘关节",
+    "side": "右",
+    "aliases": [
+      "右桡骨环状韧带",
+      "右侧桡骨环状韧带",
+      "Annular ligament of radius"
+    ]
+  },
+  {
+    "id": "JT-080",
+    "nameZh": "前臂骨间膜",
+    "nameEn": "Left interosseous membrane of forearm",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "左",
+    "aliases": [
+      "左前臂骨间膜",
+      "左侧前臂骨间膜",
+      "Interosseous membrane of forearm",
+      "Interosseous membrane of left forearm"
+    ]
+  },
+  {
+    "id": "JT-081",
+    "nameZh": "前臂骨间膜",
+    "nameEn": "Right interosseous membrane of forearm",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "右",
+    "aliases": [
+      "右前臂骨间膜",
+      "右侧前臂骨间膜",
+      "Interosseous membrane of forearm",
+      "Interosseous membrane of right forearm"
+    ]
+  },
+  {
+    "id": "JT-082",
+    "nameZh": "桡尺远侧关节盘",
+    "nameEn": "Left articular disc of distal radioulnar joint",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "左",
+    "aliases": [
+      "左桡尺远侧关节盘",
+      "左侧桡尺远侧关节盘",
+      "Articular disc of distal radioulnar joint",
+      "Articular disk of distal radioulnar joint"
+    ]
+  },
+  {
+    "id": "JT-083",
+    "nameZh": "桡尺远侧关节盘",
+    "nameEn": "Right articular disc of distal radioulnar joint",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "右",
+    "aliases": [
+      "右桡尺远侧关节盘",
+      "右侧桡尺远侧关节盘",
+      "Articular disc of distal radioulnar joint",
+      "Articular disk of distal radioulnar joint"
+    ]
+  },
+  {
+    "id": "JT-084",
+    "nameZh": "腕桡侧副韧带",
+    "nameEn": "Left radial collateral ligament of wrist joint",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "左",
+    "aliases": [
+      "左腕桡侧副韧带",
+      "左侧腕桡侧副韧带",
+      "Radial collateral ligament of wrist joint"
+    ]
+  },
+  {
+    "id": "JT-085",
+    "nameZh": "腕桡侧副韧带",
+    "nameEn": "Right radial collateral ligament of wrist joint",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "右",
+    "aliases": [
+      "右腕桡侧副韧带",
+      "右侧腕桡侧副韧带",
+      "Radial collateral ligament of wrist joint"
+    ]
+  },
+  {
+    "id": "JT-086",
+    "nameZh": "腕尺侧副韧带",
+    "nameEn": "Left ulnar collateral ligament of wrist joint",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "左",
+    "aliases": [
+      "左腕尺侧副韧带",
+      "左侧腕尺侧副韧带",
+      "Ulnar collateral ligament of wrist joint"
+    ]
+  },
+  {
+    "id": "JT-087",
+    "nameZh": "腕尺侧副韧带",
+    "nameEn": "Right ulnar collateral ligament of wrist joint",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "右",
+    "aliases": [
+      "右腕尺侧副韧带",
+      "右侧腕尺侧副韧带",
+      "Ulnar collateral ligament of wrist joint"
+    ]
+  },
+  {
+    "id": "JT-088",
+    "nameZh": "腕掌侧桡腕韧带",
+    "nameEn": "Left palmar radiocarpal ligament",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "左",
+    "aliases": [
+      "左腕掌侧桡腕韧带",
+      "左侧腕掌侧桡腕韧带",
+      "Palmar radiocarpal ligament"
+    ]
+  },
+  {
+    "id": "JT-089",
+    "nameZh": "腕掌侧桡腕韧带",
+    "nameEn": "Right palmar radiocarpal ligament",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "右",
+    "aliases": [
+      "右腕掌侧桡腕韧带",
+      "右侧腕掌侧桡腕韧带",
+      "Palmar radiocarpal ligament"
+    ]
+  },
+  {
+    "id": "JT-090",
+    "nameZh": "腕背侧桡腕韧带",
+    "nameEn": "Left dorsal radiocarpal ligament",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "左",
+    "aliases": [
+      "左腕背侧桡腕韧带",
+      "左侧腕背侧桡腕韧带",
+      "Dorsal radiocarpal ligament"
+    ]
+  },
+  {
+    "id": "JT-091",
+    "nameZh": "腕背侧桡腕韧带",
+    "nameEn": "Right dorsal radiocarpal ligament",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "右",
+    "aliases": [
+      "右腕背侧桡腕韧带",
+      "右侧腕背侧桡腕韧带",
+      "Dorsal radiocarpal ligament"
+    ]
+  },
+  {
+    "id": "JT-092",
+    "nameZh": "屈肌支持带",
+    "nameEn": "Left flexor retinaculum of wrist",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "左",
+    "aliases": [
+      "左屈肌支持带",
+      "左侧屈肌支持带",
+      "Flexor retinaculum of wrist",
+      "Flexor retinaculum of left wrist"
+    ]
+  },
+  {
+    "id": "JT-093",
+    "nameZh": "屈肌支持带",
+    "nameEn": "Right flexor retinaculum of wrist",
+    "region": "肩带与上肢",
+    "subgroup": "前臂与腕关节",
+    "side": "右",
+    "aliases": [
+      "右屈肌支持带",
+      "右侧屈肌支持带",
+      "Flexor retinaculum of wrist",
+      "Flexor retinaculum of right wrist"
+    ]
+  },
+  {
+    "id": "JT-094",
+    "nameZh": "骶结节韧带",
+    "nameEn": "Left sacrotuberous ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "左",
+    "aliases": [
+      "左骶结节韧带",
+      "左侧骶结节韧带",
+      "Sacrotuberous ligament"
+    ]
+  },
+  {
+    "id": "JT-095",
+    "nameZh": "骶结节韧带",
+    "nameEn": "Right sacrotuberous ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "右",
+    "aliases": [
+      "右骶结节韧带",
+      "右侧骶结节韧带",
+      "Sacrotuberous ligament"
+    ]
+  },
+  {
+    "id": "JT-096",
+    "nameZh": "骶棘韧带",
+    "nameEn": "Left sacrospinous ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "左",
+    "aliases": [
+      "左骶棘韧带",
+      "左侧骶棘韧带",
+      "Sacrospinous ligament"
+    ]
+  },
+  {
+    "id": "JT-097",
+    "nameZh": "骶棘韧带",
+    "nameEn": "Right sacrospinous ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "右",
+    "aliases": [
+      "右骶棘韧带",
+      "右侧骶棘韧带",
+      "Sacrospinous ligament"
+    ]
+  },
+  {
+    "id": "JT-098",
+    "nameZh": "髋臼唇",
+    "nameEn": "Left acetabular labrum",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "左",
+    "aliases": [
+      "左髋臼唇",
+      "左侧髋臼唇",
+      "Acetabular labrum"
+    ]
+  },
+  {
+    "id": "JT-099",
+    "nameZh": "髋臼唇",
+    "nameEn": "Right acetabular labrum",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "右",
+    "aliases": [
+      "右髋臼唇",
+      "右侧髋臼唇",
+      "Acetabular labrum"
+    ]
+  },
+  {
+    "id": "JT-100",
+    "nameZh": "髋关节囊",
+    "nameEn": "Left articular capsule of hip joint",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "左",
+    "aliases": [
+      "左髋关节囊",
+      "左侧髋关节囊",
+      "Articular capsule of hip joint"
+    ]
+  },
+  {
+    "id": "JT-101",
+    "nameZh": "髋关节囊",
+    "nameEn": "Right articular capsule of hip joint",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "右",
+    "aliases": [
+      "右髋关节囊",
+      "右侧髋关节囊",
+      "Articular capsule of hip joint"
+    ]
+  },
+  {
+    "id": "JT-102",
+    "nameZh": "髂股韧带",
+    "nameEn": "Left iliofemoral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "左",
+    "aliases": [
+      "左髂股韧带",
+      "左侧髂股韧带",
+      "Iliofemoral ligament"
+    ]
+  },
+  {
+    "id": "JT-103",
+    "nameZh": "髂股韧带",
+    "nameEn": "Right iliofemoral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "右",
+    "aliases": [
+      "右髂股韧带",
+      "右侧髂股韧带",
+      "Iliofemoral ligament"
+    ]
+  },
+  {
+    "id": "JT-104",
+    "nameZh": "耻股韧带",
+    "nameEn": "Left pubofemoral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "左",
+    "aliases": [
+      "左耻股韧带",
+      "左侧耻股韧带",
+      "Pubofemoral ligament"
+    ]
+  },
+  {
+    "id": "JT-105",
+    "nameZh": "耻股韧带",
+    "nameEn": "Right pubofemoral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "右",
+    "aliases": [
+      "右耻股韧带",
+      "右侧耻股韧带",
+      "Pubofemoral ligament"
+    ]
+  },
+  {
+    "id": "JT-106",
+    "nameZh": "坐股韧带",
+    "nameEn": "Left ischiofemoral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "左",
+    "aliases": [
+      "左坐股韧带",
+      "左侧坐股韧带",
+      "Ischiofemoral ligament"
+    ]
+  },
+  {
+    "id": "JT-107",
+    "nameZh": "坐股韧带",
+    "nameEn": "Right ischiofemoral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "右",
+    "aliases": [
+      "右坐股韧带",
+      "右侧坐股韧带",
+      "Ischiofemoral ligament"
+    ]
+  },
+  {
+    "id": "JT-108",
+    "nameZh": "股骨头韧带",
+    "nameEn": "Left ligament of head of femur",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "左",
+    "aliases": [
+      "左股骨头韧带",
+      "左侧股骨头韧带",
+      "Ligament of head of femur"
+    ]
+  },
+  {
+    "id": "JT-109",
+    "nameZh": "股骨头韧带",
+    "nameEn": "Right ligament of head of femur",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "右",
+    "aliases": [
+      "右股骨头韧带",
+      "右侧股骨头韧带",
+      "Ligament of head of femur"
+    ]
+  },
+  {
+    "id": "JT-110",
+    "nameZh": "耻骨间盘",
+    "nameEn": "Interpubic disc",
+    "region": "盆带与下肢",
+    "subgroup": "骨盆与髋关节",
+    "side": "正中",
+    "aliases": [
+      "Interpubic disk",
+      "Fibrocartilaginous disc of pubic symphysis",
+      "耻骨联合盘"
+    ]
+  },
+  {
+    "id": "JT-111",
+    "nameZh": "内侧半月板",
+    "nameEn": "Left medial meniscus",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "左",
+    "aliases": [
+      "左内侧半月板",
+      "左侧内侧半月板",
+      "Medial meniscus"
+    ]
+  },
+  {
+    "id": "JT-112",
+    "nameZh": "内侧半月板",
+    "nameEn": "Right medial meniscus",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "右",
+    "aliases": [
+      "右内侧半月板",
+      "右侧内侧半月板",
+      "Medial meniscus"
+    ]
+  },
+  {
+    "id": "JT-113",
+    "nameZh": "外侧半月板",
+    "nameEn": "Left lateral meniscus",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "左",
+    "aliases": [
+      "左外侧半月板",
+      "左侧外侧半月板",
+      "Lateral meniscus"
+    ]
+  },
+  {
+    "id": "JT-114",
+    "nameZh": "外侧半月板",
+    "nameEn": "Right lateral meniscus",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "右",
+    "aliases": [
+      "右外侧半月板",
+      "右侧外侧半月板",
+      "Lateral meniscus"
+    ]
+  },
+  {
+    "id": "JT-115",
+    "nameZh": "前交叉韧带",
+    "nameEn": "Left anterior cruciate ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "左",
+    "aliases": [
+      "左前交叉韧带",
+      "左侧前交叉韧带",
+      "Anterior cruciate ligament"
+    ]
+  },
+  {
+    "id": "JT-116",
+    "nameZh": "前交叉韧带",
+    "nameEn": "Right anterior cruciate ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "右",
+    "aliases": [
+      "右前交叉韧带",
+      "右侧前交叉韧带",
+      "Anterior cruciate ligament"
+    ]
+  },
+  {
+    "id": "JT-117",
+    "nameZh": "后交叉韧带",
+    "nameEn": "Left posterior cruciate ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "左",
+    "aliases": [
+      "左后交叉韧带",
+      "左侧后交叉韧带",
+      "Posterior cruciate ligament"
+    ]
+  },
+  {
+    "id": "JT-118",
+    "nameZh": "后交叉韧带",
+    "nameEn": "Right posterior cruciate ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "右",
+    "aliases": [
+      "右后交叉韧带",
+      "右侧后交叉韧带",
+      "Posterior cruciate ligament"
+    ]
+  },
+  {
+    "id": "JT-119",
+    "nameZh": "胫侧副韧带",
+    "nameEn": "Left tibial collateral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "左",
+    "aliases": [
+      "左胫侧副韧带",
+      "左侧胫侧副韧带",
+      "Tibial collateral ligament",
+      "Medial collateral ligament of knee"
+    ]
+  },
+  {
+    "id": "JT-120",
+    "nameZh": "胫侧副韧带",
+    "nameEn": "Right tibial collateral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "右",
+    "aliases": [
+      "右胫侧副韧带",
+      "右侧胫侧副韧带",
+      "Tibial collateral ligament",
+      "Medial collateral ligament of knee"
+    ]
+  },
+  {
+    "id": "JT-121",
+    "nameZh": "腓侧副韧带",
+    "nameEn": "Left fibular collateral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "左",
+    "aliases": [
+      "左腓侧副韧带",
+      "左侧腓侧副韧带",
+      "Fibular collateral ligament",
+      "Lateral collateral ligament of knee"
+    ]
+  },
+  {
+    "id": "JT-122",
+    "nameZh": "腓侧副韧带",
+    "nameEn": "Right fibular collateral ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "右",
+    "aliases": [
+      "右腓侧副韧带",
+      "右侧腓侧副韧带",
+      "Fibular collateral ligament",
+      "Lateral collateral ligament of knee"
+    ]
+  },
+  {
+    "id": "JT-123",
+    "nameZh": "髌韧带",
+    "nameEn": "Left patellar ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "左",
+    "aliases": [
+      "左髌韧带",
+      "左侧髌韧带",
+      "Patellar ligament"
+    ]
+  },
+  {
+    "id": "JT-124",
+    "nameZh": "髌韧带",
+    "nameEn": "Right patellar ligament",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "右",
+    "aliases": [
+      "右髌韧带",
+      "右侧髌韧带",
+      "Patellar ligament"
+    ]
+  },
+  {
+    "id": "JT-125",
+    "nameZh": "膝关节囊",
+    "nameEn": "Left articular capsule of knee joint",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "左",
+    "aliases": [
+      "左膝关节囊",
+      "左侧膝关节囊",
+      "Articular capsule of knee joint"
+    ]
+  },
+  {
+    "id": "JT-126",
+    "nameZh": "膝关节囊",
+    "nameEn": "Right articular capsule of knee joint",
+    "region": "盆带与下肢",
+    "subgroup": "膝关节",
+    "side": "右",
+    "aliases": [
+      "右膝关节囊",
+      "右侧膝关节囊",
+      "Articular capsule of knee joint"
+    ]
+  },
+  {
+    "id": "JT-127",
+    "nameZh": "小腿骨间膜",
+    "nameEn": "Left interosseous membrane of leg",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "左",
+    "aliases": [
+      "左小腿骨间膜",
+      "左侧小腿骨间膜",
+      "Interosseous membrane of leg"
+    ]
+  },
+  {
+    "id": "JT-128",
+    "nameZh": "小腿骨间膜",
+    "nameEn": "Right interosseous membrane of leg",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "右",
+    "aliases": [
+      "右小腿骨间膜",
+      "右侧小腿骨间膜",
+      "Interosseous membrane of leg"
+    ]
+  },
+  {
+    "id": "JT-129",
+    "nameZh": "踝关节囊",
+    "nameEn": "Left articular capsule of ankle joint",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "左",
+    "aliases": [
+      "左踝关节囊",
+      "左侧踝关节囊",
+      "Articular capsule of ankle joint"
+    ]
+  },
+  {
+    "id": "JT-130",
+    "nameZh": "踝关节囊",
+    "nameEn": "Right articular capsule of ankle joint",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "右",
+    "aliases": [
+      "右踝关节囊",
+      "右侧踝关节囊",
+      "Articular capsule of ankle joint"
+    ]
+  },
+  {
+    "id": "JT-131",
+    "nameZh": "距腓前韧带",
+    "nameEn": "Left anterior talofibular ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "左",
+    "aliases": [
+      "左距腓前韧带",
+      "左侧距腓前韧带",
+      "Anterior talofibular ligament"
+    ]
+  },
+  {
+    "id": "JT-132",
+    "nameZh": "距腓前韧带",
+    "nameEn": "Right anterior talofibular ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "右",
+    "aliases": [
+      "右距腓前韧带",
+      "右侧距腓前韧带",
+      "Anterior talofibular ligament"
+    ]
+  },
+  {
+    "id": "JT-133",
+    "nameZh": "距腓后韧带",
+    "nameEn": "Left posterior talofibular ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "左",
+    "aliases": [
+      "左距腓后韧带",
+      "左侧距腓后韧带",
+      "Posterior talofibular ligament"
+    ]
+  },
+  {
+    "id": "JT-134",
+    "nameZh": "距腓后韧带",
+    "nameEn": "Right posterior talofibular ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "右",
+    "aliases": [
+      "右距腓后韧带",
+      "右侧距腓后韧带",
+      "Posterior talofibular ligament"
+    ]
+  },
+  {
+    "id": "JT-135",
+    "nameZh": "跟腓韧带",
+    "nameEn": "Left calcaneofibular ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "左",
+    "aliases": [
+      "左跟腓韧带",
+      "左侧跟腓韧带",
+      "Calcaneofibular ligament"
+    ]
+  },
+  {
+    "id": "JT-136",
+    "nameZh": "跟腓韧带",
+    "nameEn": "Right calcaneofibular ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "右",
+    "aliases": [
+      "右跟腓韧带",
+      "右侧跟腓韧带",
+      "Calcaneofibular ligament"
+    ]
+  },
+  {
+    "id": "JT-137",
+    "nameZh": "三角韧带",
+    "nameEn": "Left deltoid ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "左",
+    "aliases": [
+      "左三角韧带",
+      "左侧三角韧带",
+      "Deltoid ligament",
+      "Medial collateral ligament of ankle"
+    ]
+  },
+  {
+    "id": "JT-138",
+    "nameZh": "三角韧带",
+    "nameEn": "Right deltoid ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "右",
+    "aliases": [
+      "右三角韧带",
+      "右侧三角韧带",
+      "Deltoid ligament",
+      "Medial collateral ligament of ankle"
+    ]
+  },
+  {
+    "id": "JT-139",
+    "nameZh": "跟舟足底韧带",
+    "nameEn": "Left plantar calcaneonavicular ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "左",
+    "aliases": [
+      "左跟舟足底韧带",
+      "左侧跟舟足底韧带",
+      "Plantar calcaneonavicular ligament",
+      "Spring ligament"
+    ]
+  },
+  {
+    "id": "JT-140",
+    "nameZh": "跟舟足底韧带",
+    "nameEn": "Right plantar calcaneonavicular ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "右",
+    "aliases": [
+      "右跟舟足底韧带",
+      "右侧跟舟足底韧带",
+      "Plantar calcaneonavicular ligament",
+      "Spring ligament"
+    ]
+  },
+  {
+    "id": "JT-141",
+    "nameZh": "足底长韧带",
+    "nameEn": "Left long plantar ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "左",
+    "aliases": [
+      "左足底长韧带",
+      "左侧足底长韧带",
+      "Long plantar ligament",
+      "Left long plantar ligament"
+    ]
+  },
+  {
+    "id": "JT-142",
+    "nameZh": "足底长韧带",
+    "nameEn": "Right long plantar ligament",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "右",
+    "aliases": [
+      "右足底长韧带",
+      "右侧足底长韧带",
+      "Long plantar ligament",
+      "Right long plantar ligament"
+    ]
+  },
+  {
+    "id": "JT-143",
+    "nameZh": "足底腱膜",
+    "nameEn": "Left plantar aponeurosis",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "左",
+    "aliases": [
+      "左足底腱膜",
+      "左侧足底腱膜",
+      "Plantar aponeurosis"
+    ]
+  },
+  {
+    "id": "JT-144",
+    "nameZh": "足底腱膜",
+    "nameEn": "Right plantar aponeurosis",
+    "region": "盆带与下肢",
+    "subgroup": "踝与足部",
+    "side": "右",
+    "aliases": [
+      "右足底腱膜",
+      "右侧足底腱膜",
+      "Plantar aponeurosis"
+    ]
+  }
+]

@@ -1,0 +1,282 @@
+{
+  "asset": "right-upper-limb.glb",
+  "dataset": "BodyParts3D 4.0 (PART-OF, 99% polygon-reduction distribution)",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+  "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+  "referenceArticleUrl": "https://doi.org/10.1093/nar/gkn613",
+  "modelingNotesUrl": "https://lifesciencedb.jp/bp3d/info_en/userGuide/releaseNotes/modelingNote-2.0.pdf",
+  "changes": "Selected 32 right-side bone meshes and converted OBJ to GLB. Source triangle topology and anatomical positioning retained.",
+  "coordinates": {
+    "units": "metres",
+    "origin": "BodyParts3D reference origin",
+    "positiveX": "subject left",
+    "positiveY": "superior",
+    "positiveZ": "anterior",
+    "fromSourceMillimetres": "(x, y, z) → (x, z, -y) × 0.001"
+  },
+  "meshes": [
+    {
+      "fmaId": "FMA13322",
+      "sourceFile": "FJ3362.obj",
+      "representationId": "BP10225",
+      "nameEn": "Right clavicle",
+      "vertexCount": 583,
+      "triangleCount": 1146
+    },
+    {
+      "fmaId": "FMA13395",
+      "sourceFile": "FJ3384.obj",
+      "representationId": "BP10144",
+      "nameEn": "Right scapula",
+      "vertexCount": 13118,
+      "triangleCount": 26172
+    },
+    {
+      "fmaId": "FMA23130",
+      "sourceFile": "FJ3368.obj",
+      "representationId": "BP10197",
+      "nameEn": "Right humerus",
+      "vertexCount": 2233,
+      "triangleCount": 3784
+    },
+    {
+      "fmaId": "FMA23464",
+      "sourceFile": "FJ3349.obj",
+      "representationId": "BP9783",
+      "nameEn": "Right radius",
+      "vertexCount": 388,
+      "triangleCount": 672
+    },
+    {
+      "fmaId": "FMA23467",
+      "sourceFile": "FJ3391.obj",
+      "representationId": "BP9679",
+      "nameEn": "Right ulna",
+      "vertexCount": 500,
+      "triangleCount": 834
+    },
+    {
+      "fmaId": "FMA24435",
+      "sourceFile": "FJ3383.obj",
+      "representationId": "BP9926",
+      "nameEn": "Right scaphoid",
+      "vertexCount": 195,
+      "triangleCount": 322
+    },
+    {
+      "fmaId": "FMA24437",
+      "sourceFile": "FJ3374.obj",
+      "representationId": "BP10233",
+      "nameEn": "Right lunate",
+      "vertexCount": 196,
+      "triangleCount": 332
+    },
+    {
+      "fmaId": "FMA24439",
+      "sourceFile": "FJ3390.obj",
+      "representationId": "BP9704",
+      "nameEn": "Right triquetral",
+      "vertexCount": 139,
+      "triangleCount": 170
+    },
+    {
+      "fmaId": "FMA24441",
+      "sourceFile": "FJ3382.obj",
+      "representationId": "BP9957",
+      "nameEn": "Right pisiform",
+      "vertexCount": 110,
+      "triangleCount": 190
+    },
+    {
+      "fmaId": "FMA24443",
+      "sourceFile": "FJ3388.obj",
+      "representationId": "BP9841",
+      "nameEn": "Right trapezium",
+      "vertexCount": 277,
+      "triangleCount": 434
+    },
+    {
+      "fmaId": "FMA23725",
+      "sourceFile": "FJ3389.obj",
+      "representationId": "BP9408",
+      "nameEn": "Right trapezoid",
+      "vertexCount": 271,
+      "triangleCount": 360
+    },
+    {
+      "fmaId": "FMA24446",
+      "sourceFile": "FJ3361.obj",
+      "representationId": "BP9824",
+      "nameEn": "Right capitate",
+      "vertexCount": 256,
+      "triangleCount": 428
+    },
+    {
+      "fmaId": "FMA24448",
+      "sourceFile": "FJ3367.obj",
+      "representationId": "BP10220",
+      "nameEn": "Right hamate",
+      "vertexCount": 335,
+      "triangleCount": 522
+    },
+    {
+      "fmaId": "FMA24464",
+      "sourceFile": "FJ3350.obj",
+      "representationId": "BP9833",
+      "nameEn": "Right first metacarpal bone",
+      "vertexCount": 307,
+      "triangleCount": 566
+    },
+    {
+      "fmaId": "FMA24466",
+      "sourceFile": "FJ3352.obj",
+      "representationId": "BP9671",
+      "nameEn": "Right second metacarpal bone",
+      "vertexCount": 418,
+      "triangleCount": 748
+    },
+    {
+      "fmaId": "FMA24468",
+      "sourceFile": "FJ3354.obj",
+      "representationId": "BP9877",
+      "nameEn": "Right third metacarpal bone",
+      "vertexCount": 404,
+      "triangleCount": 702
+    },
+    {
+      "fmaId": "FMA24470",
+      "sourceFile": "FJ3356.obj",
+      "representationId": "BP9775",
+      "nameEn": "Right fourth metacarpal bone",
+      "vertexCount": 340,
+      "triangleCount": 536
+    },
+    {
+      "fmaId": "FMA24472",
+      "sourceFile": "FJ3358.obj",
+      "representationId": "BP10056",
+      "nameEn": "Right fifth metacarpal bone",
+      "vertexCount": 279,
+      "triangleCount": 506
+    },
+    {
+      "fmaId": "FMA24450",
+      "sourceFile": "FJ3327.obj",
+      "representationId": "BP9557",
+      "nameEn": "Proximal phalanx of right thumb",
+      "vertexCount": 197,
+      "triangleCount": 318
+    },
+    {
+      "fmaId": "FMA24459",
+      "sourceFile": "FJ3198.obj",
+      "representationId": "BP9772",
+      "nameEn": "Distal phalanx of right thumb",
+      "vertexCount": 187,
+      "triangleCount": 240
+    },
+    {
+      "fmaId": "FMA24451",
+      "sourceFile": "FJ3322.obj",
+      "representationId": "BP10051",
+      "nameEn": "Proximal phalanx of right index finger",
+      "vertexCount": 226,
+      "triangleCount": 386
+    },
+    {
+      "fmaId": "FMA24455",
+      "sourceFile": "FJ3303.obj",
+      "representationId": "BP9821",
+      "nameEn": "Middle phalanx of right index finger",
+      "vertexCount": 190,
+      "triangleCount": 264
+    },
+    {
+      "fmaId": "FMA24460",
+      "sourceFile": "FJ3193.obj",
+      "representationId": "BP10064",
+      "nameEn": "Distal phalanx of right index finger",
+      "vertexCount": 188,
+      "triangleCount": 210
+    },
+    {
+      "fmaId": "FMA24452",
+      "sourceFile": "FJ3325.obj",
+      "representationId": "BP10103",
+      "nameEn": "Proximal phalanx of right middle finger",
+      "vertexCount": 271,
+      "triangleCount": 458
+    },
+    {
+      "fmaId": "FMA24456",
+      "sourceFile": "FJ3306.obj",
+      "representationId": "BP10170",
+      "nameEn": "Middle phalanx of right middle finger",
+      "vertexCount": 227,
+      "triangleCount": 342
+    },
+    {
+      "fmaId": "FMA24461",
+      "sourceFile": "FJ3196.obj",
+      "representationId": "BP9795",
+      "nameEn": "Distal phalanx of right middle finger",
+      "vertexCount": 143,
+      "triangleCount": 174
+    },
+    {
+      "fmaId": "FMA24453",
+      "sourceFile": "FJ3326.obj",
+      "representationId": "BP9711",
+      "nameEn": "Proximal phalanx of right ring finger",
+      "vertexCount": 209,
+      "triangleCount": 376
+    },
+    {
+      "fmaId": "FMA24457",
+      "sourceFile": "FJ3292.obj",
+      "representationId": "BP9777",
+      "nameEn": "Middle phalanx of right ring finger",
+      "vertexCount": 219,
+      "triangleCount": 316
+    },
+    {
+      "fmaId": "FMA24462",
+      "sourceFile": "FJ3197.obj",
+      "representationId": "BP9506",
+      "nameEn": "Distal phalanx of right ring finger",
+      "vertexCount": 114,
+      "triangleCount": 112
+    },
+    {
+      "fmaId": "FMA24454",
+      "sourceFile": "FJ3323.obj",
+      "representationId": "BP9612",
+      "nameEn": "Proximal phalanx of right little finger",
+      "vertexCount": 187,
+      "triangleCount": 314
+    },
+    {
+      "fmaId": "FMA24458",
+      "sourceFile": "FJ3304.obj",
+      "representationId": "BP9799",
+      "nameEn": "Middle phalanx of right little finger",
+      "vertexCount": 169,
+      "triangleCount": 208
+    },
+    {
+      "fmaId": "FMA24463",
+      "sourceFile": "FJ3194.obj",
+      "representationId": "BP9881",
+      "nameEn": "Distal phalanx of right little finger",
+      "vertexCount": 140,
+      "triangleCount": 188
+    }
+  ],
+  "count": 32,
+  "vertexCount": 23016,
+  "triangleCount": 42330,
+  "assetBytes": 833404
+}

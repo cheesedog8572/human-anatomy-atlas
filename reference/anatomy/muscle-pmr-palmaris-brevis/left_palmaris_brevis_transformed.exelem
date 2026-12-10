@@ -1,0 +1,1575 @@
+ Group name: left_palmaris_brevis_transformed
+ Shape.  Dimension=1
+ Element: 0 0     1
+ Element: 0 0     2
+ Element: 0 0     3
+ Element: 0 0     4
+ Element: 0 0     5
+ Element: 0 0     6
+ Element: 0 0     7
+ Element: 0 0     8
+ Element: 0 0     9
+ Element: 0 0    10
+ Element: 0 0    11
+ Element: 0 0    12
+ Element: 0 0    13
+ Element: 0 0    14
+ Element: 0 0    15
+ Element: 0 0    16
+ Element: 0 0    17
+ Element: 0 0    18
+ Element: 0 0    19
+ Element: 0 0    20
+ Element: 0 0    21
+ Element: 0 0    22
+ Element: 0 0    23
+ Element: 0 0    24
+ Element: 0 0    25
+ Element: 0 0    26
+ Element: 0 0    27
+ Element: 0 0    28
+ Element: 0 0    29
+ Element: 0 0    30
+ Element: 0 0    31
+ Element: 0 0    32
+ Element: 0 0    33
+ Element: 0 0    34
+ Element: 0 0    35
+ Element: 0 0    36
+ Element: 0 0    37
+ Element: 0 0    38
+ Element: 0 0    39
+ Element: 0 0    40
+ Element: 0 0    41
+ Element: 0 0    42
+ Element: 0 0    43
+ Element: 0 0    44
+ Element: 0 0    45
+ Element: 0 0    46
+ Element: 0 0    47
+ Shape.  Dimension=2
+ Element: 0     1 0
+   Faces:
+   0 0     3
+   0 0    14
+   0 0     2
+   0 0    45
+ Element: 0     2 0
+   Faces:
+   0 0     6
+   0 0    17
+   0 0     5
+   0 0    45
+ Element: 0     3 0
+   Faces:
+   0 0     1
+   0 0     0
+   0 0     3
+   0 0     6
+ Element: 0     4 0
+   Faces:
+   0 0    13
+   0 0     0
+   0 0    14
+   0 0    17
+ Element: 0     5 0
+   Faces:
+   0 0     2
+   0 0     5
+   0 0     1
+   0 0    13
+ Element: 0     6 0
+   Faces:
+   0 0     9
+   0 0    20
+   0 0     8
+   0 0    45
+ Element: 0     7 0
+   Faces:
+   0 0     7
+   0 0     0
+   0 0     6
+   0 0     9
+ Element: 0     8 0
+   Faces:
+   0 0    18
+   0 0     0
+   0 0    17
+   0 0    20
+ Element: 0     9 0
+   Faces:
+   0 0     5
+   0 0     8
+   0 0     7
+   0 0    18
+ Element: 0    10 0
+   Faces:
+   0 0    12
+   0 0    23
+   0 0    11
+   0 0    45
+ Element: 0    11 0
+   Faces:
+   0 0    10
+   0 0     0
+   0 0     9
+   0 0    12
+ Element: 0    12 0
+   Faces:
+   0 0    21
+   0 0     0
+   0 0    20
+   0 0    23
+ Element: 0    13 0
+   Faces:
+   0 0     8
+   0 0    11
+   0 0    10
+   0 0    21
+ Element: 0    14 0
+   Faces:
+   0 0     4
+   0 0     0
+   0 0    12
+   0 0     3
+ Element: 0    15 0
+   Faces:
+   0 0    15
+   0 0     0
+   0 0    23
+   0 0    14
+ Element: 0    16 0
+   Faces:
+   0 0    11
+   0 0     2
+   0 0     4
+   0 0    15
+ Element: 0    17 0
+   Faces:
+   0 0    14
+   0 0    26
+   0 0    16
+   0 0    46
+ Element: 0    18 0
+   Faces:
+   0 0    17
+   0 0    29
+   0 0    19
+   0 0    46
+ Element: 0    19 0
+   Faces:
+   0 0    25
+   0 0     0
+   0 0    26
+   0 0    29
+ Element: 0    20 0
+   Faces:
+   0 0    16
+   0 0    19
+   0 0    13
+   0 0    25
+ Element: 0    21 0
+   Faces:
+   0 0    20
+   0 0    32
+   0 0    22
+   0 0    46
+ Element: 0    22 0
+   Faces:
+   0 0    30
+   0 0     0
+   0 0    29
+   0 0    32
+ Element: 0    23 0
+   Faces:
+   0 0    19
+   0 0    22
+   0 0    18
+   0 0    30
+ Element: 0    24 0
+   Faces:
+   0 0    23
+   0 0    35
+   0 0    24
+   0 0    46
+ Element: 0    25 0
+   Faces:
+   0 0    33
+   0 0     0
+   0 0    32
+   0 0    35
+ Element: 0    26 0
+   Faces:
+   0 0    22
+   0 0    24
+   0 0    21
+   0 0    33
+ Element: 0    27 0
+   Faces:
+   0 0    27
+   0 0     0
+   0 0    35
+   0 0    26
+ Element: 0    28 0
+   Faces:
+   0 0    24
+   0 0    16
+   0 0    15
+   0 0    27
+ Element: 0    29 0
+   Faces:
+   0 0    26
+   0 0    38
+   0 0    28
+   0 0    47
+ Element: 0    30 0
+   Faces:
+   0 0    29
+   0 0    40
+   0 0    31
+   0 0    47
+ Element: 0    31 0
+   Faces:
+   0 0    37
+   0 0     0
+   0 0    38
+   0 0    40
+ Element: 0    32 0
+   Faces:
+   0 0    28
+   0 0    31
+   0 0    25
+   0 0    37
+ Element: 0    33 0
+   Faces:
+   0 0    32
+   0 0    42
+   0 0    34
+   0 0    47
+ Element: 0    34 0
+   Faces:
+   0 0    41
+   0 0     0
+   0 0    40
+   0 0    42
+ Element: 0    35 0
+   Faces:
+   0 0    31
+   0 0    34
+   0 0    30
+   0 0    41
+ Element: 0    36 0
+   Faces:
+   0 0    35
+   0 0    44
+   0 0    36
+   0 0    47
+ Element: 0    37 0
+   Faces:
+   0 0    43
+   0 0     0
+   0 0    42
+   0 0    44
+ Element: 0    38 0
+   Faces:
+   0 0    34
+   0 0    36
+   0 0    33
+   0 0    43
+ Element: 0    39 0
+   Faces:
+   0 0    39
+   0 0     0
+   0 0    44
+   0 0    38
+ Element: 0    40 0
+   Faces:
+   0 0    36
+   0 0    28
+   0 0    27
+   0 0    39
+ Shape.  Dimension=3
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:            1 0 0
+   Faces: 
+     0     1 0
+     0     2 0
+     0     3 0
+     0     4 0
+     0     5 0
+     0     0 0
+   Nodes:
+                1            2            5            6           17           18
+   Scale factors:
+       0.1000000000000000E+01   0.7618755180879567E+01   0.8966398011117075E+01   0.6831279130102646E+02   0.7628276906516660E+00
+   0.5811797420270777E+01   0.6839816688284129E+01   0.5211088883013124E+02   0.1000000000000000E+01   0.7879013444707825E+01
+   0.7516017616053214E+01   0.5921880384754412E+02   0.6801181837417964E+01   0.5358660313691880E+02   0.5111780250001458E+02
+   0.4027578531615341E+03   0.1000000000000000E+01   0.8701175263106624E+01   0.8342282900790941E+01   0.7258766561419951E+02
+   0.1076799203527189E+01   0.9369418593063696E+01   0.8982963583170177E+01   0.7816234051926799E+02   0.1000000000000000E+01
+   0.8873704925347255E+01   0.7624926311856845E+01   0.6766134616893396E+02   0.7832391448216462E+01   0.6950233057128614E+02
+   0.5972140763826824E+02   0.5299501491083721E+03   0.1000000000000000E+01   0.1000000000000000E+01   0.8527765504128322E+01
+   0.8527765504128322E+01   0.7628276906516660E+00   0.7628276906516660E+00   0.6505215665933148E+01   0.6505215665933148E+01
+   0.1000000000000000E+01   0.1000000000000000E+01   0.8527765504128322E+01   0.8527765504128322E+01   0.6801181837417964E+01
+   0.6801181837417964E+01   0.5799888386043699E+02   0.5799888386043699E+02   0.1000000000000000E+01   0.1000000000000000E+01
+   0.7906809865088916E+01   0.7906809865088916E+01   0.1076799203527189E+01   0.1076799203527189E+01   0.8514046565168668E+01
+   0.8514046565168668E+01   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01   0.7906809865088916E+01
+   0.7832391448216462E+01   0.7832391448216462E+01   0.6192922996999599E+02   0.6192922996999599E+02
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:            2 0 0
+   Faces: 
+     0     2 0
+     0     6 0
+     0     7 0
+     0     8 0
+     0     9 0
+     0     0 0
+   Nodes:
+                2            3            6            7           17           18
+   Scale factors:
+       0.1000000000000000E+01   0.7879013444707825E+01   0.7516017616053214E+01   0.5921880384754412E+02   0.6801181837417964E+01
+   0.5358660313691880E+02   0.5111780250001458E+02   0.4027578531615341E+03   0.1000000000000000E+01   0.7511395623954241E+01
+   0.8909017693970506E+01   0.6691915652022097E+02   0.1013100306299972E+01   0.7609797207368312E+01   0.9025728554593393E+01
+   0.6779581796797164E+02   0.1000000000000000E+01   0.8873704925347257E+01   0.7624926311856845E+01   0.6766134616893397E+02
+   0.7832391448216462E+01   0.6950233057128615E+02   0.5972140763826824E+02   0.5299501491083722E+03   0.1000000000000000E+01
+   0.8929561439192005E+01   0.8036398831042639E+01   0.7176151711164606E+02   0.1271717862013112E+01   0.1135588278216399E+02
+   0.1022003193969822E+02   0.9126040311603990E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.8527765504128322E+01
+   0.8527765504128322E+01   0.6801181837417964E+01   0.6801181837417964E+01   0.5799888386043699E+02   0.5799888386043699E+02
+   0.1000000000000000E+01   0.1000000000000000E+01   0.8527765504128322E+01   0.8527765504128322E+01   0.1013100306299972E+01
+   0.1013100306299972E+01   0.8639481844286740E+01   0.8639481844286740E+01   0.1000000000000000E+01   0.1000000000000000E+01
+   0.7906809865088916E+01   0.7906809865088916E+01   0.7832391448216462E+01   0.7832391448216462E+01   0.6192922996999599E+02
+   0.6192922996999599E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01   0.7906809865088916E+01
+   0.1271717862013112E+01   0.1271717862013112E+01   0.1005523133697506E+02   0.1005523133697506E+02
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:            3 0 0
+   Faces: 
+     0     6 0
+     0    10 0
+     0    11 0
+     0    12 0
+     0    13 0
+     0     0 0
+   Nodes:
+                3            4            7            8           17           18
+   Scale factors:
+       0.1000000000000000E+01   0.7511395623954240E+01   0.8909017693970506E+01   0.6691915652022095E+02   0.1013100306299972E+01
+   0.7609797207368310E+01   0.9025728554593393E+01   0.6779581796797163E+02   0.1000000000000000E+01   0.7251137360125984E+01
+   0.9104466161746995E+01   0.6601773472944646E+02   0.6507771809584780E+01   0.4718874729965488E+02   0.5924978822873563E+02
+   0.4296283530049378E+03   0.1000000000000000E+01   0.8929561439192005E+01   0.8036398831042639E+01   0.7176151711164606E+02
+   0.1271717862013112E+01   0.1135588278216399E+02   0.1022003193969822E+02   0.9126040311603990E+02   0.1000000000000000E+01
+   0.8757031776951372E+01   0.7917362083449420E+01   0.6933259135439650E+02   0.7808400801460528E+01   0.6837841394556240E+02
+   0.6182193643785965E+02   0.5413766618990049E+03   0.1000000000000000E+01   0.1000000000000000E+01   0.8527765504128322E+01
+   0.8527765504128322E+01   0.1013100306299972E+01   0.1013100306299972E+01   0.8639481844286740E+01   0.8639481844286740E+01
+   0.1000000000000000E+01   0.1000000000000000E+01   0.8527765504128322E+01   0.8527765504128322E+01   0.6507771809584780E+01
+   0.6507771809584780E+01   0.5549675194651583E+02   0.5549675194651583E+02   0.1000000000000000E+01   0.1000000000000000E+01
+   0.7906809865088916E+01   0.7906809865088916E+01   0.1271717862013112E+01   0.1271717862013112E+01   0.1005523133697506E+02
+   0.1005523133697506E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01   0.7906809865088916E+01
+   0.7808400801460528E+01   0.7808400801460528E+01   0.6173954048755630E+02   0.6173954048755630E+02
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:            4 0 0
+   Faces: 
+     0    10 0
+     0     1 0
+     0    14 0
+     0    15 0
+     0    16 0
+     0     0 0
+   Nodes:
+                4            1            8            5           17           18
+   Scale factors:
+       0.1000000000000000E+01   0.7251137360125984E+01   0.9104466161746995E+01   0.6601773472944646E+02   0.6507771809584780E+01
+   0.4718874729965488E+02   0.5924978822873563E+02   0.4296283530049378E+03   0.1000000000000000E+01   0.7618755180879567E+01
+   0.8966398011117075E+01   0.6831279130102646E+02   0.7628276906516660E+00   0.5811797420270777E+01   0.6839816688284129E+01
+   0.5211088883013124E+02   0.1000000000000000E+01   0.8757031776951372E+01   0.7917362083449420E+01   0.6933259135439650E+02
+   0.7808400801460528E+01   0.6837841394556240E+02   0.6182193643785965E+02   0.5413766618990049E+03   0.1000000000000000E+01
+   0.8701175263106624E+01   0.8342282900790941E+01   0.7258766561419951E+02   0.1076799203527189E+01   0.9369418593063696E+01
+   0.8982963583170177E+01   0.7816234051926799E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.8527765504128322E+01
+   0.8527765504128322E+01   0.6507771809584780E+01   0.6507771809584780E+01   0.5549675194651583E+02   0.5549675194651583E+02
+   0.1000000000000000E+01   0.1000000000000000E+01   0.8527765504128322E+01   0.8527765504128322E+01   0.7628276906516660E+00
+   0.7628276906516660E+00   0.6505215665933148E+01   0.6505215665933148E+01   0.1000000000000000E+01   0.1000000000000000E+01
+   0.7906809865088916E+01   0.7906809865088916E+01   0.7808400801460528E+01   0.7808400801460528E+01   0.6173954048755630E+02
+   0.6173954048755630E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01   0.7906809865088916E+01
+   0.1076799203527189E+01   0.1076799203527189E+01   0.8514046565168668E+01   0.8514046565168668E+01
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:            5 0 0
+   Faces: 
+     0    17 0
+     0    18 0
+     0     4 0
+     0    19 0
+     0    20 0
+     0     0 0
+   Nodes:
+                5            6            9           10           18           19
+   Scale factors:
+       0.1000000000000000E+01   0.8701175263106624E+01   0.8342282900790941E+01   0.7258766561419951E+02   0.1076799203527189E+01
+   0.9369418593063696E+01   0.8982963583170177E+01   0.7816234051926799E+02   0.1000000000000000E+01   0.8873704925347255E+01
+   0.7624926311856845E+01   0.6766134616893396E+02   0.7832391448216462E+01   0.6950233057128614E+02   0.5972140763826824E+02
+   0.5299501491083721E+03   0.1000000000000000E+01   0.8490105827588891E+01   0.8036198159509901E+01   0.6822817282571414E+02
+   0.1065799565295348E+01   0.9048751100355737E+01   0.8564976505032925E+01   0.7271755693854197E+02   0.1000000000000000E+01
+   0.8596524109062335E+01   0.8436137039672120E+01   0.7252145544889514E+02   0.7602726006915049E+01   0.6535701741304042E+02
+   0.6413763846941455E+02   0.5513607554006461E+03   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01
+   0.7906809865088916E+01   0.1076799203527189E+01   0.1076799203527189E+01   0.8514046565168668E+01   0.8514046565168668E+01
+   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01   0.7906809865088916E+01   0.7832391448216462E+01
+   0.7832391448216462E+01   0.6192922996999599E+02   0.6192922996999599E+02   0.1000000000000000E+01   0.1000000000000000E+01
+   0.7720793773289999E+01   0.7720793773289999E+01   0.1065799565295348E+01   0.1065799565295348E+01   0.8228818647307508E+01
+   0.8228818647307508E+01   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01   0.7720793773289999E+01
+   0.7602726006915049E+01   0.7602726006915049E+01   0.5869907961421964E+02   0.5869907961421964E+02
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:            6 0 0
+   Faces: 
+     0    18 0
+     0    21 0
+     0     8 0
+     0    22 0
+     0    23 0
+     0     0 0
+   Nodes:
+                6            7           10           11           18           19
+   Scale factors:
+       0.1000000000000000E+01   0.8873704925347257E+01   0.7624926311856845E+01   0.6766134616893397E+02   0.7832391448216462E+01
+   0.6950233057128615E+02   0.5972140763826824E+02   0.5299501491083722E+03   0.1000000000000000E+01   0.8929561439192005E+01
+   0.8036398831042639E+01   0.7176151711164606E+02   0.1271717862013112E+01   0.1135588278216399E+02   0.1022003193969822E+02
+   0.9126040311603990E+02   0.1000000000000000E+01   0.8596524109062335E+01   0.8436137039672120E+01   0.7252145544889514E+02
+   0.7602726006915049E+01   0.6535701741304042E+02   0.6413763846941455E+02   0.5513607554006461E+03   0.1000000000000000E+01
+   0.8645960708341601E+01   0.7899079066206758E+01   0.6829512723850729E+02   0.1226338304379585E+01   0.1060287279480015E+02
+   0.9686943228212268E+01   0.8375293053505901E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01
+   0.7906809865088916E+01   0.7832391448216462E+01   0.7832391448216462E+01   0.6192922996999599E+02   0.6192922996999599E+02
+   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01   0.7906809865088916E+01   0.1271717862013112E+01
+   0.1271717862013112E+01   0.1005523133697506E+02   0.1005523133697506E+02   0.1000000000000000E+01   0.1000000000000000E+01
+   0.7720793773289999E+01   0.7720793773289999E+01   0.7602726006915049E+01   0.7602726006915049E+01   0.5869907961421964E+02
+   0.5869907961421964E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01   0.7720793773289999E+01
+   0.1226338304379585E+01   0.1226338304379585E+01   0.9468305144400912E+01   0.9468305144400912E+01
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:            7 0 0
+   Faces: 
+     0    21 0
+     0    24 0
+     0    12 0
+     0    25 0
+     0    26 0
+     0     0 0
+   Nodes:
+                7            8           11           12           18           19
+   Scale factors:
+       0.1000000000000000E+01   0.8929561439192005E+01   0.8036398831042639E+01   0.7176151711164606E+02   0.1271717862013112E+01
+   0.1135588278216399E+02   0.1022003193969822E+02   0.9126040311603990E+02   0.1000000000000000E+01   0.8757031776951372E+01
+   0.7917362083449422E+01   0.6933259135439651E+02   0.7808400801460528E+01   0.6837841394556240E+02   0.6182193643785966E+02
+   0.5413766618990051E+03   0.1000000000000000E+01   0.8645960708341601E+01   0.7899079066206758E+01   0.6829512723850729E+02
+   0.1226338304379585E+01   0.1060287279480015E+02   0.9686943228212268E+01   0.8375293053505901E+02   0.1000000000000000E+01
+   0.8539542426868159E+01   0.7071210832836924E+01   0.6038490491634064E+02   0.7600766343256470E+01   0.6490706666495018E+02
+   0.5374662130429744E+02   0.4589715529288641E+03   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01
+   0.7906809865088916E+01   0.1271717862013112E+01   0.1271717862013112E+01   0.1005523133697506E+02   0.1005523133697506E+02
+   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01   0.7906809865088916E+01   0.7808400801460528E+01
+   0.7808400801460528E+01   0.6173954048755630E+02   0.6173954048755630E+02   0.1000000000000000E+01   0.1000000000000000E+01
+   0.7720793773289999E+01   0.7720793773289999E+01   0.1226338304379585E+01   0.1226338304379585E+01   0.9468305144400912E+01
+   0.9468305144400912E+01   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01   0.7720793773289999E+01
+   0.7600766343256470E+01   0.7600766343256470E+01   0.5868394945524675E+02   0.5868394945524675E+02
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:            8 0 0
+   Faces: 
+     0    24 0
+     0    17 0
+     0    15 0
+     0    27 0
+     0    28 0
+     0     0 0
+   Nodes:
+                8            5           12            9           18           19
+   Scale factors:
+       0.1000000000000000E+01   0.8757031776951372E+01   0.7917362083449422E+01   0.6933259135439651E+02   0.7808400801460528E+01
+   0.6837841394556240E+02   0.6182193643785966E+02   0.5413766618990051E+03   0.1000000000000000E+01   0.8701175263106624E+01
+   0.8342282900790941E+01   0.7258766561419951E+02   0.1076799203527189E+01   0.9369418593063696E+01   0.8982963583170177E+01
+   0.7816234051926799E+02   0.1000000000000000E+01   0.8539542426868159E+01   0.7071210832836924E+01   0.6038490491634064E+02
+   0.7600766343256470E+01   0.6490706666495018E+02   0.5374662130429744E+02   0.4589715529288641E+03   0.1000000000000000E+01
+   0.8490105827588891E+01   0.8036198159509901E+01   0.6822817282571414E+02   0.1065799565295348E+01   0.9048751100355737E+01
+   0.8564976505032925E+01   0.7271755693854197E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01
+   0.7906809865088916E+01   0.7808400801460528E+01   0.7808400801460528E+01   0.6173954048755630E+02   0.6173954048755630E+02
+   0.1000000000000000E+01   0.1000000000000000E+01   0.7906809865088916E+01   0.7906809865088916E+01   0.1076799203527189E+01
+   0.1076799203527189E+01   0.8514046565168668E+01   0.8514046565168668E+01   0.1000000000000000E+01   0.1000000000000000E+01
+   0.7720793773289999E+01   0.7720793773289999E+01   0.7600766343256470E+01   0.7600766343256470E+01   0.5868394945524675E+02
+   0.5868394945524675E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01   0.7720793773289999E+01
+   0.1065799565295348E+01   0.1065799565295348E+01   0.8228818647307508E+01   0.8228818647307508E+01
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:            9 0 0
+   Faces: 
+     0    29 0
+     0    30 0
+     0    19 0
+     0    31 0
+     0    32 0
+     0     0 0
+   Nodes:
+                9           10           13           14           19           20
+   Scale factors:
+       0.1000000000000000E+01   0.8490105827588891E+01   0.8036198159509901E+01   0.6822817282571414E+02   0.1065799565295348E+01
+   0.9048751100355737E+01   0.8564976505032925E+01   0.7271755693854197E+02   0.1000000000000000E+01   0.8596524109062335E+01
+   0.8436137039672120E+01   0.7252145544889514E+02   0.7602726006915049E+01   0.6535701741304042E+02   0.6413763846941455E+02
+   0.5513607554006461E+03   0.1000000000000000E+01   0.6187342903505050E+01   0.8354228528554994E+01   0.5169047660041418E+02
+   0.9409275878754257E+00   0.5821841633553140E+01   0.7860724097933319E+01   0.4863699546375885E+02   0.1000000000000000E+01
+   0.5438081493052380E+01   0.9138439071683765E+01   0.4969557639111025E+02   0.5068586679304567E+01   0.2756338741665799E+02
+   0.4631897054837273E+02   0.2518863365163440E+03   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01
+   0.7720793773289999E+01   0.1065799565295348E+01   0.1065799565295348E+01   0.8228818647307508E+01   0.8228818647307508E+01
+   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01   0.7720793773289999E+01   0.7602726006915049E+01
+   0.7602726006915049E+01   0.5869907961421964E+02   0.5869907961421964E+02   0.1000000000000000E+01   0.1000000000000000E+01
+   0.8155733320530487E+01   0.8155733320530487E+01   0.9409275878754257E+00   0.9409275878754257E+00   0.7673954480641988E+01
+   0.7673954480641988E+01   0.1000000000000000E+01   0.1000000000000000E+01   0.8155733320530487E+01   0.8155733320530487E+01
+   0.5068586679304567E+01   0.5068586679304567E+01   0.4133804126840123E+02   0.4133804126840123E+02
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:     9  10  11  12  13  14  15  16
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:           10 0 0
+   Faces: 
+     0    30 0
+     0    33 0
+     0    22 0
+     0    34 0
+     0    35 0
+     0     0 0
+   Nodes:
+               10           11           14           15           19           20
+   Scale factors:
+       0.1000000000000000E+01   0.8596524109062335E+01   0.8436137039672120E+01   0.7252145544889514E+02   0.7602726006915049E+01
+   0.6535701741304042E+02   0.6413763846941455E+02   0.5513607554006461E+03   0.1000000000000000E+01   0.8645960708341601E+01
+   0.7899079066206758E+01   0.6829512723850729E+02   0.1226338304379585E+01   0.1060287279480015E+02   0.9686943228212268E+01
+   0.8375293053505901E+02   0.1000000000000000E+01   0.5438081493052380E+01   0.9138439071683765E+01   0.4969557639111025E+02
+   0.5068586679304567E+01   0.2756338741665799E+02   0.4631897054837273E+02   0.2518863365163440E+03   0.1000000000000000E+01
+   0.5985399129233466E+01   0.8634378164298743E+01   0.5168019954606615E+02   0.1188081817731764E+01   0.7111143877309815E+01
+   0.1025834770442350E+02   0.6140030541743057E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01
+   0.7720793773289999E+01   0.7602726006915049E+01   0.7602726006915049E+01   0.5869907961421964E+02   0.5869907961421964E+02
+   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01   0.7720793773289999E+01   0.1226338304379585E+01
+   0.1226338304379585E+01   0.9468305144400912E+01   0.9468305144400912E+01   0.1000000000000000E+01   0.1000000000000000E+01
+   0.8155733320530487E+01   0.8155733320530487E+01   0.5068586679304567E+01   0.5068586679304567E+01   0.4133804126840123E+02
+   0.4133804126840123E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.8155733320530487E+01   0.8155733320530487E+01
+   0.1188081817731764E+01   0.1188081817731764E+01   0.9689678468391378E+01   0.9689678468391378E+01
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    17  18  19  20  21  22  23  24
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:           11 0 0
+   Faces: 
+     0    33 0
+     0    36 0
+     0    25 0
+     0    37 0
+     0    38 0
+     0     0 0
+   Nodes:
+               11           12           15           16           19           20
+   Scale factors:
+       0.1000000000000000E+01   0.8645960708341601E+01   0.7899079066206758E+01   0.6829512723850729E+02   0.1226338304379585E+01
+   0.1060287279480015E+02   0.9686943228212268E+01   0.8375293053505901E+02   0.1000000000000000E+01   0.8539542426868159E+01
+   0.7071210832836924E+01   0.6038490491634064E+02   0.7600766343256470E+01   0.6490706666495018E+02   0.5374662130429744E+02
+   0.4589715529288641E+03   0.1000000000000000E+01   0.5985399129233466E+01   0.8634378164298743E+01   0.5168019954606615E+02
+   0.1188081817731764E+01   0.7111143877309815E+01   0.1025834770442350E+02   0.6140030541743057E+02   0.1000000000000000E+01
+   0.6734660539686136E+01   0.7412163660522001E+01   0.4991840611821306E+02   0.5681184884390423E+01   0.3826085165956552E+02
+   0.4210987214878558E+02   0.2835956942916545E+03   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01
+   0.7720793773289999E+01   0.1226338304379585E+01   0.1226338304379585E+01   0.9468305144400912E+01   0.9468305144400912E+01
+   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01   0.7720793773289999E+01   0.7600766343256470E+01
+   0.7600766343256470E+01   0.5868394945524675E+02   0.5868394945524675E+02   0.1000000000000000E+01   0.1000000000000000E+01
+   0.8155733320530487E+01   0.8155733320530487E+01   0.1188081817731764E+01   0.1188081817731764E+01   0.9689678468391378E+01
+   0.9689678468391378E+01   0.1000000000000000E+01   0.1000000000000000E+01   0.8155733320530487E+01   0.8155733320530487E+01
+   0.5681184884390423E+01   0.5681184884390423E+01   0.4633422886171711E+02   0.4633422886171711E+02
+ #Scale factor sets= 1
+   c.Hermite*c.Hermite*c.Hermite, #Scale factors=64
+ #Nodes=           6
+ #Fields=1
+ 1) coordinates, coordinate, rectangular cartesian, #Components=3
+   x.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   y.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  57  58  59  60  61  62  63  64
+   z.  c.Hermite*c.Hermite*c.Hermite, no modify, standard node based.
+     #Nodes= 8
+      1.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   1   2   3   4   5   6   7   8
+      2.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:   9  10  11  12  13  14  15  16
+      3.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  17  18  19  20  21  22  23  24
+      4.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  25  26  27  28  29  30  31  32
+      5.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  33  34  35  36  37  38  39  40
+      5.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  41  42  43  44  45  46  47  48
+      6.  #Values=8
+       Value indices:    25  26  27  28  29  30  31  32
+       Scale factor indices:  49  50  51  52  53  54  55  56
+      6.  #Values=8
+       Value indices:     1   2   3   4   5   6   7   8
+       Scale factor indices:  57  58  59  60  61  62  63  64
+ Element:           12 0 0
+   Faces: 
+     0    36 0
+     0    29 0
+     0    27 0
+     0    39 0
+     0    40 0
+     0     0 0
+   Nodes:
+               12            9           16           13           19           20
+   Scale factors:
+       0.1000000000000000E+01   0.8539542426868159E+01   0.7071210832836924E+01   0.6038490491634064E+02   0.7600766343256470E+01
+   0.6490706666495018E+02   0.5374662130429744E+02   0.4589715529288641E+03   0.1000000000000000E+01   0.8490105827588891E+01
+   0.8036198159509901E+01   0.6822817282571414E+02   0.1065799565295348E+01   0.9048751100355737E+01   0.8564976505032925E+01
+   0.7271755693854197E+02   0.1000000000000000E+01   0.6734660539686136E+01   0.7412163660522001E+01   0.4991840611821306E+02
+   0.5681184884390423E+01   0.3826085165956552E+02   0.4210987214878558E+02   0.2835956942916545E+03   0.1000000000000000E+01
+   0.6187342903505050E+01   0.8354228528554994E+01   0.5169047660041418E+02   0.9409275878754257E+00   0.5821841633553140E+01
+   0.7860724097933319E+01   0.4863699546375885E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01
+   0.7720793773289999E+01   0.7600766343256470E+01   0.7600766343256470E+01   0.5868394945524675E+02   0.5868394945524675E+02
+   0.1000000000000000E+01   0.1000000000000000E+01   0.7720793773289999E+01   0.7720793773289999E+01   0.1065799565295348E+01
+   0.1065799565295348E+01   0.8228818647307508E+01   0.8228818647307508E+01   0.1000000000000000E+01   0.1000000000000000E+01
+   0.8155733320530487E+01   0.8155733320530487E+01   0.5681184884390423E+01   0.5681184884390423E+01   0.4633422886171711E+02
+   0.4633422886171711E+02   0.1000000000000000E+01   0.1000000000000000E+01   0.8155733320530487E+01   0.8155733320530487E+01
+   0.9409275878754257E+00   0.9409275878754257E+00   0.7673954480641988E+01   0.7673954480641988E+01

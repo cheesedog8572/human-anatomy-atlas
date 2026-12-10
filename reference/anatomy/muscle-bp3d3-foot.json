@@ -1,0 +1,218 @@
+{
+  "sourceArchiveSha256": "2125f6d761b14ead4ee64f71713f56f3f0f29982693ff20aac63474470cb92f4",
+  "items": [
+    {
+      "id": "MU-373",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA51143",
+          "nameEn": "left extensor digitorum brevis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA51143.obj",
+          "vertexCount": 4612,
+          "triangleCount": 6454
+        }
+      ]
+    },
+    {
+      "id": "MU-374",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA51142",
+          "nameEn": "right extensor digitorum brevis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA51142.obj",
+          "vertexCount": 5181,
+          "triangleCount": 6442
+        }
+      ]
+    }
+  ],
+  "registration": {
+    "kind": "Local similarity registration on FMA matched bones. Not a whole-body map.",
+    "targetFrame": "BP3D4-GLB-v1",
+    "targetSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+    "matrixConvention": "row-major 4x4 times column vector [x,y,z,1] in original OBJ mm",
+    "surfaceMetric": "Distances in millimetres. Surface figures approximate bidirectional nearest-vertex error, not point-to-triangle.",
+    "sides": {
+      "左": {
+        "sourceToFrame": [
+          0.0009705967575630363,
+          -0.00023414511715722986,
+          -2.452593712480777e-07,
+          -0.01542571620870875,
+          9.449384114921706e-08,
+          -6.541295985503749e-07,
+          0.0009984395950772354,
+          -0.066385861568443,
+          -0.0002341452265403804,
+          -0.000970596568126277,
+          -6.137283263216707e-07,
+          0.033905790043462,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "trainingIds": [
+          "FMA24483",
+          "FMA24498",
+          "FMA24529",
+          "FMA24510",
+          "FMA24516"
+        ],
+        "heldOut": [
+          {
+            "id": "FMA24508",
+            "centerMm": 0.415,
+            "surfaceApprox": {
+              "medianMm": 0.6,
+              "p95Mm": 2.261,
+              "maxMm": 5.864
+            },
+            "anchorSamples": 524
+          },
+          {
+            "id": "FMA24512",
+            "centerMm": 0.381,
+            "surfaceApprox": {
+              "medianMm": 0.649,
+              "p95Mm": 2.518,
+              "maxMm": 6.991
+            },
+            "anchorSamples": 355
+          },
+          {
+            "id": "FMA24514",
+            "centerMm": 0.992,
+            "surfaceApprox": {
+              "medianMm": 0.635,
+              "p95Mm": 2.256,
+              "maxMm": 6.609
+            },
+            "anchorSamples": 346
+          },
+          {
+            "id": "FMA24522",
+            "centerMm": 0.521,
+            "surfaceApprox": {
+              "medianMm": 0.497,
+              "p95Mm": 2.12,
+              "maxMm": 5.488
+            },
+            "anchorSamples": 479
+          },
+          {
+            "id": "FMA24524",
+            "centerMm": 0.476,
+            "surfaceApprox": {
+              "medianMm": 0.505,
+              "p95Mm": 1.82,
+              "maxMm": 3.869
+            },
+            "anchorSamples": 267
+          },
+          {
+            "id": "FMA24526",
+            "centerMm": 0.565,
+            "surfaceApprox": {
+              "medianMm": 0.489,
+              "p95Mm": 1.986,
+              "maxMm": 6.095
+            },
+            "anchorSamples": 347
+          }
+        ]
+      },
+      "右": {
+        "sourceToFrame": [
+          0.000971603231194099,
+          0.00023430602724749976,
+          -1.121643835714933e-08,
+          0.01680127162703117,
+          1.5061914050023157e-08,
+          -1.4612806109385755e-08,
+          0.0009994559284714532,
+          -0.06637087048925944,
+          0.00023430602703185694,
+          -0.000971603231148955,
+          -1.7736596849419054e-08,
+          0.03411566437810691,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "trainingIds": [
+          "FMA24482",
+          "FMA24497",
+          "FMA24528",
+          "FMA24509",
+          "FMA24515"
+        ],
+        "heldOut": [
+          {
+            "id": "FMA24507",
+            "centerMm": 0.466,
+            "surfaceApprox": {
+              "medianMm": 0.152,
+              "p95Mm": 0.852,
+              "maxMm": 7.21
+            },
+            "anchorSamples": 490
+          },
+          {
+            "id": "FMA24511",
+            "centerMm": 0.329,
+            "surfaceApprox": {
+              "medianMm": 0.165,
+              "p95Mm": 1.188,
+              "maxMm": 3.861
+            },
+            "anchorSamples": 305
+          },
+          {
+            "id": "FMA24513",
+            "centerMm": 0.815,
+            "surfaceApprox": {
+              "medianMm": 0.145,
+              "p95Mm": 1.718,
+              "maxMm": 6.739
+            },
+            "anchorSamples": 298
+          },
+          {
+            "id": "FMA24521",
+            "centerMm": 0.544,
+            "surfaceApprox": {
+              "medianMm": 0.123,
+              "p95Mm": 0.643,
+              "maxMm": 4.859
+            },
+            "anchorSamples": 441
+          },
+          {
+            "id": "FMA24523",
+            "centerMm": 0.455,
+            "surfaceApprox": {
+              "medianMm": 0.115,
+              "p95Mm": 0.542,
+              "maxMm": 2.993
+            },
+            "anchorSamples": 223
+          },
+          {
+            "id": "FMA24525",
+            "centerMm": 0.492,
+            "surfaceApprox": {
+              "medianMm": 0.112,
+              "p95Mm": 0.483,
+              "maxMm": 1.466
+            },
+            "anchorSamples": 310
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "frame": "PMR-968-native-geometry",
+  "registration": "native-reference-only",
+  "source": {
+    "work": "Palmaris brevis",
+    "owner": "Vickie Shim",
+    "sourceUrl": "https://models.physiomeproject.org/e/9e5/generated.neon/view",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://models.physiomeproject.org/e/9e5/generated.neon/license_citation",
+    "attribution": "Vickie Shim, Palmaris brevis, Physiome Model Repository, CC BY 3.0",
+    "retrieved": "2026-12-10",
+    "basis": "tricubic Hermite, 12 native volume elements",
+    "nativeExteriorPatchCount": 20,
+    "changes": "Sampled the exterior Hermite faces at 12 subdivisions per direction and converted reference millimetres to GLB metres."
+  },
+  "muscleIds": [
+    "MU-267"
+  ],
+  "referenceBoneIds": [],
+  "models": [
+    {
+      "id": "MU-267",
+      "nameZh": "掌短肌",
+      "nameEn": "Left palmaris brevis",
+      "region": "肩带与上肢",
+      "subgroup": "手内在肌",
+      "side": "左",
+      "nodeId": "MU-267",
+      "asset": "physiome-left-palmaris-brevis.glb",
+      "sourceParts": [
+        {
+          "sourceFile": "left_palmaris_brevis_transformed.exnode",
+          "sourceSha256": "bfbc2804a1d433c98aebf7501127ac8ba6ee5d92f31de170a79a9cea06306321",
+          "sourceUrl": "https://models.physiomeproject.org/workspace/968/rawfile/185bc97e4ffcb44e8a73ee97296d81cb494f0ca3/left_palmaris_brevis_transformed.exnode"
+        },
+        {
+          "sourceFile": "left_palmaris_brevis_transformed.exelem",
+          "sourceSha256": "c7cb128114133f050b78225f1e35c71d0befc95dd42a6a5fe726137a5b9540bb",
+          "sourceUrl": "https://models.physiomeproject.org/workspace/968/rawfile/185bc97e4ffcb44e8a73ee97296d81cb494f0ca3/left_palmaris_brevis_transformed.exelem"
+        }
+      ],
+      "triangleCount": 5664,
+      "vertexCount": 2834,
+      "bounds": {
+        "min": [
+          -0.10794468969106674,
+          0.09191705286502838,
+          -0.7056378126144409
+        ],
+        "max": [
+          -0.08217669278383255,
+          0.10217547416687012,
+          -0.6892513632774353
+        ]
+      },
+      "registration": "native-reference-only",
+      "description": "来源为 Physiome Model Repository 发布的左掌短肌。保留有限元曲面形状，坐标仍待与主图谱核对。"
+    }
+  ],
+  "assets": [
+    {
+      "path": "physiome-left-palmaris-brevis.glb",
+      "byteLength": 103192,
+      "modelCount": 1,
+      "sha256": "10deebe921e983728f4d1d2a2e6d1f2044b321154964a5680e562f52c4ca8fff"
+    }
+  ],
+  "limitations": "原来源只提供左侧。该形态可独立浏览，目前尚未与主人体图谱手部采集姿势对位。"
+}

@@ -1,0 +1,700 @@
+{
+  "sourceArchiveSha256": "2125f6d761b14ead4ee64f71713f56f3f0f29982693ff20aac63474470cb92f4",
+  "registration": {
+    "kind": "Regional fixed-axis similarity fitted to cranial shape",
+    "sourceUnits": "BodyParts3D 3.0 native millimetres",
+    "baseAxisTransform": "(x, y, z) → (x, z, -y) × 0.001",
+    "targetFrame": "BP3D4-GLB-v1",
+    "targetSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+    "scale": 1.057758992134284,
+    "translationMetres": [
+      7.006351636131307e-05,
+      -0.09673128512780549,
+      -0.01555083858255163
+    ],
+    "fitAnchors": {
+      "Frontal_bone": {
+        "id": "FMA52734",
+        "centerMm": 0.236,
+        "surfaceApprox": {
+          "medianMm": 0.496,
+          "p95Mm": 2.542,
+          "maxMm": 8.008
+        },
+        "anchorSamples": 3706
+      },
+      "Occipital_bone": {
+        "id": "FMA52735",
+        "centerMm": 0.095,
+        "surfaceApprox": {
+          "medianMm": 0.505,
+          "p95Mm": 2.608,
+          "maxMm": 10.256
+        },
+        "anchorSamples": 3378
+      },
+      "Sphenoid_bone": {
+        "id": "FMA52736",
+        "centerMm": 0.041,
+        "surfaceApprox": {
+          "medianMm": 0.53,
+          "p95Mm": 2.042,
+          "maxMm": 7.064
+        },
+        "anchorSamples": 3322
+      },
+      "Parietal_bonel": {
+        "id": "FMA52789",
+        "centerMm": 0.232,
+        "surfaceApprox": {
+          "medianMm": 0.427,
+          "p95Mm": 2.004,
+          "maxMm": 11.558
+        },
+        "anchorSamples": 3388
+      },
+      "Parietal_boner": {
+        "id": "FMA52788",
+        "centerMm": 0.279,
+        "surfaceApprox": {
+          "medianMm": 0.447,
+          "p95Mm": 2.273,
+          "maxMm": 10.622
+        },
+        "anchorSamples": 3329
+      },
+      "Temporal_bonel": {
+        "id": "FMA52739",
+        "centerMm": 0.428,
+        "surfaceApprox": {
+          "medianMm": 0.624,
+          "p95Mm": 2.382,
+          "maxMm": 11.295
+        },
+        "anchorSamples": 1712
+      },
+      "Temporal_boner": {
+        "id": "FMA52738",
+        "centerMm": 0.38,
+        "surfaceApprox": {
+          "medianMm": 0.646,
+          "p95Mm": 2.395,
+          "maxMm": 12.811
+        },
+        "anchorSamples": 1661
+      }
+    },
+    "heldOutAnchors": {
+      "Mandible": {
+        "id": "FMA52748",
+        "centerMm": 0.214,
+        "surfaceApprox": {
+          "medianMm": 0.81,
+          "p95Mm": 4.512,
+          "maxMm": 11.636
+        },
+        "anchorSamples": 1076
+      },
+      "Maxillal": {
+        "id": "FMA53650",
+        "centerMm": 0.258,
+        "surfaceApprox": {
+          "medianMm": 0.499,
+          "p95Mm": 2.055,
+          "maxMm": 7.396
+        },
+        "anchorSamples": 2230
+      },
+      "Maxillar": {
+        "id": "FMA53649",
+        "centerMm": 0.172,
+        "surfaceApprox": {
+          "medianMm": 0.474,
+          "p95Mm": 1.703,
+          "maxMm": 5.057
+        },
+        "anchorSamples": 2378
+      },
+      "Zygomatic_bonel": {
+        "id": "FMA52893",
+        "centerMm": 0.246,
+        "surfaceApprox": {
+          "medianMm": 0.463,
+          "p95Mm": 1.573,
+          "maxMm": 6.582
+        },
+        "anchorSamples": 707
+      },
+      "Zygomatic_boner": {
+        "id": "FMA52892",
+        "centerMm": 0.329,
+        "surfaceApprox": {
+          "medianMm": 0.479,
+          "p95Mm": 1.75,
+          "maxMm": 6.176
+        },
+        "anchorSamples": 663
+      },
+      "Nasal_bonel": {
+        "id": "FMA53648",
+        "centerMm": 0.257,
+        "surfaceApprox": {
+          "medianMm": 0.421,
+          "p95Mm": 1.465,
+          "maxMm": 3.726
+        },
+        "anchorSamples": 222
+      },
+      "Nasal_boner": {
+        "id": "FMA53647",
+        "centerMm": 0.279,
+        "surfaceApprox": {
+          "medianMm": 0.552,
+          "p95Mm": 2.855,
+          "maxMm": 4.601
+        },
+        "anchorSamples": 148
+      }
+    },
+    "surfaceMetric": "Bidirectional sampled nearest-vertex distances, not a tissue-level anatomical validation."
+  },
+  "items": [
+    {
+      "id": "MU-001",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46760",
+          "nameEn": "left frontalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46760.obj",
+          "vertexCount": 6712,
+          "triangleCount": 11718
+        },
+        {
+          "fmaId": "FMA46762",
+          "nameEn": "left occipitalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46762.obj",
+          "vertexCount": 4841,
+          "triangleCount": 5350
+        }
+      ]
+    },
+    {
+      "id": "MU-002",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46759",
+          "nameEn": "right frontalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46759.obj",
+          "vertexCount": 7367,
+          "triangleCount": 11778
+        },
+        {
+          "fmaId": "FMA46761",
+          "nameEn": "right occipitalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46761.obj",
+          "vertexCount": 5124,
+          "triangleCount": 5404
+        }
+      ]
+    },
+    {
+      "id": "MU-003",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46783",
+          "nameEn": "orbital part of left orbicularis oculi",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46783.obj",
+          "vertexCount": 1159,
+          "triangleCount": 1656
+        },
+        {
+          "fmaId": "FMA46786",
+          "nameEn": "palpebral part of left orbicularis oculi",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46786.obj",
+          "vertexCount": 2552,
+          "triangleCount": 4608
+        }
+      ]
+    },
+    {
+      "id": "MU-004",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46782",
+          "nameEn": "orbital part of right orbicularis oculi",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46782.obj",
+          "vertexCount": 1252,
+          "triangleCount": 1664
+        },
+        {
+          "fmaId": "FMA46785",
+          "nameEn": "palpebral part of right orbicularis oculi",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46785.obj",
+          "vertexCount": 2758,
+          "triangleCount": 4780
+        }
+      ]
+    },
+    {
+      "id": "MU-005",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46797",
+          "nameEn": "left corrugator supercilii",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46797.obj",
+          "vertexCount": 1103,
+          "triangleCount": 724
+        }
+      ]
+    },
+    {
+      "id": "MU-006",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46796",
+          "nameEn": "right corrugator supercilii",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46796.obj",
+          "vertexCount": 1099,
+          "triangleCount": 688
+        }
+      ]
+    },
+    {
+      "id": "MU-007",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA55607",
+          "nameEn": "left nasalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA55607.obj",
+          "vertexCount": 1283,
+          "triangleCount": 1464
+        }
+      ]
+    },
+    {
+      "id": "MU-008",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA55606",
+          "nameEn": "right nasalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA55606.obj",
+          "vertexCount": 1503,
+          "triangleCount": 1476
+        }
+      ]
+    },
+    {
+      "id": "MU-009",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46807",
+          "nameEn": "left levator labii superioris",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46807.obj",
+          "vertexCount": 783,
+          "triangleCount": 1074
+        }
+      ]
+    },
+    {
+      "id": "MU-010",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46806",
+          "nameEn": "right levator labii superioris",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46806.obj",
+          "vertexCount": 878,
+          "triangleCount": 1086
+        }
+      ]
+    },
+    {
+      "id": "MU-011",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46804",
+          "nameEn": "left levator labii superioris alaeque nasi",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46804.obj",
+          "vertexCount": 310,
+          "triangleCount": 328
+        }
+      ]
+    },
+    {
+      "id": "MU-012",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46803",
+          "nameEn": "right levator labii superioris alaeque nasi",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46803.obj",
+          "vertexCount": 355,
+          "triangleCount": 346
+        }
+      ]
+    },
+    {
+      "id": "MU-013",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46813",
+          "nameEn": "left zygomaticus major",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46813.obj",
+          "vertexCount": 2456,
+          "triangleCount": 2024
+        }
+      ]
+    },
+    {
+      "id": "MU-014",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46812",
+          "nameEn": "right zygomaticus major",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46812.obj",
+          "vertexCount": 3125,
+          "triangleCount": 2242
+        }
+      ]
+    },
+    {
+      "id": "MU-015",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46815",
+          "nameEn": "left zygomaticus minor",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46815.obj",
+          "vertexCount": 717,
+          "triangleCount": 910
+        }
+      ]
+    },
+    {
+      "id": "MU-016",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46814",
+          "nameEn": "right zygomaticus minor",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46814.obj",
+          "vertexCount": 721,
+          "triangleCount": 912
+        }
+      ]
+    },
+    {
+      "id": "MU-017",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46824",
+          "nameEn": "left levator anguli oris",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46824.obj",
+          "vertexCount": 1894,
+          "triangleCount": 1234
+        }
+      ]
+    },
+    {
+      "id": "MU-018",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46823",
+          "nameEn": "right levator anguli oris",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46823.obj",
+          "vertexCount": 2414,
+          "triangleCount": 1340
+        }
+      ]
+    },
+    {
+      "id": "MU-019",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46840",
+          "nameEn": "left risorius",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46840.obj",
+          "vertexCount": 1720,
+          "triangleCount": 1336
+        }
+      ]
+    },
+    {
+      "id": "MU-020",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46839",
+          "nameEn": "right risorius",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46839.obj",
+          "vertexCount": 1937,
+          "triangleCount": 1346
+        }
+      ]
+    },
+    {
+      "id": "MU-021",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46836",
+          "nameEn": "left buccinator",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46836.obj",
+          "vertexCount": 1077,
+          "triangleCount": 1766
+        }
+      ]
+    },
+    {
+      "id": "MU-022",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46835",
+          "nameEn": "right buccinator",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46835.obj",
+          "vertexCount": 1092,
+          "triangleCount": 1770
+        }
+      ]
+    },
+    {
+      "id": "MU-023",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46830",
+          "nameEn": "left depressor anguli oris",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46830.obj",
+          "vertexCount": 1873,
+          "triangleCount": 1392
+        }
+      ]
+    },
+    {
+      "id": "MU-024",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46829",
+          "nameEn": "right depressor anguli oris",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46829.obj",
+          "vertexCount": 2443,
+          "triangleCount": 1598
+        }
+      ]
+    },
+    {
+      "id": "MU-025",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46818",
+          "nameEn": "left depressor labii inferioris",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46818.obj",
+          "vertexCount": 1720,
+          "triangleCount": 1966
+        }
+      ]
+    },
+    {
+      "id": "MU-026",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46817",
+          "nameEn": "right depressor labii inferioris",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46817.obj",
+          "vertexCount": 2462,
+          "triangleCount": 1992
+        }
+      ]
+    },
+    {
+      "id": "MU-027",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46827",
+          "nameEn": "left mentalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46827.obj",
+          "vertexCount": 495,
+          "triangleCount": 466
+        }
+      ]
+    },
+    {
+      "id": "MU-028",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46826",
+          "nameEn": "right mentalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46826.obj",
+          "vertexCount": 499,
+          "triangleCount": 378
+        }
+      ]
+    },
+    {
+      "id": "MU-031",
+      "side": "正中",
+      "sourceParts": [
+        {
+          "fmaId": "FMA46841",
+          "nameEn": "orbicularis oris",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA46841.obj",
+          "vertexCount": 5232,
+          "triangleCount": 7520
+        }
+      ]
+    },
+    {
+      "id": "MU-046",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49002",
+          "nameEn": "superficial part of left masseter",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49002.obj",
+          "vertexCount": 1373,
+          "triangleCount": 2006
+        },
+        {
+          "fmaId": "FMA49005",
+          "nameEn": "deep part of left masseter",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49005.obj",
+          "vertexCount": 2093,
+          "triangleCount": 2822
+        }
+      ]
+    },
+    {
+      "id": "MU-047",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49001",
+          "nameEn": "superficial part of right masseter",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49001.obj",
+          "vertexCount": 1524,
+          "triangleCount": 2016
+        },
+        {
+          "fmaId": "FMA49004",
+          "nameEn": "deep part of right masseter",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49004.obj",
+          "vertexCount": 2173,
+          "triangleCount": 2830
+        }
+      ]
+    },
+    {
+      "id": "MU-048",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49008",
+          "nameEn": "left temporalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49008.obj",
+          "vertexCount": 13785,
+          "triangleCount": 21270
+        }
+      ]
+    },
+    {
+      "id": "MU-049",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49007",
+          "nameEn": "right temporalis",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49007.obj",
+          "vertexCount": 14634,
+          "triangleCount": 21250
+        }
+      ]
+    },
+    {
+      "id": "MU-050",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49013",
+          "nameEn": "left medial pterygoid",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49013.obj",
+          "vertexCount": 1231,
+          "triangleCount": 1472
+        }
+      ]
+    },
+    {
+      "id": "MU-051",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49012",
+          "nameEn": "right medial pterygoid",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49012.obj",
+          "vertexCount": 1562,
+          "triangleCount": 1488
+        }
+      ]
+    },
+    {
+      "id": "MU-052",
+      "side": "左",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49023",
+          "nameEn": "lower head of left lateral pterygoid",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49023.obj",
+          "vertexCount": 533,
+          "triangleCount": 478
+        },
+        {
+          "fmaId": "FMA49025",
+          "nameEn": "upper head of left lateral pterygoid",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49025.obj",
+          "vertexCount": 351,
+          "triangleCount": 460
+        }
+      ]
+    },
+    {
+      "id": "MU-053",
+      "side": "右",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49022",
+          "nameEn": "lower head of right lateral pterygoid",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49022.obj",
+          "vertexCount": 848,
+          "triangleCount": 690
+        },
+        {
+          "fmaId": "FMA49024",
+          "nameEn": "upper head of right lateral pterygoid",
+          "sourceFile": "BodyParts3D_3.0_obj_99/FMA49024.obj",
+          "vertexCount": 369,
+          "triangleCount": 464
+        }
+      ]
+    }
+  ]
+}

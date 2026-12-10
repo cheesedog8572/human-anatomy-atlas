@@ -1,0 +1,127 @@
+{
+  "acceptedTaskIds": [
+    "NE-075",
+    "NE-076",
+    "RE-022",
+    "RE-024"
+  ],
+  "kind": "same-template-scope-reference",
+  "sourceBatch": "B-isa-fill-v01",
+  "sourceGlbSha256": "179d87a1b1cd81bbc2900040cf78a1128ef985f8ad42fb275599249f78523f32",
+  "releasedGlbSha256": "87da304a8b88a9c5038e5e906bb458b8636b4ee82bf063cebee951f30ef4a41a",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "bakedSourceAlignment": [
+    {
+      "id": "NE-075",
+      "originalMaxDifferenceMm": 0.0,
+      "sourceTriangleIndicesIdentical": true,
+      "bodyParts": [
+        {
+          "fmaId": "FMA72976",
+          "nameEn": "Left occipital lobe",
+          "representationId": "BP10477",
+          "archive": "IS-A",
+          "sourceFile": "FJ1791.obj",
+          "sourceSha256": "d0f0333e7cdc559fa4c90a2ef255ac4553b01c64f362aedbd9a04b6a232170b7",
+          "triangleCount": 4390
+        }
+      ],
+      "bounds": {
+        "min": [
+          0.00011104699660791084,
+          1.5177799463272095,
+          -0.010329299606382847
+        ],
+        "max": [
+          0.04352699965238571,
+          1.5715299844741821,
+          0.05293229967355728
+        ]
+      }
+    },
+    {
+      "id": "NE-076",
+      "originalMaxDifferenceMm": 0.0,
+      "sourceTriangleIndicesIdentical": true,
+      "bodyParts": [
+        {
+          "fmaId": "FMA72975",
+          "nameEn": "Right occipital lobe",
+          "representationId": "BP10440",
+          "archive": "IS-A",
+          "sourceFile": "FJ1792.obj",
+          "sourceSha256": "d670075f23038c6f343086bf9c6a32a7806aebc5b3aa7ceb38e6ab898b193285",
+          "triangleCount": 4564
+        }
+      ],
+      "bounds": {
+        "min": [
+          -0.044824399054050446,
+          1.51774001121521,
+          -0.01026180014014244
+        ],
+        "max": [
+          -0.0015561600448563695,
+          1.571560025215149,
+          0.052951499819755554
+        ]
+      }
+    },
+    {
+      "id": "RE-022",
+      "originalMaxDifferenceMm": 0.0,
+      "sourceTriangleIndicesIdentical": true,
+      "bodyParts": [
+        {
+          "fmaId": "FMA55246",
+          "nameEn": "Left vocal ligament",
+          "representationId": "BP8188",
+          "archive": "IS-A",
+          "sourceFile": "FJ2787.obj",
+          "sourceSha256": "d95a89cf99ce0e70cc6e49d3ae9557fc5d352f2c1a5accba8710ac9916469173",
+          "triangleCount": 1858
+        }
+      ],
+      "bounds": {
+        "min": [
+          0.0001172339980257675,
+          1.4037699699401855,
+          0.10177800059318542
+        ],
+        "max": [
+          0.002309720031917095,
+          1.404729962348938,
+          0.11510399729013443
+        ]
+      }
+    },
+    {
+      "id": "RE-024",
+      "originalMaxDifferenceMm": 0.0,
+      "sourceTriangleIndicesIdentical": true,
+      "bodyParts": [
+        {
+          "fmaId": "FMA55245",
+          "nameEn": "Right vocal ligament",
+          "representationId": "BP9026",
+          "archive": "IS-A",
+          "sourceFile": "FJ2805.obj",
+          "sourceSha256": "80a1d7f58bc1292916eef8b7f40ecdc0d14db7df23b89eb3bd0c533ed96150ff",
+          "triangleCount": 1644
+        }
+      ],
+      "bounds": {
+        "min": [
+          -0.0036122100427746773,
+          1.4037799835205078,
+          0.10178399831056595
+        ],
+        "max": [
+          -0.0014276299625635147,
+          1.404770016670227,
+          0.11511100083589554
+        ]
+      }
+    }
+  ]
+}

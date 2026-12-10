@@ -1,0 +1,299 @@
+{
+  "method": "Named HRA source geometry is unchanged except for the documented per-organ display transform.",
+  "frame": "BP3D4-GLB-v1",
+  "organs": {
+    "ORG-LEFT-KIDNEY": {
+      "sourceFile": "VH_M_Kidney_L.glb",
+      "sourceVersion": "v1.2",
+      "sourceAnchorNodes": [
+        "VH_M_kidney_capsule_L"
+      ],
+      "targetId": "ORG-LEFT-KIDNEY",
+      "sourceToFrame": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.009969467297196388
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.7343653291463852
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.10732322745025158
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearestVertexMedianMm": 7.285022550119636,
+      "nearestVertexP95Mm": 18.56753775443751,
+      "claim": "Organ-centered reference only. Nearest-vertex distances describe the mismatched surfaces and are not registration accuracy."
+    },
+    "ORG-LEFT-URETER": {
+      "sharedTransformWith": "ORG-LEFT-KIDNEY",
+      "claim": "Ureter lining shares the kidney and renal pelvis source frame. The distal junction with the separately centered bladder is not registered."
+    },
+    "ORG-RIGHT-KIDNEY": {
+      "sourceFile": "VH_M_Kidney_R.glb",
+      "sourceVersion": "v1.2",
+      "sourceAnchorNodes": [
+        "VH_M_kidney_capsule_R"
+      ],
+      "targetId": "ORG-RIGHT-KIDNEY",
+      "sourceToFrame": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.005181976594030857
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.7337461039423943
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.10147462878376245
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearestVertexMedianMm": 7.0146426884619535,
+      "nearestVertexP95Mm": 18.555983437201128,
+      "claim": "Organ-centered reference only. Nearest-vertex distances describe the mismatched surfaces and are not registration accuracy."
+    },
+    "ORG-RIGHT-URETER": {
+      "sharedTransformWith": "ORG-RIGHT-KIDNEY",
+      "claim": "Ureter lining shares the kidney and renal pelvis source frame. The distal junction with the separately centered bladder is not registered."
+    },
+    "ORG-DUODENUM": {
+      "sourceFile": "VH_M_Small_Intestine.glb",
+      "sourceVersion": "v1.2",
+      "sourceAnchorNodes": [
+        "VH_M_duodenum_ascending",
+        "VH_M_duodenum_descending",
+        "VH_M_duodenum_horizonal",
+        "VH_M_duodenum_superior"
+      ],
+      "targetId": "ORG-DUODENUM",
+      "sourceToFrame": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.02114911749958992
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.7121466100215912
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.09157154709100723
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearestVertexMedianMm": 5.507775541190699,
+      "nearestVertexP95Mm": 19.29399147178592,
+      "claim": "Organ-centered reference only. Nearest-vertex distances describe the mismatched surfaces and are not registration accuracy."
+    },
+    "ORG-PANCREAS": {
+      "sharedTransformWith": "ORG-DUODENUM",
+      "sourceFile": "VH_M_Ducts_of_Pancreas.glb",
+      "sourceVersion": "v1.1",
+      "claim": "One translation preserves native pancreas-to-duodenum duct relations. No fit to the separate BodyParts3D pancreas shape is claimed."
+    },
+    "ORG-URINARY-BLADDER": {
+      "sourceFile": "VH_M_Urinary_Bladder.glb",
+      "sourceVersion": "v1.2",
+      "sourceAnchorNodes": [
+        "VH_M_fundus_of_urinary_bladder_dome",
+        "VH_M_fundus_of_urinary_bladder_base1"
+      ],
+      "targetId": "ORG-URINARY-BLADDER",
+      "sourceToFrame": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.004216684028506279
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.7790838414803147
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.07367514818906784
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearestVertexMedianMm": 5.917815602584411,
+      "nearestVertexP95Mm": 11.560690560917621,
+      "claim": "Organ-centered reference only. Nearest-vertex distances describe the mismatched surfaces and are not registration accuracy."
+    },
+    "ORG-URETHRA": {
+      "sharedTransformWith": "ORG-URINARY-BLADDER",
+      "sourceFile": "VH_M_Urethra.glb",
+      "sourceVersion": "v1.2",
+      "claim": "Prostatic and remaining male urethra are source-specific geometry. The original atlas does not segment the other male portions or a female urethra."
+    },
+    "ORG-SMALL-INTESTINE": {
+      "sourceFile": "VH_M_Small_Intestine.glb",
+      "sourceVersion": "v1.2",
+      "sourceAnchorNodes": [
+        "VH_M_jejunum",
+        "VH_M_ileum"
+      ],
+      "targetId": "ORG-SMALL-INTESTINE",
+      "sourceToFrame": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.022459177300333977
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.7092227302491665
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.08060992881655693
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearestVertexMedianMm": 8.021958207515,
+      "nearestVertexP95Mm": 36.45652865233488,
+      "claim": "Organ-centered reference only. Nearest-vertex distances describe the mismatched surfaces and are not registration accuracy."
+    },
+    "ORG-LARGE-INTESTINE": {
+      "sourceFile": "SBU_M_Intestine_Large.glb",
+      "sourceVersion": "v1.2",
+      "sourceAnchorNodes": [
+        "VH_M_caecum",
+        "VH_M_ascending_colon",
+        "VH_M_transverse_colon",
+        "VH_M_descending_colon",
+        "VH_M_sigmoid_colon",
+        "VH_M_rectum"
+      ],
+      "targetId": "ORG-LARGE-INTESTINE",
+      "sourceToFrame": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.018136680126190186
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.724774356931448
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.07754881074652076
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearestVertexMedianMm": 13.916140330272691,
+      "nearestVertexP95Mm": 57.01835812214068,
+      "claim": "Organ-centered reference only. Nearest-vertex distances describe the mismatched surfaces and are not registration accuracy."
+    },
+    "ORG-LUNG-R": {
+      "sourceFile": "VH_M_Lung.glb",
+      "sourceToFrame": [
+        [
+          0.8384793709710062,
+          -0.01580549816407424,
+          0.01336813315296821,
+          -0.0025577479804977515
+        ],
+        [
+          0.019034834735831223,
+          0.9244532496622224,
+          0.0008771398064462254,
+          0.7693225691004879
+        ],
+        [
+          -0.0038246640871839213,
+          -0.010358216453295137,
+          0.8857436150813338,
+          0.1053041547965007
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "registrationEvidence": "reference/anatomy/organ-hra-lung-airways-registration.json",
+      "apicalSourceNode": "VH_M_right_apical_bronchus",
+      "apicalSuperiorInferiorExtentMm": [
+        538.6048555374146,
+        594.3267941474915
+      ],
+      "anteriorBasalSourceNode": "VH_M_right_anterior_basal_bronchus",
+      "anteriorBasalSuperiorInferiorExtentMm": [
+        458.92831683158875,
+        492.6033616065979
+      ],
+      "claim": "The two right-side source graph names and their superior/inferior locations agree. Conflicting alternate metadata labels are not used."
+    }
+  }
+}

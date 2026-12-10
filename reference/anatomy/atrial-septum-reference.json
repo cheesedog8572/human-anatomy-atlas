@@ -1,0 +1,82 @@
+{
+  "anchors": {
+    "CV-037": {
+      "asset": "B-misc-exact-v01.glb",
+      "nodeId": "CV-037",
+      "sha256": "ecfcfaec1ace976631026c69344c8b50459861b9f528a3d5bb297d991bc6ee62"
+    },
+    "CV-032": {
+      "asset": "A-bp3d-heart-cavities-papillary-v01.glb",
+      "nodeId": "CV-032",
+      "sha256": "90a71516e68cd3d27d0f695b67b28602bc1cd96385ff382482a61e2b26a21765"
+    },
+    "CV-033": {
+      "asset": "A-bp3d-heart-cavities-papillary-v01.glb",
+      "nodeId": "CV-033",
+      "sha256": "90a71516e68cd3d27d0f695b67b28602bc1cd96385ff382482a61e2b26a21765"
+    },
+    "CV-100": {
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "nodeId": "CV-100",
+      "sha256": "7e7cfec439adb0fa49af1b492d31c7f32d93d5db7ac4ab19c53298e987afb26a"
+    },
+    "CV-101": {
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "nodeId": "CV-101",
+      "sha256": "7e7cfec439adb0fa49af1b492d31c7f32d93d5db7ac4ab19c53298e987afb26a"
+    }
+  },
+  "humanMorphometry": "https://pubmed.ncbi.nlm.nih.gov/39620259/",
+  "reviewedAnatomicalLimits": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12308486/",
+  "scope": "Independent educational model of the true septal region (fossa ovalis floor and anteroinferior buttress) and a separately labelled right-atrial fold reference. The source atlas does not independently delimit these tissue boundaries.",
+  "buttressModelSectorDegrees": [
+    191.25,
+    270.0
+  ],
+  "buttressModelSectorAxes": "Positive u posterior, positive v superior; polar angle measured from +u towards +v.",
+  "floorMeanAxesMm": [
+    17.21,
+    12.74
+  ],
+  "floorMeanThicknessMm": 0.71,
+  "visualRimWidthMm": 2.0,
+  "rimShape": "Modelled raised rim; dimensions are visualization parameters, not the specimen thickness.",
+  "centreMm": [
+    -1.8723444599448944,
+    1221.091176552912,
+    95.68365651676505
+  ],
+  "centreToNearestInferiorCavalMeshMm": 33.43278575460351,
+  "centreToNearestTricuspidLeafletMeshMm": 18.253518629168166,
+  "comparisonLimits": "Neither nearest displayed surface distance is the same measurement as a dedicated ostium or annular landmark. No individual fossa location is resolved in the source.",
+  "localBasisColumns": [
+    [
+      -0.6458501524286151,
+      -0.20912814226873822,
+      0.7342635771432224
+    ],
+    [
+      0.0,
+      0.961752469479368,
+      0.27392003842424023
+    ],
+    [
+      -0.7634641973320915,
+      0.17691129856954765,
+      -0.6211479790118468
+    ]
+  ],
+  "rightAtrialFacingNormal": [
+    -0.7342635771432224,
+    -0.27392003842424023,
+    0.6211479790118468
+  ],
+  "floorVertexClearance": {
+    "minimumClearanceFromRightCavityMm": 1.9274716888472554,
+    "minimumClearanceFromLeftCavityMm": 1.6367064210087074
+  },
+  "limbusVertexClearance": {
+    "minimumClearanceFromRightCavityMm": 0.83516526891332,
+    "minimumClearanceFromLeftCavityMm": 1.9274716888472552
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "atlasFrame": "BP3D4-GLB-v1",
+  "sourceUrl": "https://github.com/LluisV/Z-Anatomy/blob/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/VisceralSystem100.fbx",
+  "sourceFile": "VisceralSystem100.fbx",
+  "sourceSha256": "22b301c93327929c9a14ee582d1848b550a950376e221a6d1078c7256bb83d0e",
+  "sourceNode": "Thyroid gland",
+  "method": "Prior verified FBX similarity followed by a robust median symmetric nearest-vertex shift of the upper 55 mm of trachea.",
+  "targetSourceFile": "FJ2541.obj",
+  "targetConcept": "FMA7394",
+  "targetModel": "ORG-TRACHEA",
+  "initialResidualMm": {
+    "sourceToTargetMedianMm": 1.6881349097245852,
+    "sourceToTargetP95Mm": 9.127808174688237,
+    "targetToSourceMedianMm": 1.5895153724249054,
+    "targetToSourceP95Mm": 11.857405363674014
+  },
+  "regionalResidualMm": {
+    "sourceToTargetMedianMm": 1.0684422768219475,
+    "sourceToTargetP95Mm": 8.836228059506565,
+    "targetToSourceMedianMm": 1.3920342054208026,
+    "targetToSourceP95Mm": 11.778276329219205
+  },
+  "sourceToAtlas": [
+    [
+      0.01029884923521068,
+      9.27481500366097e-06,
+      -1.5183788454779197e-06,
+      -0.0018104869644517533
+    ],
+    [
+      -9.274679422975037e-06,
+      0.010298849306165151,
+      9.200491289122567e-07,
+      -0.12049584469649388
+    ],
+    [
+      1.5192067902608015e-06,
+      -9.186813628402171e-07,
+      0.010298853370414716,
+      0.09022340766620873
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "translatedMm": [
+    0.3134519347361498,
+    -0.22709731913406195,
+    1.620778909892595
+  ],
+  "regionMethod": "Whole thyroid surface triangles assigned once by centroid on either side of the central 18 mm band centred on the trachea.",
+  "detailTriangleCounts": {
+    "ORG-THYROID": 2600,
+    "EN-004": 1012,
+    "EN-005": 943,
+    "EN-006": 645,
+    "ORG-THYROID-FOLLICLES": 5600,
+    "ORG-THYROID-COLLOID": 2800
+  },
+  "histology": {
+    "method": "Original micrometre-scale dome cutaway array anchored inside the source left thyroid lobe by ray parity checks.",
+    "follicleCount": 20,
+    "diameterUm": [
+      150.0,
+      356.0
+    ],
+    "epithelialThicknessUm": 12,
+    "conceptReference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+    "dimensionReference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2844129/"
+  }
+}

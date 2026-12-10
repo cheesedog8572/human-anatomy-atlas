@@ -1,0 +1,221 @@
+{
+  "sourceArchiveSha256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+  "sourceRevision": "f1a3a63f110e27ff0736047d52d04dba5d3087f9",
+  "sourceGeometry": {
+    "HRA-HEART-SEPTUM": {
+      "sourceNode": "VH_M_interventricular_septum",
+      "sourceOntologyId": "UBERON:0002094",
+      "worldMatrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 4039,
+      "triangles": 8074
+    },
+    "HRA-HEART-VO-MITRAL": {
+      "sourceNode": "VH_M_mitral_valve",
+      "sourceOntologyId": "UBERON:0002135",
+      "worldMatrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 3234,
+      "triangles": 6468
+    },
+    "HRA-HEART-VO-TRICUSPID": {
+      "sourceNode": "VH_M_tricuspid_valve",
+      "sourceOntologyId": "UBERON:0002134",
+      "worldMatrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 6245,
+      "triangles": 12490
+    },
+    "HRA-HEART-VO-AORTIC": {
+      "sourceNode": "VH_M_aortic_valve",
+      "sourceOntologyId": "UBERON:0002137",
+      "worldMatrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 1372,
+      "triangles": 2680
+    },
+    "HRA-HEART-VO-PULMONARY": {
+      "sourceNode": "VH_M_pulmonary_valve",
+      "sourceOntologyId": "UBERON:0002146",
+      "worldMatrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "vertices": 6644,
+      "triangles": 13288
+    }
+  },
+  "crossTemplateFit": {
+    "method": "Similarity fit using vertex centroids of matched chamber/valve landmarks. The HRA chamber surfaces and the BP3D chamber cavities represent related anatomy with different surface scopes.",
+    "applied": false,
+    "fittedScales": {
+      "chambers": 0.7425391045327548,
+      "valves": 0.9728301606958071,
+      "combined": 0.7730903904807067
+    },
+    "fitResidualsMm": {
+      "chambers": {
+        "CV-032": 5.014681367108402,
+        "CV-033": 3.8166850482201036,
+        "CV-034": 6.780389726198865,
+        "CV-035": 5.157545070924006,
+        "CV-036": 16.17590541972965,
+        "CV-037": 10.189957725189123,
+        "CV-038": 15.278642888320222,
+        "CV-039": 27.20224304843931
+      },
+      "valves": {
+        "CV-032": 12.476799524822232,
+        "CV-033": 8.50899974189784,
+        "CV-034": 30.48064361716031,
+        "CV-035": 24.521361875574563,
+        "CV-036": 4.2129658133551535,
+        "CV-037": 4.071857176446441,
+        "CV-038": 2.1399124115721673,
+        "CV-039": 4.911175845223487
+      },
+      "combined": {
+        "CV-032": 6.107258440952312,
+        "CV-033": 7.3859728242258695,
+        "CV-034": 14.472168934190767,
+        "CV-035": 10.507787014080938,
+        "CV-036": 11.205075835773542,
+        "CV-037": 5.646002046805604,
+        "CV-038": 5.917164416372501,
+        "CV-039": 15.363061632338853
+      }
+    },
+    "combinedLeaveOneOutResidualsMm": {
+      "CV-032": 9.038634161639882,
+      "CV-033": 11.618120481713094,
+      "CV-034": 21.51904831122494,
+      "CV-035": 15.976911176725274,
+      "CV-036": 14.653516578762385,
+      "CV-037": 7.354765213045092,
+      "CV-038": 7.378055985993078,
+      "CV-039": 22.246509382982968
+    },
+    "decision": "Preserve HRA native geometry. Held-out cross-source landmark differences exceed several centimetres."
+  },
+  "unresolved": {
+    "CV-030": "No independently identified atrial septum in this source; existing schematic should retain its status."
+  }
+}

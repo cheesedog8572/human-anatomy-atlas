@@ -1,0 +1,1542 @@
+{
+  "schemaVersion": 1,
+  "title": "人体图谱器官内部结构审计",
+  "asOf": "2026-12-10",
+  "purpose": "对每个现有器官入口和独立主图条目核查现有可选几何、来源、配准及内部结构缺口。",
+  "snapshot": {
+    "src/organ-catalog.json": "234389cd37bdabc769af90b4da0debc33413d35db2a710f32473e0a2408705fc",
+    "public/anatomy/organs/manifest.json": "0be82c88215d7285a979f60069d401f72033be0df0889e3d5ecd228b849402f4",
+    "public/anatomy/female-reference/manifest.json": "ebe5bffb528a3b5e1ee4d42687955608f48d113c835b59bc4c8b583d89214c63",
+    "public/anatomy/delivery-review/manifest.json": "e422907bdc260dcad64c7af65a680e5151ad1b524eed01979cd63aaa7689b6c0"
+  },
+  "methodology": [
+    "主图以 organs/manifest.json 的 overviewId、memberIds 和 internalMemberIds 为准。通过 referenceMembers 将任务和本机模型配对，核对三份 GLB 目录中的具名节点。region_or_context 表示界面当前外形分区或所附上下文；不据此推断组织的实际空间属性。",
+    "分类依据项目现有来源与配准记录。源参考表示保留了解剖源的范围；不据此确认个体分割完整性、文献真值或实际临床精度。同一条目包含多个支、瓣叶或结构时按一个可选 ID 计。",
+    "比较 GLB 节点局部变换、按原顺序读取的 POSITION 数据与转成无符号 32 位的三角索引。该比较能够发现相同几何的直拷，无法识别顶点重排、坐标变换、形变后的近似重复或外面内收模型。",
+    "npm run check:assets 在此目录通过。它校验文件、尺寸、节点关联和已声明覆盖率；缺口依旧要按组织、形状与来源逐项确认。前端问题依据源代码走读，本报告未逐模型进行浏览器点选和独立影像重分割。",
+    "建议粒度为成人大体解剖及适用的组织参考。腺泡、滤泡、肾单位等标到显微尺度时使用独立视图，不能从整体外皮推定个体组织边界。"
+  ],
+  "evidenceTypes": {
+    "registered_source_mesh": "具名单独源模型或源件组合，已经在主图模板或经区域配准。可在主图按单个词条选择。",
+    "registered_source_reference": "用于局部定位的原始源几何，保留源模型并带配准记录。可在主图按单个词条选择。",
+    "native_source_geometry": "独立原位源网格或保留源顶点的明确内腔提取。可在参考场景选取，与主图的配准尚未验证。",
+    "source_candidate_unregistered": "有交付源形，仍待验证解剖范围及空间配准。参考场景可单项查看。",
+    "source_derived_reference": "使用源几何派生的区域或代理，派生边界待验证。不能当作目标精细分割。",
+    "partial_scope_proxy": "源几何只覆盖目标的一部分，或用更大的关联结构代替所需部位。",
+    "teaching_schematic": "形状或内部边界来自建模、参数化或教学示意。",
+    "whole_organ_proxy": "以器官整体或整段代理特定内部目标；没有分离所需内层／腔体。",
+    "exact_shared_geometry": "多个任务使用字节级等同的形状、连通关系及节点局部变换。",
+    "anatomical_scope_mismatch": "源结构和当前目标在不同解剖部位，需改归属并替换。"
+  },
+  "counts": {
+    "glbNamedModelsAudited": 588,
+    "organOverviewGroups": 54,
+    "mainOverviewMeshCount": 43,
+    "mainCatalogModels": 310,
+    "standaloneMainCatalog": 35,
+    "internalSelections": 209,
+    "internalByEvidence": {
+      "anatomical_scope_mismatch": 2,
+      "exact_shared_geometry": 11,
+      "native_source_geometry": 2,
+      "partial_scope_proxy": 4,
+      "registered_source_mesh": 48,
+      "registered_source_reference": 28,
+      "source_candidate_unregistered": 35,
+      "source_derived_reference": 4,
+      "teaching_schematic": 71,
+      "whole_organ_proxy": 4
+    },
+    "groupsWithRegisteredSourceInterior": 8,
+    "groupsWithOnlyOffMainInteriors": 11
+  },
+  "crossViewFindings": [
+    {
+      "id": "VIEW-REFERENCE-DEFAULT",
+      "affectedOverviewIds": [
+        "ORG-LEFT-OVARY",
+        "ORG-RIGHT-OVARY",
+        "ORG-LEFT-UTERINE-TUBE",
+        "ORG-RIGHT-UTERINE-TUBE"
+      ],
+      "finding": "内部项的任务 ID 和女性参考模型 ID 相同，旧进入逻辑检测到 hasMesh 就跳过自动选择，绘制逻辑却仅在选中时接入独立参考。首次进入和由外形切回时可能空场。"
+    },
+    {
+      "id": "VIEW-MULTI-SOURCE",
+      "affectedOverviewIds": [
+        "ORG-HEART",
+        "ORG-LEFT-KIDNEY",
+        "ORG-RIGHT-KIDNEY",
+        "ORG-PROSTATE",
+        "ORG-NASAL-CAVITY"
+      ],
+      "finding": "独立参考在选中时替换主图成员，不会与不同坐标的器官组一起加载显示。入口或分栏计数包含逐项独立预览，不能当作已在同一结构内呈现。"
+    },
+    {
+      "id": "VIEW-ROLE-SEMANTICS",
+      "affectedOverviewIds": [
+        "ORG-BRAIN",
+        "ORG-LUNG-R",
+        "ORG-LUNG-L",
+        "ORG-LIVER"
+      ],
+      "finding": "内外分类基于 internalMemberIds。功能皮层、肺段及肝段当前分在外形；主及叶支气管的 BodyParts3D 旧条目也留在外形，而新 HRA 分支在内部。组织区、形态区和配准状态需由清单明确。"
+    }
+  ],
+  "exactDuplicateGeometry": [
+    {
+      "modelIds": [
+        "B-RE-002",
+        "B-RE-004"
+      ],
+      "effect": "同一完整范围代理双侧条目，不能计作各侧独立腔。"
+    },
+    {
+      "modelIds": [
+        "B-RE-006",
+        "B-RE-012"
+      ],
+      "effect": "同一完整范围代理双侧条目，不能计作各侧独立腔。"
+    },
+    {
+      "modelIds": [
+        "B-RE-007",
+        "B-RE-013"
+      ],
+      "effect": "同一完整范围代理双侧条目，不能计作各侧独立腔。"
+    },
+    {
+      "modelIds": [
+        "B-UR-018",
+        "B-UR-019",
+        "B-UR-020",
+        "B-UR-021",
+        "B-UR-022"
+      ],
+      "effect": "同一完整尿道几何用于四个男性分段和一个女性尿道条目。"
+    }
+  ],
+  "directAliasGaps": {
+    "HRA-OVARY-L": {
+      "taskIds": [
+        "RP-026",
+        "RP-027"
+      ],
+      "reason": "以整卵巢外形回应皮质、髓质检索。"
+    },
+    "HRA-OVARY-R": {
+      "taskIds": [
+        "RP-028",
+        "RP-029"
+      ],
+      "reason": "以整卵巢外形回应皮质、髓质检索。"
+    },
+    "B-SE-037": {
+      "taskIds": [
+        "SE-037"
+      ],
+      "reason": "鼻腔嗅区任务绑定大脑左侧梨状皮层。"
+    },
+    "B-SE-038": {
+      "taskIds": [
+        "SE-038"
+      ],
+      "reason": "鼻腔嗅区任务绑定大脑右侧梨状皮层。"
+    }
+  },
+  "sources": [
+    {
+      "name": "IFAA/FIPAT Terminologia Anatomica 2 与 Terminologia Neuroanatomica",
+      "url": "https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa-terminologies/",
+      "use": "标准命名和层级，覆盖所有器官。"
+    },
+    {
+      "name": "NIH 3D Human Reference Atlas",
+      "url": "https://3d.nih.gov/collections/hra",
+      "use": "候选原位器官及组织结构资源。进入主图前单独完成项目配准与许可核验。"
+    },
+    {
+      "name": "OpenStax Heart Anatomy",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "use": "心腔、隔、瓣膜与乳头肌缺口。"
+    },
+    {
+      "name": "OpenStax Gross Anatomy of the Kidney",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "use": "肾皮髓质、肾柱、锥体、乳头及肾盏肾盂。"
+    },
+    {
+      "name": "OpenStax The Stomach",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "use": "胃腔、皱襞、胃壁和幽门。"
+    },
+    {
+      "name": "OpenStax Sensory Perception",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "use": "中耳、耳蜗、前庭及眼结构。"
+    },
+    {
+      "name": "The Organization of the Olfactory System",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK10982/",
+      "use": "核对鼻腔嗅上皮与大脑梨状皮层的归属。"
+    },
+    {
+      "name": "Jülich Brain Atlas Probabilistic Maps",
+      "url": "https://julich-brain-atlas.de/index.php/atlas/probabilistic-maps",
+      "use": "宏观解剖脑回与概率性皮层组织分区的不同用途。"
+    },
+    {
+      "name": "Functional tissue units in the Human Reference Atlas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11814273/",
+      "use": "显微功能组织单元与独立参考的粒度。"
+    }
+  ],
+  "groupsByOverviewId": {
+    "ORG-HEART": {
+      "groupId": "heart",
+      "name": "心脏",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "registered_source_mesh": 5,
+        "source_candidate_unregistered": 2,
+        "teaching_schematic": 1,
+        "whole_organ_proxy": 4
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "分离四个经验证的真实腔面或腔体，能区分心内膜面与心房、心室外轮廓",
+        "配准室间隔并获取房间隔、四瓣环，检查四组瓣叶及分组内可选粒度",
+        "补双心室乳头肌和腱索，分别保留左室已验证前外侧头；源左／右心房壁的游离壁范围仍待核"
+      ],
+      "members": [
+        {"taskId":"CV-025","modelId":"B-CV-025","name":"纤维性心包","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled3-v01.glb","nodeId":"CV-025","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled3-v01","sourceSelector":"建模：包绕四腔的椭球壳（半轴 [0.066, 0.06, 0.063] 米），外扩 6 mm"},
+        {"taskId":"CV-026","modelId":"CV-026","name":"心房游离壁","evidence":"registered_source_mesh","file":"organs/B-misc-exact-v01.glb","nodeId":"CV-026","role":"region_or_context","registration":"same-template"},
+        {"taskId":"CV-027","modelId":"CV-027","name":"心房游离壁","evidence":"registered_source_mesh","file":"organs/B-misc-exact-v01.glb","nodeId":"CV-027","role":"region_or_context","registration":"same-template"},
+        {"taskId":"CV-028","modelId":"B-CV-028","name":"心室游离壁","evidence":"source_derived_reference","file":"delivery-review/v22-b-modeled-v01.glb","nodeId":"CV-028","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled-v01","sourceSelector":"建模：Left ventricle 沿中线外侧部分切出"},
+        {"taskId":"CV-029","modelId":"B-CV-029","name":"心室游离壁","evidence":"source_derived_reference","file":"delivery-review/v22-b-modeled-v01.glb","nodeId":"CV-029","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled-v01","sourceSelector":"建模：Right ventricle 沿中线外侧部分切出"},
+        {"taskId":"CV-030","modelId":"B-CV-030","name":"房间隔","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled-v01.glb","nodeId":"CV-030","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled-v01","sourceSelector":"建模：Left atrium 与 Right atrium 之间的矢状薄盘（半径 12 mm）"},
+        {"taskId":"CV-031","modelId":"B-CV-031","name":"室间隔","evidence":"source_candidate_unregistered","file":"delivery-review/04-b-hra-fill-v02.glb","nodeId":"CV-031","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"04-b-hra-fill-v02","sourceSelector":"VH_F_Heart.glb::VH_F_interventricular_septum"},
+        {"taskId":"CV-032","modelId":"B-CV-032","name":"心房腔","evidence":"whole_organ_proxy","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"CV-032","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Left atrium（整器官/整段替代腔体）"},
+        {"taskId":"CV-033","modelId":"B-CV-033","name":"心房腔","evidence":"whole_organ_proxy","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"CV-033","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Right atrium（整器官/整段替代腔体）"},
+        {"taskId":"CV-034","modelId":"B-CV-034","name":"心室腔","evidence":"whole_organ_proxy","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"CV-034","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Left ventricle（整器官/整段替代腔体）"},
+        {"taskId":"CV-035","modelId":"B-CV-035","name":"心室腔","evidence":"whole_organ_proxy","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"CV-035","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Right ventricle（整器官/整段替代腔体）"},
+        {"taskId":"CV-036","modelId":"CV-036","name":"二尖瓣","evidence":"registered_source_mesh","file":"organs/B-misc-exact-v01.glb","nodeId":"CV-036","role":"internal","registration":"same-template"},
+        {"taskId":"CV-037","modelId":"CV-037","name":"三尖瓣","evidence":"registered_source_mesh","file":"organs/B-misc-exact-v01.glb","nodeId":"CV-037","role":"internal","registration":"same-template"},
+        {"taskId":"CV-038","modelId":"CV-038","name":"主动脉瓣","evidence":"registered_source_mesh","file":"organs/B-misc-exact-v01.glb","nodeId":"CV-038","role":"internal","registration":"same-template"},
+        {"taskId":"CV-039","modelId":"CV-039","name":"肺动脉瓣","evidence":"registered_source_mesh","file":"organs/B-misc-exact-v01.glb","nodeId":"CV-039","role":"internal","registration":"same-template"},
+        {"taskId":"CV-040","modelId":"CV-040","name":"心室侧乳头肌前外侧头","evidence":"registered_source_mesh","file":"organs/B-papillary-v01.glb","nodeId":"CV-040","role":"internal","registration":"same-template"},
+        {"taskId":"CV-041","modelId":"B-CV-041","name":"后乳头肌","evidence":"source_candidate_unregistered","file":"delivery-review/13-b-zanatomy-fix-v01.glb","nodeId":"CV-041","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"13-b-zanatomy-fix-v01","sourceSelector":"Inferior papillary muscle of left ventricle"}
+      ]
+    },
+    "ORG-CEREBELLUM": {
+      "groupId": "cerebellum",
+      "name": "小脑",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "获取实际小脑白质及其叶内分支；当前髓质树为参数建模",
+        "补深部核团（齿状、栓状、球状、顶核）及能覆盖完整范围的小脑蚓网格"
+      ],
+      "members": [
+        {"taskId":"NE-105","modelId":"NE-105","name":"小脑半球","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-105","role":"region_or_context","registration":"same-template"},
+        {"taskId":"NE-106","modelId":"NE-106","name":"小脑半球","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-106","role":"region_or_context","registration":"same-template"},
+        {"taskId":"NE-CEREBELLAR-WHITE","modelId":"NE-CEREBELLAR-WHITE","name":"小脑髓质树","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"NE-CEREBELLAR-WHITE","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"NE-107","modelId":"B-NE-107","name":"小脑蚓","evidence":"partial_scope_proxy","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"NE-107","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Uvula of vermis; Pyramis of vermis; Tuber of vermis; Nodule of vermis; Folium of vermis"}
+      ]
+    },
+    "ORG-TRACHEA": {
+      "groupId": "trachea",
+      "name": "气管",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "核查连续气道腔面、隆嵴与主支气管交界",
+        "来源分离的软骨环及后壁气管肌，当前软骨环为建模参考"
+      ],
+      "members": [
+        {"taskId":"RE-025","modelId":"RE-025","name":"气管颈部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RE-025","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RE-026","modelId":"RE-026","name":"气管胸部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RE-026","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RE-TRACHEAL-CARTILAGE","modelId":"RE-TRACHEAL-CARTILAGE","name":"气管软骨环","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RE-TRACHEAL-CARTILAGE","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-TONGUE": {
+      "groupId": "tongue",
+      "name": "舌",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补独立舌内肌群（纵、横、垂直），可关联现有肌肉层的同名结构",
+        "舌乳头与味蕾按表面及显微尺度分级，保留源证据"
+      ],
+      "members": [
+        {"taskId":"DI-035","modelId":"DI-035","name":"舌体","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-035","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-036","modelId":"DI-036","name":"舌根","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-036","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-TONGUE-LONGITUDINAL","modelId":"DI-TONGUE-LONGITUDINAL","name":"舌内肌纵行纤维","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-TONGUE-LONGITUDINAL","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-ESOPHAGUS": {
+      "groupId": "esophagus",
+      "name": "食管",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补可追踪的真实管腔、黏膜／肌壁和膈裂孔到胃贲门的连续性",
+        "上下括约区域用对应组织或标记，边界需保留来源证据"
+      ],
+      "members": [
+        {"taskId":"DI-051","modelId":"DI-051","name":"食管颈部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-051","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-052","modelId":"DI-052","name":"食管胸部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-052","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-053","modelId":"DI-053","name":"食管腹部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-053","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-ESOPHAGUS-LUMEN","modelId":"DI-ESOPHAGUS-LUMEN","name":"食管管腔剖面","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-ESOPHAGUS-LUMEN","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-STOMACH": {
+      "groupId": "stomach",
+      "name": "胃",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 3
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补同一胃形态的已分离内腔面、黏膜皱襞与幽门管，记录充盈状态",
+        "区分肌性幽门括约肌、连续胃壁与胃黏膜，避免依据外轮廓内收后作为实测壁厚"
+      ],
+      "members": [
+        {"taskId":"DI-054","modelId":"DI-054","name":"贲门部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-054","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-055","modelId":"DI-055","name":"胃底","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-055","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-056","modelId":"DI-056","name":"胃体","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-056","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-057","modelId":"DI-057","name":"幽门窦","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-057","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-058","modelId":"DI-058","name":"幽门管","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-058","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-STOMACH-PYLORIC-RING","modelId":"DI-STOMACH-PYLORIC-RING","name":"幽门括约肌","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-STOMACH-PYLORIC-RING","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-STOMACH-RUGAE","modelId":"DI-STOMACH-RUGAE","name":"胃黏膜皱襞","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-STOMACH-RUGAE","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-STOMACH-INNER-WALL","modelId":"DI-STOMACH-INNER-WALL","name":"胃壁内部剖开","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-STOMACH-INNER-WALL","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-DUODENUM": {
+      "groupId": "duodenum",
+      "name": "十二指肠",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补连续腔面与壁层，以及降部的大、小乳头及胆胰管开口",
+        "核对环襞的实际分布；现有环襞只示意降部"
+      ],
+      "members": [
+        {"taskId":"DI-059","modelId":"DI-059","name":"十二指肠上部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-059","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-060","modelId":"DI-060","name":"十二指肠降部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-060","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-061","modelId":"DI-061","name":"十二指肠水平部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-061","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-062","modelId":"DI-062","name":"十二指肠升部","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-062","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-DUODENUM-FOLDS","modelId":"DI-DUODENUM-FOLDS","name":"十二指肠环襞","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-DUODENUM-FOLDS","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-GALLBLADDER": {
+      "groupId": "gallbladder",
+      "name": "胆囊",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "source_candidate_unregistered": 1,
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补真实胆囊腔和黏膜面，结合胆囊管及颈部螺旋襞",
+        "将胆囊管来源配准到胆囊颈及肝总管分叉"
+      ],
+      "members": [
+        {"taskId":"DI-082","modelId":"DI-082","name":"胆囊底","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"DI-082","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"DI-083","modelId":"DI-083","name":"胆囊体","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"DI-083","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"DI-084","modelId":"DI-084","name":"胆囊颈","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"DI-084","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"DI-GALLBLADDER-CAVITY","modelId":"DI-GALLBLADDER-CAVITY","name":"胆囊腔剖开","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-GALLBLADDER-CAVITY","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-088","modelId":"B-DI-088","name":"胆囊管","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"DI-088","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_F_Biliary_Tree.glb :: VH_F_cystic_duct"}
+      ]
+    },
+    "ORG-PANCREAS": {
+      "groupId": "pancreas",
+      "name": "胰",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "source_candidate_unregistered": 1,
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "配准真实主胰管，补副胰管、分支及与十二指肠开口的关系",
+        "胰岛及腺泡按显微组织另设资料，保留组织样本来源"
+      ],
+      "members": [
+        {"taskId":"DI-090","modelId":"DI-090","name":"胰头","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"DI-090","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"DI-091","modelId":"DI-091","name":"胰钩突","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"DI-091","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"DI-092","modelId":"DI-092","name":"胰颈","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"DI-092","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"DI-093","modelId":"DI-093","name":"胰体","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"DI-093","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"DI-094","modelId":"DI-094","name":"胰尾","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"DI-094","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"DI-PANCREAS-DUCT-MODEL","modelId":"DI-PANCREAS-DUCT-MODEL","name":"胰内导管示意","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"DI-PANCREAS-DUCT-MODEL","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"DI-095","modelId":"B-DI-095","name":"主胰管","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"DI-095","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Pancreatic duct"}
+      ]
+    },
+    "ORG-LEFT-KIDNEY": {
+      "groupId": "left-kidney",
+      "name": "左肾",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "source_candidate_unregistered": 3,
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "获取同侧真实肾皮质、髓质、肾柱与可独立识别的肾锥体／乳头",
+        "同源配准小盏、大盏、肾盂和输尿管起点，并核对每个盏的连接及可选粒度"
+      ],
+      "members": [
+        {"taskId":"UR-001","modelId":"UR-001","name":"肾皮质","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-001","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-002","modelId":"UR-002","name":"肾髓质","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-002","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-005","modelId":"B-UR-005","name":"肾小盏腔","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"UR-005","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_a; VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_b; VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_c; VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_d; VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_e; VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_f; VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_g; VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_h; VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_i; VH_F_Kidney_L.glb :: VH_F_minor_calyx_L_j"},
+        {"taskId":"UR-006","modelId":"B-UR-006","name":"肾大盏腔","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"UR-006","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_F_Kidney_L.glb :: VH_F_major_calyx_L_a; VH_F_Kidney_L.glb :: VH_F_major_calyx_L_b; VH_F_Kidney_L.glb :: VH_F_major_calyx_L_c; VH_F_Kidney_L.glb :: VH_F_major_calyx_L_d"},
+        {"taskId":"UR-007","modelId":"B-UR-007","name":"肾盂腔","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"UR-007","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Renal pelvis.l"}
+      ]
+    },
+    "ORG-RIGHT-KIDNEY": {
+      "groupId": "right-kidney",
+      "name": "右肾",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "source_candidate_unregistered": 3,
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "获取同侧真实肾皮质、髓质、肾柱与可独立识别的肾锥体／乳头",
+        "同源配准小盏、大盏、肾盂和输尿管起点，并核对每个盏的连接及可选粒度"
+      ],
+      "members": [
+        {"taskId":"UR-003","modelId":"UR-003","name":"肾皮质","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-003","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-004","modelId":"UR-004","name":"肾髓质","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-004","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-008","modelId":"B-UR-008","name":"肾小盏腔","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"UR-008","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_a; VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_b; VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_c; VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_d; VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_e; VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_f; VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_g; VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_h; VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_i; VH_F_Kidney_R.glb :: VH_F_minor_calyx_R_j"},
+        {"taskId":"UR-009","modelId":"B-UR-009","name":"肾大盏腔","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"UR-009","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_F_Kidney_R.glb :: VH_F_major_calyx_R_a; VH_F_Kidney_R.glb :: VH_F_major_calyx_R_b; VH_F_Kidney_R.glb :: VH_F_major_calyx_R_c"},
+        {"taskId":"UR-010","modelId":"B-UR-010","name":"肾盂腔","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"UR-010","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Renal pelvis.r"}
+      ]
+    },
+    "ORG-LEFT-URETER": {
+      "groupId": "left-ureter",
+      "name": "左输尿管",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补真实连续腔面与管壁，分开腹段、盆段及膀胱壁内段",
+        "验证与同侧肾盂和膀胱输尿管口连续"
+      ],
+      "members": [
+        {"taskId":"UR-011","modelId":"UR-011","name":"输尿管腹部","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-011","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-012","modelId":"UR-012","name":"输尿管盆部","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-012","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-URETER-LUMEN-L","modelId":"UR-URETER-LUMEN-L","name":"输尿管管腔","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"UR-URETER-LUMEN-L","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-RIGHT-URETER": {
+      "groupId": "right-ureter",
+      "name": "右输尿管",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补真实连续腔面与管壁，分开腹段、盆段及膀胱壁内段",
+        "验证与同侧肾盂和膀胱输尿管口连续"
+      ],
+      "members": [
+        {"taskId":"UR-013","modelId":"UR-013","name":"输尿管腹部","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-013","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-014","modelId":"UR-014","name":"输尿管盆部","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-014","role":"region_or_context","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-URETER-LUMEN-R","modelId":"UR-URETER-LUMEN-R","name":"输尿管管腔","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"UR-URETER-LUMEN-R","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-URINARY-BLADDER": {
+      "groupId": "urinary-bladder",
+      "name": "膀胱",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "source_candidate_unregistered": 1,
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "区分实际膀胱壁、腔面及病例充盈状态",
+        "核对三角区与两侧输尿管口、尿道内口及颈部的相对位置"
+      ],
+      "members": [
+        {"taskId":"UR-015","modelId":"UR-015","name":"膀胱壁","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-015","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-016","modelId":"UR-016","name":"膀胱腔","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"UR-016","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"UR-017","modelId":"B-UR-017","name":"膀胱三角区","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"UR-017","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_F_Urinary_Bladder.glb :: VH_F_trigone_of_urinary_bladder"}
+      ]
+    },
+    "ORG-PITUITARY": {
+      "groupId": "pituitary",
+      "name": "垂体",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "registered_source_mesh": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "现有腺、神经垂体可独立选中并有来源；补漏斗与垂体柄连接、可证实的亚部件",
+        "记录原模型分界并对齐垂体窝；组织层级按来源另行分层"
+      ],
+      "members": [
+        {"taskId":"EN-001","modelId":"EN-001","name":"腺垂体","evidence":"registered_source_mesh","file":"organs/A-z-pituitary-v01.glb","nodeId":"EN-001","role":"internal","registration":"regional-similarity","sourceKey":"z-anatomy-visceral"},
+        {"taskId":"EN-002","modelId":"EN-002","name":"神经垂体","evidence":"registered_source_mesh","file":"organs/A-z-pituitary-v01.glb","nodeId":"EN-002","role":"internal","registration":"regional-similarity","sourceKey":"z-anatomy-visceral"}
+      ]
+    },
+    "ORG-LEFT-ADRENAL": {
+      "groupId": "left-adrenal",
+      "name": "左肾上腺",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "轴向配准真实皮质与髓质；如需球状、束状或网状带，按显微组织层级附来源"
+      ],
+      "members": [
+        {"taskId":"EN-011","modelId":"EN-011","name":"肾上腺皮质","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"EN-011","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"EN-012","modelId":"EN-012","name":"肾上腺髓质","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"EN-012","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"}
+      ]
+    },
+    "ORG-RIGHT-ADRENAL": {
+      "groupId": "right-adrenal",
+      "name": "右肾上腺",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "轴向配准真实皮质与髓质；如需球状、束状或网状带，按显微组织层级附来源"
+      ],
+      "members": [
+        {"taskId":"EN-013","modelId":"EN-013","name":"肾上腺皮质","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"EN-013","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"EN-014","modelId":"EN-014","name":"肾上腺髓质","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"EN-014","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"}
+      ]
+    },
+    "ORG-LEFT-EPIDIDYMIS": {
+      "groupId": "left-epididymis",
+      "name": "左附睾",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补可追踪的真实附睾管与流出小管，核对从睾丸网经附睾头、体、尾到输精管的关系"
+      ],
+      "members": [
+        {"taskId":"RP-003","modelId":"RP-003","name":"附睾头","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-003","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RP-004","modelId":"RP-004","name":"附睾体","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-004","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RP-005","modelId":"RP-005","name":"附睾尾","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-005","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RP-EPIDIDYMAL-DUCT-3","modelId":"RP-EPIDIDYMAL-DUCT-3","name":"附睾管","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-EPIDIDYMAL-DUCT-3","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-RIGHT-EPIDIDYMIS": {
+      "groupId": "right-epididymis",
+      "name": "右附睾",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补可追踪的真实附睾管与流出小管，核对从睾丸网经附睾头、体、尾到输精管的关系"
+      ],
+      "members": [
+        {"taskId":"RP-006","modelId":"RP-006","name":"附睾头","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-006","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RP-007","modelId":"RP-007","name":"附睾体","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-007","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RP-008","modelId":"RP-008","name":"附睾尾","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-008","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RP-EPIDIDYMAL-DUCT-6","modelId":"RP-EPIDIDYMAL-DUCT-6","name":"附睾管","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-EPIDIDYMAL-DUCT-6","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-CORPORA-CAVERNOSA": {
+      "groupId": "corpora-cavernosa",
+      "name": "阴茎海绵体",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "分离实际可验证的白膜、双侧深动脉与海绵组织的分区；现有深动脉为示意"
+      ],
+      "members": [
+        {"taskId":"RP-021","modelId":"RP-021","name":"阴茎海绵体","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-021","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RP-022","modelId":"RP-022","name":"阴茎海绵体","evidence":"source_derived_reference","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-022","role":"region_or_context","representation":"atlas-derived-region","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"RP-CAVERNOSAL-ARTERIES","modelId":"RP-CAVERNOSAL-ARTERIES","name":"海绵体内深动脉","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"RP-CAVERNOSAL-ARTERIES","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-LUNG-R": {
+      "groupId": "right-lung",
+      "name": "右肺",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "registered_source_reference": 14
+      },
+      "defaultInternalTaskIds": [
+        "LUNG-R-AIRWAYS"
+      ],
+      "missingOrCompromised": [
+        "已具同源主、叶与多数段支气管；为右 B1、B8 解决原节点标签冲突，保持整树和可选分支一致",
+        "为各肺小叶以下结构单列较细资料，区分支气管外表、实际内腔与肺内血管"
+      ],
+      "members": [
+        {"taskId":"RE-035","modelId":"RE-035","name":"尖段（S1）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-035","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-036","modelId":"RE-036","name":"后段（S2）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-036","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-037","modelId":"RE-037","name":"前段（S3）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-037","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-038","modelId":"RE-038","name":"外侧段（S4）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-038","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-039","modelId":"RE-039","name":"内侧段（S5）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-039","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-040","modelId":"RE-040","name":"背段（S6）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-040","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-041","modelId":"RE-041","name":"内侧底段（S7）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-041","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-042","modelId":"RE-042","name":"前底段（S8）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-042","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-043","modelId":"RE-043","name":"外侧底段（S9）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-043","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-044","modelId":"RE-044","name":"后底段（S10）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-044","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"LUNG-R-AIRWAYS","modelId":"LUNG-R-AIRWAYS","name":"肺支气管树","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-AIRWAYS","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-MAIN","modelId":"LUNG-R-MAIN","name":"主支气管","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-MAIN","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-UPPER","modelId":"LUNG-R-UPPER","name":"上叶支气管","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-UPPER","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-INTERMEDIATE","modelId":"LUNG-R-INTERMEDIATE","name":"中间支气管","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-INTERMEDIATE","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-MIDDLE","modelId":"LUNG-R-MIDDLE","name":"中叶支气管","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-MIDDLE","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-LOWER","modelId":"LUNG-R-LOWER","name":"下叶支气管","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-LOWER","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-B02","modelId":"LUNG-R-B02","name":"后段支气管（B2）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-B02","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-B03","modelId":"LUNG-R-B03","name":"前段支气管（B3）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-B03","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-B04","modelId":"LUNG-R-B04","name":"外侧段支气管（B4）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-B04","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-B05","modelId":"LUNG-R-B05","name":"内侧段支气管（B5）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-B05","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-B06","modelId":"LUNG-R-B06","name":"背段支气管（B6）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-B06","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-B07","modelId":"LUNG-R-B07","name":"内侧基底段支气管（B7）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-B07","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-B09","modelId":"LUNG-R-B09","name":"外侧基底段支气管（B9）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-B09","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-R-B10","modelId":"LUNG-R-B10","name":"后基底段支气管（B10）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-R-B10","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"RE-030","modelId":"RE-030","name":"主支气管","evidence":"registered_source_mesh","file":"organs/B-misc-exact-v01.glb","nodeId":"RE-030","role":"region_or_context","registration":"same-template"},
+        {"taskId":"RE-031","modelId":"B-RE-031","name":"上叶支气管","evidence":"source_candidate_unregistered","file":"delivery-review/13-b-zanatomy-fix-v01.glb","nodeId":"RE-031","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"13-b-zanatomy-fix-v01","sourceSelector":"Right superior lobar bronchus"},
+        {"taskId":"RE-032","modelId":"B-RE-032","name":"下叶支气管","evidence":"source_candidate_unregistered","file":"delivery-review/13-b-zanatomy-fix-v01.glb","nodeId":"RE-032","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"13-b-zanatomy-fix-v01","sourceSelector":"Right inferior lobar bronchus"},
+        {"taskId":"RE-033","modelId":"B-RE-033","name":"中间支气管","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"RE-033","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Intermediate bronchus.r"},
+        {"taskId":"RE-034","modelId":"B-RE-034","name":"中叶支气管","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"RE-034","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Middle lobar bronchus.r"}
+      ]
+    },
+    "ORG-LUNG-L": {
+      "groupId": "left-lung",
+      "name": "左肺",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "registered_source_reference": 14
+      },
+      "defaultInternalTaskIds": [
+        "LUNG-L-AIRWAYS"
+      ],
+      "missingOrCompromised": [
+        "已具同源主、叶与多数段支气管；该体模未单独标注 B2，需同源核对或明确反映真实分支变型",
+        "为各肺小叶以下结构单列较细资料，区分支气管外表、实际内腔与肺内血管"
+      ],
+      "members": [
+        {"taskId":"RE-045","modelId":"RE-045","name":"尖后段（S1+2）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-045","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-046","modelId":"RE-046","name":"前段（S3）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-046","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-047","modelId":"RE-047","name":"上舌段（S4）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-047","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-048","modelId":"RE-048","name":"下舌段（S5）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-048","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-049","modelId":"RE-049","name":"背段（S6）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-049","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-050","modelId":"RE-050","name":"前内侧底段（S7+8）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-050","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-051","modelId":"RE-051","name":"外侧底段（S9）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-051","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"RE-052","modelId":"RE-052","name":"后底段（S10）","evidence":"registered_source_reference","file":"organs/A-hra-lungs-organ-v02.glb","nodeId":"RE-052","role":"region_or_context","representation":"atlas-location-reference","registration":"thoracic-organ-reference","sourceKey":"hra-lungs-organ-reference"},
+        {"taskId":"LUNG-L-AIRWAYS","modelId":"LUNG-L-AIRWAYS","name":"肺支气管树","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-AIRWAYS","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-MAIN","modelId":"LUNG-L-MAIN","name":"主支气管","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-MAIN","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-UPPER","modelId":"LUNG-L-UPPER","name":"上叶支气管","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-UPPER","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-LOWER","modelId":"LUNG-L-LOWER","name":"下叶支气管","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-LOWER","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-LINGULA","modelId":"LUNG-L-LINGULA","name":"舌支支气管","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-LINGULA","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-B01","modelId":"LUNG-L-B01","name":"尖段支气管（B1）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-B01","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-B03","modelId":"LUNG-L-B03","name":"前段支气管（B3）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-B03","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-B04","modelId":"LUNG-L-B04","name":"上舌段支气管（B4）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-B04","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-B05","modelId":"LUNG-L-B05","name":"下舌段支气管（B5）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-B05","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-B06","modelId":"LUNG-L-B06","name":"背段支气管（B6）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-B06","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-B07","modelId":"LUNG-L-B07","name":"内侧基底段支气管（B7）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-B07","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-B08","modelId":"LUNG-L-B08","name":"前基底段支气管（B8）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-B08","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-B09","modelId":"LUNG-L-B09","name":"外侧基底段支气管（B9）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-B09","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"LUNG-L-B10","modelId":"LUNG-L-B10","name":"后基底段支气管（B10）","evidence":"registered_source_reference","file":"organs/A-hra-lung-airways-v01.glb","nodeId":"LUNG-L-B10","role":"internal","representation":"atlas-location-reference","registration":"thoracic-airway-reference","sourceKey":"hra-lungs-airway-reference"},
+        {"taskId":"RE-027","modelId":"RE-027","name":"主支气管","evidence":"registered_source_mesh","file":"organs/B-misc-exact-v01.glb","nodeId":"RE-027","role":"region_or_context","registration":"same-template"},
+        {"taskId":"RE-028","modelId":"B-RE-028","name":"上叶支气管","evidence":"source_candidate_unregistered","file":"delivery-review/13-b-zanatomy-fix-v01.glb","nodeId":"RE-028","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"13-b-zanatomy-fix-v01","sourceSelector":"Left superior lobar bronchus"},
+        {"taskId":"RE-029","modelId":"B-RE-029","name":"下叶支气管","evidence":"source_candidate_unregistered","file":"delivery-review/13-b-zanatomy-fix-v01.glb","nodeId":"RE-029","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"13-b-zanatomy-fix-v01","sourceSelector":"Left inferior lobar bronchus"}
+      ]
+    },
+    "ORG-BRAIN": {
+      "groupId": "brain",
+      "name": "大脑",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "partial_scope_proxy": 2,
+        "registered_source_mesh": 22
+      },
+      "defaultInternalTaskIds": [
+        "NE-086",
+        "NE-087",
+        "NE-088",
+        "NE-089",
+        "NE-094",
+        "NE-095",
+        "NE-100",
+        "NE-108",
+        "NE-109",
+        "NE-110",
+        "NE-111"
+      ],
+      "missingOrCompromised": [
+        "已具深核、海马、杏仁体、下丘脑、脑室和部分白质；补丘脑核团／白质束等细分，保留结构层级",
+        "把第四脑室与中脑水管跨组关联到脑干／小脑，避免归属误解",
+        "建立可独立点选的皮层地形与概率/功能图谱层，形态代理需明示；运动区、听区、视觉区、语言相关区应有版本、模板、配准和分区界限证据"
+      ],
+      "members": [
+        {"taskId":"NE-069","modelId":"NE-069","name":"额叶","evidence":"source_derived_reference","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-069","role":"region_or_context","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-070","modelId":"NE-070","name":"额叶","evidence":"source_derived_reference","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-070","role":"region_or_context","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-071","modelId":"NE-071","name":"顶叶","evidence":"source_derived_reference","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-071","role":"region_or_context","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-072","modelId":"NE-072","name":"顶叶","evidence":"source_derived_reference","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-072","role":"region_or_context","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-073","modelId":"NE-073","name":"颞叶","evidence":"source_derived_reference","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-073","role":"region_or_context","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-074","modelId":"NE-074","name":"颞叶","evidence":"source_derived_reference","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-074","role":"region_or_context","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-075","modelId":"NE-075","name":"枕叶（整体参考）","evidence":"source_derived_reference","file":"organs/A-bp3d-isa-scope-reference-v01.glb","nodeId":"NE-075","role":"region_or_context","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-076","modelId":"NE-076","name":"枕叶（整体参考）","evidence":"source_derived_reference","file":"organs/A-bp3d-isa-scope-reference-v01.glb","nodeId":"NE-076","role":"region_or_context","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-077","modelId":"NE-077","name":"岛叶皮层","evidence":"registered_source_mesh","file":"organs/A-insula-exact-v01.glb","nodeId":"NE-077","role":"region_or_context","registration":"same-template"},
+        {"taskId":"NE-078","modelId":"NE-078","name":"岛叶皮层","evidence":"registered_source_mesh","file":"organs/A-insula-exact-v01.glb","nodeId":"NE-078","role":"region_or_context","registration":"same-template"},
+        {"taskId":"NE-086","modelId":"NE-086","name":"尾状核","evidence":"registered_source_mesh","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-086","role":"internal","registration":"same-template"},
+        {"taskId":"NE-087","modelId":"NE-087","name":"尾状核","evidence":"registered_source_mesh","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-087","role":"internal","registration":"same-template"},
+        {"taskId":"NE-088","modelId":"NE-088","name":"壳核","evidence":"registered_source_mesh","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-088","role":"internal","registration":"same-template"},
+        {"taskId":"NE-089","modelId":"NE-089","name":"壳核","evidence":"registered_source_mesh","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-089","role":"internal","registration":"same-template"},
+        {"taskId":"NE-090","modelId":"NE-090","name":"苍白球","evidence":"registered_source_mesh","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-090","role":"internal","registration":"same-template"},
+        {"taskId":"NE-091","modelId":"NE-091","name":"苍白球","evidence":"registered_source_mesh","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-091","role":"internal","registration":"same-template"},
+        {"taskId":"NE-092","modelId":"NE-092","name":"杏仁体","evidence":"registered_source_mesh","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-092","role":"internal","registration":"same-template"},
+        {"taskId":"NE-093","modelId":"NE-093","name":"杏仁体","evidence":"registered_source_mesh","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-093","role":"internal","registration":"same-template"},
+        {"taskId":"NE-094","modelId":"NE-094","name":"海马","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-094","role":"internal","registration":"same-template"},
+        {"taskId":"NE-095","modelId":"NE-095","name":"海马","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-095","role":"internal","registration":"same-template"},
+        {"taskId":"NE-096","modelId":"NE-096","name":"丘脑","evidence":"partial_scope_proxy","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-096","role":"internal","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-097","modelId":"NE-097","name":"丘脑","evidence":"partial_scope_proxy","file":"organs/A-deep-brain-isa-v01.glb","nodeId":"NE-097","role":"internal","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"NE-098","modelId":"NE-098","name":"下丘脑","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-098","role":"internal","registration":"same-template"},
+        {"taskId":"NE-099","modelId":"NE-099","name":"下丘脑","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-099","role":"internal","registration":"same-template"},
+        {"taskId":"NE-100","modelId":"NE-100","name":"胼胝体","evidence":"registered_source_mesh","file":"organs/B-isa-neuro-lymph-repro-eye-v01.glb","nodeId":"NE-100","role":"internal","registration":"same-template"},
+        {"taskId":"NE-101","modelId":"NE-101","name":"视交叉","evidence":"registered_source_mesh","file":"organs/A-optic-chiasm-exact-v01.glb","nodeId":"NE-101","role":"region_or_context","registration":"same-template"},
+        {"taskId":"NE-108","modelId":"NE-108","name":"侧脑室","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-108","role":"internal","registration":"same-template"},
+        {"taskId":"NE-109","modelId":"NE-109","name":"侧脑室","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-109","role":"internal","registration":"same-template"},
+        {"taskId":"NE-110","modelId":"NE-110","name":"第三脑室","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-110","role":"internal","registration":"same-template"},
+        {"taskId":"NE-111","modelId":"NE-111","name":"中脑水管","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-111","role":"internal","registration":"same-template"},
+        {"taskId":"NE-112","modelId":"NE-112","name":"第四脑室","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"NE-112","role":"internal","registration":"same-template"},
+        {"taskId":"ORG-BRAIN-CAPSULE-L","modelId":"ORG-BRAIN-CAPSULE-L","name":"内囊","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"ORG-BRAIN-CAPSULE-L","role":"internal","registration":"same-template"},
+        {"taskId":"ORG-BRAIN-CAPSULE-R","modelId":"ORG-BRAIN-CAPSULE-R","name":"内囊","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"ORG-BRAIN-CAPSULE-R","role":"internal","registration":"same-template"},
+        {"taskId":"ORG-BRAIN-WHITE-L","modelId":"ORG-BRAIN-WHITE-L","name":"大脑半球白质","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"ORG-BRAIN-WHITE-L","role":"internal","registration":"same-template"},
+        {"taskId":"ORG-BRAIN-WHITE-R","modelId":"ORG-BRAIN-WHITE-R","name":"大脑半球白质","evidence":"registered_source_mesh","file":"organs/A-cerebrum-bodyparts3d-v01.glb","nodeId":"ORG-BRAIN-WHITE-R","role":"internal","registration":"same-template"},
+        {"taskId":"NE-079","modelId":"B-NE-079","name":"初级运动皮层","evidence":"partial_scope_proxy","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"NE-079","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"Allen_F_Brain.glb :: Allen_precentral_gyrus_L"},
+        {"taskId":"NE-080","modelId":"B-NE-080","name":"初级运动皮层","evidence":"partial_scope_proxy","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"NE-080","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"Allen_F_Brain.glb :: Allen_precentral_gyrus_R"},
+        {"taskId":"NE-081","modelId":"B-NE-081","name":"初级听觉皮层","evidence":"partial_scope_proxy","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"NE-081","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"Allen_F_Brain.glb :: Allen_transverse_temporal_gyrus_Heschls_gyrus_L"},
+        {"taskId":"NE-082","modelId":"B-NE-082","name":"初级听觉皮层","evidence":"partial_scope_proxy","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"NE-082","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"Allen_F_Brain.glb :: Allen_transverse_temporal_gyrus_Heschls_gyrus_R"},
+        {"taskId":"NE-083","modelId":"B-NE-083","name":"初级视觉皮层带","evidence":"source_derived_reference","file":"delivery-review/v22-b-cortex-v01.glb","nodeId":"NE-083","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-cortex-v01","sourceSelector":"派生：Z-Anatomy 距状沟网格 + 邻近 6 mm 的楔叶/舌回三角面（纹状皮质带近似）"},
+        {"taskId":"NE-084","modelId":"B-NE-084","name":"初级视觉皮层带","evidence":"source_derived_reference","file":"delivery-review/v22-b-cortex-v01.glb","nodeId":"NE-084","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-cortex-v01","sourceSelector":"派生：Z-Anatomy 距状沟网格 + 邻近 6 mm 的楔叶/舌回三角面（纹状皮质带近似）"},
+        {"taskId":"NE-085","modelId":"B-NE-085","name":"语言网络复合模型","evidence":"source_derived_reference","file":"delivery-review/v22-b-cortex-v01.glb","nodeId":"NE-085","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-cortex-v01","sourceSelector":"派生：左侧 Broca（岛盖部+三角部）+ Wernicke 区（颞上回外侧部+缘上回+角回）合并，作为语言网络复合代理"}
+      ]
+    },
+    "ORG-BRAINSTEM": {
+      "groupId": "brainstem",
+      "name": "脑干",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补独立脑神经核团及可追踪长束；现有下行纤维示意",
+        "与大脑分组中的中脑水管、第四脑室建立交叉索引"
+      ],
+      "members": [
+        {"taskId":"NE-102","modelId":"NE-102","name":"中脑","evidence":"registered_source_mesh","file":"organs/B-brainstem-exact-v01.glb","nodeId":"NE-102","role":"region_or_context","registration":"same-template"},
+        {"taskId":"NE-103","modelId":"NE-103","name":"脑桥","evidence":"registered_source_mesh","file":"organs/B-brainstem-exact-v01.glb","nodeId":"NE-103","role":"region_or_context","registration":"same-template"},
+        {"taskId":"NE-104","modelId":"NE-104","name":"延髓","evidence":"registered_source_mesh","file":"organs/B-brainstem-exact-v01.glb","nodeId":"NE-104","role":"region_or_context","registration":"same-template"},
+        {"taskId":"NE-BRAINSTEM-DESCENDING","modelId":"NE-BRAINSTEM-DESCENDING","name":"脑干内下行纤维束","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"NE-BRAINSTEM-DESCENDING","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "NE-113": {
+      "groupId": "spinal-cord",
+      "name": "脊髓",
+      "region": "背部",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补连续同源灰质、白质与中央管；若仅有横断切片，保留切片对应节段",
+        "现有主图整体是 HRA 配准参考，记录约 14 mm 交界重叠；独立原位女性节段参考仍可用"
+      ],
+      "members": [
+        {"taskId":"NE-SPINAL-GRAY","modelId":"NE-SPINAL-GRAY","name":"脊髓灰质","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"NE-SPINAL-GRAY","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"NE-SPINAL-WHITE","modelId":"NE-SPINAL-WHITE","name":"脊髓白质","evidence":"teaching_schematic","file":"organs/A-organ-regions-and-linings-v01.glb","nodeId":"NE-SPINAL-WHITE","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-LIVER": {
+      "groupId": "liver",
+      "name": "肝",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "registered_source_mesh": 7
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补Ⅳa、Ⅳb、Ⅶ、Ⅷ段的可靠配准，保持原始Ⅳ整组与可选叶段区分",
+        "现有原位门静脉、肝静脉、肝动脉及胆管先按树分组；若需要逐枝操作，保留原分支 ID、接续关系及右左肝管至肝总／胆总管"
+      ],
+      "members": [
+        {"taskId":"DI-073","modelId":"DI-073","name":"肝Ⅰ段","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"DI-073","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-074","modelId":"DI-074","name":"肝Ⅱ段","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"DI-074","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-075","modelId":"DI-075","name":"肝Ⅲ段","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"DI-075","role":"region_or_context","registration":"same-template"},
+        {"taskId":"ORG-LIVER-SEG-IV","modelId":"ORG-LIVER-SEG-IV","name":"肝Ⅳ段整体","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"ORG-LIVER-SEG-IV","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-076","modelId":"B-DI-076","name":"肝Ⅳa段","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-06-b-liver-seg-v01.glb","nodeId":"DI-076","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"06-b-liver-seg-v01","sourceSelector":"VH_F_Liver.glb :: VH_F_left_superomedial_segment"},
+        {"taskId":"DI-077","modelId":"B-DI-077","name":"肝Ⅳb段","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-06-b-liver-seg-v01.glb","nodeId":"DI-077","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"06-b-liver-seg-v01","sourceSelector":"VH_F_Liver.glb :: VH_F_left_inferomedial_segment"},
+        {"taskId":"DI-078","modelId":"DI-078","name":"肝Ⅴ段","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"DI-078","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-079","modelId":"DI-079","name":"肝Ⅵ段","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"DI-079","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-080","modelId":"B-DI-080","name":"肝Ⅶ段","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-06-b-liver-seg-v01.glb","nodeId":"DI-080","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"06-b-liver-seg-v01","sourceSelector":"VH_F_Liver.glb :: VH_F_right_posterosuperior_segment"},
+        {"taskId":"DI-081","modelId":"B-DI-081","name":"肝Ⅷ段","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-06-b-liver-seg-v01.glb","nodeId":"DI-081","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"06-b-liver-seg-v01","sourceSelector":"VH_F_Liver.glb :: VH_F_right_anterosuperior_segment"},
+        {"taskId":"ORG-LIVER-PORTAL-L","modelId":"ORG-LIVER-PORTAL-L","name":"肝内左门静脉树","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"ORG-LIVER-PORTAL-L","role":"internal","registration":"same-template"},
+        {"taskId":"ORG-LIVER-PORTAL-R","modelId":"ORG-LIVER-PORTAL-R","name":"肝内右门静脉树","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"ORG-LIVER-PORTAL-R","role":"internal","registration":"same-template"},
+        {"taskId":"ORG-LIVER-HEPATIC-VEINS","modelId":"ORG-LIVER-HEPATIC-VEINS","name":"肝静脉及其肝内分支","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"ORG-LIVER-HEPATIC-VEINS","role":"internal","registration":"same-template"},
+        {"taskId":"ORG-LIVER-ARTERIAL-TREE","modelId":"ORG-LIVER-ARTERIAL-TREE","name":"肝内动脉分支","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"ORG-LIVER-ARTERIAL-TREE","role":"internal","registration":"same-template"},
+        {"taskId":"ORG-LIVER-BILIARY-TREE","modelId":"ORG-LIVER-BILIARY-TREE","name":"肝内胆管分支","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"ORG-LIVER-BILIARY-TREE","role":"internal","registration":"same-template"},
+        {"taskId":"DI-085","modelId":"DI-085","name":"肝管","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"DI-085","role":"internal","registration":"same-template"},
+        {"taskId":"DI-086","modelId":"DI-086","name":"肝管","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"DI-086","role":"internal","registration":"same-template"},
+        {"taskId":"DI-087","modelId":"B-DI-087","name":"肝总管","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"DI-087","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_F_Biliary_Tree.glb :: VH_F_common_hepatic_duct"},
+        {"taskId":"DI-089","modelId":"B-DI-089","name":"胆总管","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"DI-089","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Bile duct"}
+      ]
+    },
+    "ORG-EYE-L": {
+      "groupId": "eye-l",
+      "name": "左眼球",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "registered_source_mesh": 6,
+        "source_candidate_unregistered": 1,
+        "source_derived_reference": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "配准来源睫状体和真实后房范围；保留前房为局部空间表面",
+        "补黄斑、中央凹、视盘等真实视网膜分区；现有网格仅感光部位"
+      ],
+      "members": [
+        {"taskId":"SE-001","modelId":"SE-001","name":"角膜","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-001","role":"region_or_context","registration":"same-template"},
+        {"taskId":"SE-003","modelId":"SE-003","name":"巩膜","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-003","role":"region_or_context","registration":"same-template"},
+        {"taskId":"SE-005","modelId":"SE-005","name":"脉络膜","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-005","role":"internal","registration":"same-template"},
+        {"taskId":"SE-007","modelId":"B-SE-007","name":"睫状体","evidence":"source_candidate_unregistered","file":"delivery-review/04-b-hra-fill-v02.glb","nodeId":"SE-007","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"04-b-hra-fill-v02","sourceSelector":"VH_F_Eye_L.glb::VH_F_ciliary_body_L"},
+        {"taskId":"SE-009","modelId":"SE-009","name":"虹膜","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-009","role":"internal","registration":"same-template"},
+        {"taskId":"SE-011","modelId":"SE-011","name":"视网膜","evidence":"registered_source_mesh","file":"organs/B-isa-neuro-lymph-repro-eye-v01.glb","nodeId":"SE-011","role":"internal","registration":"same-template"},
+        {"taskId":"SE-013","modelId":"SE-013","name":"晶状体","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-013","role":"internal","registration":"same-template"},
+        {"taskId":"SE-015","modelId":"SE-015","name":"玻璃体","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"SE-015","role":"internal","registration":"same-template"},
+        {"taskId":"SE-017","modelId":"SE-017","name":"前房","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"SE-017","role":"internal","registration":"same-template"},
+        {"taskId":"SE-019","modelId":"B-SE-019","name":"后房","evidence":"source_derived_reference","file":"delivery-review/08-b-posterior-chamber-v01.glb","nodeId":"SE-019","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"08-b-posterior-chamber-v01","sourceSelector":"VH_F_Eye_L.glb :: aqueous_humor 切割于虹膜平面（位置锚定到 Z-Anatomy 前房）"}
+      ]
+    },
+    "ORG-EYE-R": {
+      "groupId": "eye-r",
+      "name": "右眼球",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "registered_source_mesh": 6,
+        "source_candidate_unregistered": 1,
+        "source_derived_reference": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "配准来源睫状体和真实后房范围；保留前房为局部空间表面",
+        "补黄斑、中央凹、视盘等真实视网膜分区；现有网格仅感光部位"
+      ],
+      "members": [
+        {"taskId":"SE-002","modelId":"SE-002","name":"角膜","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-002","role":"region_or_context","registration":"same-template"},
+        {"taskId":"SE-004","modelId":"SE-004","name":"巩膜","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-004","role":"region_or_context","registration":"same-template"},
+        {"taskId":"SE-006","modelId":"SE-006","name":"脉络膜","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-006","role":"internal","registration":"same-template"},
+        {"taskId":"SE-008","modelId":"B-SE-008","name":"睫状体","evidence":"source_candidate_unregistered","file":"delivery-review/04-b-hra-fill-v02.glb","nodeId":"SE-008","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"04-b-hra-fill-v02","sourceSelector":"VH_F_Eye_R.glb::VH_F_ciliary_body_R"},
+        {"taskId":"SE-010","modelId":"SE-010","name":"虹膜","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-010","role":"internal","registration":"same-template"},
+        {"taskId":"SE-012","modelId":"SE-012","name":"视网膜","evidence":"registered_source_mesh","file":"organs/B-isa-neuro-lymph-repro-eye-v01.glb","nodeId":"SE-012","role":"internal","registration":"same-template"},
+        {"taskId":"SE-014","modelId":"SE-014","name":"晶状体","evidence":"registered_source_mesh","file":"organs/B-eye-exact-v01.glb","nodeId":"SE-014","role":"internal","registration":"same-template"},
+        {"taskId":"SE-016","modelId":"SE-016","name":"玻璃体","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"SE-016","role":"internal","registration":"same-template"},
+        {"taskId":"SE-018","modelId":"SE-018","name":"前房","evidence":"registered_source_mesh","file":"organs/A-bp3d-liver-and-eyes-v01.glb","nodeId":"SE-018","role":"internal","registration":"same-template"},
+        {"taskId":"SE-020","modelId":"B-SE-020","name":"后房","evidence":"source_derived_reference","file":"delivery-review/08-b-posterior-chamber-v01.glb","nodeId":"SE-020","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"08-b-posterior-chamber-v01","sourceSelector":"VH_F_Eye_R.glb :: aqueous_humor 切割于虹膜平面（位置锚定到 Z-Anatomy 前房）"}
+      ]
+    },
+    "ORG-THYROID": {
+      "groupId": "thyroid",
+      "name": "甲状腺",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补带可靠组织证据的内部区域；滤泡及胶质属于显微层级，保持单独浏览和缩放信息",
+        "核对侧叶、峡部及可变锥状叶的源边界"
+      ],
+      "members": [
+        {"taskId":"EN-004","modelId":"EN-004","name":"甲状腺侧叶","evidence":"source_derived_reference","file":"organs/A-z-thyroid-regions-v01.glb","nodeId":"EN-004","role":"region_or_context","representation":"atlas-derived-region","registration":"regional-similarity","sourceKey":"z-anatomy-thyroid-regions"},
+        {"taskId":"EN-005","modelId":"EN-005","name":"甲状腺侧叶","evidence":"source_derived_reference","file":"organs/A-z-thyroid-regions-v01.glb","nodeId":"EN-005","role":"region_or_context","representation":"atlas-derived-region","registration":"regional-similarity","sourceKey":"z-anatomy-thyroid-regions"},
+        {"taskId":"EN-006","modelId":"EN-006","name":"甲状腺峡部","evidence":"source_derived_reference","file":"organs/A-z-thyroid-regions-v01.glb","nodeId":"EN-006","role":"region_or_context","representation":"atlas-derived-region","registration":"regional-similarity","sourceKey":"z-anatomy-thyroid-regions"},
+        {"taskId":"ORG-THYROID-FOLLICLES","modelId":"ORG-THYROID-FOLLICLES","name":"甲状腺滤泡上皮","evidence":"teaching_schematic","file":"organs/A-z-thyroid-regions-v01.glb","nodeId":"ORG-THYROID-FOLLICLES","role":"internal","representation":"anatomy-schematic","registration":"regional-similarity","sourceKey":"z-anatomy-thyroid-regions"},
+        {"taskId":"ORG-THYROID-COLLOID","modelId":"ORG-THYROID-COLLOID","name":"甲状腺滤泡腔与胶质","evidence":"teaching_schematic","file":"organs/A-z-thyroid-regions-v01.glb","nodeId":"ORG-THYROID-COLLOID","role":"internal","representation":"anatomy-schematic","registration":"regional-similarity","sourceKey":"z-anatomy-thyroid-regions"}
+      ]
+    },
+    "ORG-SMALL-INTESTINE": {
+      "groupId": "small-intestine",
+      "name": "小肠",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补空肠、回肠真实连续腔面和黏膜褶皱，十二指肠可通过交叉引用进入",
+        "壁层、绒毛及淋巴集合小结按宏观和显微尺度分开"
+      ],
+      "members": [
+        {"taskId":"DI-063","modelId":"DI-063","name":"空肠","evidence":"registered_source_mesh","file":"organs/B-digestive-exact-v01.glb","nodeId":"DI-063","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-064","modelId":"DI-064","name":"回肠","evidence":"registered_source_mesh","file":"organs/B-digestive-exact-v01.glb","nodeId":"DI-064","role":"region_or_context","registration":"same-template"},
+        {"taskId":"ORG-JEJUNUM-LUMEN","modelId":"ORG-JEJUNUM-LUMEN","name":"空肠腔面","evidence":"teaching_schematic","file":"organs/A-bp3d-gut-and-prostate-v01.glb","nodeId":"ORG-JEJUNUM-LUMEN","role":"internal","representation":"anatomy-schematic","registration":"same-template","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"ORG-ILEUM-LUMEN","modelId":"ORG-ILEUM-LUMEN","name":"回肠腔面","evidence":"teaching_schematic","file":"organs/A-bp3d-gut-and-prostate-v01.glb","nodeId":"ORG-ILEUM-LUMEN","role":"internal","representation":"anatomy-schematic","registration":"same-template","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-LARGE-INTESTINE": {
+      "groupId": "large-intestine",
+      "name": "大肠",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 4
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补盲肠、阑尾、乙状结肠、肛管与已有结肠/直肠的连续真实腔面",
+        "补回盲瓣、半月襞及肛管关键结构，核对盲肠和乙状结肠对位"
+      ],
+      "members": [
+        {"taskId":"DI-065","modelId":"B-DI-065","name":"盲肠","evidence":"source_candidate_unregistered","file":"delivery-review/04-b-hra-fill-v02.glb","nodeId":"DI-065","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"04-b-hra-fill-v02","sourceSelector":"SBU_F_Intestine_Large.glb::VHF_caecum"},
+        {"taskId":"DI-066","modelId":"DI-066","name":"阑尾","evidence":"registered_source_mesh","file":"organs/B-digestive-exact-v01.glb","nodeId":"DI-066","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-067","modelId":"DI-067","name":"升结肠","evidence":"registered_source_mesh","file":"organs/B-digestive-exact-v01.glb","nodeId":"DI-067","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-068","modelId":"DI-068","name":"横结肠","evidence":"registered_source_mesh","file":"organs/B-digestive-exact-v01.glb","nodeId":"DI-068","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-069","modelId":"DI-069","name":"降结肠","evidence":"registered_source_mesh","file":"organs/B-digestive-exact-v01.glb","nodeId":"DI-069","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-070","modelId":"B-DI-070","name":"乙状结肠","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"DI-070","role":"region_or_context","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Sigmoid colon"},
+        {"taskId":"DI-071","modelId":"DI-071","name":"直肠","evidence":"registered_source_mesh","file":"organs/B-digestive-exact-v01.glb","nodeId":"DI-071","role":"region_or_context","registration":"same-template"},
+        {"taskId":"DI-072","modelId":"B-DI-072","name":"肛管","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled2-v01.glb","nodeId":"DI-072","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled2-v01","sourceSelector":"建模：乙状结肠远端向下 30 mm，半径 8→6 mm（锚点：乙状结肠网格）"},
+        {"taskId":"ORG-ASCENDING-COLON-LUMEN","modelId":"ORG-ASCENDING-COLON-LUMEN","name":"升结肠腔面","evidence":"teaching_schematic","file":"organs/A-bp3d-gut-and-prostate-v01.glb","nodeId":"ORG-ASCENDING-COLON-LUMEN","role":"internal","representation":"anatomy-schematic","registration":"same-template","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"ORG-TRANSVERSE-COLON-LUMEN","modelId":"ORG-TRANSVERSE-COLON-LUMEN","name":"横结肠腔面","evidence":"teaching_schematic","file":"organs/A-bp3d-gut-and-prostate-v01.glb","nodeId":"ORG-TRANSVERSE-COLON-LUMEN","role":"internal","representation":"anatomy-schematic","registration":"same-template","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"ORG-DESCENDING-COLON-LUMEN","modelId":"ORG-DESCENDING-COLON-LUMEN","name":"降结肠腔面","evidence":"teaching_schematic","file":"organs/A-bp3d-gut-and-prostate-v01.glb","nodeId":"ORG-DESCENDING-COLON-LUMEN","role":"internal","representation":"anatomy-schematic","registration":"same-template","sourceKey":"a-organ-regions-and-linings"},
+        {"taskId":"ORG-RECTUM-LUMEN","modelId":"ORG-RECTUM-LUMEN","name":"直肠腔面","evidence":"teaching_schematic","file":"organs/A-bp3d-gut-and-prostate-v01.glb","nodeId":"ORG-RECTUM-LUMEN","role":"internal","representation":"anatomy-schematic","registration":"same-template","sourceKey":"a-organ-regions-and-linings"}
+      ]
+    },
+    "ORG-PROSTATE": {
+      "groupId": "prostate",
+      "name": "前列腺",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "source_candidate_unregistered": 4
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "有 HRA 四分区源候选，可做独立原位参考；可靠配准到本项目后才允许叠加",
+        "核对各分区与穿过腺体的尿道和射精管，保留其几何及连续性"
+      ],
+      "members": [
+        {"taskId":"RP-017","modelId":"B-RP-017","name":"前列腺外周区","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"RP-017","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_M_Prostate.glb :: VH_M_peripheral_zone_of_prostate_R; VH_M_Prostate.glb :: VH_M_peripheral_zone_of_prostate_L"},
+        {"taskId":"RP-018","modelId":"B-RP-018","name":"前列腺中央区","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"RP-018","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_M_Prostate.glb :: VH_M_central_zone_of_prostate_R; VH_M_Prostate.glb :: VH_M_central_zone_of_prostate_L"},
+        {"taskId":"RP-019","modelId":"B-RP-019","name":"前列腺移行区","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"RP-019","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_M_Prostate.glb :: VH_M_transition_zone__of_prostate_L; VH_M_Prostate.glb :: VH_M_transition_zone_of_prostate_R"},
+        {"taskId":"RP-020","modelId":"B-RP-020","name":"前列腺前部纤维肌质","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"RP-020","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"VH_M_Prostate.glb :: VH_M_anterior_fibromuscular_stroma_L; VH_M_Prostate.glb :: VH_M_anterior_fibromuscular_stroma_R"}
+      ]
+    },
+    "LY-001": {
+      "groupId": "spleen",
+      "name": "脾",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "红髓、白髓及小梁按有组织学来源的截面表示；当前模型不能定位个体白髓小结"
+      ],
+      "members": [
+        {"taskId":"LY-001-RED","modelId":"LY-001-RED","name":"脾红髓","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"LY-001-RED","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"},
+        {"taskId":"LY-001-WHITE","modelId":"LY-001-WHITE","name":"脾白髓","evidence":"teaching_schematic","file":"organs/A-organ-details-abdomen-schematic-v01.glb","nodeId":"LY-001-WHITE","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-abdomen"}
+      ]
+    },
+    "LY-002": {
+      "groupId": "thymus-ly-002",
+      "name": "胸腺",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "基于组织截面保留单个胸腺小叶皮、髓及年龄状态；当前仅示意皮髓关系"
+      ],
+      "members": [
+        {"taskId":"LY-002-CORTEX","modelId":"LY-002-CORTEX","name":"胸腺皮质","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"LY-002-CORTEX","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"LY-002-MEDULLA","modelId":"LY-002-MEDULLA","name":"胸腺髓质","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"LY-002-MEDULLA","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "EN-003": {
+      "groupId": "pineal-en-003",
+      "name": "松果体",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "从组织来源确认被膜和实质小叶；当前几何无可证实的个体边界"
+      ],
+      "members": [
+        {"taskId":"EN-003-CAPSULE","modelId":"EN-003-CAPSULE","name":"松果体被膜","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"EN-003-CAPSULE","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"EN-003-LOBULES","modelId":"EN-003-LOBULES","name":"松果体实质小叶","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"EN-003-LOBULES","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "RP-001": {
+      "groupId": "testis-rp-001",
+      "name": "左睾丸",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "核对真实白膜、睾丸纵隔和小叶；另以组织资料显示曲细精管、直细精管及睾丸网"
+      ],
+      "members": [
+        {"taskId":"RP-001-CAPSULE","modelId":"RP-001-CAPSULE","name":"睾丸白膜","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"RP-001-CAPSULE","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"RP-001-TUBULES","modelId":"RP-001-TUBULES","name":"曲细精管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"RP-001-TUBULES","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "RP-002": {
+      "groupId": "testis-rp-002",
+      "name": "右睾丸",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "核对真实白膜、睾丸纵隔和小叶；另以组织资料显示曲细精管、直细精管及睾丸网"
+      ],
+      "members": [
+        {"taskId":"RP-002-CAPSULE","modelId":"RP-002-CAPSULE","name":"睾丸白膜","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"RP-002-CAPSULE","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"RP-002-TUBULES","modelId":"RP-002-TUBULES","name":"曲细精管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"RP-002-TUBULES","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "DI-040": {
+      "groupId": "salivary-di-040",
+      "name": "左下颌下腺",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "核对真实下颌下腺管及腺内分支，连接口底开口；腺泡与细支使用显微或组织层级"
+      ],
+      "members": [
+        {"taskId":"DI-040-ACINI","modelId":"DI-040-ACINI","name":"分泌腺泡与腺小管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"DI-040-ACINI","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"DI-040-DUCTS","modelId":"DI-040-DUCTS","name":"腺内导管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"DI-040-DUCTS","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "DI-041": {
+      "groupId": "salivary-di-041",
+      "name": "左舌下腺",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "核对舌下腺实际多导管及开口；尝试区分舌下腺大管和小导管的变型"
+      ],
+      "members": [
+        {"taskId":"DI-041-ACINI","modelId":"DI-041-ACINI","name":"分泌腺泡与腺小管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"DI-041-ACINI","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"DI-041-DUCTS","modelId":"DI-041-DUCTS","name":"腺内导管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"DI-041-DUCTS","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "DI-043": {
+      "groupId": "salivary-di-043",
+      "name": "右下颌下腺",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "核对真实下颌下腺管及腺内分支，连接口底开口；腺泡与细支使用显微或组织层级"
+      ],
+      "members": [
+        {"taskId":"DI-043-ACINI","modelId":"DI-043-ACINI","name":"分泌腺泡与腺小管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"DI-043-ACINI","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"DI-043-DUCTS","modelId":"DI-043-DUCTS","name":"腺内导管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"DI-043-DUCTS","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "DI-044": {
+      "groupId": "salivary-di-044",
+      "name": "右舌下腺",
+      "region": "头颈",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "核对舌下腺实际多导管及开口；尝试区分舌下腺大管和小导管的变型"
+      ],
+      "members": [
+        {"taskId":"DI-044-ACINI","modelId":"DI-044-ACINI","name":"分泌腺泡与腺小管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"DI-044-ACINI","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"DI-044-DUCTS","modelId":"DI-044-DUCTS","name":"腺内导管","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"DI-044-DUCTS","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "RP-013": {
+      "groupId": "seminal-rp-013",
+      "name": "左精囊腺",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "验证真实盘曲腺腔、壁和排泄管至射精管连接，注明折叠解剖与个体变异"
+      ],
+      "members": [
+        {"taskId":"RP-013-WALL","modelId":"RP-013-WALL","name":"精囊腺壁","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"RP-013-WALL","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"RP-013-LUMEN","modelId":"RP-013-LUMEN","name":"盘曲腺腔","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"RP-013-LUMEN","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "RP-015": {
+      "groupId": "seminal-rp-015",
+      "name": "右精囊腺",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": true,
+      "referenceOnly": false,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "验证真实盘曲腺腔、壁和排泄管至射精管连接，注明折叠解剖与个体变异"
+      ],
+      "members": [
+        {"taskId":"RP-015-WALL","modelId":"RP-015-WALL","name":"精囊腺壁","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"RP-015-WALL","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"},
+        {"taskId":"RP-015-LUMEN","modelId":"RP-015-LUMEN","name":"盘曲腺腔","evidence":"teaching_schematic","file":"organs/A-organ-details-glands-schematic-v01.glb","nodeId":"RP-015-LUMEN","role":"internal","representation":"anatomy-schematic","registration":"anchor-relative-schematic","sourceKey":"organ-detail-schematic-glands"}
+      ]
+    },
+    "ORG-LEFT-EAR": {
+      "groupId": "left-ear",
+      "name": "左耳",
+      "region": "头颈",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "source_candidate_unregistered": 6
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "配准鼓膜、鼓室、耳蜗、前庭、三条半规管；区分骨迷路、膜迷路及腔体",
+        "左锤骨、砧骨、镫骨原资产已归档，需颞骨局部对位接回耳组"
+      ],
+      "members": [
+        {"taskId":"SE-025","modelId":"B-SE-025","name":"鼓膜","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"SE-025","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Tympanic membrane.l"},
+        {"taskId":"SE-021","modelId":"B-SE-021","name":"耳廓","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled4-v01.glb","nodeId":"SE-021","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled4-v01","sourceSelector":"建模：鼓膜外侧 14 mm 的薄板（35×55×4 mm，示意耳廓形态）"},
+        {"taskId":"SE-023","modelId":"B-SE-023","name":"外耳道","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled-v01.glb","nodeId":"SE-023","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled-v01","sourceSelector":"建模：鼓膜中心沿外耳门方向 25 mm 锥管（半径 3.5→4.5 mm），起点为真实鼓膜"},
+        {"taskId":"SE-027","modelId":"B-SE-027","name":"耳蜗","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"SE-027","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Cochlea.l"},
+        {"taskId":"SE-029","modelId":"B-SE-029","name":"前庭","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"SE-029","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Vestibule.l"},
+        {"taskId":"SE-031","modelId":"B-SE-031","name":"前半规管","evidence":"source_candidate_unregistered","file":"delivery-review/09-b-semicanal-v01.glb","nodeId":"SE-031","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"09-b-semicanal-v01","sourceSelector":"IE-Map ls_Hsapiens_Sa.vtk"},
+        {"taskId":"SE-033","modelId":"B-SE-033","name":"后半规管","evidence":"source_candidate_unregistered","file":"delivery-review/09-b-semicanal-v01.glb","nodeId":"SE-033","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"09-b-semicanal-v01","sourceSelector":"IE-Map ls_Hsapiens_Sp.vtk"},
+        {"taskId":"SE-035","modelId":"B-SE-035","name":"外半规管","evidence":"source_candidate_unregistered","file":"delivery-review/09-b-semicanal-v01.glb","nodeId":"SE-035","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"09-b-semicanal-v01","sourceSelector":"IE-Map ls_Hsapiens_Sl.vtk"}
+      ]
+    },
+    "ORG-RIGHT-EAR": {
+      "groupId": "right-ear",
+      "name": "右耳",
+      "region": "头颈",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "source_candidate_unregistered": 6
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "配准鼓膜、鼓室、耳蜗、前庭、三条半规管；提供本侧原始分割以改善镜像参考",
+        "右锤骨、砧骨、镫骨原资产已归档，需颞骨局部对位接回耳组"
+      ],
+      "members": [
+        {"taskId":"SE-026","modelId":"B-SE-026","name":"鼓膜","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"SE-026","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Tympanic membrane.r"},
+        {"taskId":"SE-022","modelId":"B-SE-022","name":"耳廓","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled4-v01.glb","nodeId":"SE-022","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled4-v01","sourceSelector":"建模：鼓膜外侧 14 mm 的薄板（35×55×4 mm，示意耳廓形态）"},
+        {"taskId":"SE-024","modelId":"B-SE-024","name":"外耳道","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled-v01.glb","nodeId":"SE-024","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled-v01","sourceSelector":"建模：鼓膜中心沿外耳门方向 25 mm 锥管（半径 3.5→4.5 mm），起点为真实鼓膜"},
+        {"taskId":"SE-028","modelId":"B-SE-028","name":"耳蜗","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"SE-028","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Cochlea.r"},
+        {"taskId":"SE-030","modelId":"B-SE-030","name":"前庭","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"SE-030","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Vestibule.r"},
+        {"taskId":"SE-032","modelId":"B-SE-032","name":"前半规管","evidence":"source_candidate_unregistered","file":"delivery-review/09-b-semicanal-v01.glb","nodeId":"SE-032","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"09-b-semicanal-v01","sourceSelector":"IE-Map ls_Hsapiens_Sa.vtk（镜像自对侧）"},
+        {"taskId":"SE-034","modelId":"B-SE-034","name":"后半规管","evidence":"source_candidate_unregistered","file":"delivery-review/09-b-semicanal-v01.glb","nodeId":"SE-034","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"09-b-semicanal-v01","sourceSelector":"IE-Map ls_Hsapiens_Sp.vtk（镜像自对侧）"},
+        {"taskId":"SE-036","modelId":"B-SE-036","name":"外半规管","evidence":"source_candidate_unregistered","file":"delivery-review/09-b-semicanal-v01.glb","nodeId":"SE-036","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"09-b-semicanal-v01","sourceSelector":"IE-Map ls_Hsapiens_Sl.vtk（镜像自对侧）"}
+      ]
+    },
+    "ORG-LARYNX": {
+      "groupId": "larynx",
+      "name": "喉",
+      "region": "头颈",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "partial_scope_proxy": 2,
+        "teaching_schematic": 5
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "补完整声襞（上皮、声韧带、肌性部分）与前庭襞；源声韧带仍应标部件",
+        "以原生气道分割获得喉前庭、中间腔和声门下连续腔体及声门边界"
+      ],
+      "members": [
+        {"taskId":"RE-018","modelId":"B-RE-018","name":"喉前庭","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled2-v01.glb","nodeId":"RE-018","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled2-v01","sourceSelector":"建模：甲状软骨上缘→声门上方，半径 8→6 mm（锚点：甲状软骨）"},
+        {"taskId":"RE-019","modelId":"B-RE-019","name":"喉中间腔","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled2-v01.glb","nodeId":"RE-019","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled2-v01","sourceSelector":"建模：声门段（杓状软骨水平）短管，半径 7 mm"},
+        {"taskId":"RE-020","modelId":"B-RE-020","name":"声门下腔","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled2-v01.glb","nodeId":"RE-020","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled2-v01","sourceSelector":"建模：声门下方→环状软骨下缘，半径 7→6 mm（锚点：环状软骨）"},
+        {"taskId":"RE-021","modelId":"B-RE-021","name":"前庭襞","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled3-v01.glb","nodeId":"RE-021","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled3-v01","sourceSelector":"建模：喉前庭内 12×10 mm 薄板（厚 1 mm），锚点甲状软骨"},
+        {"taskId":"RE-022","modelId":"RE-022","name":"声襞（声韧带参考）","evidence":"partial_scope_proxy","file":"organs/A-bp3d-isa-scope-reference-v01.glb","nodeId":"RE-022","role":"internal","representation":"atlas-location-reference","registration":"same-template"},
+        {"taskId":"RE-023","modelId":"B-RE-023","name":"前庭襞","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled3-v01.glb","nodeId":"RE-023","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled3-v01","sourceSelector":"建模：喉前庭内 12×10 mm 薄板（厚 1 mm），锚点甲状软骨"},
+        {"taskId":"RE-024","modelId":"RE-024","name":"声襞（声韧带参考）","evidence":"partial_scope_proxy","file":"organs/A-bp3d-isa-scope-reference-v01.glb","nodeId":"RE-024","role":"internal","representation":"atlas-location-reference","registration":"same-template"}
+      ]
+    },
+    "ORG-UTERUS": {
+      "groupId": "uterus",
+      "name": "子宫",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "HRA 部位网格可供原位参考；需匹配真实宫腔与宫颈管，验证内口、外口及宫角",
+        "子宫壁的内膜和肌层应有可审计的同源分割；注明组织状态与参考相位"
+      ],
+      "members": [
+        {"taskId":"RP-038","modelId":"HRA-RP-038","name":"子宫底","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-038","role":"region_or_context","scope":"regional-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-039","modelId":"HRA-RP-039","name":"子宫体","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-039","role":"region_or_context","scope":"regional-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-040","modelId":"HRA-RP-040","name":"子宫下段","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-040","role":"region_or_context","scope":"regional-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-041","modelId":"HRA-RP-041","name":"子宫颈","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-041","role":"region_or_context","scope":"regional-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-042","modelId":"B-RP-042","name":"子宫腔","evidence":"teaching_schematic","file":"delivery-review/07-b-parametric-v01.glb","nodeId":"RP-042","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"07-b-parametric-v01","sourceSelector":"参数化：HRA 内口→宫底，半径 4→6 mm，前后向压扁 45%"},
+        {"taskId":"RP-043","modelId":"B-RP-043","name":"子宫颈管","evidence":"teaching_schematic","file":"delivery-review/07-b-parametric-v01.glb","nodeId":"RP-043","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"07-b-parametric-v01","sourceSelector":"参数化：HRA 宫颈内口→外口，半径 2.2→2.8 mm"}
+      ]
+    },
+    "ORG-LEFT-OVARY": {
+      "groupId": "left-ovary",
+      "name": "左卵巢",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "现有皮质、髓质检索走整卵巢别名，需拆开并补两层真实边界",
+        "卵泡已能单独查看教学示意；需要时选择有数据来源的组织/影像尺度并记录周期"
+      ],
+      "members": [
+        {"taskId":"HRA-OVARY-FOLLICLES-L","modelId":"HRA-OVARY-FOLLICLES-L","name":"卵巢皮质卵泡","evidence":"teaching_schematic","file":"female-reference/A-hra-female-organ-interiors-v01.glb","nodeId":"HRA-OVARY-FOLLICLES-L","role":"internal","representation":"anatomy-schematic","registration":"native-reference-only","sourceKey":"HRA-VHFemale-ovarian-schematic"},
+        {"taskId":"RP-026","modelId":"HRA-OVARY-L","name":"卵巢整体","evidence":"whole_organ_proxy","file":"female-reference/hra-female-native.glb","nodeId":"HRA-OVARY-L","role":"region_or_context","scope":"whole-organ-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale"}
+      ]
+    },
+    "ORG-RIGHT-OVARY": {
+      "groupId": "right-ovary",
+      "name": "右卵巢",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "现有皮质、髓质检索走整卵巢别名，需拆开并补两层真实边界",
+        "卵泡已能单独查看教学示意；需要时选择有数据来源的组织/影像尺度并记录周期"
+      ],
+      "members": [
+        {"taskId":"HRA-OVARY-FOLLICLES-R","modelId":"HRA-OVARY-FOLLICLES-R","name":"卵巢皮质卵泡","evidence":"teaching_schematic","file":"female-reference/A-hra-female-organ-interiors-v01.glb","nodeId":"HRA-OVARY-FOLLICLES-R","role":"internal","representation":"anatomy-schematic","registration":"native-reference-only","sourceKey":"HRA-VHFemale-ovarian-schematic"},
+        {"taskId":"RP-028","modelId":"HRA-OVARY-R","name":"卵巢整体","evidence":"whole_organ_proxy","file":"female-reference/hra-female-native.glb","nodeId":"HRA-OVARY-R","role":"region_or_context","scope":"whole-organ-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale"}
+      ]
+    },
+    "ORG-LEFT-UTERINE-TUBE": {
+      "groupId": "left-uterine-tube",
+      "name": "左输卵管",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "native_source_geometry": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "峡部和壶腹已有源内腔面，均合在一个可选项；分离两件并补子宫部、漏斗连续内腔",
+        "检验管腔与伞部、宫角的相接关系，保留女性原位坐标"
+      ],
+      "members": [
+        {"taskId":"HRA-UTERINE-TUBE-LINING-L","modelId":"HRA-UTERINE-TUBE-LINING-L","name":"输卵管内腔面（峡部与壶腹）","evidence":"native_source_geometry","file":"female-reference/A-hra-female-organ-interiors-v01.glb","nodeId":"HRA-UTERINE-TUBE-LINING-L","role":"internal","representation":"native-surface-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale-tubal-surface"},
+        {"taskId":"RP-031","modelId":"HRA-RP-031","name":"输卵管峡","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-031","role":"region_or_context","scope":"source-named-surface","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-032","modelId":"HRA-RP-032","name":"输卵管壶腹","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-032","role":"region_or_context","scope":"source-named-surface","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-033","modelId":"HRA-RP-033","name":"输卵管漏斗和伞","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-033","role":"region_or_context","scope":"source-named-surface","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-030","modelId":"B-RP-030","name":"输卵管子宫部","evidence":"teaching_schematic","file":"delivery-review/07-b-parametric-v01.glb","nodeId":"RP-030","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"07-b-parametric-v01","sourceSelector":"参数化：子宫角→输卵管峡，半径 0.9→1.1 mm"}
+      ]
+    },
+    "ORG-RIGHT-UTERINE-TUBE": {
+      "groupId": "right-uterine-tube",
+      "name": "右输卵管",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "native_source_geometry": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "峡部和壶腹已有源内腔面，均合在一个可选项；分离两件并补子宫部、漏斗连续内腔",
+        "检验管腔与伞部、宫角的相接关系，保留女性原位坐标"
+      ],
+      "members": [
+        {"taskId":"HRA-UTERINE-TUBE-LINING-R","modelId":"HRA-UTERINE-TUBE-LINING-R","name":"输卵管内腔面（峡部与壶腹）","evidence":"native_source_geometry","file":"female-reference/A-hra-female-organ-interiors-v01.glb","nodeId":"HRA-UTERINE-TUBE-LINING-R","role":"internal","representation":"native-surface-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale-tubal-surface"},
+        {"taskId":"RP-035","modelId":"HRA-RP-035","name":"输卵管峡","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-035","role":"region_or_context","scope":"source-named-surface","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-036","modelId":"HRA-RP-036","name":"输卵管壶腹","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-036","role":"region_or_context","scope":"source-named-surface","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-037","modelId":"HRA-RP-037","name":"输卵管漏斗和伞","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-037","role":"region_or_context","scope":"source-named-surface","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-034","modelId":"B-RP-034","name":"输卵管子宫部","evidence":"teaching_schematic","file":"delivery-review/07-b-parametric-v01.glb","nodeId":"RP-034","role":"region_or_context","representation":"atlas-location-reference","registration":"native-review","sourceKey":"07-b-parametric-v01","sourceSelector":"参数化：子宫角→输卵管峡，半径 0.9→1.1 mm"}
+      ]
+    },
+    "ORG-VAGINA": {
+      "groupId": "vagina",
+      "name": "阴道",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "teaching_schematic": 1
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "从原位影像补真实腔面和分层壁，区分穹窿与宫颈边界；HRA 外表可作原位参照"
+      ],
+      "members": [
+        {"taskId":"RP-044","modelId":"HRA-RP-044","name":"阴道表面","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-RP-044","role":"region_or_context","scope":"surface-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale"},
+        {"taskId":"RP-045","modelId":"B-RP-045","name":"阴道腔","evidence":"teaching_schematic","file":"delivery-review/07-b-parametric-v01.glb","nodeId":"RP-045","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"07-b-parametric-v01","sourceSelector":"参数化：HRA 阴道主轴，半径 5.5→6.5 mm"}
+      ]
+    },
+    "ORG-URETHRA": {
+      "groupId": "urethra",
+      "name": "尿道",
+      "region": "胸腹与盆底",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "exact_shared_geometry": 5
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "五个任务目前是完全相同网格；男性需按壁内、前列腺部、中间部、海绵体部建立实际边界",
+        "女性独立源需定位膀胱颈与外口，避免使用男性全段或通用代理"
+      ],
+      "members": [
+        {"taskId":"UR-018","modelId":"B-UR-018","name":"尿道壁内段","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"UR-018","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Urethra（整器官/整段替代腔体）"},
+        {"taskId":"UR-019","modelId":"B-UR-019","name":"尿道前列腺部","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"UR-019","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Urethra（整器官/整段替代腔体）"},
+        {"taskId":"UR-020","modelId":"B-UR-020","name":"尿道中间部（膜部）","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"UR-020","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Urethra（整器官/整段替代腔体）"},
+        {"taskId":"UR-021","modelId":"B-UR-021","name":"尿道海绵体部","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"UR-021","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Urethra（整器官/整段替代腔体）"},
+        {"taskId":"UR-022","modelId":"B-UR-022","name":"女性尿道腔","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"UR-022","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Urethra（整器官/整段替代腔体）"}
+      ]
+    },
+    "ORG-NASAL-CAVITY": {
+      "groupId": "nasal-cavity",
+      "name": "鼻腔与鼻窦",
+      "region": "头颈",
+      "hasMainOverviewMesh": false,
+      "referenceOnly": true,
+      "internalCounts": {
+        "anatomical_scope_mismatch": 2,
+        "exact_shared_geometry": 6,
+        "source_candidate_unregistered": 6,
+        "source_derived_reference": 2,
+        "teaching_schematic": 2
+      },
+      "defaultInternalTaskIds": [],
+      "missingOrCompromised": [
+        "分别从真实鼻腔和窦连通体积分割双侧固有鼻腔及上颌、额、蝶、筛窦；保留中隔和窦口关系",
+        "左右固有鼻腔、额窦、蝶窦各组几何完全相同；不得按左右分别算作已分割",
+        "将 B-SE-037/038 的梨状皮层移至脑的嗅觉皮层参考，鼻腔嗅区需专门核对顶部嗅上皮"
+      ],
+      "members": [
+        {"taskId":"RE-001","modelId":"B-RE-001","name":"鼻前庭","evidence":"source_derived_reference","file":"delivery-review/07-b-parametric-v01.glb","nodeId":"RE-001","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"07-b-parametric-v01","sourceSelector":"派生：Z-Anatomy 鼻黏膜前 28% 切出（RE-002）"},
+        {"taskId":"RE-002","modelId":"B-RE-002","name":"固有鼻腔","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"RE-002","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Mucosa of nasal cavity（整器官/整段替代腔体）"},
+        {"taskId":"RE-003","modelId":"B-RE-003","name":"鼻前庭","evidence":"source_derived_reference","file":"delivery-review/07-b-parametric-v01.glb","nodeId":"RE-003","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"07-b-parametric-v01","sourceSelector":"派生：Z-Anatomy 鼻黏膜前 28% 切出（RE-004）"},
+        {"taskId":"RE-004","modelId":"B-RE-004","name":"固有鼻腔","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"RE-004","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Mucosa of nasal cavity（整器官/整段替代腔体）"},
+        {"taskId":"RE-005","modelId":"B-RE-005","name":"上颌窦腔","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled3-v01.glb","nodeId":"RE-005","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled3-v01","sourceSelector":"建模：上颌第二磨牙牙根上方 18 mm 椭球（30×32×36 mm），内侧偏移 8 mm"},
+        {"taskId":"RE-006","modelId":"B-RE-006","name":"额窦腔","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"RE-006","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Sinus of frontal bone（整器官/整段替代腔体）"},
+        {"taskId":"RE-007","modelId":"B-RE-007","name":"蝶窦腔","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"RE-007","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Sinus of sphenoid bone（整器官/整段替代腔体）"},
+        {"taskId":"RE-008","modelId":"B-RE-008","name":"前组筛窦腔","evidence":"source_candidate_unregistered","file":"delivery-review/03-b-ethmoid-v01.glb","nodeId":"RE-008","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"03-b-ethmoid-v01","sourceSelector":"Anterior cells of ethmoid bone.l"},
+        {"taskId":"RE-009","modelId":"B-RE-009","name":"中组筛窦腔","evidence":"source_candidate_unregistered","file":"delivery-review/03-b-ethmoid-v01.glb","nodeId":"RE-009","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"03-b-ethmoid-v01","sourceSelector":"Middle cells of ethmoid bone.l"},
+        {"taskId":"RE-010","modelId":"B-RE-010","name":"后组筛窦腔","evidence":"source_candidate_unregistered","file":"delivery-review/03-b-ethmoid-v01.glb","nodeId":"RE-010","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"03-b-ethmoid-v01","sourceSelector":"Posterior cells of ethmoid bone.l"},
+        {"taskId":"RE-011","modelId":"B-RE-011","name":"上颌窦腔","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled3-v01.glb","nodeId":"RE-011","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled3-v01","sourceSelector":"建模：上颌第二磨牙牙根上方 18 mm 椭球（30×32×36 mm），内侧偏移 8 mm"},
+        {"taskId":"RE-012","modelId":"B-RE-012","name":"额窦腔","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"RE-012","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Sinus of frontal bone（整器官/整段替代腔体）"},
+        {"taskId":"RE-013","modelId":"B-RE-013","name":"蝶窦腔","evidence":"exact_shared_geometry","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"RE-013","role":"internal","representation":"atlas-location-reference","registration":"native-review","sourceKey":"02-b-cavity-v01","sourceSelector":"Sinus of sphenoid bone（整器官/整段替代腔体）"},
+        {"taskId":"RE-014","modelId":"B-RE-014","name":"前组筛窦腔","evidence":"source_candidate_unregistered","file":"delivery-review/03-b-ethmoid-v01.glb","nodeId":"RE-014","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"03-b-ethmoid-v01","sourceSelector":"Anterior cells of ethmoid bone.r"},
+        {"taskId":"RE-015","modelId":"B-RE-015","name":"中组筛窦腔","evidence":"source_candidate_unregistered","file":"delivery-review/03-b-ethmoid-v01.glb","nodeId":"RE-015","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"03-b-ethmoid-v01","sourceSelector":"Middle cells of ethmoid bone.r"},
+        {"taskId":"RE-016","modelId":"B-RE-016","name":"后组筛窦腔","evidence":"source_candidate_unregistered","file":"delivery-review/03-b-ethmoid-v01.glb","nodeId":"RE-016","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"03-b-ethmoid-v01","sourceSelector":"Posterior cells of ethmoid bone.r"},
+        {"taskId":"SE-037","modelId":"B-SE-037","name":"嗅区","evidence":"anatomical_scope_mismatch","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"SE-037","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"Allen_F_Brain.glb :: Allen_piriform_region_L"},
+        {"taskId":"SE-038","modelId":"B-SE-038","name":"嗅区","evidence":"anatomical_scope_mismatch","file":"delivery-review/organ-detail-05-b-hra2-v01.glb","nodeId":"SE-038","role":"internal","representation":"review-candidate","registration":"review-pending","sourceKey":"05-b-hra2-v01","sourceSelector":"Allen_F_Brain.glb :: Allen_piriform_region_R"}
+      ]
+    }
+  },
+  "ungroupedMainCatalogById": {
+    "DI-001": {"taskId":"DI-001","modelId":"DI-001","name":"上颌中切牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-001","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-002": {"taskId":"DI-002","modelId":"DI-002","name":"上颌侧切牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-002","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-003": {"taskId":"DI-003","modelId":"DI-003","name":"上颌尖牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-003","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-004": {"taskId":"DI-004","modelId":"DI-004","name":"上颌第一前磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-004","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-005": {"taskId":"DI-005","modelId":"DI-005","name":"上颌第二前磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-005","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-006": {"taskId":"DI-006","modelId":"DI-006","name":"上颌第一磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-006","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-007": {"taskId":"DI-007","modelId":"DI-007","name":"上颌第二磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-007","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-009": {"taskId":"DI-009","modelId":"DI-009","name":"上颌中切牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-009","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-010": {"taskId":"DI-010","modelId":"DI-010","name":"上颌侧切牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-010","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-011": {"taskId":"DI-011","modelId":"DI-011","name":"上颌尖牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-011","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-012": {"taskId":"DI-012","modelId":"DI-012","name":"上颌第一前磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-012","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-013": {"taskId":"DI-013","modelId":"DI-013","name":"上颌第二前磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-013","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-014": {"taskId":"DI-014","modelId":"DI-014","name":"上颌第一磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-014","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-015": {"taskId":"DI-015","modelId":"DI-015","name":"上颌第二磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-015","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-017": {"taskId":"DI-017","modelId":"DI-017","name":"下颌中切牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-017","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-018": {"taskId":"DI-018","modelId":"DI-018","name":"下颌侧切牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-018","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-019": {"taskId":"DI-019","modelId":"DI-019","name":"下颌尖牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-019","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-020": {"taskId":"DI-020","modelId":"DI-020","name":"下颌第一前磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-020","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-021": {"taskId":"DI-021","modelId":"DI-021","name":"下颌第二前磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-021","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-022": {"taskId":"DI-022","modelId":"DI-022","name":"下颌第一磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-022","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-023": {"taskId":"DI-023","modelId":"DI-023","name":"下颌第二磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-023","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-025": {"taskId":"DI-025","modelId":"DI-025","name":"下颌中切牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-025","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-026": {"taskId":"DI-026","modelId":"DI-026","name":"下颌侧切牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-026","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-027": {"taskId":"DI-027","modelId":"DI-027","name":"下颌尖牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-027","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-028": {"taskId":"DI-028","modelId":"DI-028","name":"下颌第一前磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-028","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-029": {"taskId":"DI-029","modelId":"DI-029","name":"下颌第二前磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-029","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-030": {"taskId":"DI-030","modelId":"DI-030","name":"下颌第一磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-030","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "DI-031": {"taskId":"DI-031","modelId":"DI-031","name":"下颌第二磨牙","evidence":"registered_source_mesh","file":"organs/B-isa-teeth-glands-v01.glb","nodeId":"DI-031","role":"standalone","registration":"same-template","missingOrCompromised":"源牙外形可选；牙釉质、牙本质、牙髓腔和根管尚无独立内部网格。"},
+    "LY-014": {"taskId":"LY-014","modelId":"LY-014","name":"肠系膜上淋巴结群","evidence":"registered_source_reference","file":"organs/A-z-mesenteric-root-reference-v01.glb","nodeId":"LY-014","role":"standalone","representation":"atlas-location-reference","registration":"whole-body-similarity","sourceKey":"z-anatomy-lymphoid","missingOrCompromised":"源外形参考不足以区分独立结节、皮髓和门部结构。"},
+    "NE-116": {"taskId":"NE-116","modelId":"NE-116","name":"视神经","evidence":"registered_source_mesh","file":"organs/B-isa-neuro-lymph-repro-eye-v01.glb","nodeId":"NE-116","role":"standalone","registration":"same-template","missingOrCompromised":"当前独立结构为神经整体；无神经内部层级，以显微资料扩展。"},
+    "NE-117": {"taskId":"NE-117","modelId":"NE-117","name":"视神经","evidence":"registered_source_mesh","file":"organs/B-isa-neuro-lymph-repro-eye-v01.glb","nodeId":"NE-117","role":"standalone","registration":"same-template","missingOrCompromised":"当前独立结构为神经整体；无神经内部层级，以显微资料扩展。"},
+    "NE-120": {"taskId":"NE-120","modelId":"NE-120","name":"滑车神经","evidence":"registered_source_mesh","file":"organs/B-isa-neuro-lymph-repro-eye-v01.glb","nodeId":"NE-120","role":"standalone","registration":"same-template","missingOrCompromised":"当前独立结构为神经整体；无神经内部层级，以显微资料扩展。"},
+    "NE-121": {"taskId":"NE-121","modelId":"NE-121","name":"滑车神经","evidence":"registered_source_mesh","file":"organs/B-isa-neuro-lymph-repro-eye-v01.glb","nodeId":"NE-121","role":"standalone","registration":"same-template","missingOrCompromised":"当前独立结构为神经整体；无神经内部层级，以显微资料扩展。"},
+    "RP-023": {"taskId":"RP-023","modelId":"RP-023","name":"尿道海绵体（球部和体部）","evidence":"registered_source_mesh","file":"organs/B-isa-neuro-lymph-repro-eye-v01.glb","nodeId":"RP-023","role":"standalone","registration":"same-template","missingOrCompromised":"主体形状可选；海绵组织与尿道腔仍待同源核对。"},
+    "RP-024": {"taskId":"RP-024","modelId":"RP-024","name":"阴茎头","evidence":"registered_source_mesh","file":"organs/B-isa-neuro-lymph-repro-eye-v01.glb","nodeId":"RP-024","role":"standalone","registration":"same-template","missingOrCompromised":"外形可选；尿道外口、舟状窝与连续腔面另待分割。"}
+  },
+  "ungroupedNativeById": {
+    "HRA-IN-042": {"taskId":"IN-042","modelId":"HRA-IN-042","name":"乳腺腺叶","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-IN-042","role":"standalone","scope":"source-named-surface","registration":"native-reference-only","sourceKey":"HRA-VHFemale","missingOrCompromised":"已有整侧乳腺腺叶原位组合。乳头输出导管、分支及小叶尚未独立显示。"},
+    "HRA-IN-043": {"taskId":"IN-043","modelId":"HRA-IN-043","name":"乳腺腺叶","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-IN-043","role":"standalone","scope":"source-named-surface","registration":"native-reference-only","sourceKey":"HRA-VHFemale","missingOrCompromised":"已有整侧乳腺腺叶原位组合。乳头输出导管、分支及小叶尚未独立显示。"},
+    "HRA-NE-113": {"taskId":"NE-113","modelId":"HRA-NE-113","name":"脊髓（HRA 分段参考）","evidence":"native_source_geometry","file":"female-reference/hra-female-native.glb","nodeId":"HRA-NE-113","role":"standalone","scope":"segmented-reference","registration":"native-reference-only","sourceKey":"HRA-VHFemale","missingOrCompromised":"已有整脊髓节段原位参考。灰、白质及中央管未独立。"}
+  },
+  "relatedDetachedReviewById": {
+    "B-DI-039": {"taskId":"DI-039","modelId":"B-DI-039","name":"腮腺","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"DI-039","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Parotid gland.l"},
+    "B-DI-042": {"taskId":"DI-042","modelId":"B-DI-042","name":"腮腺","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"DI-042","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Parotid gland.r"},
+    "B-DI-045": {"taskId":"DI-045","modelId":"B-DI-045","name":"腮腺管","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"DI-045","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Parotid duct.l"},
+    "B-DI-046": {"taskId":"DI-046","modelId":"B-DI-046","name":"下颌下腺管","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"DI-046","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Submandibular duct.l"},
+    "B-DI-047": {"taskId":"DI-047","modelId":"B-DI-047","name":"腮腺管","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"DI-047","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Parotid duct.r"},
+    "B-DI-048": {"taskId":"DI-048","modelId":"B-DI-048","name":"下颌下腺管","evidence":"source_candidate_unregistered","file":"delivery-review/organ-detail-02-b-cavity-v01.glb","nodeId":"DI-048","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"02-b-cavity-v01","sourceSelector":"Submandibular duct.r"},
+    "B-EN-007": {"taskId":"EN-007","modelId":"B-EN-007","name":"上甲状旁腺","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"EN-007","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Superior parathyroid gland.l"},
+    "B-EN-008": {"taskId":"EN-008","modelId":"B-EN-008","name":"下甲状旁腺","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"EN-008","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Inferior parathyroid gland.l"},
+    "B-EN-009": {"taskId":"EN-009","modelId":"B-EN-009","name":"上甲状旁腺","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"EN-009","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Superior parathyroid gland.r"},
+    "B-EN-010": {"taskId":"EN-010","modelId":"B-EN-010","name":"下甲状旁腺","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"EN-010","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Inferior parathyroid gland.r"},
+    "B-RP-009": {"taskId":"RP-009","modelId":"B-RP-009","name":"输精管","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"RP-009","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Ductus deferens.l"},
+    "B-RP-010": {"taskId":"RP-010","modelId":"B-RP-010","name":"射精管","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"RP-010","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Ejaculatory duct.l"},
+    "B-RP-011": {"taskId":"RP-011","modelId":"B-RP-011","name":"输精管","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"RP-011","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Ductus deferens.r"},
+    "B-RP-012": {"taskId":"RP-012","modelId":"B-RP-012","name":"射精管","evidence":"source_candidate_unregistered","file":"delivery-review/12-b-zanatomy-fill-v01.glb","nodeId":"RP-012","role":"detached_reference","representation":"review-candidate","registration":"review-pending","sourceKey":"12-b-zanatomy-fill-v01","sourceSelector":"Ejaculatory duct.r"},
+    "B-RP-014": {"taskId":"RP-014","modelId":"B-RP-014","name":"尿道球腺","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled4-v01.glb","nodeId":"RP-014","role":"detached_reference","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled4-v01","sourceSelector":"建模：尿道球部两侧 8 mm 椭球（示意）"},
+    "B-RP-016": {"taskId":"RP-016","modelId":"B-RP-016","name":"尿道球腺","evidence":"teaching_schematic","file":"delivery-review/v22-b-modeled4-v01.glb","nodeId":"RP-016","role":"detached_reference","representation":"atlas-location-reference","registration":"native-review","sourceKey":"v22-b-modeled4-v01","sourceSelector":"建模：尿道球部两侧 8 mm 椭球（示意）"}
+  }
+}

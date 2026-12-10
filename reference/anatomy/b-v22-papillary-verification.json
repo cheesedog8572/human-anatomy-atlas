@@ -1,0 +1,121 @@
+{
+  "itemId": "CV-040",
+  "nodeId": "CV-040",
+  "nameEn": "Anterolateral head of lateral papillary muscle of left ventricle",
+  "releaseAsset": "B-papillary-v01.glb",
+  "sourceBatch": "B-papillary-v01",
+  "sourcePart": {
+    "fmaId": "FMA7265",
+    "nameEn": "Anterolateral head of lateral papillary muscle of left ventricle",
+    "representationId": "BP8573",
+    "archive": "IS-A",
+    "sourceFile": "FJ2418.obj",
+    "sourceSha256": "84ef63acefe030984b9db0e8fdaeadc7647f4d988633ce620854f32b81f9400f",
+    "vertexCount": 532,
+    "triangleCount": 816
+  },
+  "sourceAsset": {
+    "path": "assets/b-papillary.glb",
+    "kind": "mesh",
+    "sha256": "a9833439b4e291cf6485e4706a47f86b76014586e1828fc22a0852b2cd03fd62",
+    "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "sourceVersion": "BodyParts3D 4.0 IS-A（FJ2418, FMA7265）",
+    "license": "CC BY 4.0",
+    "sourceFrame": "BodyParts3D 4.0 native mm (IS-A)",
+    "frame": "BP3D4-GLB-v1",
+    "registrationStatus": "pending",
+    "sourceToFrame": [
+      0.001,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.001,
+      0,
+      0,
+      -0.001,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "alignmentEvidence": "同源同坐标系：与 B-isa-fill-v01 相同变换，无需配准",
+    "items": [
+      {
+        "itemId": "CV-040",
+        "node": "CV-040",
+        "sourceId": "FMA7265"
+      }
+    ]
+  },
+  "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1)",
+  "vertexCount": 532,
+  "triangleCount": 816,
+  "bounds": {
+    "min": [
+      0.031544700264930725,
+      1.1918100118637085,
+      0.12451200187206268
+    ],
+    "max": [
+      0.05658920109272003,
+      1.2246500253677368,
+      0.1600320041179657
+    ]
+  },
+  "registration": "same-template",
+  "representation": "exact-model",
+  "releasedGlbSha256": "a9833439b4e291cf6485e4706a47f86b76014586e1828fc22a0852b2cd03fd62",
+  "sourceGlbSha256": "a9833439b4e291cf6485e4706a47f86b76014586e1828fc22a0852b2cd03fd62",
+  "verification": {
+    "method": "Official BodyParts3D IS-A ZIP member CRC32 and OBJ header, canonical source transform, and exact float32 positions and triangle indices",
+    "sourceArchiveETag": "\"881b153-6613cce719e43\"",
+    "sourceArchiveMember": "isa_BP3D_4.0_obj_99/FJ2418.obj",
+    "sourceMemberCrc32": "48e8daaa",
+    "sourceMemberByteLength": 54540,
+    "maxVertexDifferenceMm": 0,
+    "triangleIndicesIdentical": true,
+    "boundsCentreM": [
+      0.04406695067882538,
+      1.2082300186157227,
+      0.1422720029950142
+    ],
+    "dimensionsM": [
+      0.025044500827789307,
+      0.03284001350402832,
+      0.035520002245903015
+    ],
+    "subjectLeftMinimumXM": 0.031544700264930725,
+    "ventricularWallReference": {
+      "id": "FMA13884",
+      "sourceFile": "FJ2428.obj",
+      "sourceSha256": "de42774b8112d1db78e060b9a21aecc2494ce8322fc408f0b7d1051afdfa0d8c",
+      "bounds": {
+        "min": [
+          -0.023017900064587593,
+          1.1741900444030762,
+          0.08311770111322403
+        ],
+        "max": [
+          0.0791395977139473,
+          1.2659200429916382,
+          0.1766050010919571
+        ]
+      }
+    },
+    "withinVentricularWallBounds": true,
+    "nearestVentricularWallVertexDistanceMm": {
+      "min": 0.20195287315689697,
+      "median": 2.040573517521621,
+      "max": 7.109754542898384
+    },
+    "geometryScope": "FMA7265 anterolateral head of the lateral papillary muscle of the left ventricle",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  "integratedGlbSha256": "a9833439b4e291cf6485e4706a47f86b76014586e1828fc22a0852b2cd03fd62"
+}

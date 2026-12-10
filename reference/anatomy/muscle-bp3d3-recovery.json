@@ -1,0 +1,874 @@
+{
+  "sourceArchiveSha256": "2125f6d761b14ead4ee64f71713f56f3f0f29982693ff20aac63474470cb92f4",
+  "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/BodyParts3D_3.0_obj_99.zip",
+  "targetSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+  "packs": [
+    {
+      "id": "posterior-neck-recovery",
+      "region": "背部",
+      "items": [
+        {
+          "id": "MU-100",
+          "side": "左",
+          "sourceParts": [
+            {
+              "fmaId": "FMA22782",
+              "nameEn": "left spinalis cervicis",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA22782.obj",
+              "vertexCount": 1116,
+              "triangleCount": 1188
+            }
+          ],
+          "registrationEvidence": {
+            "localSpinalisAudit": {
+              "sourceMm": {
+                "minMm": [
+                  -0.693,
+                  1349.41,
+                  13.082
+                ],
+                "maxMm": [
+                  8.107,
+                  1452.03,
+                  54.668
+                ],
+                "extentMm": [
+                  8.8,
+                  102.62,
+                  41.586
+                ],
+                "rightOfMidlinePct": 5.1
+              },
+              "transformedMm": {
+                "minMm": [
+                  -0.699,
+                  1331.023,
+                  11.014
+                ],
+                "maxMm": [
+                  8.184,
+                  1437.566,
+                  45.696
+                ],
+                "extentMm": [
+                  8.884,
+                  106.542,
+                  34.682
+                ],
+                "rightOfMidlinePct": 5.1
+              },
+              "nearbyPosteriorLandmarks": {
+                "C2": {
+                  "sourceNearestMm": 0.073,
+                  "transformedNearestMm": 0.3
+                },
+                "C3": {
+                  "sourceNearestMm": 0.064,
+                  "transformedNearestMm": 1.278
+                },
+                "C4": {
+                  "sourceNearestMm": 0.293,
+                  "transformedNearestMm": 0.376
+                },
+                "C5": {
+                  "sourceNearestMm": 0.272,
+                  "transformedNearestMm": 0.478
+                },
+                "C6": {
+                  "sourceNearestMm": 2.485,
+                  "transformedNearestMm": 0.498
+                },
+                "C7": {
+                  "sourceNearestMm": 0.401,
+                  "transformedNearestMm": 0.33
+                },
+                "T1": {
+                  "sourceNearestMm": 0.68,
+                  "transformedNearestMm": 0.416
+                },
+                "T2": {
+                  "sourceNearestMm": 0.787,
+                  "transformedNearestMm": 0.503
+                },
+                "T3": {
+                  "sourceNearestMm": 11.837,
+                  "transformedNearestMm": 13.943
+                }
+              }
+            }
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。依据颈椎及上胸椎椎弓后方标志作区域对位，颈椎骨端附近通过位置核查。"
+        },
+        {
+          "id": "MU-101",
+          "side": "右",
+          "sourceParts": [
+            {
+              "fmaId": "FMA22781",
+              "nameEn": "right spinalis cervicis",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA22781.obj",
+              "vertexCount": 1291,
+              "triangleCount": 1202
+            }
+          ],
+          "registrationEvidence": {
+            "localSpinalisAudit": {
+              "sourceMm": {
+                "minMm": [
+                  -9.518,
+                  1348.9,
+                  12.862
+                ],
+                "maxMm": [
+                  -1.873,
+                  1451.3,
+                  55.307
+                ],
+                "extentMm": [
+                  7.645,
+                  102.4,
+                  42.444
+                ],
+                "rightOfMidlinePct": 100.0
+              },
+              "transformedMm": {
+                "minMm": [
+                  -9.609,
+                  1330.487,
+                  10.819
+                ],
+                "maxMm": [
+                  -1.89,
+                  1436.838,
+                  45.889
+                ],
+                "extentMm": [
+                  7.718,
+                  106.352,
+                  35.07
+                ],
+                "rightOfMidlinePct": 100.0
+              },
+              "nearbyPosteriorLandmarks": {
+                "C2": {
+                  "sourceNearestMm": 0.164,
+                  "transformedNearestMm": 0.446
+                },
+                "C3": {
+                  "sourceNearestMm": 0.332,
+                  "transformedNearestMm": 0.894
+                },
+                "C4": {
+                  "sourceNearestMm": 0.149,
+                  "transformedNearestMm": 0.354
+                },
+                "C5": {
+                  "sourceNearestMm": 0.214,
+                  "transformedNearestMm": 0.312
+                },
+                "C6": {
+                  "sourceNearestMm": 0.989,
+                  "transformedNearestMm": 0.212
+                },
+                "C7": {
+                  "sourceNearestMm": 0.23,
+                  "transformedNearestMm": 0.226
+                },
+                "T1": {
+                  "sourceNearestMm": 0.917,
+                  "transformedNearestMm": 0.606
+                },
+                "T2": {
+                  "sourceNearestMm": 0.697,
+                  "transformedNearestMm": 1.498
+                },
+                "T3": {
+                  "sourceNearestMm": 11.861,
+                  "transformedNearestMm": 13.745
+                }
+              }
+            }
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。依据颈椎及上胸椎椎弓后方标志作区域对位，颈椎骨端附近通过位置核查。"
+        }
+      ],
+      "registration": {
+        "kind": "Regional BodyParts3D 3.0 registration for anatomical reference",
+        "targetFrame": "BP3D4-GLB-v1",
+        "targetSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+        "notes": "V3.0 paired spinalis cervicis with posterior C1–T3 local fit.",
+        "sides": {
+          "左": {
+            "sourceToFrame": [
+              0.001009577885213447,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -8.336753252838707e-05,
+              0.001006129892624299,
+              -0.02778968640926496,
+              0.0,
+              -0.0010061298926242988,
+              -8.336753252838683e-05,
+              0.11047309265179041,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "右": {
+            "sourceToFrame": [
+              0.001009577885213447,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -8.336753252838707e-05,
+              0.001006129892624299,
+              -0.02778968640926496,
+              0.0,
+              -0.0010061298926242988,
+              -8.336753252838683e-05,
+              0.11047309265179041,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "audit": {
+          "trainingLandmarks": [
+            "C2",
+            "C4",
+            "C6",
+            "T1",
+            "T3"
+          ],
+          "trainingRmsMm": 4.26,
+          "trainingMaxMm": 5.883,
+          "heldOutLandmarks": {
+            "C3": {
+              "fmaId": "FMA12521",
+              "patchAnchorResidualsMm": [
+                3.982,
+                7.234
+              ],
+              "patchBidirectionalNearestVertices": {
+                "medianMm": 2.247,
+                "p90Mm": 6.836,
+                "p95Mm": 10.982,
+                "within2mmPct": 43.0,
+                "within3mmPct": 65.8,
+                "within5mmPct": 85.9
+              }
+            },
+            "C5": {
+              "fmaId": "FMA12523",
+              "patchAnchorResidualsMm": [
+                0.445,
+                0.63
+              ],
+              "patchBidirectionalNearestVertices": {
+                "medianMm": 1.405,
+                "p90Mm": 2.791,
+                "p95Mm": 2.994,
+                "within2mmPct": 69.0,
+                "within3mmPct": 95.5,
+                "within5mmPct": 100.0
+              }
+            },
+            "C7": {
+              "fmaId": "FMA12525",
+              "patchAnchorResidualsMm": [
+                2.529,
+                0.686
+              ],
+              "patchBidirectionalNearestVertices": {
+                "medianMm": 2.229,
+                "p90Mm": 3.243,
+                "p95Mm": 4.259,
+                "within2mmPct": 43.0,
+                "within3mmPct": 84.5,
+                "within5mmPct": 97.9
+              }
+            },
+            "T2": {
+              "fmaId": "FMA9187",
+              "patchAnchorResidualsMm": [
+                1.623,
+                2.759
+              ],
+              "patchBidirectionalNearestVertices": {
+                "medianMm": 1.833,
+                "p90Mm": 3.773,
+                "p95Mm": 5.147,
+                "within2mmPct": 54.9,
+                "within3mmPct": 80.6,
+                "within5mmPct": 94.4
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "multifidus-recovery",
+      "region": "背部",
+      "items": [
+        {
+          "id": "MU-108",
+          "side": "左",
+          "sourceParts": [
+            {
+              "fmaId": "FMA22879",
+              "nameEn": "left multifidus",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA22879.obj",
+              "vertexCount": 14629,
+              "triangleCount": 14224
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 7.791,
+            "trainingMaxP95Mm": 7.495,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 7.8 毫米，附着点为参考位置。"
+        },
+        {
+          "id": "MU-109",
+          "side": "右",
+          "sourceParts": [
+            {
+              "fmaId": "FMA22878",
+              "nameEn": "right multifidus",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA22878.obj",
+              "vertexCount": 16634,
+              "triangleCount": 14796
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 7.791,
+            "trainingMaxP95Mm": 7.495,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 7.8 毫米，附着点为参考位置。"
+        }
+      ],
+      "registration": {
+        "kind": "Regional BodyParts3D 3.0 registration for anatomical reference",
+        "targetFrame": "BP3D4-GLB-v1",
+        "targetSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+        "notes": "V3.0 paired whole multifidus with same-name vertebral and sacral similarity fit.",
+        "sides": {
+          "左": {
+            "sourceToFrame": [
+              0.0009679755929180735,
+              -5.9141389269154456e-05,
+              7.330698144348761e-06,
+              -0.01065258625480061,
+              -5.940814444966471e-06,
+              2.293970713302136e-05,
+              0.000969518781718769,
+              0.019216007974615534,
+              -5.929713132774357e-05,
+              -0.0009677315007051441,
+              2.253406985732387e-05,
+              -0.026556401162391843,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "右": {
+            "sourceToFrame": [
+              0.0009679755929180735,
+              -5.9141389269154456e-05,
+              7.330698144348761e-06,
+              -0.01065258625480061,
+              -5.940814444966471e-06,
+              2.293970713302136e-05,
+              0.000969518781718769,
+              0.019216007974615534,
+              -5.929713132774357e-05,
+              -0.0009677315007051441,
+              2.253406985732387e-05,
+              -0.026556401162391843,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "audit": {
+          "trainingLandmarks": [
+            "FMA9248",
+            "FMA9968",
+            "FMA10037",
+            "FMA13073",
+            "FMA16202"
+          ],
+          "heldOutLandmarks": {
+            "FMA9187": {
+              "medianMm": 3.421,
+              "p95Mm": 6.221,
+              "maxMm": 7.79
+            },
+            "FMA9922": {
+              "medianMm": 1.745,
+              "p95Mm": 3.747,
+              "maxMm": 6.812
+            },
+            "FMA9945": {
+              "medianMm": 1.567,
+              "p95Mm": 3.776,
+              "maxMm": 7.472
+            },
+            "FMA9991": {
+              "medianMm": 1.868,
+              "p95Mm": 3.903,
+              "maxMm": 10.326
+            },
+            "FMA10014": {
+              "medianMm": 1.639,
+              "p95Mm": 3.622,
+              "maxMm": 7.801
+            },
+            "FMA10059": {
+              "medianMm": 1.976,
+              "p95Mm": 4.172,
+              "maxMm": 12.264
+            },
+            "FMA13072": {
+              "medianMm": 2.898,
+              "p95Mm": 6.609,
+              "maxMm": 9.026
+            },
+            "FMA13074": {
+              "medianMm": 2.983,
+              "p95Mm": 7.791,
+              "maxMm": 11.858
+            },
+            "FMA13076": {
+              "medianMm": 2.432,
+              "p95Mm": 5.237,
+              "maxMm": 7.698
+            }
+          },
+          "trainingMaxP95Mm": 7.495,
+          "heldOutMaxP95Mm": 7.791
+        }
+      }
+    },
+    {
+      "id": "abdominal-wall-recovery",
+      "region": "胸腹与盆底",
+      "items": [
+        {
+          "id": "MU-163",
+          "side": "左",
+          "sourceParts": [
+            {
+              "fmaId": "FMA13378",
+              "nameEn": "left rectus abdominis",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA13378.obj",
+              "vertexCount": 23639,
+              "triangleCount": 41406
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.689,
+            "trainingMaxP95Mm": 14.753,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.7 毫米，附着点为参考位置。"
+        },
+        {
+          "id": "MU-164",
+          "side": "右",
+          "sourceParts": [
+            {
+              "fmaId": "FMA13377",
+              "nameEn": "right rectus abdominis",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA13377.obj",
+              "vertexCount": 25972,
+              "triangleCount": 41920
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.689,
+            "trainingMaxP95Mm": 14.753,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.7 毫米，附着点为参考位置。"
+        },
+        {
+          "id": "MU-167",
+          "side": "左",
+          "sourceParts": [
+            {
+              "fmaId": "FMA13893",
+              "nameEn": "left internal oblique",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA13893.obj",
+              "vertexCount": 37744,
+              "triangleCount": 57920
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.689,
+            "trainingMaxP95Mm": 14.753,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.7 毫米，附着点为参考位置。"
+        },
+        {
+          "id": "MU-168",
+          "side": "右",
+          "sourceParts": [
+            {
+              "fmaId": "FMA13892",
+              "nameEn": "right internal oblique",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA13892.obj",
+              "vertexCount": 40543,
+              "triangleCount": 58408
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.689,
+            "trainingMaxP95Mm": 14.753,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.7 毫米，附着点为参考位置。"
+        },
+        {
+          "id": "MU-169",
+          "side": "左",
+          "sourceParts": [
+            {
+              "fmaId": "FMA22345",
+              "nameEn": "left transversus abdominis",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA22345.obj",
+              "vertexCount": 38634,
+              "triangleCount": 68592
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.689,
+            "trainingMaxP95Mm": 14.753,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.7 毫米，附着点为参考位置。"
+        },
+        {
+          "id": "MU-170",
+          "side": "右",
+          "sourceParts": [
+            {
+              "fmaId": "FMA22344",
+              "nameEn": "right transversus abdominis",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA22344.obj",
+              "vertexCount": 39204,
+              "triangleCount": 68682
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.689,
+            "trainingMaxP95Mm": 14.753,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.7 毫米，附着点为参考位置。"
+        },
+        {
+          "id": "MU-171",
+          "side": "左",
+          "sourceParts": [
+            {
+              "fmaId": "FMA22349",
+              "nameEn": "left quadratus lumborum",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA22349.obj",
+              "vertexCount": 3447,
+              "triangleCount": 5612
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.689,
+            "trainingMaxP95Mm": 14.753,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.7 毫米，附着点为参考位置。"
+        },
+        {
+          "id": "MU-172",
+          "side": "右",
+          "sourceParts": [
+            {
+              "fmaId": "FMA22348",
+              "nameEn": "right quadratus lumborum",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA22348.obj",
+              "vertexCount": 3637,
+              "triangleCount": 5676
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.689,
+            "trainingMaxP95Mm": 14.753,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.7 毫米，附着点为参考位置。"
+        }
+      ],
+      "registration": {
+        "kind": "Regional BodyParts3D 3.0 registration for anatomical reference",
+        "targetFrame": "BP3D4-GLB-v1",
+        "targetSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+        "notes": "V3.0 bilateral anatomical muscle meshes, regional fit using paired ribs, iliac bones and spine.",
+        "sides": {
+          "左": {
+            "sourceToFrame": [
+              0.0009798469647897274,
+              0.0,
+              0.0,
+              0.00013308335173695693,
+              0.0,
+              0.0,
+              0.0009798469647897274,
+              0.00844127713357512,
+              0.0,
+              -0.0009798469647897274,
+              0.0,
+              -0.0024618232357031533,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "右": {
+            "sourceToFrame": [
+              0.0009798469647897274,
+              0.0,
+              0.0,
+              0.00013308335173695693,
+              0.0,
+              0.0,
+              0.0009798469647897274,
+              0.00844127713357512,
+              0.0,
+              -0.0009798469647897274,
+              0.0,
+              -0.0024618232357031533,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "audit": {
+          "trainingLandmarks": [
+            "FMA8256",
+            "FMA8229",
+            "FMA8391",
+            "FMA8364",
+            "FMA16587",
+            "FMA16586",
+            "FMA10081",
+            "FMA13075"
+          ],
+          "heldOutLandmarks": {
+            "FMA8310": {
+              "medianMm": 3.472,
+              "p95Mm": 7.336,
+              "maxMm": 8.407
+            },
+            "FMA8283": {
+              "medianMm": 3.325,
+              "p95Mm": 7.107,
+              "maxMm": 7.956
+            },
+            "FMA8472": {
+              "medianMm": 2.23,
+              "p95Mm": 6.165,
+              "maxMm": 9.925
+            },
+            "FMA8445": {
+              "medianMm": 2.28,
+              "p95Mm": 6.53,
+              "maxMm": 9.975
+            },
+            "FMA13073": {
+              "medianMm": 2.766,
+              "p95Mm": 5.268,
+              "maxMm": 12.744
+            },
+            "FMA16202": {
+              "medianMm": 4.93,
+              "p95Mm": 9.689,
+              "maxMm": 13.642
+            }
+          },
+          "trainingMaxP95Mm": 14.753,
+          "heldOutMaxP95Mm": 9.689
+        }
+      }
+    },
+    {
+      "id": "latissimus-recovery",
+      "region": "肩带与上肢",
+      "items": [
+        {
+          "id": "MU-183",
+          "side": "左",
+          "sourceParts": [
+            {
+              "fmaId": "FMA13359",
+              "nameEn": "left latissimus dorsi",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA13359.obj",
+              "vertexCount": 29826,
+              "triangleCount": 45572
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.592,
+            "trainingMaxP95Mm": 12.141,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.6 毫米，附着点为参考位置。"
+        },
+        {
+          "id": "MU-184",
+          "side": "右",
+          "sourceParts": [
+            {
+              "fmaId": "FMA13358",
+              "nameEn": "right latissimus dorsi",
+              "sourceFile": "BodyParts3D_3.0_obj_99/FMA13358.obj",
+              "vertexCount": 29667,
+              "triangleCount": 45594
+            }
+          ],
+          "registrationEvidence": {
+            "heldOutMaxP95Mm": 9.592,
+            "trainingMaxP95Mm": 12.141,
+            "kind": "bone-regional holdout, not measured soft-tissue registration accuracy"
+          },
+          "description": "采用 BodyParts3D 3.0 单侧独立肌肉网格，保留来源形态并对齐当前人体图谱。区域骨性留出验证的面距离第 95 百分位最高约 9.6 毫米，附着点为参考位置。"
+        }
+      ],
+      "registration": {
+        "kind": "Regional BodyParts3D 3.0 registration for anatomical reference",
+        "targetFrame": "BP3D4-GLB-v1",
+        "targetSkeletonSha256": "a7aba21af5ce2e4d998dd04434a8aac63a89162dcc9a733e9d5ef46343d81c71",
+        "notes": "V3.0 paired whole latissimus, regional fit using humeral, thorax, lumbar and pelvis landmarks.",
+        "sides": {
+          "左": {
+            "sourceToFrame": [
+              0.00098791751968849,
+              6.583135942375728e-07,
+              2.696761248973819e-06,
+              -0.002254604842847243,
+              -2.71880794598329e-06,
+              3.573241642062318e-05,
+              0.0009872712565984977,
+              0.004202660755626031,
+              5.603404100927813e-07,
+              -0.000987274780719854,
+              3.573408706921166e-05,
+              -0.04078155821037356,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "右": {
+            "sourceToFrame": [
+              0.00098791751968849,
+              6.583135942375728e-07,
+              2.696761248973819e-06,
+              -0.002254604842847243,
+              -2.71880794598329e-06,
+              3.573241642062318e-05,
+              0.0009872712565984977,
+              0.004202660755626031,
+              5.603404100927813e-07,
+              -0.000987274780719854,
+              3.573408706921166e-05,
+              -0.04078155821037356,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "audit": {
+          "trainingLandmarks": [
+            "FMA9945",
+            "FMA10037",
+            "FMA13073",
+            "FMA16587",
+            "FMA16586",
+            "FMA23131",
+            "FMA23130",
+            "FMA8472",
+            "FMA8445"
+          ],
+          "heldOutLandmarks": {
+            "FMA13322": {
+              "medianMm": 3.079,
+              "p95Mm": 5.979,
+              "maxMm": 9.012
+            },
+            "FMA13323": {
+              "medianMm": 3.903,
+              "p95Mm": 6.474,
+              "maxMm": 9.014
+            },
+            "FMA9968": {
+              "medianMm": 3.284,
+              "p95Mm": 8.488,
+              "maxMm": 12.305
+            },
+            "FMA10081": {
+              "medianMm": 2.243,
+              "p95Mm": 4.387,
+              "maxMm": 12.221
+            },
+            "FMA13072": {
+              "medianMm": 2.602,
+              "p95Mm": 4.818,
+              "maxMm": 9.6
+            },
+            "FMA13075": {
+              "medianMm": 2.391,
+              "p95Mm": 5.116,
+              "maxMm": 10.615
+            },
+            "FMA8256": {
+              "medianMm": 2.98,
+              "p95Mm": 9.579,
+              "maxMm": 10.911
+            },
+            "FMA8229": {
+              "medianMm": 3.024,
+              "p95Mm": 9.592,
+              "maxMm": 11.004
+            },
+            "FMA16202": {
+              "medianMm": 2.271,
+              "p95Mm": 5.437,
+              "maxMm": 8.922
+            }
+          },
+          "trainingMaxP95Mm": 12.141,
+          "heldOutMaxP95Mm": 9.592
+        }
+      }
+    }
+  ]
+}

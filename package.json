@@ -1,0 +1,22 @@
+{
+  "name": "upper-limb-bone-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base=./",
+    "check:assets": "node scripts/check-atlas.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "export:html": "npm run build && node scripts/export-preview.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}

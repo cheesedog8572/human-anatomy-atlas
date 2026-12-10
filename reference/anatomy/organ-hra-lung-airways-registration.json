@@ -1,0 +1,343 @@
+{
+  "method": "Apply the published side-specific lung matrix to airway components from the identical source GLB; original connectivity preserved.",
+  "sourceUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/blob/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Male/v1.2/VH_M_Lung.glb",
+  "sourceFile": "VH_M_Lung.glb",
+  "sourceSha256": "e64351b72b0bc5289a4dc32ba2b402b9c974f9ec0b1972bf06b436864f917913",
+  "sourceToFrameTransforms": {
+    "right": [
+      [
+        0.8384793709710062,
+        -0.01580549816407424,
+        0.01336813315296821,
+        -0.0025577479804977515
+      ],
+      [
+        0.019034834735831223,
+        0.9244532496622224,
+        0.0008771398064462254,
+        0.7693225691004879
+      ],
+      [
+        -0.0038246640871839213,
+        -0.010358216453295137,
+        0.8857436150813338,
+        0.1053041547965007
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "left": [
+      [
+        0.7323360307352913,
+        0.06720866561353214,
+        -0.14266056785734074,
+        -0.017652121179171882
+      ],
+      [
+        -0.059288619036080535,
+        1.1209861654550815,
+        0.014063049845423805,
+        0.6673430342542921
+      ],
+      [
+        0.13469811316579441,
+        0.03489917309025031,
+        0.9165640954216567,
+        0.07740552938738175
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "primaryLungAssetSha256": "4284db637f3278cc5fe9454c7223741acbf4cb120c786434079b2d5bff56f47c",
+  "releaseAssetSha256": "87f21d37cc9eeb1491cb1dc26b32bc54e4b5a8d36741f4cd191085dead812cf3",
+  "leftSourceAirwayMeshes": 13,
+  "rightSourceAirwayMeshes": 15,
+  "targetFrame": "BP3D4-GLB-v1",
+  "assumptions": [
+    "The left lung outer clearance adjustment is shell-only and is not applied to internal bronchial branches.",
+    "The male file has no separate left posterior B2 branch. Two right branches have inconsistent metadata and remain present in the complete tree without individual promotion."
+  ],
+  "femaleBedsideReferenceVerification": {
+    "batch": "B-lung-airways-v01",
+    "assetSha256": "79577b9b01c5db8cd011b8da5023d7748d8635c81479b7ce6063af4e4ed11b99",
+    "sourceSha256": "a6a81718f4d0974bcbab47c6dc38efc941ad5c7f5f256bf7ff112c710a7fd932",
+    "positionsAndIndicesMatched": [
+      "AIRWAY-R-S1",
+      "AIRWAY-R-S2",
+      "AIRWAY-R-S3",
+      "AIRWAY-R-S4",
+      "AIRWAY-R-S5",
+      "AIRWAY-R-S6",
+      "AIRWAY-R-S7",
+      "AIRWAY-R-S8",
+      "AIRWAY-R-S9",
+      "AIRWAY-R-S10",
+      "AIRWAY-L-S1",
+      "AIRWAY-L-S2",
+      "AIRWAY-L-S3",
+      "AIRWAY-L-S4",
+      "AIRWAY-L-S5",
+      "AIRWAY-L-S6",
+      "AIRWAY-L-S7",
+      "AIRWAY-L-S8",
+      "AIRWAY-L-S9",
+      "AIRWAY-L-S10"
+    ],
+    "scope": "Distinct female reference; not overlaid on the male lung atlas."
+  },
+  "shellContainment": {
+    "method": "Odd-even ray crossings of the released triangulated per-side lung shell evaluated at unique airway vertices and triangle barycentres. Counts evaluate shell containment and do not establish physiological patency. Nearest distances refer to shell vertices, not exact surface clearance.",
+    "proximalPolicy": "Main and lobar bronchial paths pass through the hilum and are not expected to be enclosed by parenchyma everywhere.",
+    "summary": {
+      "left": {
+        "segmentalSampleCount": 99514,
+        "segmentalSamplesOutside": 1672,
+        "segmentalSamplesInsideFraction": 0.9831983439516048
+      },
+      "right": {
+        "segmentalSampleCount": 106572,
+        "segmentalSamplesOutside": 3989,
+        "segmentalSamplesInsideFraction": 0.9625699057913899
+      }
+    },
+    "perSourceNode": {
+      "left": {
+        "VH_M_left_main_bronchus": {
+          "samples": 3656,
+          "outside": 3585,
+          "outsideToNearestShellVertexMmP95Max": [
+            22.297035390510896,
+            25.428146827131435
+          ]
+        },
+        "VH_M_left_superior_lobar_bronchus": {
+          "samples": 1306,
+          "outside": 1299,
+          "outsideToNearestShellVertexMmP95Max": [
+            11.102138990412062,
+            12.779811748484939
+          ]
+        },
+        "VH_M_left_inferior_lobar_bronchus": {
+          "samples": 2221,
+          "outside": 1611,
+          "outsideToNearestShellVertexMmP95Max": [
+            6.273126605272971,
+            8.437933554651154
+          ]
+        },
+        "VH_M_left_superior_bronchus": {
+          "samples": 8729,
+          "outside": 408,
+          "outsideToNearestShellVertexMmP95Max": [
+            4.104016723804555,
+            5.366084498374762
+          ]
+        },
+        "VH_M_left_posterior_basal_bronchus": {
+          "samples": 22227,
+          "outside": 194,
+          "outsideToNearestShellVertexMmP95Max": [
+            2.289176664943008,
+            2.5757610754392513
+          ]
+        },
+        "VH_M_left_medial_basal_bronchus": {
+          "samples": 11941,
+          "outside": 133,
+          "outsideToNearestShellVertexMmP95Max": [
+            2.7218750593094354,
+            3.1943422538239687
+          ]
+        },
+        "VH_M_left_apical_bronchus": {
+          "samples": 10058,
+          "outside": 411,
+          "outsideToNearestShellVertexMmP95Max": [
+            5.239659283031301,
+            6.764448056323859
+          ]
+        },
+        "VH_M_left_anterior_bronchus": {
+          "samples": 20739,
+          "outside": 370,
+          "outsideToNearestShellVertexMmP95Max": [
+            5.306264312521075,
+            6.764433485046327
+          ]
+        },
+        "VH_M_left_lingular_bronchus": {
+          "samples": 1184,
+          "outside": 48,
+          "outsideToNearestShellVertexMmP95Max": [
+            2.6723635984130247,
+            3.011662989097051
+          ]
+        },
+        "VH_M_left_lingula_superior_bronchus": {
+          "samples": 3296,
+          "outside": 0,
+          "outsideToNearestShellVertexMmP95Max": [
+            0.0,
+            0.0
+          ]
+        },
+        "VH_M_left_lingula_inferior_bronchus": {
+          "samples": 2994,
+          "outside": 0,
+          "outsideToNearestShellVertexMmP95Max": [
+            0.0,
+            0.0
+          ]
+        },
+        "VH_M_left_lateral_basal_bronchus": {
+          "samples": 11308,
+          "outside": 50,
+          "outsideToNearestShellVertexMmP95Max": [
+            2.745737473575017,
+            2.8468480914724275
+          ]
+        },
+        "VH_M_left_anterior_basal_bronchus": {
+          "samples": 8222,
+          "outside": 106,
+          "outsideToNearestShellVertexMmP95Max": [
+            3.788190100091071,
+            4.358071125965235
+          ]
+        }
+      },
+      "right": {
+        "VH_M_right_main_bronchus": {
+          "samples": 1200,
+          "outside": 1200,
+          "outsideToNearestShellVertexMmP95Max": [
+            16.13787026008067,
+            18.33072069552277
+          ]
+        },
+        "VH_M_right_intermediate_bronchus": {
+          "samples": 1976,
+          "outside": 1672,
+          "outsideToNearestShellVertexMmP95Max": [
+            10.523445384131735,
+            12.352218658241627
+          ]
+        },
+        "VH_M_right_middle_lobar_bronchus": {
+          "samples": 1302,
+          "outside": 977,
+          "outsideToNearestShellVertexMmP95Max": [
+            10.24670945482187,
+            12.819269631579543
+          ]
+        },
+        "VH_M_right_superior_lobar_bronchus": {
+          "samples": 1210,
+          "outside": 1163,
+          "outsideToNearestShellVertexMmP95Max": [
+            8.58589950097748,
+            10.565239779849598
+          ]
+        },
+        "VH_M_right_anterior_bronchus": {
+          "samples": 17942,
+          "outside": 496,
+          "outsideToNearestShellVertexMmP95Max": [
+            6.199391356339846,
+            7.542361374658372
+          ]
+        },
+        "VH_M_right_lateral_basal_bronchus": {
+          "samples": 10605,
+          "outside": 366,
+          "outsideToNearestShellVertexMmP95Max": [
+            3.9667310916477616,
+            4.816352919138937
+          ]
+        },
+        "VH_M_right_lateral_bronchus": {
+          "samples": 3164,
+          "outside": 18,
+          "outsideToNearestShellVertexMmP95Max": [
+            1.0283547552418355,
+            1.2456372909613356
+          ]
+        },
+        "VH_M_right_lower_lobar_bronchus": {
+          "samples": 1404,
+          "outside": 1281,
+          "outsideToNearestShellVertexMmP95Max": [
+            8.651632674261958,
+            10.417051932828782
+          ]
+        },
+        "VH_M_right_medial_basal_bronchus": {
+          "samples": 7369,
+          "outside": 357,
+          "outsideToNearestShellVertexMmP95Max": [
+            4.96785894432495,
+            5.454046796941302
+          ]
+        },
+        "VH_M_right_medial_bronchus": {
+          "samples": 4600,
+          "outside": 39,
+          "outsideToNearestShellVertexMmP95Max": [
+            2.0784105907305146,
+            2.2861886111794556
+          ]
+        },
+        "VH_M_right_posterior_basal": {
+          "samples": 8352,
+          "outside": 887,
+          "outsideToNearestShellVertexMmP95Max": [
+            4.572253163037343,
+            6.080706170337744
+          ]
+        },
+        "VH_M_right_posterior_bronchus": {
+          "samples": 5617,
+          "outside": 497,
+          "outsideToNearestShellVertexMmP95Max": [
+            3.7440492828615084,
+            4.675578121931439
+          ]
+        },
+        "VH_M_right_superior_bronchus": {
+          "samples": 17317,
+          "outside": 397,
+          "outsideToNearestShellVertexMmP95Max": [
+            2.714161754420407,
+            3.773999045546465
+          ]
+        },
+        "VH_M_right_apical_bronchus": {
+          "samples": 20882,
+          "outside": 11,
+          "outsideToNearestShellVertexMmP95Max": [
+            2.5947944563251393,
+            2.635302880624555
+          ]
+        },
+        "VH_M_right_anterior_basal_bronchus": {
+          "samples": 10724,
+          "outside": 921,
+          "outsideToNearestShellVertexMmP95Max": [
+            5.96699861255122,
+            6.508963485651628
+          ]
+        }
+      }
+    }
+  }
+}

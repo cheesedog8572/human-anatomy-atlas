@@ -1,0 +1,270 @@
+{
+  "atlasFrame": "BP3D4-GLB-v1",
+  "sourceFrame": "Z-Anatomy PC-Version FBX world coordinates as parsed by Three.js FBXLoader",
+  "sourceFile": "VisceralSystem100.fbx",
+  "sourceSha256": "22b301c93327929c9a14ee582d1848b550a950376e221a6d1078c7256bb83d0e",
+  "sourceUrl": "https://github.com/LluisV/Z-Anatomy/blob/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/VisceralSystem100.fbx",
+  "license": "CC BY-SA 4.0",
+  "sourceLicenseUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/master/License.txt",
+  "transformOrder": "Row-major registration matrix times the FBX mesh world matrix times the local vertex column vector",
+  "matrix": [
+    [
+      0.01029884923521068,
+      9.27481500366097e-06,
+      -1.5183788454779197e-06,
+      -0.002123938899187903
+    ],
+    [
+      -9.274679422975037e-06,
+      0.010298849306165151,
+      9.200491289122567e-07,
+      -0.12026874737735982
+    ],
+    [
+      1.5192067902608015e-06,
+      -9.186813628402171e-07,
+      0.010298853370414716,
+      0.08860262875631614
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "heldOutPituitary": "Both FBX lobes combined as source, never used during fitting. Atlas ORG-PITUITARY is sole held-out target.",
+  "fitMethod": "Symmetric nearest-vertex ICP with equal sampled source and target point counts per anchor mesh and positive uniform-scale similarity",
+  "fittedAnchorIds": [
+    "EN-003",
+    "NE-102",
+    "NE-103",
+    "NE-104"
+  ],
+  "numericLandmarks": {
+    "sourceToAtlasMedianMm": 0.17688019920901485,
+    "sourceToAtlasP95Mm": 0.8027727193522171,
+    "atlasToSourceMedianMm": 0.13921005892954097,
+    "atlasToSourceP95Mm": 0.4830176041845649
+  },
+  "lobeAudit": {
+    "Adenohypophysis": {
+      "sourceSceneNode": "Adenohypophysis",
+      "sourceNodeOriginalName": "Adenohypophysis",
+      "triangles": 680,
+      "sourceParents": [
+        "Hypophysis.g",
+        "Endocrine glands.g",
+        ""
+      ],
+      "boundsMm": [
+        [
+          -6.770622035088952,
+          1523.1060031253398,
+          102.19980295708972
+        ],
+        [
+          5.485162608929202,
+          1535.5179118846393,
+          110.55226838428977
+        ]
+      ],
+      "bboxCenterMm": [
+        -0.6427297130798746,
+        1529.3119575049893,
+        106.37603567068975
+      ],
+      "meanVertexMm": [
+        -0.6417404779632753,
+        1528.6307652913074,
+        107.20811249824462
+      ],
+      "pointCoordinateQuartilesMm": [
+        [
+          -6.770622035088952,
+          1523.1060031253398,
+          102.19980295708972
+        ],
+        [
+          -3.666075690181385,
+          1525.9575535445667,
+          105.38840978767338
+        ],
+        [
+          -0.6412923829695579,
+          1528.7993291693044,
+          107.5643199372567
+        ],
+        [
+          2.3785345467256866,
+          1530.9680680560675,
+          109.03467046047784
+        ],
+        [
+          5.485162608929202,
+          1535.5179118846393,
+          110.55226838428977
+        ]
+      ],
+      "distanceToWholeAtlasNearestVertexMm": [
+        0.015287723459604585,
+        0.17275770486235567,
+        0.7570539743168753,
+        1.2105354363214624
+      ],
+      "sourceTransformDeterminant": 914866.1135355975
+    },
+    "Neurohypophysis": {
+      "sourceSceneNode": "Neurohypophysis",
+      "sourceNodeOriginalName": "Neurohypophysis",
+      "triangles": 592,
+      "sourceParents": [
+        "Hypophysis.g",
+        "Endocrine glands.g",
+        ""
+      ],
+      "boundsMm": [
+        [
+          -6.675394074256004,
+          1522.5822742593007,
+          101.12168465033962
+        ],
+        [
+          5.389494461694035,
+          1535.0620853375679,
+          107.115538996524
+        ]
+      ],
+      "bboxCenterMm": [
+        -0.6429498062809841,
+        1528.8221797984343,
+        104.1186118234318
+      ],
+      "meanVertexMm": [
+        -0.6425880534380268,
+        1527.0809943653546,
+        103.49255785333166
+      ],
+      "pointCoordinateQuartilesMm": [
+        [
+          -6.675394074256004,
+          1522.5822742593007,
+          101.12168465033962
+        ],
+        [
+          -3.64569728555562,
+          1524.1765166425655,
+          102.24331609753021
+        ],
+        [
+          -0.6417916164926872,
+          1526.4951782887902,
+          103.16896068787364
+        ],
+        [
+          2.352678714818843,
+          1529.4217026728738,
+          104.6112208399662
+        ],
+        [
+          5.389494461694035,
+          1535.0620853375679,
+          107.115538996524
+        ]
+      ],
+      "distanceToWholeAtlasNearestVertexMm": [
+        0.009500697037931246,
+        0.21872039335420193,
+        0.8552743005929657,
+        1.3549085183409837
+      ],
+      "sourceTransformDeterminant": 914866.1135355975
+    }
+  },
+  "partitionAudit": {
+    "atlasNearestAnteriorVertexCount": 305,
+    "atlasNearestPosteriorVertexCount": 238,
+    "atlasNearestTie": 41,
+    "atlasDistanceToNearestPartPctsMm": [
+      0.009500697037931246,
+      0.13921005892954097,
+      0.4830176041845649,
+      0.7932934635935007
+    ],
+    "sourceAnteriorToPosteriorVertexPctsMm": [
+      0.0,
+      0.0,
+      0.8629358116365794,
+      2.1340742516993227,
+      5.830227296684166,
+      6.640392021013104
+    ],
+    "sourcePosteriorToAnteriorVertexPctsMm": [
+      0.0,
+      0.0,
+      0.5802552239420369,
+      1.7874320572303997,
+      5.161808757458289,
+      6.172664037454818
+    ],
+    "anteriorMeanZMinusPosteriorMeanZMm": 3.715554644912966,
+    "commonOpenBoundaryEdges": 56,
+    "maxNativeBoundaryEdgePairDistanceMm": 0.0,
+    "methodForBoundary": "Weld original FBX world vertices after converting source units to mm and rounding to 0.000001 mm. Count single-incidence triangle edges on each lobe, compare canonical sorted endpoint pairs."
+  },
+  "interpretation": "Positive atlas Z is anterior. The anterior source part center is anterior to the posterior source part center. The atlas validates the entire external gland; it lacks a lobe interface reference.",
+  "excludedAnnotationNodes": [
+    "Hypophysis.j",
+    "Infundibular stalk.j",
+    "Pars intermedia of hypophysis.j",
+    "Pars distalis of hypophysis.j",
+    "Pars nervosa of hypophysis.j",
+    "Pars tubelaris of hypophysis.j"
+  ],
+  "sourceCommit": "6c7f9016bd5899ac8edafd31b9900c151df42ed6",
+  "sourceGitBlob": "355770ae46123044c85deca03de3fb880b8f7301",
+  "registrationReference": {
+    "asset": "A-whole-organ-partof-v01.glb",
+    "sha256": "befab276025844f901c5ad08252f44ccbe3f2b01db36e5d90392f3d169fe3098",
+    "node": "ORG-PITUITARY"
+  },
+  "sourceTopology": {
+    "vertexToleranceInSourceWorldCoordinates": 1e-07,
+    "coincidentVertices": 56,
+    "coincidentEdges": 56,
+    "coincidentFaces": 0,
+    "directedVertexToOtherSurfaceMillimetersAssumingCentimeterSource": {
+      "anteriorToPosterior": {
+        "min": 0,
+        "p5": 0,
+        "p50": 2.0526371,
+        "within0_02mm": 56
+      },
+      "posteriorToAnterior": {
+        "min": 0,
+        "p5": 0,
+        "p50": 1.7308798,
+        "within0_02mm": 56
+      }
+    },
+    "topology": {
+      "exactlySharedOpenEdgeSet": true,
+      "combinedVertices": 638,
+      "combinedEdges": 1908,
+      "combinedFaces": 1272,
+      "combinedConnected": true,
+      "combinedEveryEdgeTwoFaces": true,
+      "combinedConsistentWinding": true,
+      "eulerCharacteristic": 2
+    }
+  },
+  "output": {
+    "asset": "A-z-pituitary-v01.glb",
+    "sha256": "a11650ec7faa5c431c0d1ac04893679f6c2bddaa85f1c2b99a2257c98ee54f07",
+    "ids": [
+      "EN-001",
+      "EN-002"
+    ]
+  },
+  "limits": "External placement verified independently against the whole pituitary. The source seam is an anatomical surface division without independently verified histological boundaries or lobe volumes."
+}

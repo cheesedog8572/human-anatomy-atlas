@@ -1,0 +1,140 @@
+{
+  "asset": "right-thumb-skin-reference.glb",
+  "assetSha256": "e884e1e935456974724f496a7d1a735d4aecc5172dcfc18fb918dc15c4de21b1",
+  "referenceId": "A_REF_SKIN_THUMB_R_V1",
+  "structureName": "右手拇指局部外皮参考",
+  "side": "right",
+  "referenceOnly": true,
+  "boundaries": {
+    "cropBoundary": "open proximal edge",
+    "nailBoundary": "not segmented or verified"
+  },
+  "source": {
+    "dataset": "BodyParts3D 4.0 PART-OF, 99% polygon reduction",
+    "archiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "skin": {
+      "fmaId": "FMA7163",
+      "name": "skin",
+      "file": "partof_BP3D_4.0_obj_99/FJ2810.obj"
+    },
+    "orientationReferences": [
+      {
+        "fmaId": "FMA24450",
+        "file": "partof_BP3D_4.0_obj_99/FJ3327.obj"
+      },
+      {
+        "fmaId": "FMA24459",
+        "file": "partof_BP3D_4.0_obj_99/FJ3198.obj"
+      }
+    ],
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+  },
+  "coordinates": {
+    "units": "metres",
+    "origin": "BodyParts3D reference origin",
+    "positiveX": "subject left",
+    "positiveY": "superior",
+    "positiveZ": "anterior",
+    "fromSourceMillimetres": "(x, y, z) → (x, z, -y) × 0.001",
+    "sourceToGlbColumnVectorMatrixRows": [
+      [
+        0.001,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0.001,
+        0
+      ],
+      [
+        0,
+        -0.001,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "min": [
+      -0.334119,
+      0.713822,
+      0.138539
+    ],
+    "max": [
+      -0.290521,
+      0.76394,
+      0.182962
+    ]
+  },
+  "roi": {
+    "description": "Whole original triangles within a bone-axis cylinder, using only the original outward skin component.",
+    "proximalVertexMeanSourceMm": [
+      -309.2102335,
+      -153.8944162,
+      750.9961168
+    ],
+    "distalVertexMeanSourceMm": [
+      -317.0480909,
+      -166.0745615,
+      731.1850374
+    ],
+    "proximalVertexMeanGlbM": [
+      -0.3092102,
+      0.7509961,
+      0.1538944
+    ],
+    "distalVertexMeanGlbM": [
+      -0.3170481,
+      0.731185,
+      0.1660746
+    ],
+    "axisFromProximalToDistalGlb": [
+      -0.3193765,
+      -0.8072604,
+      0.4963157
+    ],
+    "axialIntervalMm": [
+      -8.0,
+      52.0
+    ],
+    "radialLimitMm": 18.0,
+    "extentsAlongGlbAxesMm": [
+      43.598,
+      50.118,
+      44.423
+    ],
+    "distalMostOuterVertexGlbM": [
+      -0.329613,
+      0.714947,
+      0.178149
+    ],
+    "landmarkMethod": "Geometric vertex means and maximum projection; not named anatomical fiducials."
+  },
+  "validation": {
+    "vertexCount": 721,
+    "triangleCount": 1396,
+    "boundaryEdgeCount": 46,
+    "sourceComponentNormalChecks": [
+      {
+        "vertexCount": 721,
+        "medianRadialNormalDot": 0.898877
+      },
+      {
+        "vertexCount": 464,
+        "medianRadialNormalDot": -0.896778
+      }
+    ],
+    "sourceWindingNormalAgreement": 1.0,
+    "distalmostBoundaryAxialMm": 1.30819,
+    "distalCoverageBeyondDistalPhalanxAlongAxisMm": 9.40789
+  }
+}
