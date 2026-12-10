@@ -1,0 +1,373 @@
+{
+  "frame": "Z-ANATOMY-FBX-PC-V1",
+  "registration": "native-reference-only",
+  "source": {
+    "version": "Z-Anatomy Unity PC-Version MuscularSystem100.fbx / SkeletalSystem100.fbx",
+    "author": "Gauthier Kervyn, Z-Anatomy contributors",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/master/License.txt",
+    "muscleUrl": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/blob/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "ribUrl": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/blob/PC-Version/Resources/Models/FBX/SkeletalSystem100.fbx",
+    "muscleFBXSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "ribFBXSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+    "registeredAtlasCredit": "Based on BodyParts3D, The Database Center for Life Science, upstream attributed in the Z-Anatomy license."
+  },
+  "sourceNativeAsset": {
+    "file": "z-intercostal-native-detail.glb",
+    "sha256": "5ecef66a1e5a08270c2a261601fc63d26abab105df5f91f96da27cb2cdcbede4"
+  },
+  "assets": [
+    {
+      "path": "z-anatomy-external-intercostal-11.glb",
+      "sha256": "d223a796ae5afdd3d35b583fe6eabcc1f0d99eecbd87b755412a220194089a26",
+      "byteLength": 370568,
+      "modelCount": 6
+    }
+  ],
+  "models": [
+    {
+      "id": "MU-159",
+      "nameZh": "第11肋间隙肋间外肌",
+      "nameEn": "Left external intercostal muscle, interspace 11",
+      "region": "胸腹与盆底",
+      "subgroup": "肋间肌",
+      "side": "左",
+      "nodeId": "MU-159",
+      "asset": "z-anatomy-external-intercostal-11.glb",
+      "sourceParts": [
+        {
+          "sourceNode": "External_intercostal_musclesl",
+          "originalSourceGroup": "externalintercostalmusclesl",
+          "originalTriangulatedFaceCount": 41409,
+          "selectedTriangulatedFaceCount": 2114,
+          "nativeIdentityValidation": {
+            "component": 10,
+            "triangles": 2114,
+            "centerZ": 1125.7,
+            "areas": {
+              "bare": [
+                [
+                  11,
+                  97.0
+                ],
+                [
+                  10,
+                  3.0
+                ]
+              ],
+              "cart": [
+                [
+                  11,
+                  97.0
+                ],
+                [
+                  10,
+                  3.0
+                ]
+              ],
+              "-80": [
+                [
+                  11,
+                  62.0
+                ],
+                [
+                  0,
+                  37.9
+                ],
+                [
+                  10,
+                  0.1
+                ]
+              ],
+              "-100": [
+                [
+                  11,
+                  75.5
+                ],
+                [
+                  0,
+                  24.3
+                ],
+                [
+                  10,
+                  0.2
+                ]
+              ],
+              "-120": [
+                [
+                  11,
+                  92.4
+                ],
+                [
+                  0,
+                  7.4
+                ],
+                [
+                  10,
+                  0.2
+                ]
+              ]
+            }
+          },
+          "sourceConnectedComponent": 10
+        }
+      ],
+      "triangleCount": 2114,
+      "vertexCount": 1055,
+      "bounds": {
+        "min": [
+          0.032324034720659256,
+          1.0748662948608398,
+          -0.07887059450149536
+        ],
+        "max": [
+          0.09394939988851547,
+          1.1716196537017822,
+          -0.04613255336880684
+        ]
+      },
+      "role": "muscle",
+      "registration": "native-reference-only"
+    },
+    {
+      "id": "MU-160",
+      "nameZh": "第11肋间隙肋间外肌",
+      "nameEn": "Right external intercostal muscle, interspace 11",
+      "region": "胸腹与盆底",
+      "subgroup": "肋间肌",
+      "side": "右",
+      "nodeId": "MU-160",
+      "asset": "z-anatomy-external-intercostal-11.glb",
+      "sourceParts": [
+        {
+          "sourceNode": "External_intercostal_musclesr",
+          "originalSourceGroup": "externalintercostalmusclesr",
+          "originalTriangulatedFaceCount": 41409,
+          "selectedTriangulatedFaceCount": 2114,
+          "nativeIdentityValidation": {
+            "component": 10,
+            "triangles": 2114,
+            "centerZ": 1125.7,
+            "areas": {
+              "bare": [
+                [
+                  11,
+                  97.0
+                ],
+                [
+                  10,
+                  3.0
+                ]
+              ],
+              "cart": [
+                [
+                  11,
+                  97.0
+                ],
+                [
+                  10,
+                  3.0
+                ]
+              ],
+              "-80": [
+                [
+                  11,
+                  62.0
+                ],
+                [
+                  0,
+                  37.9
+                ],
+                [
+                  10,
+                  0.1
+                ]
+              ],
+              "-100": [
+                [
+                  11,
+                  75.5
+                ],
+                [
+                  0,
+                  24.3
+                ],
+                [
+                  10,
+                  0.2
+                ]
+              ],
+              "-120": [
+                [
+                  11,
+                  92.4
+                ],
+                [
+                  0,
+                  7.4
+                ],
+                [
+                  10,
+                  0.2
+                ]
+              ]
+            }
+          },
+          "sourceConnectedComponent": 10
+        }
+      ],
+      "triangleCount": 2114,
+      "vertexCount": 1055,
+      "bounds": {
+        "min": [
+          -0.09394939988851547,
+          1.0748664140701294,
+          -0.07887052744626999
+        ],
+        "max": [
+          -0.03232402727007866,
+          1.1716198921203613,
+          -0.046132493764162064
+        ]
+      },
+      "role": "muscle",
+      "registration": "native-reference-only"
+    },
+    {
+      "id": "Z_REF_RIB_L11",
+      "nameZh": "Z-Anatomy 第11肋骨参考",
+      "nameEn": "Eleventh_ribl",
+      "region": "胸腹与盆底",
+      "subgroup": "参考肋骨",
+      "side": "l",
+      "nodeId": "Z_REF_RIB_L11",
+      "asset": "z-anatomy-external-intercostal-11.glb",
+      "sourceParts": [
+        {
+          "sourceNode": "Eleventh_ribl"
+        }
+      ],
+      "triangleCount": 5034,
+      "vertexCount": 2519,
+      "bounds": {
+        "min": [
+          0.019885847344994545,
+          1.0590535402297974,
+          -0.07825519889593124
+        ],
+        "max": [
+          0.11971874535083771,
+          1.1910812854766846,
+          0.0029321981128305197
+        ]
+      },
+      "role": "bone",
+      "registration": "native-reference-only"
+    },
+    {
+      "id": "Z_REF_RIB_L12",
+      "nameZh": "Z-Anatomy 第12肋骨参考",
+      "nameEn": "Twelfth_ribl",
+      "region": "胸腹与盆底",
+      "subgroup": "参考肋骨",
+      "side": "l",
+      "nodeId": "Z_REF_RIB_L12",
+      "asset": "z-anatomy-external-intercostal-11.glb",
+      "sourceParts": [
+        {
+          "sourceNode": "Twelfth_ribl"
+        }
+      ],
+      "triangleCount": 3002,
+      "vertexCount": 1503,
+      "bounds": {
+        "min": [
+          0.01942780613899231,
+          1.0564457178115845,
+          -0.06811447441577911
+        ],
+        "max": [
+          0.08543670922517776,
+          1.1543327569961548,
+          -0.023724116384983063
+        ]
+      },
+      "role": "bone",
+      "registration": "native-reference-only"
+    },
+    {
+      "id": "Z_REF_RIB_R11",
+      "nameZh": "Z-Anatomy 第11肋骨参考",
+      "nameEn": "Eleventh_ribr",
+      "region": "胸腹与盆底",
+      "subgroup": "参考肋骨",
+      "side": "r",
+      "nodeId": "Z_REF_RIB_R11",
+      "asset": "z-anatomy-external-intercostal-11.glb",
+      "sourceParts": [
+        {
+          "sourceNode": "Eleventh_ribr"
+        }
+      ],
+      "triangleCount": 5034,
+      "vertexCount": 2519,
+      "bounds": {
+        "min": [
+          -0.1197187528014183,
+          1.0590535402297974,
+          -0.07825519889593124
+        ],
+        "max": [
+          -0.019885849207639694,
+          1.1910812854766846,
+          0.002932185772806406
+        ]
+      },
+      "role": "bone",
+      "registration": "native-reference-only"
+    },
+    {
+      "id": "Z_REF_RIB_R12",
+      "nameZh": "Z-Anatomy 第12肋骨参考",
+      "nameEn": "Twelfth_ribr",
+      "region": "胸腹与盆底",
+      "subgroup": "参考肋骨",
+      "side": "r",
+      "nodeId": "Z_REF_RIB_R12",
+      "asset": "z-anatomy-external-intercostal-11.glb",
+      "sourceParts": [
+        {
+          "sourceNode": "Twelfth_ribr"
+        }
+      ],
+      "triangleCount": 3002,
+      "vertexCount": 1503,
+      "bounds": {
+        "min": [
+          -0.08543670922517776,
+          1.0564457178115845,
+          -0.06811447441577911
+        ],
+        "max": [
+          -0.019427798688411713,
+          1.1543327569961548,
+          -0.023724116384983063
+        ]
+      },
+      "role": "bone",
+      "registration": "native-reference-only"
+    }
+  ],
+  "muscleIds": [
+    "MU-159",
+    "MU-160"
+  ],
+  "referenceBoneIds": [
+    "Z_REF_RIB_L11",
+    "Z_REF_RIB_L12",
+    "Z_REF_RIB_R11",
+    "Z_REF_RIB_R12"
+  ],
+  "description": "Z-Anatomy 左右第 11 肋间隙肋间外肌及同源第 11、12 肋骨，使用原参考模型坐标。独立浏览。",
+  "limitations": "第 12 肋在不同图谱间存在较大形状和位置差异，此资产尚未与主人体图谱可靠对位。"
+}

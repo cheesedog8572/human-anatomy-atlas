@@ -1,0 +1,5255 @@
+{
+  "contractVersion": "1.0",
+  "owner": "B",
+  "batchId": "B-forearm-pilot-v01",
+  "frame": "BP3D4-GLB-v1",
+  "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1)",
+  "registrationStatus": "registered",
+  "dataset": "BodyParts3D 4.0 PART-OF and IS-A, with reviewed Z-Anatomy arterial trunk supplements",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+  "coordinates": {
+    "units": "metres",
+    "origin": "BodyParts3D reference origin",
+    "positiveX": "subject left",
+    "positiveY": "superior",
+    "positiveZ": "anterior",
+    "fromSourceMillimetres": "(x, y, z) → (x, z, -y) × 0.001"
+  },
+  "changes": "Selected vascular meshes converted from official BodyParts3D 4.0 PART-OF and IS-A OBJ to glTF in the shared body coordinate frame. Four Z-Anatomy artery entries use bone-anchored regional similarities; the external carotid entries show proximal and middle trunk surfaces only.",
+  "coverage": {
+    "planned": 113,
+    "available": 113,
+    "missing": 0
+  },
+  "review": {
+    "package": "B-forearm-pilot-v01-A-verified.zip",
+    "packageSha256": "d27302eef2eff77921b6c4346dc3e13dee167bb8ca16c1342f0bd27930436595",
+    "records": [
+      "evidence/A-review.md",
+      "evidence/measurements.json",
+      "evidence/khronos-validator.report.json"
+    ],
+    "khronosValidatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "skeletonXBoundsMetres": [
+      -0.3239139914512634,
+      -0.009661650285124779
+    ],
+    "nearestMeshVertexDistanceMillimetres": {
+      "CV-067~CV-069": 0.082,
+      "CV-067~CV-071": 0.054,
+      "CV-069~CV-071": 0.0
+    }
+  },
+  "assets": [
+    {
+      "path": "right-arm-arteries.glb",
+      "region": "肩带与上肢",
+      "sha256": "210eb075c26de104e2d7ccd3fabd5b2ef7f2c447fb3b6863e872f51085c4579f",
+      "byteLength": 421996,
+      "modelCount": 3,
+      "batchId": "B-forearm-pilot-v01",
+      "frame": "BP3D4-GLB-v1",
+      "registrationStatus": "registered",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1)",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "sourceVersion": "BodyParts3D 4.0 PART-OF, 99% polygon reduction",
+      "sourceFrame": "BodyParts3D 4.0 native millimetres",
+      "alignmentEvidence": "evidence/A-review.md in B-forearm-pilot-v01-A-verified.zip",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "license": "CC BY 4.0",
+      "sourceToFrame": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "frame": "BP3D4-GLB-v1",
+      "registrationStatus": "registered",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "sourceVersion": "BodyParts3D 4.0 PART-OF, polygon reduction 99% (Release 4.0)",
+      "sourceFrame": "BodyParts3D 4.0 native mm (PART-OF BP, z-up, x/y as published)",
+      "sourceToFrame": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "license": "CC BY 4.0",
+      "path": "B-head-neck-brain-arteries-v01.glb",
+      "sha256": "f534a27ee6484640e1ebe1209bfd0303dc44d84d0b95a24f4dbdda9e4e5241a9",
+      "byteLength": 195292,
+      "modelCount": 13,
+      "batchId": "B-head-neck-brain-arteries-v01",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1); body envelope from BodyParts3D 4.0 PART-OF full model set",
+      "alignmentEvidence": "B-head-neck-brain-arteries-v01.zip: evidence/measurements.json; A import report for registered same-template geometry",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+    },
+    {
+      "frame": "BP3D4-GLB-v1",
+      "registrationStatus": "registered",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "sourceVersion": "BodyParts3D 4.0 PART-OF, polygon reduction 99% (Release 4.0)",
+      "sourceFrame": "BodyParts3D 4.0 native mm (PART-OF BP, z-up, x/y as published)",
+      "sourceToFrame": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "license": "CC BY 4.0",
+      "path": "B-upper-limb-arteries-v01.glb",
+      "sha256": "22ecb484964cc54c62bf2dc12b774b5480a1723ed55f487abe74789ee9280f58",
+      "byteLength": 591496,
+      "modelCount": 7,
+      "batchId": "B-upper-limb-arteries-v01",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1); body envelope from BodyParts3D 4.0 PART-OF full model set",
+      "alignmentEvidence": "B-upper-limb-arteries-v01.zip: evidence/measurements.json; A import report for registered same-template geometry",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+    },
+    {
+      "frame": "BP3D4-GLB-v1",
+      "registrationStatus": "registered",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "sourceVersion": "BodyParts3D 4.0 PART-OF, polygon reduction 99% (Release 4.0)",
+      "sourceFrame": "BodyParts3D 4.0 native mm (PART-OF BP, z-up, x/y as published)",
+      "sourceToFrame": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "license": "CC BY 4.0",
+      "path": "B-thoracic-vessels-v01.glb",
+      "sha256": "314709a54df6617381c8bb9bec1f8265e1166f988136b050b003b928c362ef21",
+      "byteLength": 417084,
+      "modelCount": 8,
+      "batchId": "B-thoracic-vessels-v01",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1); body envelope from BodyParts3D 4.0 PART-OF full model set",
+      "alignmentEvidence": "B-thoracic-vessels-v01.zip: evidence/measurements.json; A import report for registered same-template geometry",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+    },
+    {
+      "frame": "BP3D4-GLB-v1",
+      "registrationStatus": "registered",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "sourceVersion": "BodyParts3D 4.0 PART-OF, polygon reduction 99% (Release 4.0)",
+      "sourceFrame": "BodyParts3D 4.0 native mm (PART-OF BP, z-up, x/y as published)",
+      "sourceToFrame": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "license": "CC BY 4.0",
+      "path": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "sha256": "fa6a87f976f90cf6a832a05605940736d757e10e2141af3ff5c72957cccc93bc",
+      "byteLength": 2761628,
+      "modelCount": 24,
+      "batchId": "B-abdominopelvic-lower-limb-arteries-v01",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1); body envelope from BodyParts3D 4.0 PART-OF full model set",
+      "alignmentEvidence": "B-abdominopelvic-lower-limb-arteries-v01.zip: evidence/measurements.json; A import report for registered same-template geometry",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+    },
+    {
+      "frame": "BP3D4-GLB-v1",
+      "registrationStatus": "registered",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "sourceVersion": "BodyParts3D 4.0 PART-OF, polygon reduction 99% (Release 4.0)",
+      "sourceFrame": "BodyParts3D 4.0 native mm (PART-OF BP, z-up, x/y as published)",
+      "sourceToFrame": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "license": "CC BY 4.0",
+      "path": "B-veins-head-neck-upper-limb-v01.glb",
+      "sha256": "7e7cfec439adb0fa49af1b492d31c7f32d93d5db7ac4ab19c53298e987afb26a",
+      "byteLength": 2624592,
+      "modelCount": 12,
+      "batchId": "B-veins-head-neck-upper-limb-v01",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1); body envelope from BodyParts3D 4.0 PART-OF full model set",
+      "alignmentEvidence": "B-veins-head-neck-upper-limb-v01.zip: evidence/measurements.json; A import report for registered same-template geometry",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+    },
+    {
+      "frame": "BP3D4-GLB-v1",
+      "registrationStatus": "registered",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "sourceVersion": "BodyParts3D 4.0 PART-OF, polygon reduction 99% (Release 4.0)",
+      "sourceFrame": "BodyParts3D 4.0 native mm (PART-OF BP, z-up, x/y as published)",
+      "sourceToFrame": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "license": "CC BY 4.0",
+      "path": "B-veins-abdomen-pelvis-lower-limb-v01.glb",
+      "sha256": "c40b3b7f1d4ef963165fc0405323b5633b9122d91a3614b23777c83c64edde70",
+      "byteLength": 158704,
+      "modelCount": 5,
+      "batchId": "B-veins-abdomen-pelvis-lower-limb-v01",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1); body envelope from BodyParts3D 4.0 PART-OF full model set",
+      "alignmentEvidence": "B-veins-abdomen-pelvis-lower-limb-v01.zip: evidence/measurements.json; A import report for registered same-template geometry",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+    },
+    {
+      "frame": "BP3D4-GLB-v1",
+      "registrationStatus": "registered",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "sourceVersion": "BodyParts3D 4.0 PART-OF, polygon reduction 99% (Release 4.0)",
+      "sourceFrame": "BodyParts3D 4.0 native mm (PART-OF BP, z-up, x/y as published)",
+      "sourceToFrame": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "license": "CC BY 4.0",
+      "path": "B-veins-pulmonary-cardiac-v01.glb",
+      "sha256": "0648fd72041ec243cc08ae54e3b820fd2f05de413f4f72a061525cb9d4223224",
+      "byteLength": 104644,
+      "modelCount": 6,
+      "batchId": "B-veins-pulmonary-cardiac-v01",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1); body envelope from BodyParts3D 4.0 PART-OF full model set",
+      "alignmentEvidence": "B-veins-pulmonary-cardiac-v01.zip: evidence/measurements.json; A import report for registered same-template geometry",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+    },
+    {
+      "frame": "BP3D4-GLB-v1",
+      "registrationStatus": "registered",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "sourceVersion": "BodyParts3D 4.0 IS-A, polygon reduction 99% (Release 4.0)",
+      "sourceToFrame": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "license": "CC BY 4.0",
+      "path": "B-isa-vessels-v01.glb",
+      "sha256": "ccbbe69843d3877616b25e0fee01b1a9267aaa824a142b9207839b9205dfc38e",
+      "byteLength": 2997892,
+      "modelCount": 24,
+      "batchId": "B-isa-vessels-v01",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1); body envelope from BodyParts3D 4.0 PART-OF full model set",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "sourceFrame": "BodyParts3D 4.0 native mm (IS-A, published axes)",
+      "alignmentEvidence": "B-isa-vessels-v01.zip: evidence/measurements.json; A review of native coordinates, atlas bounds and laterality"
+    },
+    {
+      "frame": "BP3D4-GLB-v1",
+      "sourceUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "sourceToFrame": [
+        0.001,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.001,
+        0,
+        0,
+        -0.001,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "license": "CC BY 4.0",
+      "path": "B-isa-fill-v01-verified-arteries.glb",
+      "sha256": "2490dfd05bc5f1c749adeb4b84af442cb328249b4fe0539be52d3d6b8c872213",
+      "byteLength": 1144792,
+      "modelCount": 7,
+      "batchId": "B-isa-fill-v01",
+      "registrationStatus": "registered",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "referenceRevision": "right-upper-limb.glb sha256 83783c0b54d4faa30943bfa508cba6550f03e0c937a93610be8b3d03f7d386bd (32 bones, BP3D4-GLB-v1); body envelope from BodyParts3D 4.0 PART-OF full model set",
+      "sourceVersion": "BodyParts3D 4.0 IS-A, polygon reduction 99% (Release 4.0)",
+      "sourceFrame": "BodyParts3D 4.0 native mm (IS-A, published axes)",
+      "alignmentEvidence": "A independently compared all delivered vertices and ordered triangles with official range-read OBJ files and verified laterality."
+    },
+    {
+      "path": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+      "batchId": "A-z-anatomy-reviewed-arterial-trunks-v01",
+      "frame": "BP3D4-GLB-v1",
+      "modelCount": 4,
+      "byteLength": 453704,
+      "sha256": "b791e9424deb22ac0a3484b6aa2fa30d03019f1c7f32501c8249b2995a30f73a",
+      "registrationStatus": "registered",
+      "referenceRevision": "BodyParts3D4 BP3D4-GLB-v1; individual regional similarity fits",
+      "sourceUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/CardioVascular41.fbx",
+      "sourceVersion": "Z-Anatomy PC-Version, pinned CardioVascular41.fbx",
+      "sourceFrame": "Z-Anatomy FBX world coordinates",
+      "transformPath": "reference/anatomy/z-artery-registration.json",
+      "alignmentEvidence": "Registered to homologous BodyParts3D bones, compared to same-source branches and checked for bone interior samples. Carotid distal ends were excluded.",
+      "attribution": "BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan · Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "models": [
+    {
+      "id": "CV-001",
+      "nameZh": "前交通动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "正中",
+      "nameEn": "anterior communicating artery",
+      "nodeId": "CV-001",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50169",
+          "nameEn": "anterior communicating artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1655.obj",
+          "sourceSha256": "829ca1a2217110b90b65bc6cbed3864e1dfb8a481bef394e6eecdccf5e845541",
+          "triangleCount": 80
+        }
+      ],
+      "triangleCount": 80,
+      "vertexCount": 63,
+      "bounds": {
+        "min": [
+          -0.0041555301286280155,
+          1.5369999408721924,
+          0.11153200268745422
+        ],
+        "max": [
+          0.0027063998859375715,
+          1.5383700132369995,
+          0.11334200203418732
+        ]
+      }
+    },
+    {
+      "id": "CV-002",
+      "nameZh": "后交通动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "左",
+      "aliases": [
+        "左侧后交通动脉"
+      ],
+      "nameEn": "left posterior communicating artery",
+      "nodeId": "CV-002",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50086",
+          "nameEn": "left posterior communicating artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1713M.obj",
+          "sourceSha256": "172d2cb480c7565a16e796aab03d7f481a9dc10cf881627af652737872d005d1",
+          "triangleCount": 204
+        }
+      ],
+      "triangleCount": 204,
+      "vertexCount": 122,
+      "bounds": {
+        "min": [
+          0.005455439910292625,
+          1.5304900407791138,
+          0.09714259952306747
+        ],
+        "max": [
+          0.012567499652504921,
+          1.5341700315475464,
+          0.11052100360393524
+        ]
+      }
+    },
+    {
+      "id": "CV-003",
+      "nameZh": "后交通动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "右",
+      "aliases": [
+        "右侧后交通动脉"
+      ],
+      "nameEn": "right posterior communicating artery",
+      "nodeId": "CV-003",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50085",
+          "nameEn": "right posterior communicating artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1713.obj",
+          "sourceSha256": "5731cca0c2587abe390adc5be5aaebe857233b8c9ad5cf0c323e04e9731a04ee",
+          "triangleCount": 204
+        }
+      ],
+      "triangleCount": 204,
+      "vertexCount": 122,
+      "bounds": {
+        "min": [
+          -0.012567400000989437,
+          1.5304900407791138,
+          0.09714259952306747
+        ],
+        "max": [
+          -0.005455439910292625,
+          1.5341700315475464,
+          0.11052200198173523
+        ]
+      }
+    },
+    {
+      "id": "CV-004",
+      "nameZh": "肠系膜下动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "腹部内脏动脉",
+      "side": "正中",
+      "nameEn": "inferior mesenteric artery",
+      "nodeId": "CV-004",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14750",
+          "nameEn": "inferior mesenteric artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3442.obj",
+          "sourceSha256": "82623c375bde518e0b46f07b85be88a4c7246418876faa197bbd2729d9558a61",
+          "triangleCount": 546
+        }
+      ],
+      "triangleCount": 546,
+      "vertexCount": 299,
+      "bounds": {
+        "min": [
+          0.004192970227450132,
+          0.8990499973297119,
+          0.1132730022072792
+        ],
+        "max": [
+          0.018455900251865387,
+          0.9862319827079773,
+          0.1367190033197403
+        ]
+      }
+    },
+    {
+      "id": "CV-005",
+      "nameZh": "胃左动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "腹部内脏动脉 / 腹腔干",
+      "side": "不分侧",
+      "nameEn": "left gastric artery",
+      "nodeId": "CV-005",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14768",
+          "nameEn": "left gastric artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3499.obj",
+          "sourceSha256": "672a41f0c2f58a0adfc973ab0757de95bd79075a1734d59048d799d8703c668a",
+          "triangleCount": 1100
+        }
+      ],
+      "triangleCount": 1100,
+      "vertexCount": 578,
+      "bounds": {
+        "min": [
+          0.00493378983810544,
+          1.080899953842163,
+          0.12280099838972092
+        ],
+        "max": [
+          0.026731599122285843,
+          1.1262799501419067,
+          0.16948500275611877
+        ]
+      }
+    },
+    {
+      "id": "CV-006",
+      "nameZh": "肝总动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "腹部内脏动脉 / 腹腔干",
+      "side": "不分侧",
+      "nameEn": "common hepatic artery",
+      "nodeId": "CV-006",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14771",
+          "nameEn": "common hepatic artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3078.obj",
+          "sourceSha256": "24ef0751764277aa0b122eeec82ea1b411a70718747e06f58ed2ef92b3195a9c",
+          "triangleCount": 348
+        }
+      ],
+      "triangleCount": 348,
+      "vertexCount": 184,
+      "bounds": {
+        "min": [
+          -0.015322299674153328,
+          1.0752099752426147,
+          0.12689100205898285
+        ],
+        "max": [
+          0.005790700204670429,
+          1.08542001247406,
+          0.14266900718212128
+        ]
+      }
+    },
+    {
+      "id": "CV-007",
+      "nameZh": "肱深动脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧肱深动脉"
+      ],
+      "nameEn": "left deep brachial artery",
+      "nodeId": "CV-007",
+      "asset": "B-upper-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22697",
+          "nameEn": "left deep brachial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2225.obj",
+          "sourceSha256": "d776b52cb116d747cd57bad00e4a66aa2d3896e241e776c46170c95251288725",
+          "triangleCount": 2506
+        }
+      ],
+      "triangleCount": 2506,
+      "vertexCount": 1255,
+      "bounds": {
+        "min": [
+          0.17435400187969208,
+          1.1149799823760986,
+          0.0521077997982502
+        ],
+        "max": [
+          0.2060369998216629,
+          1.1842999458312988,
+          0.0766633003950119
+        ]
+      }
+    },
+    {
+      "id": "CV-008",
+      "nameZh": "肱深动脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧肱深动脉"
+      ],
+      "nameEn": "right deep brachial artery",
+      "nodeId": "CV-008",
+      "asset": "B-upper-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22696",
+          "nameEn": "right deep brachial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2277.obj",
+          "sourceSha256": "2d6d2c8495ac833ea2d3e22ce128c8efd22deab7c43368d02eea7c5b6ba90045",
+          "triangleCount": 2346
+        }
+      ],
+      "triangleCount": 2346,
+      "vertexCount": 1175,
+      "bounds": {
+        "min": [
+          -0.206045001745224,
+          1.1149799823760986,
+          0.052115198224782944
+        ],
+        "max": [
+          -0.17434699833393097,
+          1.1842999458312988,
+          0.07666540145874023
+        ]
+      }
+    },
+    {
+      "id": "CV-009",
+      "nameZh": "掌浅弓",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧掌浅弓"
+      ],
+      "nameEn": "left superficial palmar arterial arch",
+      "nodeId": "CV-009",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22837",
+          "nameEn": "left superficial palmar arterial arch",
+          "archive": "IS-A",
+          "sourceFile": "FJ2248.obj",
+          "sourceSha256": "fd0bec938daf7469b331c00ed433488f77e86079abdea3114227897a520dbcaf",
+          "triangleCount": 2956
+        }
+      ],
+      "triangleCount": 2956,
+      "vertexCount": 1481,
+      "bounds": {
+        "min": [
+          0.23478500545024872,
+          0.7548310160636902,
+          0.12160799652338028
+        ],
+        "max": [
+          0.2717280089855194,
+          0.8288170099258423,
+          0.14040400087833405
+        ]
+      }
+    },
+    {
+      "id": "CV-010",
+      "nameZh": "掌浅弓",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧掌浅弓"
+      ],
+      "nameEn": "right superficial palmar arterial arch",
+      "nodeId": "CV-010",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22835",
+          "nameEn": "right superficial palmar arterial arch",
+          "archive": "IS-A",
+          "sourceFile": "FJ2300.obj",
+          "sourceSha256": "039c3f15b7d3dc6c8fffa2c83e65f326281c1d7c0b07072bc4a4516428c53801",
+          "triangleCount": 3008
+        }
+      ],
+      "triangleCount": 3008,
+      "vertexCount": 1506,
+      "bounds": {
+        "min": [
+          -0.27173399925231934,
+          0.7548390030860901,
+          0.12161500006914139
+        ],
+        "max": [
+          -0.2347709983587265,
+          0.8288229703903198,
+          0.14041000604629517
+        ]
+      }
+    },
+    {
+      "id": "CV-011",
+      "nameZh": "掌深弓",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧掌深弓"
+      ],
+      "nameEn": "left deep palmar arch",
+      "nodeId": "CV-011",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22840",
+          "nameEn": "left deep palmar arch",
+          "archive": "IS-A",
+          "sourceFile": "FJ2227.obj",
+          "sourceSha256": "69c98b482c0efb7a57e21ac8954a52741bf74582c42d27c35bc97e3c8a8709cd",
+          "triangleCount": 1764
+        }
+      ],
+      "triangleCount": 1764,
+      "vertexCount": 885,
+      "bounds": {
+        "min": [
+          0.23648899793624878,
+          0.77605801820755,
+          0.11770600080490112
+        ],
+        "max": [
+          0.2812030017375946,
+          0.7967039942741394,
+          0.13471899926662445
+        ]
+      }
+    },
+    {
+      "id": "CV-012",
+      "nameZh": "掌深弓",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧掌深弓"
+      ],
+      "nameEn": "right deep palmar arch",
+      "nodeId": "CV-012",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22839",
+          "nameEn": "right deep palmar arch",
+          "archive": "IS-A",
+          "sourceFile": "FJ2279.obj",
+          "sourceSha256": "6f4fc5fb1d4c8fa82aa6d8998b00bb621e7fdfc5d99b85fb40d273cea7d8ab9e",
+          "triangleCount": 1736
+        }
+      ],
+      "triangleCount": 1736,
+      "vertexCount": 870,
+      "bounds": {
+        "min": [
+          -0.28119799494743347,
+          0.7760519981384277,
+          0.11771299690008163
+        ],
+        "max": [
+          -0.23648600280284882,
+          0.7966830134391785,
+          0.13471700251102448
+        ]
+      }
+    },
+    {
+      "id": "CV-013",
+      "nameZh": "腓动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧腓动脉",
+        "左腓动脉",
+        "腓动脉主干"
+      ],
+      "nameEn": "Left fibular artery",
+      "description": "保留 Z-Anatomy 此侧腓动脉主干的五个原始网格段，按同侧胫骨、腓骨与距骨进行区域对位。同源模型的近端分支关系已核。与主图不同来源的腘、胫后动脉仅供位置比较，分叉处未做连续配接。",
+      "registration": "regional-similarity",
+      "representation": "atlas-location-reference",
+      "detailStatus": "主干源分段 · 区域对位参考",
+      "modelScope": "original-main-trunk",
+      "sourceKey": "z-anatomy-arterial-recovery",
+      "nodeId": "CV-013",
+      "asset": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+      "vertexCount": 7791,
+      "triangleCount": 2597,
+      "bounds": {
+        "min": [
+          0.08052284270524979,
+          -0.027419330552220345,
+          0.03336396440863609
+        ],
+        "max": [
+          0.10708626359701157,
+          0.3017536997795105,
+          0.060835711658000946
+        ]
+      },
+      "sourceParts": [
+        {
+          "archive": "Z-Anatomy",
+          "sourceFile": "CardioVascular41.fbx",
+          "sourceNode": "Fibular_arteryl",
+          "sourceSha256": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680",
+          "wholeNodeTriangleCount": 2597,
+          "triangleCount": 2597,
+          "sourceFaceListSha256": "afefeebb136063b94cb2624bf6d303337a6c50fe2dcc5b3f24220b08cf5f1356"
+        }
+      ]
+    },
+    {
+      "id": "CV-014",
+      "nameZh": "腓动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧腓动脉",
+        "右腓动脉",
+        "腓动脉主干"
+      ],
+      "nameEn": "Right fibular artery",
+      "description": "保留 Z-Anatomy 此侧腓动脉主干的五个原始网格段，按同侧胫骨、腓骨与距骨进行区域对位。同源模型的近端分支关系已核。与主图不同来源的腘、胫后动脉仅供位置比较，分叉处未做连续配接。",
+      "registration": "regional-similarity",
+      "representation": "atlas-location-reference",
+      "detailStatus": "主干源分段 · 区域对位参考",
+      "modelScope": "original-main-trunk",
+      "sourceKey": "z-anatomy-arterial-recovery",
+      "nodeId": "CV-014",
+      "asset": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+      "vertexCount": 7791,
+      "triangleCount": 2597,
+      "bounds": {
+        "min": [
+          -0.106755830347538,
+          -0.02731737121939659,
+          0.032993096858263016
+        ],
+        "max": [
+          -0.08029018342494965,
+          0.30578187108039856,
+          0.06110704690217972
+        ]
+      },
+      "sourceParts": [
+        {
+          "archive": "Z-Anatomy",
+          "sourceFile": "CardioVascular41.fbx",
+          "sourceNode": "Fibular_arteryr",
+          "sourceSha256": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680",
+          "wholeNodeTriangleCount": 2597,
+          "triangleCount": 2597,
+          "sourceFaceListSha256": "afefeebb136063b94cb2624bf6d303337a6c50fe2dcc5b3f24220b08cf5f1356"
+        }
+      ]
+    },
+    {
+      "id": "CV-015",
+      "nameZh": "桡静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "左",
+      "aliases": [
+        "左侧桡静脉"
+      ],
+      "nameEn": "left radial vein",
+      "nodeId": "CV-015",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22949",
+          "nameEn": "left radial vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2244.obj",
+          "sourceSha256": "402267093f1c87020bc493aebe809c7aee06cfdee3dff0a8d173c33fb7745a5f",
+          "triangleCount": 4932
+        }
+      ],
+      "triangleCount": 4932,
+      "vertexCount": 2515,
+      "bounds": {
+        "min": [
+          0.21370500326156616,
+          0.8198339939117432,
+          0.08550290018320084
+        ],
+        "max": [
+          0.26690399646759033,
+          1.0258500576019287,
+          0.12581799924373627
+        ]
+      }
+    },
+    {
+      "id": "CV-016",
+      "nameZh": "桡静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "右",
+      "aliases": [
+        "右侧桡静脉"
+      ],
+      "nameEn": "right radial vein",
+      "nodeId": "CV-016",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22948",
+          "nameEn": "right radial vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2296.obj",
+          "sourceSha256": "a280919025068b2b3f46faacb7d338deec20ec8e96ddbc5c416d2637e6be539e",
+          "triangleCount": 5282
+        }
+      ],
+      "triangleCount": 5282,
+      "vertexCount": 2713,
+      "bounds": {
+        "min": [
+          -0.26690998673439026,
+          0.819811999797821,
+          0.08550240099430084
+        ],
+        "max": [
+          -0.21369999647140503,
+          1.0258500576019287,
+          0.12582099437713623
+        ]
+      }
+    },
+    {
+      "id": "CV-017",
+      "nameZh": "尺静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "左",
+      "aliases": [
+        "左侧尺静脉"
+      ],
+      "nameEn": "left ulnar vein",
+      "nodeId": "CV-017",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22952",
+          "nameEn": "left ulnar vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2260.obj",
+          "sourceSha256": "9cbd12bcea092be16b9fa579dcd795cda0b1982a25a372a90a36a8a82d8bb6c2",
+          "triangleCount": 5918
+        }
+      ],
+      "triangleCount": 5918,
+      "vertexCount": 2962,
+      "bounds": {
+        "min": [
+          0.21084800362586975,
+          0.8142409920692444,
+          0.08386030048131943
+        ],
+        "max": [
+          0.2501559853553772,
+          1.0233700275421143,
+          0.13422399759292603
+        ]
+      }
+    },
+    {
+      "id": "CV-018",
+      "nameZh": "尺静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "右",
+      "aliases": [
+        "右侧尺静脉"
+      ],
+      "nameEn": "right ulnar vein",
+      "nodeId": "CV-018",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22951",
+          "nameEn": "right ulnar vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2312.obj",
+          "sourceSha256": "21dbf976f88fec96cbd728a22487fd311aa2b0adbc5f8570ecdc8167d039b48b",
+          "triangleCount": 6076
+        }
+      ],
+      "triangleCount": 6076,
+      "vertexCount": 3043,
+      "bounds": {
+        "min": [
+          -0.25016099214553833,
+          0.8142420053482056,
+          0.08386620134115219
+        ],
+        "max": [
+          -0.2108439952135086,
+          1.0233700275421143,
+          0.134224995970726
+        ]
+      }
+    },
+    {
+      "id": "CV-019",
+      "nameZh": "肱静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "左",
+      "aliases": [
+        "左侧肱静脉"
+      ],
+      "nameEn": "left medial brachial vein",
+      "nodeId": "CV-019",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22936",
+          "nameEn": "left medial brachial vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2313.obj",
+          "sourceSha256": "252dfc32b45269f3bd3ac5c6c22a1bdbc494d32bdca5cb283920970c6f0b8462",
+          "triangleCount": 2852
+        }
+      ],
+      "triangleCount": 2852,
+      "vertexCount": 1454,
+      "bounds": {
+        "min": [
+          0.14999699592590332,
+          1.018399953842163,
+          0.08270879834890366
+        ],
+        "max": [
+          0.21820400655269623,
+          1.2349799871444702,
+          0.09722819924354553
+        ]
+      },
+      "description": "当前可查看左肱静脉的内侧支。"
+    },
+    {
+      "id": "CV-020",
+      "nameZh": "肱静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "右",
+      "aliases": [
+        "右侧肱静脉"
+      ],
+      "nameEn": "right medial brachial vein",
+      "nodeId": "CV-020",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "description": "本模型对应右侧内侧肱静脉，覆盖该条目的内侧部分。",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22935",
+          "nameEn": "right medial brachial vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2341.obj",
+          "sourceSha256": "1e7ea562f42e83664bc78e479ff68a3a51dae373d97dd88e318346be5216d762",
+          "triangleCount": 2570
+        }
+      ],
+      "triangleCount": 2570,
+      "vertexCount": 1337,
+      "bounds": {
+        "min": [
+          -0.21819399297237396,
+          1.018399953842163,
+          0.08270149677991867
+        ],
+        "max": [
+          -0.15002499520778656,
+          1.2349799871444702,
+          0.0972433015704155
+        ]
+      }
+    },
+    {
+      "id": "CV-021",
+      "nameZh": "贵要静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "左",
+      "aliases": [
+        "左侧贵要静脉"
+      ],
+      "nameEn": "left basilic vein",
+      "nodeId": "CV-021",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22910",
+          "nameEn": "left basilic vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2218.obj",
+          "sourceSha256": "4f4ab0ed7c0764827fe38851e93c725e00f1fdd6ec269c161ab5dd75c0d7be39",
+          "triangleCount": 18338
+        }
+      ],
+      "triangleCount": 18338,
+      "vertexCount": 9177,
+      "bounds": {
+        "min": [
+          0.15100400149822235,
+          0.7888330221176147,
+          0.06283120065927505
+        ],
+        "max": [
+          0.23548200726509094,
+          1.237239956855774,
+          0.1148110032081604
+        ]
+      }
+    },
+    {
+      "id": "CV-022",
+      "nameZh": "贵要静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "右",
+      "aliases": [
+        "右侧贵要静脉"
+      ],
+      "nameEn": "right basilic vein",
+      "nodeId": "CV-022",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22909",
+          "nameEn": "right basilic vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2270.obj",
+          "sourceSha256": "8cad1516097d38740e17da26138f5ed75c05499de208117c653f2b1446b93be2",
+          "triangleCount": 18150
+        }
+      ],
+      "triangleCount": 18150,
+      "vertexCount": 9080,
+      "bounds": {
+        "min": [
+          -0.2354850023984909,
+          0.7888309955596924,
+          0.06282850354909897
+        ],
+        "max": [
+          -0.15100599825382233,
+          1.237239956855774,
+          0.11480800062417984
+        ]
+      }
+    },
+    {
+      "id": "CV-023",
+      "nameZh": "肘正中静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "左",
+      "aliases": [
+        "左侧肘正中静脉"
+      ],
+      "nameEn": "left median cubital vein",
+      "nodeId": "CV-023",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22965",
+          "nameEn": "left median cubital vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2235.obj",
+          "sourceSha256": "a721b91bdc5a500c4b1d9116a9e0ec4a5b5b1f65d413c8ce3131562bdfe95225",
+          "triangleCount": 2502
+        }
+      ],
+      "triangleCount": 2502,
+      "vertexCount": 1253,
+      "bounds": {
+        "min": [
+          0.18350499868392944,
+          1.0244699716567993,
+          0.06678710132837296
+        ],
+        "max": [
+          0.23392899334430695,
+          1.0639499425888062,
+          0.10134600102901459
+        ]
+      }
+    },
+    {
+      "id": "CV-024",
+      "nameZh": "肘正中静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "右",
+      "aliases": [
+        "右侧肘正中静脉"
+      ],
+      "nameEn": "right median cubital vein",
+      "nodeId": "CV-024",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22964",
+          "nameEn": "right median cubital vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2287.obj",
+          "sourceSha256": "c86cb6cdf0ec325492937ddf5724f985c8b34d8888f8ab6f343fdc2bb50da5f4",
+          "triangleCount": 2502
+        }
+      ],
+      "triangleCount": 2502,
+      "vertexCount": 1253,
+      "bounds": {
+        "min": [
+          -0.23392899334430695,
+          1.0244699716567993,
+          0.06677989661693573
+        ],
+        "max": [
+          -0.18350300192832947,
+          1.0639499425888062,
+          0.10134699940681458
+        ]
+      }
+    },
+    {
+      "id": "CV-042",
+      "nameZh": "升主动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "主动脉各段",
+      "side": "不分侧",
+      "nameEn": "ascending aorta",
+      "nodeId": "CV-042",
+      "asset": "B-thoracic-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3736",
+          "nameEn": "ascending aorta",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3413.obj",
+          "sourceSha256": "b2e312b3ca7ae9251e13cd043bf8e9c9c88bd1dc5786380feea9b41a7bd659c9",
+          "triangleCount": 396
+        }
+      ],
+      "triangleCount": 396,
+      "vertexCount": 229,
+      "bounds": {
+        "min": [
+          -0.00682218000292778,
+          1.2340600490570068,
+          0.10666199773550034
+        ],
+        "max": [
+          0.028943000361323357,
+          1.2819000482559204,
+          0.13743899762630463
+        ]
+      }
+    },
+    {
+      "id": "CV-043",
+      "nameZh": "主动脉弓",
+      "region": "胸腹与盆底",
+      "subgroup": "主动脉各段",
+      "side": "不分侧",
+      "nameEn": "arch of aorta",
+      "nodeId": "CV-043",
+      "asset": "B-thoracic-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3768",
+          "nameEn": "arch of aorta",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3411.obj",
+          "sourceSha256": "1f2768c2d0130c7f415dd59c210eea09adbeec3f63ecd9bbc3d5c9da56b0092c",
+          "triangleCount": 670
+        }
+      ],
+      "triangleCount": 670,
+      "vertexCount": 381,
+      "bounds": {
+        "min": [
+          -0.006830459926277399,
+          1.2819000482559204,
+          0.0498448982834816
+        ],
+        "max": [
+          0.03483780100941658,
+          1.3170900344848633,
+          0.13716299831867218
+        ]
+      }
+    },
+    {
+      "id": "CV-044",
+      "nameZh": "胸主动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "主动脉各段",
+      "side": "不分侧",
+      "nameEn": "descending thoracic aorta",
+      "nodeId": "CV-044",
+      "asset": "B-thoracic-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA87217",
+          "nameEn": "descending thoracic aorta",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1931.obj",
+          "sourceSha256": "5d002b698ac721737c83dad7c2601739de198df9973956613dfa34a34e0cf39b",
+          "triangleCount": 2290
+        }
+      ],
+      "triangleCount": 2290,
+      "vertexCount": 1229,
+      "bounds": {
+        "min": [
+          0.0015932900132611394,
+          1.1288599967956543,
+          0.05411740019917488
+        ],
+        "max": [
+          0.029951199889183044,
+          1.299739956855774,
+          0.09978610277175903
+        ]
+      }
+    },
+    {
+      "id": "CV-045",
+      "nameZh": "腹主动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "主动脉各段",
+      "side": "不分侧",
+      "nameEn": "abdominal aorta",
+      "nodeId": "CV-045",
+      "asset": "B-thoracic-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3789",
+          "nameEn": "abdominal aorta",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1932.obj",
+          "sourceSha256": "e9e2a1f8124f6877658c6a0cdea3ed6942b749bf3ddcf85b1e896e55aba652d5",
+          "triangleCount": 2270
+        }
+      ],
+      "triangleCount": 2270,
+      "vertexCount": 1226,
+      "bounds": {
+        "min": [
+          -0.0009028739877976477,
+          0.9486910104751587,
+          0.08247610181570053
+        ],
+        "max": [
+          0.020054800435900688,
+          1.1359100341796875,
+          0.13277600705623627
+        ]
+      }
+    },
+    {
+      "id": "CV-046",
+      "nameZh": "头臂干",
+      "region": "胸腹与盆底",
+      "subgroup": "主动脉弓分支",
+      "side": "右",
+      "aliases": [
+        "右侧头臂干"
+      ],
+      "nameEn": "brachiocephalic artery",
+      "nodeId": "CV-046",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3932",
+          "nameEn": "brachiocephalic artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3417.obj",
+          "sourceSha256": "79c8bcc2c5a5fa1247aeed3576a4f3451e45da28a864f56a3837582a718bcf84",
+          "triangleCount": 262
+        }
+      ],
+      "triangleCount": 262,
+      "vertexCount": 160,
+      "bounds": {
+        "min": [
+          -0.01928279921412468,
+          1.304319977760315,
+          0.10197299718856812
+        ],
+        "max": [
+          0.018245700746774673,
+          1.3422800302505493,
+          0.119657002389431
+        ]
+      }
+    },
+    {
+      "id": "CV-047",
+      "nameZh": "颈总动脉",
+      "region": "头颈",
+      "subgroup": "头颈动脉",
+      "side": "左",
+      "aliases": [
+        "左侧颈总动脉"
+      ],
+      "nameEn": "left common carotid artery",
+      "nodeId": "CV-047",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4058",
+          "nameEn": "left common carotid artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3483.obj",
+          "sourceSha256": "00ba7ec1b7010937cd73f8d7cedb68cbb58ca3ee121c0c527f0315cc30271429",
+          "triangleCount": 170
+        }
+      ],
+      "triangleCount": 170,
+      "vertexCount": 126,
+      "bounds": {
+        "min": [
+          0.010820800438523293,
+          1.3073899745941162,
+          0.09600629657506943
+        ],
+        "max": [
+          0.022933000698685646,
+          1.3736799955368042,
+          0.11222399771213531
+        ]
+      }
+    },
+    {
+      "id": "CV-048",
+      "nameZh": "颈总动脉",
+      "region": "头颈",
+      "subgroup": "头颈动脉",
+      "side": "右",
+      "aliases": [
+        "右侧颈总动脉"
+      ],
+      "nameEn": "right common carotid artery",
+      "nodeId": "CV-048",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3941",
+          "nameEn": "right common carotid artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3564.obj",
+          "sourceSha256": "c579b7e0a8adeeacd23b6ab178e51f835597448a94e2ea63cf5cd9868534009c",
+          "triangleCount": 884
+        }
+      ],
+      "triangleCount": 884,
+      "vertexCount": 448,
+      "bounds": {
+        "min": [
+          -0.021257899701595306,
+          1.3294199705123901,
+          0.10538300126791
+        ],
+        "max": [
+          -0.008614440448582172,
+          1.3733799457550049,
+          0.11754799634218216
+        ]
+      }
+    },
+    {
+      "id": "CV-049",
+      "nameZh": "颈外动脉",
+      "region": "头颈",
+      "subgroup": "头颈动脉",
+      "side": "左",
+      "aliases": [
+        "左侧颈外动脉",
+        "左颈外动脉近中段",
+        "颈外动脉近中段"
+      ],
+      "nameEn": "Left external carotid artery, proximal and middle trunk",
+      "description": "保留 Z-Anatomy 此侧颈外动脉的近、中段，按颈椎与舌骨进行区域对位。远端及终末分叉待核，未纳入显示。与现有颈总、颈内网格来源不同，分叉未完成同一标本的配接。",
+      "registration": "regional-similarity",
+      "representation": "atlas-location-reference",
+      "detailStatus": "近、中段 · 区域对位参考",
+      "modelScope": "proximal-and-middle-trunk",
+      "sourceKey": "z-anatomy-arterial-recovery",
+      "nodeId": "CV-049",
+      "asset": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+      "vertexCount": 1608,
+      "triangleCount": 536,
+      "bounds": {
+        "min": [
+          0.026789827272295952,
+          1.4143058061599731,
+          0.08573279529809952
+        ],
+        "max": [
+          0.04267222061753273,
+          1.471951961517334,
+          0.0951223373413086
+        ]
+      },
+      "sourceParts": [
+        {
+          "archive": "Z-Anatomy",
+          "sourceFile": "CardioVascular41.fbx",
+          "sourceNode": "External_carotid_arteryl",
+          "sourceSha256": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680",
+          "wholeNodeTriangleCount": 708,
+          "triangleCount": 536,
+          "sourceFaceListSha256": "69340a9296bb50330c1c9d228269e9cee40de4733e31abdf2c48b65d9cc583cb"
+        }
+      ]
+    },
+    {
+      "id": "CV-050",
+      "nameZh": "颈外动脉",
+      "region": "头颈",
+      "subgroup": "头颈动脉",
+      "side": "右",
+      "aliases": [
+        "右侧颈外动脉",
+        "右颈外动脉近中段",
+        "颈外动脉近中段"
+      ],
+      "nameEn": "Right external carotid artery, proximal and middle trunk",
+      "description": "保留 Z-Anatomy 此侧颈外动脉的近、中段，按颈椎与舌骨进行区域对位。远端及终末分叉待核，未纳入显示。与现有颈总、颈内网格来源不同，分叉未完成同一标本的配接。",
+      "registration": "regional-similarity",
+      "representation": "atlas-location-reference",
+      "detailStatus": "近、中段 · 区域对位参考",
+      "modelScope": "proximal-and-middle-trunk",
+      "sourceKey": "z-anatomy-arterial-recovery",
+      "nodeId": "CV-050",
+      "asset": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+      "vertexCount": 1608,
+      "triangleCount": 536,
+      "bounds": {
+        "min": [
+          -0.04392975941300392,
+          1.4142186641693115,
+          0.08531349152326584
+        ],
+        "max": [
+          -0.027936842292547226,
+          1.4718393087387085,
+          0.09478139132261276
+        ]
+      },
+      "sourceParts": [
+        {
+          "archive": "Z-Anatomy",
+          "sourceFile": "CardioVascular41.fbx",
+          "sourceNode": "External_carotid_arteryr",
+          "sourceSha256": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680",
+          "wholeNodeTriangleCount": 708,
+          "triangleCount": 536,
+          "sourceFaceListSha256": "69340a9296bb50330c1c9d228269e9cee40de4733e31abdf2c48b65d9cc583cb"
+        }
+      ]
+    },
+    {
+      "id": "CV-051",
+      "nameZh": "颈内动脉",
+      "region": "头颈",
+      "subgroup": "头颈动脉",
+      "side": "左",
+      "aliases": [
+        "左侧颈内动脉"
+      ],
+      "nameEn": "left internal carotid artery",
+      "nodeId": "CV-051",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4062",
+          "nameEn": "left internal carotid artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1682M.obj",
+          "sourceSha256": "e7a867adae0140a20012a848811d1efca57db1d8c805d12eb73bb28d0bc550b4",
+          "triangleCount": 1272
+        }
+      ],
+      "triangleCount": 1272,
+      "vertexCount": 650,
+      "bounds": {
+        "min": [
+          0.00984248984605074,
+          1.434540033340454,
+          0.09403979778289795
+        ],
+        "max": [
+          0.03746519982814789,
+          1.537719964981079,
+          0.1145550012588501
+        ]
+      }
+    },
+    {
+      "id": "CV-052",
+      "nameZh": "颈内动脉",
+      "region": "头颈",
+      "subgroup": "头颈动脉",
+      "side": "右",
+      "aliases": [
+        "右侧颈内动脉"
+      ],
+      "nameEn": "right internal carotid artery",
+      "nodeId": "CV-052",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3949",
+          "nameEn": "right internal carotid artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1682.obj",
+          "sourceSha256": "9739e56fe8a683c83b8666e3ceef236137ce1b9261933d6c8bf2a67f5a713881",
+          "triangleCount": 1272
+        }
+      ],
+      "triangleCount": 1272,
+      "vertexCount": 650,
+      "bounds": {
+        "min": [
+          -0.03746519982814789,
+          1.434540033340454,
+          0.09403970092535019
+        ],
+        "max": [
+          -0.009842479601502419,
+          1.537719964981079,
+          0.11455599963665009
+        ]
+      }
+    },
+    {
+      "id": "CV-053",
+      "nameZh": "椎动脉",
+      "region": "头颈",
+      "subgroup": "头颈动脉",
+      "side": "左",
+      "aliases": [
+        "左侧椎动脉"
+      ],
+      "nameEn": "left vertebral artery",
+      "nodeId": "CV-053",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4066",
+          "nameEn": "left vertebral artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1725M.obj",
+          "sourceSha256": "1777e71557be8f3b1655c2ed0257681fcc62a8cc9a3fd6fe741be65c14ca1297",
+          "triangleCount": 800
+        }
+      ],
+      "triangleCount": 800,
+      "vertexCount": 489,
+      "bounds": {
+        "min": [
+          -0.0003840260033030063,
+          1.3984099626541138,
+          0.05857490003108978
+        ],
+        "max": [
+          0.03366519883275032,
+          1.5060299634933472,
+          0.08687110245227814
+        ]
+      }
+    },
+    {
+      "id": "CV-054",
+      "nameZh": "椎动脉",
+      "region": "头颈",
+      "subgroup": "头颈动脉",
+      "side": "右",
+      "aliases": [
+        "右侧椎动脉"
+      ],
+      "nameEn": "right vertebral artery",
+      "nodeId": "CV-054",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3958",
+          "nameEn": "right vertebral artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1725.obj",
+          "sourceSha256": "6ac4f223959e8ba209016181c0f198d9a88a709331897f0c0985cdf84bb9d549",
+          "triangleCount": 800
+        }
+      ],
+      "triangleCount": 800,
+      "vertexCount": 489,
+      "bounds": {
+        "min": [
+          -0.03366509824991226,
+          1.3984099626541138,
+          0.05857490003108978
+        ],
+        "max": [
+          0.0003840260033030063,
+          1.5060399770736694,
+          0.0868711993098259
+        ]
+      }
+    },
+    {
+      "id": "CV-055",
+      "nameZh": "基底动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "正中",
+      "nameEn": "basilar artery",
+      "nodeId": "CV-055",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50542",
+          "nameEn": "basilar artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1672.obj",
+          "sourceSha256": "073692d0ee7c01b0dc3d4d118c2b243bd2e17f865d01a378eaf489d6992bc0b8",
+          "triangleCount": 262
+        },
+        {
+          "fmaId": "FMA50542",
+          "nameEn": "basilar artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1844.obj",
+          "sourceSha256": "02d1f5d61e1e75c6becb82a4be20024f186bfc5f5767b3189e0521de93c03af2",
+          "triangleCount": 244
+        }
+      ],
+      "triangleCount": 506,
+      "vertexCount": 268,
+      "bounds": {
+        "min": [
+          -0.0022814800031483173,
+          1.5026299953460693,
+          0.0835506021976471
+        ],
+        "max": [
+          0.0012689200229942799,
+          1.5322699546813965,
+          0.09816820174455643
+        ]
+      }
+    },
+    {
+      "id": "CV-056",
+      "nameZh": "大脑前动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "左",
+      "aliases": [
+        "左侧大脑前动脉"
+      ],
+      "nameEn": "left anterior cerebral artery",
+      "nodeId": "CV-056",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50030",
+          "nameEn": "left anterior cerebral artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1654M.obj",
+          "sourceSha256": "0ad91634176b5bd384ed00f1b6605f9d8f9fffa184a4336b2f816e1dde30a2d0",
+          "triangleCount": 400
+        }
+      ],
+      "triangleCount": 400,
+      "vertexCount": 213,
+      "bounds": {
+        "min": [
+          0.0010987300192937255,
+          1.5348700284957886,
+          0.10900499671697617
+        ],
+        "max": [
+          0.015399999916553497,
+          1.5489799976348877,
+          0.12120699882507324
+        ]
+      }
+    },
+    {
+      "id": "CV-057",
+      "nameZh": "大脑前动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "右",
+      "aliases": [
+        "右侧大脑前动脉"
+      ],
+      "nameEn": "right anterior cerebral artery",
+      "nodeId": "CV-057",
+      "asset": "B-head-neck-brain-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50029",
+          "nameEn": "right anterior cerebral artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1654.obj",
+          "sourceSha256": "a7b6c3763616fe375b64402c5eb170671e96e8180b388926f4e8fdf8a3171f38",
+          "triangleCount": 400
+        }
+      ],
+      "triangleCount": 400,
+      "vertexCount": 213,
+      "bounds": {
+        "min": [
+          -0.015399999916553497,
+          1.5348700284957886,
+          0.10900399833917618
+        ],
+        "max": [
+          -0.0010987300192937255,
+          1.5489799976348877,
+          0.12120699882507324
+        ]
+      }
+    },
+    {
+      "id": "CV-058",
+      "nameZh": "大脑中动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "左",
+      "aliases": [
+        "左侧大脑中动脉"
+      ],
+      "nameEn": "Left middle cerebral artery",
+      "description": "显示原始资料的蝶骨段、岛叶段及其部分分支。",
+      "nodeId": "CV-058",
+      "asset": "B-isa-fill-v01-verified-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50370",
+          "nameEn": "Insular part of left middle cerebral artery",
+          "representationId": "BP10240",
+          "archive": "IS-A",
+          "sourceFile": "FJ1660M.obj",
+          "sourceSha256": "15ff9f42f098a4533084d0a95f018bf819f627242360bfee635121836e581e9b",
+          "triangleCount": 1154
+        },
+        {
+          "fmaId": "FMA50378",
+          "nameEn": "Anterolateral central branch of left middle cerebral artery",
+          "representationId": "BP10238",
+          "archive": "IS-A",
+          "sourceFile": "FJ1662M.obj",
+          "sourceSha256": "d80fcc06630591f765a8649e4978d1a8ff4d8cf4b4012de3c261b91cf1e5c2f6",
+          "triangleCount": 1226
+        },
+        {
+          "fmaId": "FMA50378",
+          "nameEn": "Anterolateral central branch of left middle cerebral artery",
+          "representationId": "BP10238",
+          "archive": "IS-A",
+          "sourceFile": "FJ1663M.obj",
+          "sourceSha256": "5f0b87a9fb0bf12961e975ffa20e0a9ce84f35359a326f91bc992064a0cee8bf",
+          "triangleCount": 316
+        },
+        {
+          "fmaId": "FMA50477",
+          "nameEn": "Branch of left middle cerebral artery to left angular gyrus",
+          "representationId": "BP8550",
+          "archive": "IS-A",
+          "sourceFile": "FJ1673M.obj",
+          "sourceSha256": "e98860c034829e7c88aceabb2815334665e6b5894a9f713e82302fc3e54694aa",
+          "triangleCount": 1736
+        },
+        {
+          "fmaId": "FMA50367",
+          "nameEn": "Sphenoid part of left middle cerebral artery",
+          "representationId": "BP8591",
+          "archive": "IS-A",
+          "sourceFile": "FJ1692M.obj",
+          "sourceSha256": "e32a76e980aa702c25661474eac84814f475bd7faa16a3c9cc3882afe8aa7fee",
+          "triangleCount": 800
+        },
+        {
+          "fmaId": "FMA50468",
+          "nameEn": "Middle temporal branch of left middle cerebral artery",
+          "representationId": "BP10239",
+          "archive": "IS-A",
+          "sourceFile": "FJ1693M.obj",
+          "sourceSha256": "249992d0e015c2db85340b76ecc87b326bfcf7f70ffe13ee75a8c23e28cbcfdc",
+          "triangleCount": 818
+        },
+        {
+          "fmaId": "FMA50370",
+          "nameEn": "Insular part of left middle cerebral artery",
+          "representationId": "BP10240",
+          "archive": "IS-A",
+          "sourceFile": "FJ1694M.obj",
+          "sourceSha256": "ae1454f4cfb9d8e04e590a12c400cdc06111de4d0a16ca9b420eb76a64f108d2",
+          "triangleCount": 4706
+        },
+        {
+          "fmaId": "FMA50471",
+          "nameEn": "Posterior temporal branch of left middle cerebral artery",
+          "representationId": "BP10242",
+          "archive": "IS-A",
+          "sourceFile": "FJ1717M.obj",
+          "sourceSha256": "2801b724dd7dac85177844595055d23204bc3f448c7e8cbad6e472a6248ec019",
+          "triangleCount": 3328
+        },
+        {
+          "fmaId": "FMA76129",
+          "nameEn": "Trunk of inferior terminal branch of left middle cerebral artery",
+          "representationId": "BP10241",
+          "archive": "IS-A",
+          "sourceFile": "FJ1718M.obj",
+          "sourceSha256": "aa157b0f369d4cab48c1010c86007ccb77668339e06148b3fb4e3df6859e2ad6",
+          "triangleCount": 368
+        },
+        {
+          "fmaId": "FMA50474",
+          "nameEn": "Temporo-occipital branch of left middle cerebral artery",
+          "representationId": "BP8854",
+          "archive": "IS-A",
+          "sourceFile": "FJ1729M.obj",
+          "sourceSha256": "874d72ff8437ef0a9490a047b6fed0dce79cd45624cb4bc3ac852a82b3c5c7c6",
+          "triangleCount": 2416
+        }
+      ],
+      "triangleCount": 16868,
+      "vertexCount": 10213,
+      "bounds": {
+        "min": [
+          0.008286439813673496,
+          1.5207500457763672,
+          -0.009757810272276402
+        ],
+        "max": [
+          0.0709317997097969,
+          1.5904300212860107,
+          0.11843600124120712
+        ]
+      }
+    },
+    {
+      "id": "CV-059",
+      "nameZh": "大脑中动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "右",
+      "aliases": [
+        "右侧大脑中动脉"
+      ],
+      "nameEn": "Right middle cerebral artery",
+      "description": "显示原始资料的蝶骨段、岛叶段及其部分分支。",
+      "nodeId": "CV-059",
+      "asset": "B-isa-fill-v01-verified-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50369",
+          "nameEn": "Insular part of right middle cerebral artery",
+          "representationId": "BP7603",
+          "archive": "IS-A",
+          "sourceFile": "FJ1660.obj",
+          "sourceSha256": "c7017f84436efe4e233da6215cc4b4094f07a816de49d3be410ef6cd4f5aaaa2",
+          "triangleCount": 1154
+        },
+        {
+          "fmaId": "FMA50377",
+          "nameEn": "Anterolateral central branch of right middle cerebral artery",
+          "representationId": "BP7605",
+          "archive": "IS-A",
+          "sourceFile": "FJ1662.obj",
+          "sourceSha256": "7e448ba0c4ac7ce935c4435e08cd577b223eb604ac626bd574e91de956bfbc21",
+          "triangleCount": 1226
+        },
+        {
+          "fmaId": "FMA50377",
+          "nameEn": "Anterolateral central branch of right middle cerebral artery",
+          "representationId": "BP7605",
+          "archive": "IS-A",
+          "sourceFile": "FJ1663.obj",
+          "sourceSha256": "424974d12cf73949ff1d83c60fd3fdb000478e50617abcfeebbd2c598efe1bfa",
+          "triangleCount": 316
+        },
+        {
+          "fmaId": "FMA50476",
+          "nameEn": "Branch of right middle cerebral artery to right angular gyrus",
+          "representationId": "BP7610",
+          "archive": "IS-A",
+          "sourceFile": "FJ1673.obj",
+          "sourceSha256": "375f7a89a2f8896e8ef961bd885c8940290848243801da4a5e84b5cfcd327a2f",
+          "triangleCount": 1736
+        },
+        {
+          "fmaId": "FMA50366",
+          "nameEn": "Sphenoid part of right middle cerebral artery",
+          "representationId": "BP7627",
+          "archive": "IS-A",
+          "sourceFile": "FJ1692.obj",
+          "sourceSha256": "d77ba2d99c472f0cc556bb357502089dbf7dfa40679708a1e7418aa5aa1d26bb",
+          "triangleCount": 800
+        },
+        {
+          "fmaId": "FMA50467",
+          "nameEn": "Middle temporal branch of right middle cerebral artery",
+          "representationId": "BP7628",
+          "archive": "IS-A",
+          "sourceFile": "FJ1693.obj",
+          "sourceSha256": "17b1ef227e2f0c402e691c040d6c2ddca82e348205482b7dd647f3381c30c5cf",
+          "triangleCount": 818
+        },
+        {
+          "fmaId": "FMA50369",
+          "nameEn": "Insular part of right middle cerebral artery",
+          "representationId": "BP7603",
+          "archive": "IS-A",
+          "sourceFile": "FJ1694.obj",
+          "sourceSha256": "cf628e655418945e01e21efc4f6e81666747ab54b5ba0c000db8b5489b90802d",
+          "triangleCount": 4706
+        },
+        {
+          "fmaId": "FMA50470",
+          "nameEn": "Posterior temporal branch of right middle cerebral artery",
+          "representationId": "BP7637",
+          "archive": "IS-A",
+          "sourceFile": "FJ1717.obj",
+          "sourceSha256": "9e46dcaf82ad4ae849ecaa21402e577b34a9d414faaa1410201e4a2f077bd4d9",
+          "triangleCount": 3328
+        },
+        {
+          "fmaId": "FMA76128",
+          "nameEn": "Trunk of inferior terminal branch of right middle cerebral artery",
+          "representationId": "BP7638",
+          "archive": "IS-A",
+          "sourceFile": "FJ1718.obj",
+          "sourceSha256": "984619e6215ae1a91bc1c9457cfdcbc0c151125ae7d19eeb0885b36c07ee5ef5",
+          "triangleCount": 368
+        },
+        {
+          "fmaId": "FMA50473",
+          "nameEn": "Temporo-occipital branch of right middle cerebral artery",
+          "representationId": "BP7648",
+          "archive": "IS-A",
+          "sourceFile": "FJ1729.obj",
+          "sourceSha256": "7164e78f004afb429a209737b4d8cd7a6c6814543b7c3859135ef047c6e00959",
+          "triangleCount": 2416
+        }
+      ],
+      "triangleCount": 16868,
+      "vertexCount": 10216,
+      "bounds": {
+        "min": [
+          -0.0709317997097969,
+          1.5207500457763672,
+          -0.009757810272276402
+        ],
+        "max": [
+          -0.008286439813673496,
+          1.5904300212860107,
+          0.11843600124120712
+        ]
+      }
+    },
+    {
+      "id": "CV-060",
+      "nameZh": "大脑后动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "左",
+      "aliases": [
+        "左侧大脑后动脉"
+      ],
+      "nameEn": "Left posterior cerebral artery",
+      "description": "显示原始资料的交通前段、交通后段及一条中央支。",
+      "nodeId": "CV-060",
+      "asset": "B-isa-fill-v01-verified-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50642",
+          "nameEn": "Postcommunicating part of left posterior cerebral artery",
+          "representationId": "BP7835",
+          "archive": "IS-A",
+          "sourceFile": "FJ1714M.obj",
+          "sourceSha256": "50b5ba311d836b57faab4e7456596acb035e33460dff04cb81ec6c1f9c459f3a",
+          "triangleCount": 544
+        },
+        {
+          "fmaId": "FMA50661",
+          "nameEn": "Posteromedial central branch of left posterior cerebral artery",
+          "representationId": "BP9000",
+          "archive": "IS-A",
+          "sourceFile": "FJ1721M.obj",
+          "sourceSha256": "f23f98b640a8083bd61acdcde8dba2bde0336a3ffccf14c5b430fbded26495ec",
+          "triangleCount": 252
+        },
+        {
+          "fmaId": "FMA50640",
+          "nameEn": "Precommunicating part of left posterior cerebral artery",
+          "representationId": "BP7976",
+          "archive": "IS-A",
+          "sourceFile": "FJ1723M.obj",
+          "sourceSha256": "f981678d80c1baabbb5d15900eaf67be19859f46e78c3c157d7ee9ebb6f87629",
+          "triangleCount": 282
+        }
+      ],
+      "triangleCount": 1078,
+      "vertexCount": 631,
+      "bounds": {
+        "min": [
+          -0.0003465180052444339,
+          1.5292799472808838,
+          0.06164480000734329
+        ],
+        "max": [
+          0.024951500818133354,
+          1.5395400524139404,
+          0.09854239970445633
+        ]
+      }
+    },
+    {
+      "id": "CV-061",
+      "nameZh": "大脑后动脉",
+      "region": "头颈",
+      "subgroup": "脑动脉",
+      "side": "右",
+      "aliases": [
+        "右侧大脑后动脉"
+      ],
+      "nameEn": "Right posterior cerebral artery",
+      "description": "显示原始资料的交通前段、交通后段及一条中央支。",
+      "nodeId": "CV-061",
+      "asset": "B-isa-fill-v01-verified-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50641",
+          "nameEn": "Postcommunicating part of right posterior cerebral artery",
+          "representationId": "BP7635",
+          "archive": "IS-A",
+          "sourceFile": "FJ1714.obj",
+          "sourceSha256": "715fec354168aa6e2b7898df1f1fee48f3f7e4b9f1cde7db92e3fabd35c5c790",
+          "triangleCount": 544
+        },
+        {
+          "fmaId": "FMA50660",
+          "nameEn": "Posteromedial central branch of right posterior cerebral artery",
+          "representationId": "BP7640",
+          "archive": "IS-A",
+          "sourceFile": "FJ1721.obj",
+          "sourceSha256": "9356f8cb880597b1a9e3b1fb7877d329e97e1eda0284e93482d17fd39a78b877",
+          "triangleCount": 252
+        },
+        {
+          "fmaId": "FMA50639",
+          "nameEn": "Precommunicating part of right posterior cerebral artery",
+          "representationId": "BP7642",
+          "archive": "IS-A",
+          "sourceFile": "FJ1723.obj",
+          "sourceSha256": "7d211bc933282f3b5f22eb5cec1e9753c5add0de05e79b4c91e3cf908c1d2c7f",
+          "triangleCount": 282
+        }
+      ],
+      "triangleCount": 1078,
+      "vertexCount": 631,
+      "bounds": {
+        "min": [
+          -0.024951500818133354,
+          1.5292799472808838,
+          0.061644699424505234
+        ],
+        "max": [
+          0.0003465180052444339,
+          1.5395400524139404,
+          0.09854239970445633
+        ]
+      }
+    },
+    {
+      "id": "CV-062",
+      "nameZh": "锁骨下动脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧锁骨下动脉"
+      ],
+      "nameEn": "left subclavian artery",
+      "nodeId": "CV-062",
+      "asset": "B-upper-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4694",
+          "nameEn": "left subclavian artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3479.obj",
+          "sourceSha256": "dc83cecf8e78a1c168d4fdef7d33266ffff8d1250bed53326ad6465e27a2f7e2",
+          "triangleCount": 646
+        }
+      ],
+      "triangleCount": 646,
+      "vertexCount": 362,
+      "bounds": {
+        "min": [
+          0.017685700207948685,
+          1.3073099851608276,
+          0.08684779703617096
+        ],
+        "max": [
+          0.08654650300741196,
+          1.3564599752426147,
+          0.10563399642705917
+        ]
+      }
+    },
+    {
+      "id": "CV-063",
+      "nameZh": "锁骨下动脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧锁骨下动脉"
+      ],
+      "nameEn": "right subclavian artery",
+      "nodeId": "CV-063",
+      "asset": "B-upper-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3953",
+          "nameEn": "right subclavian artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3579.obj",
+          "sourceSha256": "dad7c599adc57624f99c3d9789ce7d403b8dab1acc4e992ee930ab81cc49455f",
+          "triangleCount": 452
+        }
+      ],
+      "triangleCount": 452,
+      "vertexCount": 247,
+      "bounds": {
+        "min": [
+          -0.08217599987983704,
+          1.3309400081634521,
+          0.09435459971427917
+        ],
+        "max": [
+          -0.009747290052473545,
+          1.3530299663543701,
+          0.11222100257873535
+        ]
+      }
+    },
+    {
+      "id": "CV-064",
+      "nameZh": "腋动脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧腋动脉"
+      ],
+      "nameEn": "left axillary artery",
+      "nodeId": "CV-064",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22656",
+          "nameEn": "left axillary artery",
+          "archive": "IS-A",
+          "sourceFile": "FJ2216.obj",
+          "sourceSha256": "cfe0af02e616b248b95ca045de47368d9d22a96493487e0be5bbe04d9249fc2b",
+          "triangleCount": 1800
+        }
+      ],
+      "triangleCount": 1800,
+      "vertexCount": 902,
+      "bounds": {
+        "min": [
+          0.07693470269441605,
+          1.2581299543380737,
+          0.08007799834012985
+        ],
+        "max": [
+          0.15145699679851532,
+          1.339840054512024,
+          0.10641500353813171
+        ]
+      }
+    },
+    {
+      "id": "CV-065",
+      "nameZh": "腋动脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧腋动脉"
+      ],
+      "nameEn": "right axillary artery",
+      "nodeId": "CV-065",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22655",
+          "nameEn": "right axillary artery",
+          "archive": "IS-A",
+          "sourceFile": "FJ2268.obj",
+          "sourceSha256": "7b46781b9e78024604e46f2767a26231bc3fa2038403921bb9a16538ec09b2dc",
+          "triangleCount": 1826
+        }
+      ],
+      "triangleCount": 1826,
+      "vertexCount": 915,
+      "bounds": {
+        "min": [
+          -0.15143999457359314,
+          1.2581199407577515,
+          0.08005619794130325
+        ],
+        "max": [
+          -0.07694149762392044,
+          1.339840054512024,
+          0.10642500221729279
+        ]
+      }
+    },
+    {
+      "id": "CV-066",
+      "nameZh": "肱动脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧肱动脉"
+      ],
+      "nameEn": "left brachial artery",
+      "nodeId": "CV-066",
+      "asset": "B-upper-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22692",
+          "nameEn": "left brachial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2219.obj",
+          "sourceSha256": "49a3285c6b2e971d7ef38d068963151176e262c9ab12db70588c0b5838ce430a",
+          "triangleCount": 3470
+        }
+      ],
+      "triangleCount": 3470,
+      "vertexCount": 1737,
+      "bounds": {
+        "min": [
+          0.14304299652576447,
+          1.0205999612808228,
+          0.0723474994301796
+        ],
+        "max": [
+          0.21745100617408752,
+          1.2743500471115112,
+          0.08896780014038086
+        ]
+      }
+    },
+    {
+      "id": "CV-067",
+      "nameZh": "肱动脉",
+      "nameEn": "Right brachial artery",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧肱动脉"
+      ],
+      "nodeId": "CV-067",
+      "asset": "right-arm-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22691",
+          "nameEn": "Right brachial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2271.obj",
+          "sourceSha256": "965d24bd9df96fb7a9218fcbb59b414514e1086d61554ceb91c5e080794bc8c5",
+          "triangleCount": 3112
+        }
+      ],
+      "triangleCount": 3112,
+      "vertexCount": 1558,
+      "bounds": {
+        "min": [
+          -0.2174690067768097,
+          1.0205899477005005,
+          0.07234690338373184
+        ],
+        "max": [
+          -0.14303800463676453,
+          1.2743500471115112,
+          0.08897159993648529
+        ]
+      }
+    },
+    {
+      "id": "CV-068",
+      "nameZh": "桡动脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧桡动脉"
+      ],
+      "nameEn": "left radial artery",
+      "nodeId": "CV-068",
+      "asset": "B-upper-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22734",
+          "nameEn": "left radial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2242.obj",
+          "sourceSha256": "60bf12f525394b6264e46599751145cb692c6b30e6cef2f86658afefe07e1a29",
+          "triangleCount": 7764
+        }
+      ],
+      "triangleCount": 7764,
+      "vertexCount": 3884,
+      "bounds": {
+        "min": [
+          0.21361100673675537,
+          0.7911859750747681,
+          0.08315099775791168
+        ],
+        "max": [
+          0.27950701117515564,
+          1.0244499444961548,
+          0.127127006649971
+        ]
+      }
+    },
+    {
+      "id": "CV-069",
+      "nameZh": "桡动脉",
+      "nameEn": "Right radial artery",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧桡动脉"
+      ],
+      "nodeId": "CV-069",
+      "asset": "right-arm-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22733",
+          "nameEn": "Right radial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2294.obj",
+          "sourceSha256": "1a405fbeb9285974dbcf39aac6452a9d8ce81e256f975003fcc02bfa0f6c8ed9",
+          "triangleCount": 7472
+        }
+      ],
+      "triangleCount": 7472,
+      "vertexCount": 3738,
+      "bounds": {
+        "min": [
+          -0.27951300144195557,
+          0.7911819815635681,
+          0.08315149694681168
+        ],
+        "max": [
+          -0.21361100673675537,
+          1.0244499444961548,
+          0.12712299823760986
+        ]
+      }
+    },
+    {
+      "id": "CV-070",
+      "nameZh": "尺动脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧尺动脉"
+      ],
+      "nameEn": "left ulnar artery",
+      "nodeId": "CV-070",
+      "asset": "B-upper-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22798",
+          "nameEn": "left ulnar artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2258.obj",
+          "sourceSha256": "b61f6cf48e50e8136b80976fbb7cf8a05338ae54638145281ceb8db16ceaa1bf",
+          "triangleCount": 7114
+        }
+      ],
+      "triangleCount": 7114,
+      "vertexCount": 3562,
+      "bounds": {
+        "min": [
+          0.21105100214481354,
+          0.7946839928627014,
+          0.07698369771242142
+        ],
+        "max": [
+          0.24371999502182007,
+          1.0244499444961548,
+          0.131072998046875
+        ]
+      }
+    },
+    {
+      "id": "CV-071",
+      "nameZh": "尺动脉",
+      "nameEn": "Right ulnar artery",
+      "region": "肩带与上肢",
+      "subgroup": "上肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧尺动脉"
+      ],
+      "nodeId": "CV-071",
+      "asset": "right-arm-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA22797",
+          "nameEn": "Right ulnar artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2310.obj",
+          "sourceSha256": "5f483fb5605910de9f5c8c50de2785e58f2bccf07c94cfce4f75a0f299e14272",
+          "triangleCount": 6876
+        }
+      ],
+      "triangleCount": 6876,
+      "vertexCount": 3440,
+      "bounds": {
+        "min": [
+          -0.2437260001897812,
+          0.7946789860725403,
+          0.07698559761047363
+        ],
+        "max": [
+          -0.21104900538921356,
+          1.0244499444961548,
+          0.131073996424675
+        ]
+      }
+    },
+    {
+      "id": "CV-072",
+      "nameZh": "腹腔干",
+      "region": "胸腹与盆底",
+      "subgroup": "腹部内脏动脉",
+      "side": "正中",
+      "nameEn": "celiac trunk",
+      "nodeId": "CV-072",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14812",
+          "nameEn": "celiac trunk",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3421.obj",
+          "sourceSha256": "c0384d325ee7ad0857d112d9bfc0f098e908b215ebfd86ba72cd435a8f675980",
+          "triangleCount": 238
+        }
+      ],
+      "triangleCount": 238,
+      "vertexCount": 133,
+      "bounds": {
+        "min": [
+          0.001104069990105927,
+          1.0776499509811401,
+          0.10759399831295013
+        ],
+        "max": [
+          0.012240299955010414,
+          1.0898300409317017,
+          0.13078700006008148
+        ]
+      }
+    },
+    {
+      "id": "CV-073",
+      "nameZh": "肠系膜上动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "腹部内脏动脉",
+      "side": "正中",
+      "nameEn": "superior mesenteric artery",
+      "nodeId": "CV-073",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14749",
+          "nameEn": "superior mesenteric artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1928.obj",
+          "sourceSha256": "7bd8cf3f53c6115855b35ac00d62b6d96a137d376ca9a497dfd9ebf24a701e89",
+          "triangleCount": 1088
+        },
+        {
+          "fmaId": "FMA14749",
+          "nameEn": "superior mesenteric artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2011.obj",
+          "sourceSha256": "d454b32e0ee22c520c8e83d3c84249275a32f8288ece356b07d7526098aa3c1d",
+          "triangleCount": 958
+        }
+      ],
+      "triangleCount": 2046,
+      "vertexCount": 1163,
+      "bounds": {
+        "min": [
+          -0.06094620004296303,
+          0.9094560146331787,
+          0.11211899667978287
+        ],
+        "max": [
+          0.008399049751460552,
+          1.0546599626541138,
+          0.15136399865150452
+        ]
+      }
+    },
+    {
+      "id": "CV-074",
+      "nameZh": "脾动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "腹部内脏动脉 / 腹腔干",
+      "side": "不分侧",
+      "nameEn": "splenic artery",
+      "nodeId": "CV-074",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14773",
+          "nameEn": "splenic artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2562.obj",
+          "sourceSha256": "6cd40eb3eed2724b18f01f376e5db0e77fb08270fe1e56cc3492838138120601",
+          "triangleCount": 1674
+        },
+        {
+          "fmaId": "FMA14773",
+          "nameEn": "splenic artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3420.obj",
+          "sourceSha256": "65bbdf384c1d55b4cb55037e0a81f8cf9f8a5e1042bf67d1436a51702d74f2eb",
+          "triangleCount": 440
+        },
+        {
+          "fmaId": "FMA14773",
+          "nameEn": "splenic artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3544.obj",
+          "sourceSha256": "a6585936be13b4a80d3bc34bfbb80f948a36e366223cfb49796f7b59722fd198",
+          "triangleCount": 2588
+        },
+        {
+          "fmaId": "FMA14773",
+          "nameEn": "splenic artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3640.obj",
+          "sourceSha256": "3500f6ecee18619f3041649658bc14a1ad28056efae7ccc1716894bfcaf4bf22",
+          "triangleCount": 1742
+        }
+      ],
+      "triangleCount": 6444,
+      "vertexCount": 5425,
+      "bounds": {
+        "min": [
+          0.001940830028615892,
+          1.0595899820327759,
+          0.08041810244321823
+        ],
+        "max": [
+          0.10045599937438965,
+          1.0945700407028198,
+          0.137581005692482
+        ]
+      }
+    },
+    {
+      "id": "CV-075",
+      "nameZh": "肾动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "腹部内脏动脉",
+      "side": "左",
+      "aliases": [
+        "左侧肾动脉"
+      ],
+      "nameEn": "left renal artery",
+      "nodeId": "CV-075",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14753",
+          "nameEn": "left renal artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2046.obj",
+          "sourceSha256": "40d442a808a7ae9fb727a7c8d494a1afef8b407e93ecdac142bc224ae803440c",
+          "triangleCount": 288
+        }
+      ],
+      "triangleCount": 288,
+      "vertexCount": 166,
+      "bounds": {
+        "min": [
+          0.003650899976491928,
+          1.0365500450134277,
+          0.09676200151443481
+        ],
+        "max": [
+          0.039461199194192886,
+          1.0497499704360962,
+          0.12030699849128723
+        ]
+      }
+    },
+    {
+      "id": "CV-076",
+      "nameZh": "肾动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "腹部内脏动脉",
+      "side": "右",
+      "aliases": [
+        "右侧肾动脉"
+      ],
+      "nameEn": "right renal artery",
+      "nodeId": "CV-076",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14752",
+          "nameEn": "right renal artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2038.obj",
+          "sourceSha256": "31fabe27d8dda3a22d05ada3b3232aa02b527cfea54f08363be6a385aa2da7f5",
+          "triangleCount": 206
+        }
+      ],
+      "triangleCount": 206,
+      "vertexCount": 124,
+      "bounds": {
+        "min": [
+          -0.0423441007733345,
+          1.0251799821853638,
+          0.09725839644670486
+        ],
+        "max": [
+          0.01271129958331585,
+          1.0487200021743774,
+          0.11956100165843964
+        ]
+      }
+    },
+    {
+      "id": "CV-077",
+      "nameZh": "髂总动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧髂总动脉"
+      ],
+      "nameEn": "left common iliac artery",
+      "nodeId": "CV-077",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14766",
+          "nameEn": "left common iliac artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3464.obj",
+          "sourceSha256": "0da11a8a0ba31be3383d35d8bda47955ee4a195640eb882c215e6887adf4f8eb",
+          "triangleCount": 248
+        }
+      ],
+      "triangleCount": 248,
+      "vertexCount": 128,
+      "bounds": {
+        "min": [
+          0.0009080470190383494,
+          0.9017329812049866,
+          0.09063500165939331
+        ],
+        "max": [
+          0.03598430007696152,
+          0.9646350145339966,
+          0.12972000241279602
+        ]
+      }
+    },
+    {
+      "id": "CV-078",
+      "nameZh": "髂总动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧髂总动脉"
+      ],
+      "nameEn": "right common iliac artery",
+      "nodeId": "CV-078",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14765",
+          "nameEn": "right common iliac artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3565.obj",
+          "sourceSha256": "be3e939a0943bc9424d7958c5c99826f06f558e75e09c3dcf10cc5f725fa6833",
+          "triangleCount": 220
+        }
+      ],
+      "triangleCount": 220,
+      "vertexCount": 117,
+      "bounds": {
+        "min": [
+          -0.03750289976596832,
+          0.9034619927406311,
+          0.10504399985074997
+        ],
+        "max": [
+          0.010176699608564377,
+          0.9646649956703186,
+          0.13006600737571716
+        ]
+      }
+    },
+    {
+      "id": "CV-079",
+      "nameZh": "髂内动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧髂内动脉"
+      ],
+      "nameEn": "left internal iliac artery",
+      "nodeId": "CV-079",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA18810",
+          "nameEn": "left internal iliac artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3468.obj",
+          "sourceSha256": "633cdf9d9fc25f6905d2ec95d51a4ae1027a35f3a1bfabfbeb9ae819033fdfec",
+          "triangleCount": 270
+        }
+      ],
+      "triangleCount": 270,
+      "vertexCount": 194,
+      "bounds": {
+        "min": [
+          0.022271500900387764,
+          0.845337986946106,
+          0.011719799600541592
+        ],
+        "max": [
+          0.03353879973292351,
+          0.9098659753799438,
+          0.10145200043916702
+        ]
+      }
+    },
+    {
+      "id": "CV-080",
+      "nameZh": "髂内动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧髂内动脉"
+      ],
+      "nameEn": "right internal iliac artery",
+      "nodeId": "CV-080",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA18809",
+          "nameEn": "right internal iliac artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3569.obj",
+          "sourceSha256": "c201bd0bd6795571b6545daaa9b2ef2d0c839acd65f63d76631eccc79e387204",
+          "triangleCount": 276
+        }
+      ],
+      "triangleCount": 276,
+      "vertexCount": 201,
+      "bounds": {
+        "min": [
+          -0.03603069856762886,
+          0.8503649830818176,
+          0.027452200651168823
+        ],
+        "max": [
+          -0.02723490074276924,
+          0.9107660055160522,
+          0.11246699839830399
+        ]
+      }
+    },
+    {
+      "id": "CV-081",
+      "nameZh": "髂外动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧髂外动脉"
+      ],
+      "nameEn": "left external iliac artery",
+      "nodeId": "CV-081",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA18807",
+          "nameEn": "left external iliac artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3466.obj",
+          "sourceSha256": "ad17663210cffbfc00a0e88674c77a4e5d88450e78a7c9cea8f7875ce26e349a",
+          "triangleCount": 462
+        }
+      ],
+      "triangleCount": 462,
+      "vertexCount": 236,
+      "bounds": {
+        "min": [
+          0.025536399334669113,
+          0.809831976890564,
+          0.07813630253076553
+        ],
+        "max": [
+          0.06544149667024612,
+          0.912335991859436,
+          0.15294399857521057
+        ]
+      }
+    },
+    {
+      "id": "CV-082",
+      "nameZh": "髂外动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧髂外动脉"
+      ],
+      "nameEn": "right external iliac artery",
+      "nodeId": "CV-082",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA18806",
+          "nameEn": "right external iliac artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3567.obj",
+          "sourceSha256": "9decfe5cd87ac2347beac07245d1ba48f8a8a9db364542216e7f803d3d3c0f1c",
+          "triangleCount": 396
+        }
+      ],
+      "triangleCount": 396,
+      "vertexCount": 214,
+      "bounds": {
+        "min": [
+          -0.06128700077533722,
+          0.803613007068634,
+          0.07779709994792938
+        ],
+        "max": [
+          -0.027458300814032555,
+          0.9135400056838989,
+          0.14449800550937653
+        ]
+      }
+    },
+    {
+      "id": "CV-083",
+      "nameZh": "股动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧股动脉"
+      ],
+      "nameEn": "left femoral artery",
+      "nodeId": "CV-083",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA70250",
+          "nameEn": "left femoral artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2074.obj",
+          "sourceSha256": "7a161e02dbdd86008fd5c715ff583b900f111d1822c35666326eac8fa83446db",
+          "triangleCount": 740
+        }
+      ],
+      "triangleCount": 740,
+      "vertexCount": 373,
+      "bounds": {
+        "min": [
+          0.037866901606321335,
+          0.4704259932041168,
+          0.08540800213813782
+        ],
+        "max": [
+          0.06591030210256577,
+          0.830407977104187,
+          0.14302100241184235
+        ]
+      }
+    },
+    {
+      "id": "CV-084",
+      "nameZh": "股动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧股动脉"
+      ],
+      "nameEn": "right femoral artery",
+      "nodeId": "CV-084",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA70249",
+          "nameEn": "right femoral artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2143.obj",
+          "sourceSha256": "f27b2193908ee49f540f00eecfb4398b2e3fafb8ca3cfd68c3ba95a15ce58f78",
+          "triangleCount": 752
+        }
+      ],
+      "triangleCount": 752,
+      "vertexCount": 380,
+      "bounds": {
+        "min": [
+          -0.0661688968539238,
+          0.47042199969291687,
+          0.08549220114946365
+        ],
+        "max": [
+          -0.037722498178482056,
+          0.8302509784698486,
+          0.1429540067911148
+        ]
+      }
+    },
+    {
+      "id": "CV-085",
+      "nameZh": "腘动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧腘动脉"
+      ],
+      "nameEn": "left popliteal artery",
+      "nodeId": "CV-085",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA77381",
+          "nameEn": "left popliteal artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2086.obj",
+          "sourceSha256": "0cd6ac43a1a10ed0d78183b9bd09230cff9a99644b08fc7957c4272407e99c2d",
+          "triangleCount": 16732
+        }
+      ],
+      "triangleCount": 16732,
+      "vertexCount": 8368,
+      "bounds": {
+        "min": [
+          0.05585800111293793,
+          0.2832750082015991,
+          0.05269689857959747
+        ],
+        "max": [
+          0.09584210067987442,
+          0.48077499866485596,
+          0.09578529745340347
+        ]
+      }
+    },
+    {
+      "id": "CV-086",
+      "nameZh": "腘动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧腘动脉"
+      ],
+      "nameEn": "right popliteal artery",
+      "nodeId": "CV-086",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA77380",
+          "nameEn": "right popliteal artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2170.obj",
+          "sourceSha256": "9d77725f88773956c32478bc057bc66cc11357cdbe52e5d264b97fa5c3124d22",
+          "triangleCount": 16778
+        }
+      ],
+      "triangleCount": 16778,
+      "vertexCount": 8391,
+      "bounds": {
+        "min": [
+          -0.09584180265665054,
+          0.2832750082015991,
+          0.05269540101289749
+        ],
+        "max": [
+          -0.05585639923810959,
+          0.4807780086994171,
+          0.09578710049390793
+        ]
+      }
+    },
+    {
+      "id": "CV-087",
+      "nameZh": "胫前动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧胫前动脉"
+      ],
+      "nameEn": "left anterior tibial artery",
+      "nodeId": "CV-087",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA43897",
+          "nameEn": "left anterior tibial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2065.obj",
+          "sourceSha256": "5c4fbc4b78e64bb0627d33e024f3f9b8c1b0075c02ee0b6a9572c7494b33ee2e",
+          "triangleCount": 17412
+        }
+      ],
+      "triangleCount": 17412,
+      "vertexCount": 8708,
+      "bounds": {
+        "min": [
+          0.0681333988904953,
+          0.004321449901908636,
+          0.07010850310325623
+        ],
+        "max": [
+          0.10555599629878998,
+          0.3218199908733368,
+          0.0981047973036766
+        ]
+      }
+    },
+    {
+      "id": "CV-088",
+      "nameZh": "胫前动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧胫前动脉"
+      ],
+      "nameEn": "right anterior tibial artery",
+      "nodeId": "CV-088",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA43896",
+          "nameEn": "right anterior tibial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2130.obj",
+          "sourceSha256": "ee4ce8cc3dde816e5ab5a483fe83d3a4fb7866358ecf56ca2256363b0d9df046",
+          "triangleCount": 17334
+        }
+      ],
+      "triangleCount": 17334,
+      "vertexCount": 8669,
+      "bounds": {
+        "min": [
+          -0.10555499792098999,
+          0.004319109953939915,
+          0.07010579854249954
+        ],
+        "max": [
+          -0.06813819706439972,
+          0.321821004152298,
+          0.09810660034418106
+        ]
+      }
+    },
+    {
+      "id": "CV-089",
+      "nameZh": "胫后动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧胫后动脉"
+      ],
+      "nameEn": "left posterior tibial artery",
+      "nodeId": "CV-089",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA43899",
+          "nameEn": "left posterior tibial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2087.obj",
+          "sourceSha256": "fe3af38238cbfbbb8b61163b92d1cc1c5cc3e6ec235e4a4ea6135e83012a61b4",
+          "triangleCount": 13218
+        }
+      ],
+      "triangleCount": 13218,
+      "vertexCount": 6658,
+      "bounds": {
+        "min": [
+          0.04447479918599129,
+          -0.04134019836783409,
+          0.0503493994474411
+        ],
+        "max": [
+          0.09113139659166336,
+          0.28976500034332275,
+          0.08676949888467789
+        ]
+      }
+    },
+    {
+      "id": "CV-090",
+      "nameZh": "胫后动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧胫后动脉"
+      ],
+      "nameEn": "right posterior tibial artery",
+      "nodeId": "CV-090",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA43898",
+          "nameEn": "right posterior tibial artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2172.obj",
+          "sourceSha256": "75f4eca4c54904a3527176a3170a46651a037359ecdfdb278c4732544f25df70",
+          "triangleCount": 13130
+        }
+      ],
+      "triangleCount": 13130,
+      "vertexCount": 6601,
+      "bounds": {
+        "min": [
+          -0.09113270044326782,
+          -0.041331298649311066,
+          0.050347499549388885
+        ],
+        "max": [
+          -0.0444784015417099,
+          0.28976601362228394,
+          0.08677519857883453
+        ]
+      }
+    },
+    {
+      "id": "CV-091",
+      "nameZh": "足背动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "左",
+      "aliases": [
+        "左侧足背动脉"
+      ],
+      "nameEn": "left dorsalis pedis artery",
+      "nodeId": "CV-091",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA43917",
+          "nameEn": "left dorsalis pedis artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2073.obj",
+          "sourceSha256": "f714a6378216d05c261de80a7cc709fcb8f148391206fe51c295064bf6a4433d",
+          "triangleCount": 1148
+        }
+      ],
+      "triangleCount": 1148,
+      "vertexCount": 576,
+      "bounds": {
+        "min": [
+          0.06779540330171585,
+          -0.023943400010466576,
+          0.08831550180912018
+        ],
+        "max": [
+          0.09185370057821274,
+          0.007971789687871933,
+          0.14847199618816376
+        ]
+      }
+    },
+    {
+      "id": "CV-092",
+      "nameZh": "足背动脉",
+      "region": "盆带与下肢",
+      "subgroup": "盆部与下肢动脉",
+      "side": "右",
+      "aliases": [
+        "右侧足背动脉"
+      ],
+      "nameEn": "right dorsalis pedis artery",
+      "nodeId": "CV-092",
+      "asset": "B-abdominopelvic-lower-limb-arteries-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA43916",
+          "nameEn": "right dorsalis pedis artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2055.obj",
+          "sourceSha256": "ddf942b43f285f978f9a42f19a59d9cd17e2267a7b28b456f2786ef64d693dae",
+          "triangleCount": 1102
+        }
+      ],
+      "triangleCount": 1102,
+      "vertexCount": 553,
+      "bounds": {
+        "min": [
+          -0.09188739955425262,
+          -0.023951200768351555,
+          0.08831170201301575
+        ],
+        "max": [
+          -0.06778369843959808,
+          0.00797548983246088,
+          0.14848099648952484
+        ]
+      }
+    },
+    {
+      "id": "CV-093",
+      "nameZh": "肺动脉干",
+      "region": "胸腹与盆底",
+      "subgroup": "肺动脉",
+      "side": "不分侧",
+      "nameEn": "pulmonary trunk",
+      "nodeId": "CV-093",
+      "asset": "B-thoracic-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA8612",
+          "nameEn": "pulmonary trunk",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2966.obj",
+          "sourceSha256": "fd73ea03c13cb244c61e4a6c7554091ddc18d647e51d023047a3b4c9a21258c8",
+          "triangleCount": 1302
+        }
+      ],
+      "triangleCount": 1302,
+      "vertexCount": 871,
+      "bounds": {
+        "min": [
+          0.011274700053036213,
+          1.256500005722046,
+          0.11651600152254105
+        ],
+        "max": [
+          0.04207500070333481,
+          1.2936099767684937,
+          0.15886400640010834
+        ]
+      }
+    },
+    {
+      "id": "CV-094",
+      "nameZh": "肺动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "肺动脉 / 肺动脉干分支",
+      "side": "左",
+      "aliases": [
+        "左侧肺动脉"
+      ],
+      "nameEn": "left pulmonary artery",
+      "nodeId": "CV-094",
+      "asset": "B-thoracic-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50873",
+          "nameEn": "left pulmonary artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2924.obj",
+          "sourceSha256": "616aef92f6ebf2c5d83c95dc61cc0ceadca068e477aeca6c0351655ea4d384c4",
+          "triangleCount": 5450
+        }
+      ],
+      "triangleCount": 5450,
+      "vertexCount": 2727,
+      "bounds": {
+        "min": [
+          0.014751500450074673,
+          1.2262099981307983,
+          0.058049898594617844
+        ],
+        "max": [
+          0.07908400148153305,
+          1.2940499782562256,
+          0.1365949958562851
+        ]
+      }
+    },
+    {
+      "id": "CV-095",
+      "nameZh": "肺动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "肺动脉 / 肺动脉干分支",
+      "side": "右",
+      "aliases": [
+        "右侧肺动脉"
+      ],
+      "nameEn": "right pulmonary artery",
+      "nodeId": "CV-095",
+      "asset": "B-thoracic-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50872",
+          "nameEn": "right pulmonary artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3019.obj",
+          "sourceSha256": "1245717db1230b3c41a6291628eb49d6a3de977fed8a53af4babb630c84af7de",
+          "triangleCount": 678
+        }
+      ],
+      "triangleCount": 678,
+      "vertexCount": 341,
+      "bounds": {
+        "min": [
+          -0.05894549936056137,
+          1.2244000434875488,
+          0.0629647970199585
+        ],
+        "max": [
+          0.03693800047039986,
+          1.294010043144226,
+          0.13120000064373016
+        ]
+      }
+    },
+    {
+      "id": "CV-096",
+      "nameZh": "冠状动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "冠状动脉",
+      "side": "左",
+      "aliases": [
+        "左侧冠状动脉"
+      ],
+      "nameEn": "Trunk of left coronary artery",
+      "description": "显示左冠状动脉主干。",
+      "nodeId": "CV-096",
+      "asset": "B-isa-fill-v01-verified-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3855",
+          "nameEn": "Trunk of left coronary artery",
+          "representationId": "BP8961",
+          "archive": "IS-A",
+          "sourceFile": "FJ2737.obj",
+          "sourceSha256": "5a234ea51771ba2727c1aa1b4791c582c0e5925b613e2ddcb658c5d93eceb430",
+          "triangleCount": 204
+        }
+      ],
+      "triangleCount": 204,
+      "vertexCount": 121,
+      "bounds": {
+        "min": [
+          0.02338930033147335,
+          1.2539499998092651,
+          0.1173039972782135
+        ],
+        "max": [
+          0.034405000507831573,
+          1.2608200311660767,
+          0.12342499941587448
+        ]
+      }
+    },
+    {
+      "id": "CV-097",
+      "nameZh": "冠状动脉",
+      "region": "胸腹与盆底",
+      "subgroup": "冠状动脉",
+      "side": "右",
+      "aliases": [
+        "右侧冠状动脉"
+      ],
+      "nameEn": "Trunk of right coronary artery",
+      "description": "显示右冠状动脉主路径。",
+      "nodeId": "CV-097",
+      "asset": "B-isa-fill-v01-verified-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3802",
+          "nameEn": "Trunk of right coronary artery",
+          "representationId": "BP8221",
+          "archive": "IS-A",
+          "sourceFile": "FJ2723.obj",
+          "sourceSha256": "6ff9dff5d644f4d2eef84d529d51567a3900cafdb6adce31b1115f765b5b2fa1",
+          "triangleCount": 4502
+        }
+      ],
+      "triangleCount": 4502,
+      "vertexCount": 2255,
+      "bounds": {
+        "min": [
+          -0.02174760028719902,
+          1.187940001487732,
+          0.09330420196056366
+        ],
+        "max": [
+          0.020738499239087105,
+          1.2610700130462646,
+          0.1624940037727356
+        ]
+      }
+    },
+    {
+      "id": "CV-098",
+      "nameZh": "前室间支",
+      "region": "胸腹与盆底",
+      "subgroup": "冠状动脉 / 左冠状动脉",
+      "side": "左",
+      "aliases": [
+        "左侧前室间支"
+      ],
+      "nameEn": "Trunk of anterior interventricular branch of left coronary artery",
+      "description": "显示左冠状动脉前室间支的主干。",
+      "nodeId": "CV-098",
+      "asset": "B-isa-fill-v01-verified-arteries.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA74912",
+          "nameEn": "Trunk of anterior interventricular branch of left coronary artery",
+          "representationId": "BP8970",
+          "archive": "IS-A",
+          "sourceFile": "FJ2631.obj",
+          "sourceSha256": "09704319335538eb42ae33a0c4d364c5bad838a3aa24214527440130b54b1070",
+          "triangleCount": 3032
+        }
+      ],
+      "triangleCount": 3032,
+      "vertexCount": 1549,
+      "bounds": {
+        "min": [
+          0.033292800188064575,
+          1.1795400381088257,
+          0.12007299810647964
+        ],
+        "max": [
+          0.06384129822254181,
+          1.2576199769973755,
+          0.1680079996585846
+        ]
+      }
+    },
+    {
+      "id": "CV-099",
+      "nameZh": "旋支",
+      "region": "胸腹与盆底",
+      "subgroup": "冠状动脉 / 左冠状动脉",
+      "side": "左",
+      "aliases": [
+        "左侧旋支"
+      ],
+      "nameEn": "circumflex branch of left coronary artery",
+      "nodeId": "CV-099",
+      "asset": "B-thoracic-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA3895",
+          "nameEn": "circumflex branch of left coronary artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2649.obj",
+          "sourceSha256": "5f30cdd9bb189a65e54b11f65ea69b5c7812af6002a13c8f3b108af40e8fef54",
+          "triangleCount": 1380
+        },
+        {
+          "fmaId": "FMA3895",
+          "nameEn": "circumflex branch of left coronary artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2650.obj",
+          "sourceSha256": "6daad84d26a92a3212a71f3137b6e5d6416723c88bea6163a58548fb62e6a96d",
+          "triangleCount": 396
+        },
+        {
+          "fmaId": "FMA3895",
+          "nameEn": "circumflex branch of left coronary artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2651.obj",
+          "sourceSha256": "d4fbb46e660b4cb63ae6bd7c42d0000b6bbbbbf909a05087ca6ef9165313d675",
+          "triangleCount": 510
+        },
+        {
+          "fmaId": "FMA3895",
+          "nameEn": "circumflex branch of left coronary artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2652.obj",
+          "sourceSha256": "fb54181caa4a3e70870e41f830597cd20b533ff245300f13da0b17a579933fda",
+          "triangleCount": 308
+        },
+        {
+          "fmaId": "FMA3895",
+          "nameEn": "circumflex branch of left coronary artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2653.obj",
+          "sourceSha256": "6dea1513bde40cc387f15dfb269e4994ba53db30e73a49601cd4a4b88113995a",
+          "triangleCount": 252
+        },
+        {
+          "fmaId": "FMA3895",
+          "nameEn": "circumflex branch of left coronary artery",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2654.obj",
+          "sourceSha256": "d0a983ea6d3f5faab38ab0b064135d61141062a10c9c169d48f0ba8150ee967e",
+          "triangleCount": 172
+        }
+      ],
+      "triangleCount": 3018,
+      "vertexCount": 2025,
+      "bounds": {
+        "min": [
+          0.03435530140995979,
+          1.1878199577331543,
+          0.08698049932718277
+        ],
+        "max": [
+          0.07683110237121582,
+          1.256309986114502,
+          0.1428450047969818
+        ]
+      }
+    },
+    {
+      "id": "CV-100",
+      "nameZh": "上腔静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "腔静脉",
+      "side": "不分侧",
+      "nameEn": "superior vena cava",
+      "nodeId": "CV-100",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4720",
+          "nameEn": "superior vena cava",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3645.obj",
+          "sourceSha256": "a89831666b6671c465207bf6db8c7148fcdd7d6398bde5e5855d55a92eb2d431",
+          "triangleCount": 598
+        }
+      ],
+      "triangleCount": 598,
+      "vertexCount": 318,
+      "bounds": {
+        "min": [
+          -0.026634899899363518,
+          1.2748099565505981,
+          0.10358700156211853
+        ],
+        "max": [
+          -0.004109430126845837,
+          1.3098100423812866,
+          0.1272760033607483
+        ]
+      }
+    },
+    {
+      "id": "CV-101",
+      "nameZh": "下腔静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "腔静脉",
+      "side": "不分侧",
+      "nameEn": "inferior vena cava",
+      "nodeId": "CV-101",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA10951",
+          "nameEn": "inferior vena cava",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3441.obj",
+          "sourceSha256": "f7a6af9fdc09518cb90e48f4de3d93db0758f9c15e590683722176e8dc6c0e82",
+          "triangleCount": 1410
+        },
+        {
+          "fmaId": "FMA10951",
+          "nameEn": "inferior vena cava",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3659.obj",
+          "sourceSha256": "3e1b665aad3b572c1f9e22e336028277b4db39fe97160cfaf7a77abb719d870b",
+          "triangleCount": 1670
+        }
+      ],
+      "triangleCount": 3080,
+      "vertexCount": 1761,
+      "bounds": {
+        "min": [
+          -0.026825599372386932,
+          0.9508919715881348,
+          0.10355199873447418
+        ],
+        "max": [
+          -0.0020584999583661556,
+          1.1905299425125122,
+          0.1287900060415268
+        ]
+      }
+    },
+    {
+      "id": "CV-102",
+      "nameZh": "颈内静脉",
+      "region": "头颈",
+      "subgroup": "头颈与胸部静脉",
+      "side": "左",
+      "aliases": [
+        "左侧颈内静脉"
+      ],
+      "nameEn": "left internal jugular vein",
+      "nodeId": "CV-102",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4762",
+          "nameEn": "left internal jugular vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ3485.obj",
+          "sourceSha256": "9f8120a4c37d46c33b3ad2905f3fe075b28f62974e0d29b3260615554ed55cbb",
+          "triangleCount": 280
+        }
+      ],
+      "triangleCount": 280,
+      "vertexCount": 158,
+      "bounds": {
+        "min": [
+          0.018107499927282333,
+          1.3374099731445312,
+          0.11170099675655365
+        ],
+        "max": [
+          0.030905399471521378,
+          1.380429983139038,
+          0.12211400270462036
+        ]
+      }
+    },
+    {
+      "id": "CV-103",
+      "nameZh": "颈内静脉",
+      "region": "头颈",
+      "subgroup": "头颈与胸部静脉",
+      "side": "右",
+      "aliases": [
+        "右侧颈内静脉"
+      ],
+      "nameEn": "right internal jugular vein",
+      "nodeId": "CV-103",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4754",
+          "nameEn": "right internal jugular vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3585.obj",
+          "sourceSha256": "df3dfdb767eff6665820c370fad398cc65703edd8b66330b021e98d436a06411",
+          "triangleCount": 226
+        }
+      ],
+      "triangleCount": 226,
+      "vertexCount": 153,
+      "bounds": {
+        "min": [
+          -0.031139999628067017,
+          1.3404799699783325,
+          0.11288700252771378
+        ],
+        "max": [
+          -0.021712100133299828,
+          1.3817399740219116,
+          0.12207499891519547
+        ]
+      }
+    },
+    {
+      "id": "CV-104",
+      "nameZh": "头臂静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "头颈与胸部静脉",
+      "side": "左",
+      "aliases": [
+        "左侧头臂静脉"
+      ],
+      "nameEn": "left brachiocephalic vein",
+      "nodeId": "CV-104",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4761",
+          "nameEn": "left brachiocephalic vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3482.obj",
+          "sourceSha256": "8bed02b87758f8244120621ba772d7a126b4f60e509407414fb14c4a2c78b625",
+          "triangleCount": 748
+        }
+      ],
+      "triangleCount": 748,
+      "vertexCount": 377,
+      "bounds": {
+        "min": [
+          -0.023789700120687485,
+          1.2958799600601196,
+          0.11054299771785736
+        ],
+        "max": [
+          0.028006799519062042,
+          1.3479900360107422,
+          0.13235700130462646
+        ]
+      }
+    },
+    {
+      "id": "CV-105",
+      "nameZh": "头臂静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "头颈与胸部静脉",
+      "side": "右",
+      "aliases": [
+        "右侧头臂静脉"
+      ],
+      "nameEn": "right brachiocephalic vein",
+      "nodeId": "CV-105",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4751",
+          "nameEn": "right brachiocephalic vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3583.obj",
+          "sourceSha256": "12f65fd0c55f57b27db211a409482ee9318d4e30b733461cb99c4c12405abc17",
+          "triangleCount": 546
+        }
+      ],
+      "triangleCount": 546,
+      "vertexCount": 275,
+      "bounds": {
+        "min": [
+          -0.031965501606464386,
+          1.2980200052261353,
+          0.10937699675559998
+        ],
+        "max": [
+          -0.01029600016772747,
+          1.3498599529266357,
+          0.13127100467681885
+        ]
+      }
+    },
+    {
+      "id": "CV-106",
+      "nameZh": "锁骨下静脉",
+      "region": "肩带与上肢",
+      "subgroup": "头颈与胸部静脉",
+      "side": "左",
+      "aliases": [
+        "左侧锁骨下静脉"
+      ],
+      "nameEn": "left subclavian vein",
+      "nodeId": "CV-106",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4763",
+          "nameEn": "left subclavian vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ3486.obj",
+          "sourceSha256": "fdc7f1aaa7b03862dbe6743f8f15d81b81f9a464429c63d11b748826132f6525",
+          "triangleCount": 434
+        }
+      ],
+      "triangleCount": 434,
+      "vertexCount": 271,
+      "bounds": {
+        "min": [
+          0.019380800426006317,
+          1.3251899480819702,
+          0.10544200241565704
+        ],
+        "max": [
+          0.09425780177116394,
+          1.353469967842102,
+          0.12107600271701813
+        ]
+      }
+    },
+    {
+      "id": "CV-107",
+      "nameZh": "锁骨下静脉",
+      "region": "肩带与上肢",
+      "subgroup": "头颈与胸部静脉",
+      "side": "右",
+      "aliases": [
+        "右侧锁骨下静脉"
+      ],
+      "nameEn": "right subclavian vein",
+      "nodeId": "CV-107",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4755",
+          "nameEn": "right subclavian vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3587.obj",
+          "sourceSha256": "7af7d348bb866f345a23a94df85bac98e3deeddf31fa55b07f6729c3e957b617",
+          "triangleCount": 368
+        }
+      ],
+      "triangleCount": 368,
+      "vertexCount": 209,
+      "bounds": {
+        "min": [
+          -0.08682870119810104,
+          1.3277299404144287,
+          0.1084970012307167
+        ],
+        "max": [
+          -0.022342300042510033,
+          1.3515499830245972,
+          0.1217930018901825
+        ]
+      }
+    },
+    {
+      "id": "CV-108",
+      "nameZh": "奇静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "头颈与胸部静脉",
+      "side": "右",
+      "aliases": [
+        "右侧奇静脉"
+      ],
+      "nameEn": "azygos vein",
+      "nodeId": "CV-108",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4838",
+          "nameEn": "azygos vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3416.obj",
+          "sourceSha256": "21266384d304b6a5187c5782c1446cbeae9da4da441dc49b21f670e9933c2499",
+          "triangleCount": 18260
+        }
+      ],
+      "triangleCount": 18260,
+      "vertexCount": 9132,
+      "bounds": {
+        "min": [
+          -0.018150199204683304,
+          1.0737500190734863,
+          0.0598457008600235
+        ],
+        "max": [
+          -0.005621640011668205,
+          1.2913000583648682,
+          0.11302900314331055
+        ]
+      }
+    },
+    {
+      "id": "CV-109",
+      "nameZh": "腋静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "左",
+      "aliases": [
+        "左侧腋静脉"
+      ],
+      "nameEn": "left axillary vein",
+      "nodeId": "CV-109",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA13331",
+          "nameEn": "left axillary vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2217.obj",
+          "sourceSha256": "d5df38001ce9743a9bda7fcdfea1b406df65fe64572ac352ca2783f6fd9d33de",
+          "triangleCount": 2110
+        }
+      ],
+      "triangleCount": 2110,
+      "vertexCount": 1089,
+      "bounds": {
+        "min": [
+          0.07492619752883911,
+          1.2328399419784546,
+          0.0914032980799675
+        ],
+        "max": [
+          0.15714100003242493,
+          1.3351399898529053,
+          0.11516600102186203
+        ]
+      }
+    },
+    {
+      "id": "CV-110",
+      "nameZh": "腋静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "右",
+      "aliases": [
+        "右侧腋静脉"
+      ],
+      "nameEn": "right axillary vein",
+      "nodeId": "CV-110",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA13330",
+          "nameEn": "right axillary vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2269.obj",
+          "sourceSha256": "9f1bcecef50bcfbb8964286f8ddd6d419352d7963a0383c98d1be0f771909406",
+          "triangleCount": 2146
+        }
+      ],
+      "triangleCount": 2146,
+      "vertexCount": 1112,
+      "bounds": {
+        "min": [
+          -0.1571670025587082,
+          1.2328499555587769,
+          0.09139420092105865
+        ],
+        "max": [
+          -0.07491909712553024,
+          1.3351399898529053,
+          0.11516900360584259
+        ]
+      }
+    },
+    {
+      "id": "CV-111",
+      "nameZh": "头静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "左",
+      "aliases": [
+        "左侧头静脉"
+      ],
+      "nameEn": "left cephalic vein",
+      "nodeId": "CV-111",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA13326",
+          "nameEn": "left cephalic vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2220.obj",
+          "sourceSha256": "b60c88899e9231a02ef619c95fbd6ec7821328bf0e6240b9ba847b6ec44e8f63",
+          "triangleCount": 22874
+        }
+      ],
+      "triangleCount": 22874,
+      "vertexCount": 11505,
+      "bounds": {
+        "min": [
+          0.10683099925518036,
+          0.7744690179824829,
+          0.07765600085258484
+        ],
+        "max": [
+          0.2790350019931793,
+          1.3268200159072876,
+          0.13172900676727295
+        ]
+      }
+    },
+    {
+      "id": "CV-112",
+      "nameZh": "头静脉",
+      "region": "肩带与上肢",
+      "subgroup": "上肢静脉",
+      "side": "右",
+      "aliases": [
+        "右侧头静脉"
+      ],
+      "nameEn": "right cephalic vein",
+      "nodeId": "CV-112",
+      "asset": "B-veins-head-neck-upper-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA13325",
+          "nameEn": "right cephalic vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2272.obj",
+          "sourceSha256": "6df4fc83365310a6aa2df666db2ca6427edb4fc6b43f6d0c3b9e3e50a2c4d983",
+          "triangleCount": 22622
+        }
+      ],
+      "triangleCount": 22622,
+      "vertexCount": 11381,
+      "bounds": {
+        "min": [
+          -0.27904099225997925,
+          0.774465024471283,
+          0.07765539735555649
+        ],
+        "max": [
+          -0.1068359985947609,
+          1.3268200159072876,
+          0.13173100352287292
+        ]
+      }
+    },
+    {
+      "id": "CV-113",
+      "nameZh": "肝门静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "肝门静脉系统",
+      "side": "不分侧",
+      "nameEn": "hepatic portal vein",
+      "nodeId": "CV-113",
+      "asset": "B-veins-abdomen-pelvis-lower-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA50735",
+          "nameEn": "hepatic portal vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ1853.obj",
+          "sourceSha256": "033e2fe7d2dbf780eb7d52ecf94408bd1376ac12c0e94ca190e49ed32e74f472",
+          "triangleCount": 3582
+        }
+      ],
+      "triangleCount": 3582,
+      "vertexCount": 1793,
+      "bounds": {
+        "min": [
+          -0.021448800340294838,
+          1.0623199939727783,
+          0.1235940009355545
+        ],
+        "max": [
+          -0.0070818099193274975,
+          1.1111199855804443,
+          0.14421500265598297
+        ]
+      }
+    },
+    {
+      "id": "CV-114",
+      "nameZh": "肠系膜上静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "肝门静脉系统",
+      "side": "不分侧",
+      "nameEn": "superior mesenteric vein",
+      "nodeId": "CV-114",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14332",
+          "nameEn": "superior mesenteric vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ3647.obj",
+          "sourceSha256": "244666c34dbfc101123c24297347b25253e33a57ddd9e64501cf7eb6179412bc",
+          "triangleCount": 702
+        }
+      ],
+      "triangleCount": 702,
+      "vertexCount": 489,
+      "bounds": {
+        "min": [
+          -0.06255090236663818,
+          0.9101409912109375,
+          0.10914400219917297
+        ],
+        "max": [
+          -0.005020520184189081,
+          1.066980004310608,
+          0.1496330052614212
+        ]
+      }
+    },
+    {
+      "id": "CV-115",
+      "nameZh": "肾静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "体循环腹盆部静脉",
+      "side": "左",
+      "aliases": [
+        "左侧肾静脉"
+      ],
+      "nameEn": "left renal vein",
+      "nodeId": "CV-115",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14336",
+          "nameEn": "left renal vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ3477.obj",
+          "sourceSha256": "19bc906e42b0e7961367d6ae03c180f8afd0a2d04a5466db267172dc576ea70c",
+          "triangleCount": 652
+        },
+        {
+          "fmaId": "FMA14336",
+          "nameEn": "left renal vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ3478.obj",
+          "sourceSha256": "b0dd091d888c0b1be18e136239acd9ca8ba09a90fbc10879f9bf32b66a74ff12",
+          "triangleCount": 4260
+        }
+      ],
+      "triangleCount": 4912,
+      "vertexCount": 3991,
+      "bounds": {
+        "min": [
+          -0.01576860062777996,
+          0.9975879788398743,
+          0.06770730018615723
+        ],
+        "max": [
+          0.08104749768972397,
+          1.0745999813079834,
+          0.13242599368095398
+        ]
+      }
+    },
+    {
+      "id": "CV-116",
+      "nameZh": "肾静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "体循环腹盆部静脉",
+      "side": "右",
+      "aliases": [
+        "右侧肾静脉"
+      ],
+      "nameEn": "right renal vein",
+      "nodeId": "CV-116",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA14335",
+          "nameEn": "right renal vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ3577.obj",
+          "sourceSha256": "9a8497095c8aa83e1257b206efb73cc6f2c6308dc8c7d40ee54e4fbef1c9d2b0",
+          "triangleCount": 332
+        },
+        {
+          "fmaId": "FMA14335",
+          "nameEn": "right renal vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ3578.obj",
+          "sourceSha256": "f3873e8be1d850ba79b0efd0607c2d4f12ab1621ed8b81ed353d6ed252840008",
+          "triangleCount": 4682
+        }
+      ],
+      "triangleCount": 5014,
+      "vertexCount": 4037,
+      "bounds": {
+        "min": [
+          -0.07335569709539413,
+          0.9808809757232666,
+          0.07865709811449051
+        ],
+        "max": [
+          -0.00898892991244793,
+          1.0582599639892578,
+          0.11722300201654434
+        ]
+      }
+    },
+    {
+      "id": "CV-117",
+      "nameZh": "髂总静脉",
+      "region": "盆带与下肢",
+      "subgroup": "体循环腹盆部静脉",
+      "side": "左",
+      "aliases": [
+        "左侧髂总静脉"
+      ],
+      "nameEn": "left common iliac vein",
+      "nodeId": "CV-117",
+      "asset": "B-veins-abdomen-pelvis-lower-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA21388",
+          "nameEn": "left common iliac vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3465.obj",
+          "sourceSha256": "ac220ef494db72b5e5434a5d82082ebb72e76a36d5a5730dd4e45c82ddaaa88f",
+          "triangleCount": 430
+        }
+      ],
+      "triangleCount": 430,
+      "vertexCount": 244,
+      "bounds": {
+        "min": [
+          -0.015095699578523636,
+          0.9005910158157349,
+          0.0769054964184761
+        ],
+        "max": [
+          0.02624789997935295,
+          0.9651740193367004,
+          0.1231359988451004
+        ]
+      }
+    },
+    {
+      "id": "CV-118",
+      "nameZh": "髂总静脉",
+      "region": "盆带与下肢",
+      "subgroup": "体循环腹盆部静脉",
+      "side": "右",
+      "aliases": [
+        "右侧髂总静脉"
+      ],
+      "nameEn": "right common iliac vein",
+      "nodeId": "CV-118",
+      "asset": "B-veins-abdomen-pelvis-lower-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA21387",
+          "nameEn": "right common iliac vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3566.obj",
+          "sourceSha256": "b8031ea97dc85a05ae21cedac014a843b9762c5bb6551d06b009a02c7af6e002",
+          "triangleCount": 358
+        }
+      ],
+      "triangleCount": 358,
+      "vertexCount": 199,
+      "bounds": {
+        "min": [
+          -0.03588069975376129,
+          0.9006320238113403,
+          0.0883335992693901
+        ],
+        "max": [
+          -0.0035885500255972147,
+          0.9646070003509521,
+          0.12344799935817719
+        ]
+      }
+    },
+    {
+      "id": "CV-119",
+      "nameZh": "髂外静脉",
+      "region": "盆带与下肢",
+      "subgroup": "体循环腹盆部静脉",
+      "side": "左",
+      "aliases": [
+        "左侧髂外静脉"
+      ],
+      "nameEn": "left external iliac vein",
+      "nodeId": "CV-119",
+      "asset": "B-veins-abdomen-pelvis-lower-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA18886",
+          "nameEn": "left external iliac vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3484.obj",
+          "sourceSha256": "fe6dacc904be3c55b7672d53d5dd4b6baeeca5c6c57cb1ed23a4b05e61f69a27",
+          "triangleCount": 670
+        },
+        {
+          "fmaId": "FMA18886",
+          "nameEn": "left external iliac vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3522.obj",
+          "sourceSha256": "22716a83a49d670e2244885300f5fcccd59fd5150098f45bb7ca0f167c3f21c3",
+          "triangleCount": 168
+        },
+        {
+          "fmaId": "FMA18886",
+          "nameEn": "left external iliac vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3523.obj",
+          "sourceSha256": "d2c95e8ee294d27a804b4cfa8ad55e0eb81abe5aca0cce808b1f7890dd83460d",
+          "triangleCount": 186
+        },
+        {
+          "fmaId": "FMA18886",
+          "nameEn": "left external iliac vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3524.obj",
+          "sourceSha256": "9ddd1d36c28a5390a263ec86d98a68f7d5a9650b224f0865cc25e3047323d850",
+          "triangleCount": 112
+        }
+      ],
+      "triangleCount": 1136,
+      "vertexCount": 664,
+      "bounds": {
+        "min": [
+          0.007749749813228846,
+          0.8044419884681702,
+          0.05061829835176468
+        ],
+        "max": [
+          0.0571351982653141,
+          0.9138669967651367,
+          0.15051299333572388
+        ]
+      }
+    },
+    {
+      "id": "CV-120",
+      "nameZh": "髂外静脉",
+      "region": "盆带与下肢",
+      "subgroup": "体循环腹盆部静脉",
+      "side": "右",
+      "aliases": [
+        "右侧髂外静脉"
+      ],
+      "nameEn": "right external iliac vein",
+      "nodeId": "CV-120",
+      "asset": "B-veins-abdomen-pelvis-lower-limb-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA18885",
+          "nameEn": "right external iliac vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3568.obj",
+          "sourceSha256": "79618f33f79fd66d693e1e1ef43945f1dcf02d5bd8f05cf90e6a9a7e04548d59",
+          "triangleCount": 724
+        }
+      ],
+      "triangleCount": 724,
+      "vertexCount": 396,
+      "bounds": {
+        "min": [
+          -0.052122000604867935,
+          0.7956299781799316,
+          0.062443699687719345
+        ],
+        "max": [
+          -0.024808300659060478,
+          0.9055489897727966,
+          0.1515910029411316
+        ]
+      }
+    },
+    {
+      "id": "CV-121",
+      "nameZh": "股静脉",
+      "region": "盆带与下肢",
+      "subgroup": "下肢静脉",
+      "side": "左",
+      "aliases": [
+        "左侧股静脉"
+      ],
+      "nameEn": "left femoral vein",
+      "nodeId": "CV-121",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA21189",
+          "nameEn": "left femoral vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2102.obj",
+          "sourceSha256": "30fee23187ca03b891939a9368f9abf33ec20efbe2181f3a86718f1eefb4065c",
+          "triangleCount": 658
+        }
+      ],
+      "triangleCount": 658,
+      "vertexCount": 332,
+      "bounds": {
+        "min": [
+          0.03187210112810135,
+          0.48357099294662476,
+          0.08395049721002579
+        ],
+        "max": [
+          0.07394800335168839,
+          0.806842029094696,
+          0.1548140048980713
+        ]
+      }
+    },
+    {
+      "id": "CV-122",
+      "nameZh": "股静脉",
+      "region": "盆带与下肢",
+      "subgroup": "下肢静脉",
+      "side": "右",
+      "aliases": [
+        "右侧股静脉"
+      ],
+      "nameEn": "right femoral vein",
+      "nodeId": "CV-122",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA21188",
+          "nameEn": "right femoral vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2144.obj",
+          "sourceSha256": "c58a21ebf91ed8eb1001da50b8a34575b0695f0a99d276131418a43673f9a81d",
+          "triangleCount": 658
+        }
+      ],
+      "triangleCount": 658,
+      "vertexCount": 336,
+      "bounds": {
+        "min": [
+          -0.07377950102090836,
+          0.48356500267982483,
+          0.084061399102211
+        ],
+        "max": [
+          -0.03196389973163605,
+          0.8068280220031738,
+          0.15473699569702148
+        ]
+      }
+    },
+    {
+      "id": "CV-123",
+      "nameZh": "大隐静脉",
+      "region": "盆带与下肢",
+      "subgroup": "下肢静脉",
+      "side": "左",
+      "aliases": [
+        "左侧大隐静脉"
+      ],
+      "nameEn": "left great saphenous vein",
+      "nodeId": "CV-123",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA21380",
+          "nameEn": "left great saphenous vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2103.obj",
+          "sourceSha256": "4433d11b92c064f28c588acc740de1dc55d25c3477fb5b4db377be379721cfa7",
+          "triangleCount": 30040
+        }
+      ],
+      "triangleCount": 30040,
+      "vertexCount": 15199,
+      "bounds": {
+        "min": [
+          0.013420499861240387,
+          -0.026385299861431122,
+          0.04808240011334419
+        ],
+        "max": [
+          0.0948873981833458,
+          0.7958459854125977,
+          0.15394699573516846
+        ]
+      }
+    },
+    {
+      "id": "CV-124",
+      "nameZh": "大隐静脉",
+      "region": "盆带与下肢",
+      "subgroup": "下肢静脉",
+      "side": "右",
+      "aliases": [
+        "右侧大隐静脉"
+      ],
+      "nameEn": "right great saphenous vein",
+      "nodeId": "CV-124",
+      "asset": "B-isa-vessels-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA21379",
+          "nameEn": "right great saphenous vein",
+          "archive": "IS-A",
+          "sourceFile": "FJ2145.obj",
+          "sourceSha256": "295d5635bfc0c4e610d8af242d2b946a40045de8ad73cca72c808e3630bddf02",
+          "triangleCount": 30036
+        }
+      ],
+      "triangleCount": 30036,
+      "vertexCount": 15163,
+      "bounds": {
+        "min": [
+          -0.09488829970359802,
+          -0.026385299861431122,
+          0.0480865016579628
+        ],
+        "max": [
+          -0.013421299867331982,
+          0.7958490252494812,
+          0.1539510041475296
+        ]
+      }
+    },
+    {
+      "id": "CV-125",
+      "nameZh": "上肺静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "肺静脉",
+      "side": "左",
+      "aliases": [
+        "左侧上肺静脉"
+      ],
+      "nameEn": "left superior pulmonary vein",
+      "nodeId": "CV-125",
+      "asset": "B-veins-pulmonary-cardiac-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49916",
+          "nameEn": "left superior pulmonary vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2925.obj",
+          "sourceSha256": "37a4c900597720f341181ba7dbaf65175ec8dc3c22da8fc9bf93f307f28d16bb",
+          "triangleCount": 414
+        },
+        {
+          "fmaId": "FMA49916",
+          "nameEn": "left superior pulmonary vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2933.obj",
+          "sourceSha256": "ff86723e24026099bf1da266b98ad4497ae532511f48790a56bfbbb3c05eac1d",
+          "triangleCount": 472
+        }
+      ],
+      "triangleCount": 886,
+      "vertexCount": 448,
+      "bounds": {
+        "min": [
+          0.033699799329042435,
+          1.2188800573349,
+          0.0815477967262268
+        ],
+        "max": [
+          0.08181609958410263,
+          1.2732199430465698,
+          0.11084800213575363
+        ]
+      }
+    },
+    {
+      "id": "CV-126",
+      "nameZh": "上肺静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "肺静脉",
+      "side": "右",
+      "aliases": [
+        "右侧上肺静脉"
+      ],
+      "nameEn": "right superior pulmonary vein",
+      "nodeId": "CV-126",
+      "asset": "B-veins-pulmonary-cardiac-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49914",
+          "nameEn": "right superior pulmonary vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3020.obj",
+          "sourceSha256": "bf44e64759e7a90d207422c860deed0ea3d2ba81d1ba4632db266cecb68b3cdf",
+          "triangleCount": 324
+        }
+      ],
+      "triangleCount": 324,
+      "vertexCount": 171,
+      "bounds": {
+        "min": [
+          -0.037140801548957825,
+          1.2349300384521484,
+          0.08833129703998566
+        ],
+        "max": [
+          -0.014016400091350079,
+          1.2617700099945068,
+          0.10653600096702576
+        ]
+      }
+    },
+    {
+      "id": "CV-127",
+      "nameZh": "下肺静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "肺静脉",
+      "side": "左",
+      "aliases": [
+        "左侧下肺静脉"
+      ],
+      "nameEn": "left inferior pulmonary vein",
+      "nodeId": "CV-127",
+      "asset": "B-veins-pulmonary-cardiac-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49913",
+          "nameEn": "left inferior pulmonary vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2944.obj",
+          "sourceSha256": "4c8a3882f03176f25b8ce1bc422f9fdd2ecb0cfaa692be960a0e5b01236625eb",
+          "triangleCount": 310
+        },
+        {
+          "fmaId": "FMA49913",
+          "nameEn": "left inferior pulmonary vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2950.obj",
+          "sourceSha256": "f90ef81de664d66ca53a8b4a900f335ad48407493496c61bf6f330539d191bb9",
+          "triangleCount": 326
+        },
+        {
+          "fmaId": "FMA49913",
+          "nameEn": "left inferior pulmonary vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2955.obj",
+          "sourceSha256": "4a38481b0f89f7a4d6b1a259cac6d87f20d4265a299e8282a10927121bb65210",
+          "triangleCount": 556
+        }
+      ],
+      "triangleCount": 1192,
+      "vertexCount": 602,
+      "bounds": {
+        "min": [
+          0.03284889832139015,
+          1.2015399932861328,
+          0.05351810157299042
+        ],
+        "max": [
+          0.07297419756650925,
+          1.23635995388031,
+          0.09131690114736557
+        ]
+      }
+    },
+    {
+      "id": "CV-128",
+      "nameZh": "下肺静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "肺静脉",
+      "side": "右",
+      "aliases": [
+        "右侧下肺静脉"
+      ],
+      "nameEn": "right inferior pulmonary vein",
+      "nodeId": "CV-128",
+      "asset": "B-veins-pulmonary-cardiac-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA49911",
+          "nameEn": "right inferior pulmonary vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ3040.obj",
+          "sourceSha256": "2a2f4248662fee23095a90ed0436ac0ff431eefa708e5295b5dee94a7073d5bc",
+          "triangleCount": 196
+        }
+      ],
+      "triangleCount": 196,
+      "vertexCount": 113,
+      "bounds": {
+        "min": [
+          -0.033806800842285156,
+          1.2112799882888794,
+          0.07604289799928665
+        ],
+        "max": [
+          -0.006283020135015249,
+          1.2288899421691895,
+          0.0890204980969429
+        ]
+      }
+    },
+    {
+      "id": "CV-129",
+      "nameZh": "冠状窦",
+      "region": "胸腹与盆底",
+      "subgroup": "心静脉",
+      "side": "不分侧",
+      "nameEn": "coronary sinus",
+      "nodeId": "CV-129",
+      "asset": "B-veins-pulmonary-cardiac-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4706",
+          "nameEn": "coronary sinus",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2655.obj",
+          "sourceSha256": "91cb998d2687625782b2046b2955f220677d8dc0c0402c67ecc692ac0424abae",
+          "triangleCount": 624
+        }
+      ],
+      "triangleCount": 624,
+      "vertexCount": 331,
+      "bounds": {
+        "min": [
+          -0.005522400140762329,
+          1.1974999904632568,
+          0.08110830187797546
+        ],
+        "max": [
+          0.04326929897069931,
+          1.2166800498962402,
+          0.11556500196456909
+        ]
+      }
+    },
+    {
+      "id": "CV-130",
+      "nameZh": "心大静脉",
+      "region": "胸腹与盆底",
+      "subgroup": "心静脉",
+      "side": "不分侧",
+      "nameEn": "great cardiac vein",
+      "nodeId": "CV-130",
+      "asset": "B-veins-pulmonary-cardiac-v01.glb",
+      "registration": "same-template",
+      "sourceParts": [
+        {
+          "fmaId": "FMA4707",
+          "nameEn": "great cardiac vein",
+          "archive": "PART-OF",
+          "sourceFile": "FJ2656.obj",
+          "sourceSha256": "d10b4caf8290bd18ec2d9190475e257e9ab0f9be62d994bd7f246035e2d8c511",
+          "triangleCount": 826
+        }
+      ],
+      "triangleCount": 826,
+      "vertexCount": 434,
+      "bounds": {
+        "min": [
+          0.03990880027413368,
+          1.2137800455093384,
+          0.08192279934883118
+        ],
+        "max": [
+          0.048562198877334595,
+          1.2534600496292114,
+          0.12687799334526062
+        ]
+      }
+    }
+  ],
+  "sourceVerification": {
+    "archiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "newVerifiedModels": 75,
+    "method": "Official PART-OF concept and mesh IDs, OBJ hashes, transformed vertices and triangle indices checked.",
+    "regionalSupplement": {
+      "available": 4,
+      "evidence": "reference/anatomy/z-artery-registration.json",
+      "nativeTrunks": [
+        "CV-013",
+        "CV-014"
+      ],
+      "partialTrunks": [
+        "CV-049",
+        "CV-050"
+      ]
+    }
+  },
+  "deliveryReviews": [
+    {
+      "batchId": "B-head-neck-brain-arteries-v01",
+      "package": "B-head-neck-brain-arteries-v01.zip",
+      "packageSha256": "416db12aa7a6b403395b77332e15194c0c4f1259b9f89e1b80176106aecbccd9",
+      "originalGlbSha256": "f534a27ee6484640e1ebe1209bfd0303dc44d84d0b95a24f4dbdda9e4e5241a9",
+      "accepted": 13,
+      "sourceGaps": 6,
+      "reviewHeld": [],
+      "khronosValidatorVersion": "2.0.0-dev.3.10",
+      "records": [
+        "evidence/measurements.json",
+        "evidence/gaps.json",
+        "sources.csv"
+      ]
+    },
+    {
+      "batchId": "B-upper-limb-arteries-v01",
+      "package": "B-upper-limb-arteries-v01.zip",
+      "packageSha256": "8fbafbff8af69cb55d7dbfc0c3653f9454e6fac8d281535b2b155fc1d69a8d78",
+      "originalGlbSha256": "22ecb484964cc54c62bf2dc12b774b5480a1723ed55f487abe74789ee9280f58",
+      "accepted": 7,
+      "sourceGaps": 6,
+      "reviewHeld": [],
+      "khronosValidatorVersion": "2.0.0-dev.3.10",
+      "records": [
+        "evidence/measurements.json",
+        "evidence/gaps.json",
+        "sources.csv"
+      ]
+    },
+    {
+      "batchId": "B-thoracic-vessels-v01",
+      "package": "B-thoracic-vessels-v01.zip",
+      "packageSha256": "b171cda929a8dac575defbbc4f5989e9d200a1dd2386784d130c175c936bffac",
+      "originalGlbSha256": "314709a54df6617381c8bb9bec1f8265e1166f988136b050b003b928c362ef21",
+      "accepted": 8,
+      "sourceGaps": 3,
+      "reviewHeld": [],
+      "khronosValidatorVersion": "2.0.0-dev.3.10",
+      "records": [
+        "evidence/measurements.json",
+        "evidence/gaps.json",
+        "sources.csv"
+      ]
+    },
+    {
+      "batchId": "B-abdominopelvic-lower-limb-arteries-v01",
+      "package": "B-abdominopelvic-lower-limb-arteries-v01.zip",
+      "packageSha256": "8947fed9584b05df94126831061dc20c5eef4e9117bbcb624be1d2470467278c",
+      "originalGlbSha256": "fa6a87f976f90cf6a832a05605940736d757e10e2141af3ff5c72957cccc93bc",
+      "accepted": 24,
+      "sourceGaps": 2,
+      "reviewHeld": [],
+      "khronosValidatorVersion": "2.0.0-dev.3.10",
+      "records": [
+        "evidence/measurements.json",
+        "evidence/gaps.json",
+        "sources.csv"
+      ]
+    },
+    {
+      "batchId": "B-veins-head-neck-upper-limb-v01",
+      "package": "B-veins-head-neck-upper-limb-v01.zip",
+      "packageSha256": "dcd5021f5c37a129d78733166c0c7dcd71ff0273fa83ae61ce5d32dbad8e2326",
+      "originalGlbSha256": "7e7cfec439adb0fa49af1b492d31c7f32d93d5db7ac4ab19c53298e987afb26a",
+      "accepted": 12,
+      "sourceGaps": 11,
+      "reviewHeld": [],
+      "khronosValidatorVersion": "2.0.0-dev.3.10",
+      "records": [
+        "evidence/measurements.json",
+        "evidence/gaps.json",
+        "sources.csv"
+      ]
+    },
+    {
+      "batchId": "B-veins-abdomen-pelvis-lower-limb-v01",
+      "package": "B-veins-abdomen-pelvis-lower-limb-v01.zip",
+      "packageSha256": "ba459fcdcf8faf556622d11db350f4b6f32fa92f3aeb83b0695ad4215982de22",
+      "originalGlbSha256": "c40b3b7f1d4ef963165fc0405323b5633b9122d91a3614b23777c83c64edde70",
+      "accepted": 5,
+      "sourceGaps": 7,
+      "reviewHeld": [],
+      "khronosValidatorVersion": "2.0.0-dev.3.10",
+      "records": [
+        "evidence/measurements.json",
+        "evidence/gaps.json",
+        "sources.csv"
+      ]
+    },
+    {
+      "batchId": "B-veins-pulmonary-cardiac-v01",
+      "package": "B-veins-pulmonary-cardiac-v01.zip",
+      "packageSha256": "b654ca1c39435cf328a11a20fc989759ef573f2dc298a70314f711c04888df18",
+      "originalGlbSha256": "0648fd72041ec243cc08ae54e3b820fd2f05de413f4f72a061525cb9d4223224",
+      "accepted": 6,
+      "sourceGaps": 0,
+      "reviewHeld": [],
+      "khronosValidatorVersion": "2.0.0-dev.3.10",
+      "records": [
+        "evidence/measurements.json",
+        "evidence/gaps.json",
+        "sources.csv"
+      ]
+    },
+    {
+      "batchId": "B-isa-vessels-v01",
+      "package": "B-isa-vessels-v01.zip",
+      "packageSha256": "afa0b368e1b9c50ca032f38ac7f550e1efe4ba41ddce1d01c05472556ef5c3b1",
+      "originalGlbSha256": "ccbbe69843d3877616b25e0fee01b1a9267aaa824a142b9207839b9205dfc38e",
+      "accepted": 24,
+      "sourceGaps": 0,
+      "reviewHeld": [],
+      "khronosValidatorVersion": "2.0.0-dev.3.10",
+      "records": [
+        "evidence/measurements.json",
+        "evidence/gaps.json",
+        "sources.csv"
+      ],
+      "officialSourceArchive": "IS-A",
+      "officialSourceMeshesVerified": 24
+    },
+    {
+      "batchId": "B-isa-fill-v01",
+      "package": "B-isa-fill-v01.zip",
+      "packageSha256": "411df8c9335f3d361e5b12dbd6eb8b6a28e21405e4b1bc284f1310bdb25f7e8d",
+      "originalGlbSha256": "179d87a1b1cd81bbc2900040cf78a1128ef985f8ad42fb275599249f78523f32",
+      "accepted": 7,
+      "sourceGaps": 4,
+      "reviewHeld": [
+        "NE-075",
+        "NE-076",
+        "RE-022",
+        "RE-024"
+      ],
+      "deduplicated": [
+        "NE-077",
+        "NE-078",
+        "NE-101"
+      ],
+      "khronosValidatorVersion": "2.0.0-dev.3.10",
+      "officialSourceArchive": "IS-A",
+      "officialSourceMeshesVerified": 7,
+      "records": [
+        "evidence/measurements.json"
+      ],
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "missingModels": [],
+  "supplementarySources": {
+    "z-anatomy-arterial-recovery": {
+      "name": "Z-Anatomy · 核验血管主干",
+      "sourceUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/CardioVascular41.fbx",
+      "sourceArchiveUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/CardioVascular41.fbx",
+      "sourceSha256": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceLicenseUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/master/License.txt",
+      "attribution": "BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan · Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0",
+      "registrationEvidence": "reference/anatomy/z-artery-registration.json",
+      "changes": "Baked regional similarity transforms to atlas metres, kept whole original fibular main trunks, and retained only audited proximal-to-middle external carotid triangles."
+    }
+  },
+  "recoveredReviewHolds": [
+    {
+      "id": "CV-013",
+      "modelScope": "original-main-trunk",
+      "asset": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+      "evidence": "reference/anatomy/z-artery-registration.json"
+    },
+    {
+      "id": "CV-014",
+      "modelScope": "original-main-trunk",
+      "asset": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+      "evidence": "reference/anatomy/z-artery-registration.json"
+    },
+    {
+      "id": "CV-049",
+      "modelScope": "proximal-and-middle-trunk",
+      "asset": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+      "evidence": "reference/anatomy/z-artery-registration.json"
+    },
+    {
+      "id": "CV-050",
+      "modelScope": "proximal-and-middle-trunk",
+      "asset": "A-z-anatomy-reviewed-arterial-trunks-v01.glb",
+      "evidence": "reference/anatomy/z-artery-registration.json"
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "frame": "BP3D4-GLB-v1",
+  "coverage": {
+    "planned": 8,
+    "available": 8,
+    "missing": 0
+  },
+  "assets": [
+    {
+      "path": "cervical-cross-section.glb",
+      "region": "背部",
+      "sha256": "cd2a14ae89b43584abab90030999c26ab86209159c3af1966ea4b043609822a9",
+      "byteLength": 39660,
+      "modelCount": 8,
+      "sourceKey": "spine-generic-cervical-section",
+      "representation": "mri-segmentation-derived",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "models": [
+    {
+      "id": "NE-SPINAL-GRAY",
+      "nameZh": "脊髓灰质",
+      "nameEn": "Spinal cord gray matter",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "不分侧",
+      "nodeId": "NE-SPINAL-GRAY",
+      "asset": "cervical-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "label-GM_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "sourceSha256": "8de7ddf54c54f1eeb8ebdcd604cc1aee11638fbf42058644a0ca38b7ce9a6d5b",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-SC_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "sourceSha256": "8d764c51960f1e2369cd24f21df651b9d64c45ada5cf1361610776e223752911",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-discs_desc-warp_dlabel",
+          "sourceFile": "sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "sourceSha256": "083debb07c59e4ab89be1b2844a4b7f1e3a728259d47196fb6c259f641b9c0eb",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        }
+      ],
+      "triangleCount": 112,
+      "vertexCount": 174,
+      "bounds": {
+        "min": [
+          -0.0039023542776703835,
+          1.4132200479507446,
+          0.06754377484321594
+        ],
+        "max": [
+          0.0028352471999824047,
+          1.4148199558258057,
+          0.07133367657661438
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-GRAY",
+        "脊髓灰质",
+        "Spinal cord gray matter",
+        "灰质"
+      ],
+      "description": "第 4–5 颈椎椎间盘水平的横断展示。源于 Spine Generic 单名受试者的 MRI 分割，经等比缩放与图谱脊髓对位。灰质轮廓来自手工分割。",
+      "color": 10511728,
+      "representation": "mri-segmentation-derived",
+      "registration": "disc-level-display-registration",
+      "sourceKey": "spine-generic-cervical-section",
+      "crossSection": "cervical-c4-c5",
+      "geometryProvenance": "contour of labeled MRI voxels"
+    },
+    {
+      "id": "NE-SPINAL-WHITE",
+      "nameZh": "脊髓白质",
+      "nameEn": "Spinal cord white matter",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "不分侧",
+      "nodeId": "NE-SPINAL-WHITE",
+      "asset": "cervical-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "label-GM_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "sourceSha256": "8de7ddf54c54f1eeb8ebdcd604cc1aee11638fbf42058644a0ca38b7ce9a6d5b",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-SC_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "sourceSha256": "8d764c51960f1e2369cd24f21df651b9d64c45ada5cf1361610776e223752911",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-discs_desc-warp_dlabel",
+          "sourceFile": "sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "sourceSha256": "083debb07c59e4ab89be1b2844a4b7f1e3a728259d47196fb6c259f641b9c0eb",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        }
+      ],
+      "triangleCount": 232,
+      "vertexCount": 348,
+      "bounds": {
+        "min": [
+          -0.007271155249327421,
+          1.4132200479507446,
+          0.06670156866312027
+        ],
+        "max": [
+          0.00578294787555933,
+          1.4148199558258057,
+          0.07301807403564453
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-WHITE",
+        "脊髓白质",
+        "Spinal cord white matter",
+        "白质"
+      ],
+      "description": "第 4–5 颈椎椎间盘水平的横断展示。源于 Spine Generic 单名受试者的 MRI 分割，经等比缩放与图谱脊髓对位。白质范围由脊髓整体分割减去灰质分割得到。",
+      "color": 14996922,
+      "representation": "mri-segmentation-derived",
+      "registration": "disc-level-display-registration",
+      "sourceKey": "spine-generic-cervical-section",
+      "crossSection": "cervical-c4-c5",
+      "geometryProvenance": "contour of labeled MRI voxels"
+    },
+    {
+      "id": "NE-SPINAL-ANTERIOR-HORN-L",
+      "nameZh": "前角",
+      "nameEn": "Left anterior horn of spinal gray matter",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "左",
+      "nodeId": "NE-SPINAL-ANTERIOR-HORN-L",
+      "asset": "cervical-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "label-GM_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "sourceSha256": "8de7ddf54c54f1eeb8ebdcd604cc1aee11638fbf42058644a0ca38b7ce9a6d5b",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-SC_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "sourceSha256": "8d764c51960f1e2369cd24f21df651b9d64c45ada5cf1361610776e223752911",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-discs_desc-warp_dlabel",
+          "sourceFile": "sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "sourceSha256": "083debb07c59e4ab89be1b2844a4b7f1e3a728259d47196fb6c259f641b9c0eb",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        }
+      ],
+      "triangleCount": 32,
+      "vertexCount": 54,
+      "bounds": {
+        "min": [
+          -0.0002219394373241812,
+          1.4132200479507446,
+          0.07047463208436966
+        ],
+        "max": [
+          0.001993047073483467,
+          1.4148199558258057,
+          0.07133367657661438
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-ANTERIOR-HORN-L",
+        "前角",
+        "Left anterior horn of spinal gray matter",
+        "左前角",
+        "腹角",
+        "左腹角"
+      ],
+      "description": "由 MRI 灰质轮廓划出的左前角参考区。角与中间带的分界在图谱中近似标示。",
+      "color": 12480633,
+      "representation": "atlas-derived-region",
+      "registration": "disc-level-display-registration",
+      "sourceKey": "spine-generic-cervical-section",
+      "crossSection": "cervical-c4-c5",
+      "geometryProvenance": "subdivision of labeled gray matter"
+    },
+    {
+      "id": "NE-SPINAL-ANTERIOR-HORN-R",
+      "nameZh": "前角",
+      "nameEn": "Right anterior horn of spinal gray matter",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "右",
+      "nodeId": "NE-SPINAL-ANTERIOR-HORN-R",
+      "asset": "cervical-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "label-GM_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "sourceSha256": "8de7ddf54c54f1eeb8ebdcd604cc1aee11638fbf42058644a0ca38b7ce9a6d5b",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-SC_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "sourceSha256": "8d764c51960f1e2369cd24f21df651b9d64c45ada5cf1361610776e223752911",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-discs_desc-warp_dlabel",
+          "sourceFile": "sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "sourceSha256": "083debb07c59e4ab89be1b2844a4b7f1e3a728259d47196fb6c259f641b9c0eb",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        }
+      ],
+      "triangleCount": 24,
+      "vertexCount": 42,
+      "bounds": {
+        "min": [
+          -0.0039023542776703835,
+          1.4132200479507446,
+          0.07047463208436966
+        ],
+        "max": [
+          -0.0012662677327170968,
+          1.4148199558258057,
+          0.07133367657661438
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-ANTERIOR-HORN-R",
+        "前角",
+        "Right anterior horn of spinal gray matter",
+        "右前角",
+        "腹角",
+        "右腹角"
+      ],
+      "description": "由 MRI 灰质轮廓划出的右前角参考区。角与中间带的分界在图谱中近似标示。",
+      "color": 12480633,
+      "representation": "atlas-derived-region",
+      "registration": "disc-level-display-registration",
+      "sourceKey": "spine-generic-cervical-section",
+      "crossSection": "cervical-c4-c5",
+      "geometryProvenance": "subdivision of labeled gray matter"
+    },
+    {
+      "id": "NE-SPINAL-POSTERIOR-HORN-L",
+      "nameZh": "后角",
+      "nameEn": "Left posterior horn of spinal gray matter",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "左",
+      "nodeId": "NE-SPINAL-POSTERIOR-HORN-L",
+      "asset": "cervical-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "label-GM_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "sourceSha256": "8de7ddf54c54f1eeb8ebdcd604cc1aee11638fbf42058644a0ca38b7ce9a6d5b",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-SC_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "sourceSha256": "8d764c51960f1e2369cd24f21df651b9d64c45ada5cf1361610776e223752911",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-discs_desc-warp_dlabel",
+          "sourceFile": "sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "sourceSha256": "083debb07c59e4ab89be1b2844a4b7f1e3a728259d47196fb6c259f641b9c0eb",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        }
+      ],
+      "triangleCount": 36,
+      "vertexCount": 60,
+      "bounds": {
+        "min": [
+          -0.0002219394373241812,
+          1.4132200479507446,
+          0.06796487420797348
+        ],
+        "max": [
+          0.0028352471999824047,
+          1.4148199558258057,
+          0.07008721679449081
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-POSTERIOR-HORN-L",
+        "后角",
+        "Left posterior horn of spinal gray matter",
+        "左后角",
+        "背角",
+        "左背角"
+      ],
+      "description": "由 MRI 灰质轮廓划出的左后角参考区。角与中间带的分界在图谱中近似标示。",
+      "color": 8417445,
+      "representation": "atlas-derived-region",
+      "registration": "disc-level-display-registration",
+      "sourceKey": "spine-generic-cervical-section",
+      "crossSection": "cervical-c4-c5",
+      "geometryProvenance": "subdivision of labeled gray matter"
+    },
+    {
+      "id": "NE-SPINAL-POSTERIOR-HORN-R",
+      "nameZh": "后角",
+      "nameEn": "Right posterior horn of spinal gray matter",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "右",
+      "nodeId": "NE-SPINAL-POSTERIOR-HORN-R",
+      "asset": "cervical-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "label-GM_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "sourceSha256": "8de7ddf54c54f1eeb8ebdcd604cc1aee11638fbf42058644a0ca38b7ce9a6d5b",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-SC_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "sourceSha256": "8d764c51960f1e2369cd24f21df651b9d64c45ada5cf1361610776e223752911",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-discs_desc-warp_dlabel",
+          "sourceFile": "sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "sourceSha256": "083debb07c59e4ab89be1b2844a4b7f1e3a728259d47196fb6c259f641b9c0eb",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        }
+      ],
+      "triangleCount": 56,
+      "vertexCount": 90,
+      "bounds": {
+        "min": [
+          -0.0039023542776703835,
+          1.4132200479507446,
+          0.06754377484321594
+        ],
+        "max": [
+          -0.0012662677327170968,
+          1.4148199558258057,
+          0.07008721679449081
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-POSTERIOR-HORN-R",
+        "后角",
+        "Right posterior horn of spinal gray matter",
+        "右后角",
+        "背角",
+        "右背角"
+      ],
+      "description": "由 MRI 灰质轮廓划出的右后角参考区。角与中间带的分界在图谱中近似标示。",
+      "color": 8417445,
+      "representation": "atlas-derived-region",
+      "registration": "disc-level-display-registration",
+      "sourceKey": "spine-generic-cervical-section",
+      "crossSection": "cervical-c4-c5",
+      "geometryProvenance": "subdivision of labeled gray matter"
+    },
+    {
+      "id": "NE-SPINAL-GRAY-INTERMEDIATE",
+      "nameZh": "灰质中间区（分区参考）",
+      "nameEn": "Intermediate gray matter region (atlas subdivision)",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "不分侧",
+      "nodeId": "NE-SPINAL-GRAY-INTERMEDIATE",
+      "asset": "cervical-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "label-GM_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "sourceSha256": "8de7ddf54c54f1eeb8ebdcd604cc1aee11638fbf42058644a0ca38b7ce9a6d5b",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-SC_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "sourceSha256": "8d764c51960f1e2369cd24f21df651b9d64c45ada5cf1361610776e223752911",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-discs_desc-warp_dlabel",
+          "sourceFile": "sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "sourceSha256": "083debb07c59e4ab89be1b2844a4b7f1e3a728259d47196fb6c259f641b9c0eb",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        }
+      ],
+      "triangleCount": 44,
+      "vertexCount": 72,
+      "bounds": {
+        "min": [
+          -0.0036749602295458317,
+          1.4132200479507446,
+          0.07007037103176117
+        ],
+        "max": [
+          0.001993047073483467,
+          1.4148199558258057,
+          0.07049147039651871
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-GRAY-INTERMEDIATE",
+        "灰质中间区（分区参考）",
+        "Intermediate gray matter region (atlas subdivision)",
+        "中间灰质",
+        "灰质中间区",
+        "灰质联合"
+      ],
+      "description": "灰质轮廓减去四个前后角分区后留下的连续区域，包含灰质联合。分界为图谱近似标示。",
+      "color": 10511728,
+      "representation": "atlas-derived-region",
+      "registration": "disc-level-display-registration",
+      "sourceKey": "spine-generic-cervical-section",
+      "crossSection": "cervical-c4-c5",
+      "geometryProvenance": "subdivision of labeled gray matter"
+    },
+    {
+      "id": "NE-SPINAL-CENTRAL-CANAL",
+      "nameZh": "中央管",
+      "nameEn": "Central canal of spinal cord",
+      "region": "背部",
+      "subgroup": "中枢神经系统",
+      "side": "正中",
+      "nodeId": "NE-SPINAL-CENTRAL-CANAL",
+      "asset": "cervical-cross-section.glb",
+      "sourceParts": [
+        {
+          "nameEn": "label-GM_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "sourceSha256": "8de7ddf54c54f1eeb8ebdcd604cc1aee11638fbf42058644a0ca38b7ce9a6d5b",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-GM_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-SC_seg",
+          "sourceFile": "sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "sourceSha256": "8d764c51960f1e2369cd24f21df651b9d64c45ada5cf1361610776e223752911",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-SC_seg.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        },
+        {
+          "nameEn": "label-discs_desc-warp_dlabel",
+          "sourceFile": "sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "sourceSha256": "083debb07c59e4ab89be1b2844a4b7f1e3a728259d47196fb6c259f641b9c0eb",
+          "archive": "Spine Generic Public Database (Multi-Subject)",
+          "sourceUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/derivatives/labels/sub-sherbrooke01/anat/sub-sherbrooke01_T2star_label-discs_desc-warp_dlabel.nii.gz",
+          "revision": "a0738046538232df8e09eba8d98899eada9c11d5",
+          "slice": 5,
+          "discLabel": 5
+        }
+      ],
+      "triangleCount": 188,
+      "vertexCount": 288,
+      "bounds": {
+        "min": [
+          -0.0009293875773437321,
+          1.4131300449371338,
+          0.07009563595056534
+        ],
+        "max": [
+          -0.0005588195053860545,
+          1.4149099588394165,
+          0.07046620547771454
+        ]
+      },
+      "aliases": [
+        "NE-SPINAL-CENTRAL-CANAL",
+        "中央管",
+        "Central canal of spinal cord",
+        "脊髓中央管",
+        "central canal"
+      ],
+      "description": "灰质联合中央的小型定位标记。此 MRI 分割没有单独解析中央管，标记宽度供显示使用，不能用来测量管径。",
+      "color": 5472156,
+      "representation": "atlas-location-reference",
+      "registration": "disc-level-display-registration",
+      "sourceKey": "spine-generic-cervical-section",
+      "crossSection": "cervical-c4-c5",
+      "geometryProvenance": "illustrative central point in gray commissure"
+    }
+  ],
+  "supplementarySources": {
+    "spine-generic-cervical-section": {
+      "name": "Spine Generic Public Database (Multi-Subject)",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://github.com/spine-generic/data-multi-subject",
+      "licenseUrl": "https://github.com/spine-generic/data-multi-subject/blob/a0738046538232df8e09eba8d98899eada9c11d5/LICENSE",
+      "paperUrl": "https://doi.org/10.1038/s41597-021-00941-8",
+      "attribution": "Spine Generic Public Database (Multi-Subject), Cohen-Adad et al., CC BY 4.0",
+      "sourceCommit": "a0738046538232df8e09eba8d98899eada9c11d5"
+    }
+  },
+  "section": {
+    "level": "C4/C5 intervertebral disc",
+    "levelLabelDocumentation": "https://spinalcordtoolbox.com/7.2/user_section/command-line/sct_label_vertebrae.html",
+    "anatomyReference": "https://histology.oit.duke.edu/MBS/SysSci/SS-CNS/SS-CNS.html",
+    "donor": "sub-sherbrooke01",
+    "sourceSliceRAS": 5,
+    "sourceSliceBasis": "Nearest source axial slice to the C4/C5 disc label in the same acquisition",
+    "nativeVoxelSpacingMm": [
+      0.5,
+      0.5,
+      5.0
+    ],
+    "sourceDiscLabelVoxelRAS": [
+      152.0001,
+      155.0,
+      5.0
+    ],
+    "cordMaskVoxels": 367,
+    "grayMaskVoxels": 46,
+    "outlineIslandsExcluded": {
+      "gray": 0,
+      "cord": 0
+    },
+    "nativeAreasMm2": {
+      "cord": 91.625,
+      "gray": 11.375,
+      "white": 80.25
+    },
+    "atlasSectionHeightMm": 1414.0200018882751,
+    "atlasTransverseCenterMm": [
+      -0.7441035606673077,
+      69.85982268092545
+    ],
+    "anchorId": "NE-113",
+    "anchorSha256": "11479ed8831749622bff214df2ae0b74fbe99d56f4e2f9c86d76337349ca7c91",
+    "discAnchorId": "JT-003",
+    "discAnchorSha256": "fd66d37103b0e1ec8e35b9e92f6097725d835b763014fbe23d477e8821d1fc67",
+    "uniformScale": 0.8422001891472475,
+    "displaySlabThicknessMm": 1.6,
+    "registrationNote": "Scale native in-plane contours uniformly and align their midpoint to the HRA cord at the atlas C4/C5 disc height. Native axial slice normal is reoriented to atlas +Y. This is a same-level educational placement across donors.",
+    "camera": {
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "orientation": "inferior view, anterior at top, subject right at screen left"
+    },
+    "defaultVisibleIds": [
+      "NE-SPINAL-WHITE",
+      "NE-SPINAL-ANTERIOR-HORN-L",
+      "NE-SPINAL-ANTERIOR-HORN-R",
+      "NE-SPINAL-POSTERIOR-HORN-L",
+      "NE-SPINAL-POSTERIOR-HORN-R",
+      "NE-SPINAL-GRAY-INTERMEDIATE",
+      "NE-SPINAL-CENTRAL-CANAL"
+    ],
+    "aggregateGrayId": "NE-SPINAL-GRAY",
+    "partitionedGrayIds": [
+      "NE-SPINAL-ANTERIOR-HORN-L",
+      "NE-SPINAL-ANTERIOR-HORN-R",
+      "NE-SPINAL-POSTERIOR-HORN-L",
+      "NE-SPINAL-POSTERIOR-HORN-R",
+      "NE-SPINAL-GRAY-INTERMEDIATE"
+    ],
+    "limitations": "单名受试者的颈段切面。沿厚度方向只展示切面轮廓，脊髓其余节段的内部结构没有从该切面推算。前角、后角是测得灰质内的分区，中央管是独立的定位标记。颈段此处不设胸段形态的侧角。"
+  }
+}

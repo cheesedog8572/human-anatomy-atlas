@@ -1,0 +1,288 @@
+{
+  "contractVersion": "1.0",
+  "owner": "A",
+  "frame": "BP3D4-GLB-v1",
+  "coverage": {
+    "planned": 7,
+    "available": 7,
+    "missing": 0
+  },
+  "supplementarySources": {
+    "z-anatomy-skeleton": {
+      "name": "Z-Anatomy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/blob/PC-Version/Resources/Models/FBX/SkeletalSystem100.fbx",
+      "sourceArchiveUrl": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/blob/PC-Version/Resources/Models/FBX/SkeletalSystem100.fbx",
+      "attribution": "Z-Anatomy – The libre 3D atlas of anatomy – CC BY-SA 4.0. BodyParts3D – The Database Center for Life Science – CC BY-SA 2.1 Japan.",
+      "changes": "Transformed named source bone meshes using local skeleton landmarks. See the supplementary registration record."
+    }
+  },
+  "assets": [
+    {
+      "path": "registered-bones.glb",
+      "sha256": "9ba02c388d8352b04f39f0a8d73ad3e34d7ee2d14b268da6ca5ed1fccdb24dc6",
+      "byteLength": 1160540,
+      "modelCount": 7
+    }
+  ],
+  "models": [
+    {
+      "id": "BO-055",
+      "nodeId": "BO-055",
+      "asset": "registered-bones.glb",
+      "nameZh": "尾骨",
+      "nameEn": "Coccyx",
+      "side": "正中",
+      "region": "背部",
+      "subgroup": "脊柱（融合骨）",
+      "registration": "regional-similarity",
+      "sourceKey": "z-anatomy-skeleton",
+      "description": "尾骨采用单独命名的参考网格，依据骶骨局部对位。骶骨下端留出表面的距离 P95 约 5 毫米。",
+      "vertexCount": 3498,
+      "triangleCount": 1166,
+      "bounds": {
+        "min": [
+          -0.015904352990670174,
+          0.7835946481533904,
+          0.0034035371390681093
+        ],
+        "max": [
+          0.013898241387668694,
+          0.810792259083439,
+          0.0225375730958413
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Coccyx",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 1166
+        }
+      ]
+    },
+    {
+      "id": "BO-023",
+      "nodeId": "BO-023",
+      "asset": "registered-bones.glb",
+      "nameZh": "锤骨",
+      "nameEn": "Left Malleus",
+      "side": "左",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "regional-similarity",
+      "sourceKey": "z-anatomy-skeleton",
+      "detailStatus": "颞骨局部对位参考",
+      "representation": "atlas-location-reference",
+      "description": "锤骨柄朝向鼓膜，头部与砧骨相接。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "vertexCount": 11946,
+      "triangleCount": 3982,
+      "bounds": {
+        "min": [
+          0.046923134172933464,
+          1.5054845427957035,
+          0.08259306280357104
+        ],
+        "max": [
+          0.05063389686644508,
+          1.5138519413631215,
+          0.08553820490968504
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Malleusl",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 3982
+        }
+      ]
+    },
+    {
+      "id": "BO-024",
+      "nodeId": "BO-024",
+      "asset": "registered-bones.glb",
+      "nameZh": "砧骨",
+      "nameEn": "Left Incus",
+      "side": "左",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "regional-similarity",
+      "sourceKey": "z-anatomy-skeleton",
+      "detailStatus": "颞骨局部对位参考",
+      "representation": "atlas-location-reference",
+      "description": "砧骨处在锤骨与镫骨之间。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "vertexCount": 7596,
+      "triangleCount": 2532,
+      "bounds": {
+        "min": [
+          0.04548795289849949,
+          1.5070353140384605,
+          0.07821197289188818
+        ],
+        "max": [
+          0.04979159244792788,
+          1.5134151451844662,
+          0.0832162853554762
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Incusl",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 2532
+        }
+      ]
+    },
+    {
+      "id": "BO-025",
+      "nodeId": "BO-025",
+      "asset": "registered-bones.glb",
+      "nameZh": "镫骨",
+      "nameEn": "Left Stapes",
+      "side": "左",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "regional-similarity",
+      "sourceKey": "z-anatomy-skeleton",
+      "detailStatus": "颞骨局部对位参考",
+      "representation": "atlas-location-reference",
+      "description": "镫骨底板朝向内耳卵圆窗。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "vertexCount": 13026,
+      "triangleCount": 4342,
+      "bounds": {
+        "min": [
+          0.04137336423855409,
+          1.5073046507072765,
+          0.08199535418226538
+        ],
+        "max": [
+          0.04552136484231034,
+          1.509785001646792,
+          0.08511523750982865
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Stapesl",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 4342
+        }
+      ]
+    },
+    {
+      "id": "BO-026",
+      "nodeId": "BO-026",
+      "asset": "registered-bones.glb",
+      "nameZh": "锤骨",
+      "nameEn": "Right Malleus",
+      "side": "右",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "regional-similarity",
+      "sourceKey": "z-anatomy-skeleton",
+      "detailStatus": "颞骨局部对位参考",
+      "representation": "atlas-location-reference",
+      "description": "锤骨柄朝向鼓膜，头部与砧骨相接。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "vertexCount": 11946,
+      "triangleCount": 3982,
+      "bounds": {
+        "min": [
+          -0.05198085367025794,
+          1.5054568857412969,
+          0.08260474740381549
+        ],
+        "max": [
+          -0.04826843611490756,
+          1.5138315620011393,
+          0.08555661677477239
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Malleusr",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 3982
+        }
+      ]
+    },
+    {
+      "id": "BO-027",
+      "nodeId": "BO-027",
+      "asset": "registered-bones.glb",
+      "nameZh": "砧骨",
+      "nameEn": "Right Incus",
+      "side": "右",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "regional-similarity",
+      "sourceKey": "z-anatomy-skeleton",
+      "detailStatus": "颞骨局部对位参考",
+      "representation": "atlas-location-reference",
+      "description": "砧骨处在锤骨与镫骨之间。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "vertexCount": 7596,
+      "triangleCount": 2532,
+      "bounds": {
+        "min": [
+          -0.051136141967845265,
+          1.5070080146358873,
+          0.07822052015610025
+        ],
+        "max": [
+          -0.046829468312007655,
+          1.5133937181522383,
+          0.0832301584545219
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Incusr",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 2532
+        }
+      ]
+    },
+    {
+      "id": "BO-028",
+      "nodeId": "BO-028",
+      "asset": "registered-bones.glb",
+      "nameZh": "镫骨",
+      "nameEn": "Right Stapes",
+      "side": "右",
+      "region": "头颈",
+      "subgroup": "听小骨",
+      "registration": "regional-similarity",
+      "sourceKey": "z-anatomy-skeleton",
+      "detailStatus": "颞骨局部对位参考",
+      "representation": "atlas-location-reference",
+      "description": "镫骨底板朝向内耳卵圆窗。本侧三块听小骨沿用同一来源中的相对位置，与主图同侧颞骨作整体表面对位。主图颞骨网格简化了鼓室，实际骨间接触和卵圆窗贴合仍待验证。",
+      "vertexCount": 13026,
+      "triangleCount": 4342,
+      "bounds": {
+        "min": [
+          -0.04686279368503271,
+          1.507277769357319,
+          0.08201476494511716
+        ],
+        "max": [
+          -0.0427105138149753,
+          1.5097609029241539,
+          0.08513707403467458
+        ]
+      },
+      "sourceParts": [
+        {
+          "sourceFile": "SkeletalSystem100.fbx",
+          "sourceNode": "Stapesr",
+          "sourceSha256": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea",
+          "triangleCount": 4342
+        }
+      ]
+    }
+  ]
+}

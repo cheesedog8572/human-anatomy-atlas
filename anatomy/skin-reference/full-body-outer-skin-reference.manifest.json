@@ -1,0 +1,95 @@
+{
+  "asset": "full-body-outer-skin-reference.glb",
+  "assetSha256": "5966cc549078a2ce1ef68a5b020f21255471f2028f8f7415e40c93ffda32e7ed",
+  "referenceId": "A_REF_SKIN_BODY_V1",
+  "structureName": "全身外皮参考",
+  "referenceOnly": true,
+  "source": {
+    "dataset": "BodyParts3D 4.0 PART-OF, 99% polygon reduction",
+    "fmaId": "FMA7163",
+    "file": "partof_BP3D_4.0_obj_99/FJ2810.obj",
+    "archiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+  },
+  "coordinates": {
+    "origin": "BodyParts3D reference origin",
+    "units": "metres",
+    "positiveX": "subject left",
+    "positiveY": "superior",
+    "positiveZ": "anterior",
+    "fromSourceMillimetres": "(x, y, z) → (x, z, -y) × 0.001",
+    "sourceToGlbColumnVectorMatrixRows": [
+      [
+        0.001,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0.001,
+        0
+      ],
+      [
+        0,
+        -0.001,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "min": [
+      -0.33411900000000005,
+      -0.07811119999999999,
+      -0.0452476
+    ],
+    "max": [
+      0.332825,
+      1.64136,
+      0.246783
+    ]
+  },
+  "geometry": {
+    "selection": "Dominant outward shell with the absolute extent of the source. Original triangles and positions retained, existing openings preserved.",
+    "vertexCount": 54949,
+    "triangleCount": 109183,
+    "boundaryEdgeCount": 827,
+    "sourceVertexCount": 102467,
+    "sourceTriangleCount": 203382,
+    "sourceComponentCount": 100,
+    "excludedInwardShell": {
+      "vertexCount": 47178,
+      "triangleCount": 94055
+    },
+    "excludedSmallComponents": {
+      "componentCount": 98,
+      "vertexCount": 340,
+      "triangleCount": 144
+    },
+    "skinSubdivisionStatus": "One reference mesh. No regional or nail plate boundaries assigned."
+  },
+  "verification": {
+    "preservesSourceBounds": true,
+    "inwardShellMinInsetsMm": [
+      1.9850000000000136,
+      2.0060000000000002,
+      1.9569999999999936
+    ],
+    "inwardShellMaxInsetsMm": [
+      2.024000000000001,
+      2.001899999999999,
+      2.0399999999999636
+    ],
+    "nearestOuterNormalsPointOutwardFraction": 0.9976684047649328,
+    "nearestInnerNormalsPointInwardFraction": 0.9981983127729026,
+    "medianProjectedShellOffsetMm": 1.9640728231999518
+  }
+}

@@ -1,0 +1,4495 @@
+{
+  "asset": "full-skeleton.glb",
+  "dataset": "BodyParts3D 4.0 (99% polygon-reduction distribution)",
+  "referencePopulation": "adult male reference model",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+  "sourceArchiveUrls": {
+    "PART-OF": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "IS-A": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip"
+  },
+  "referenceArticleUrl": "https://doi.org/10.1093/nar/gkn613",
+  "modelingNotesUrl": "https://lifesciencedb.jp/bp3d/info_en/userGuide/releaseNotes/modelingNote-2.0.pdf",
+  "changes": "Selected adult skeleton meshes and converted OBJ to GLB. Retained source positions and topology, converted millimetres to metres, and joined the existing sternum components into one selectable node.",
+  "coordinates": {
+    "units": "metres",
+    "origin": "BodyParts3D reference origin",
+    "positiveX": "subject left",
+    "positiveY": "superior",
+    "positiveZ": "anterior",
+    "fromSourceMillimetres": "(x, y, z) → (x, z, -y) × 0.001"
+  },
+  "coverage": {
+    "planned": 206,
+    "available": 199,
+    "individual": 198,
+    "composite": 1,
+    "missing": 7
+  },
+  "count": 199,
+  "vertexCount": 283091,
+  "triangleCount": 511968,
+  "assetBytes": 10008468,
+  "meshes": [
+    {
+      "fmaId": "FMA52734",
+      "name": "额骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "脑颅骨",
+      "nameEn": "Frontal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3200.obj",
+          "representationId": "BP9668",
+          "sourceConceptId": "FMA52734",
+          "nameEn": "Frontal bone"
+        }
+      ],
+      "vertexCount": 8472,
+      "triangleCount": 14510,
+      "sourceFile": "FJ3200.obj",
+      "representationId": "BP9668"
+    },
+    {
+      "fmaId": "FMA52735",
+      "name": "枕骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "脑颅骨",
+      "nameEn": "Occipital bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3309.obj",
+          "representationId": "BP10180",
+          "sourceConceptId": "FMA52735",
+          "nameEn": "Occipital bone"
+        }
+      ],
+      "vertexCount": 6995,
+      "triangleCount": 12450,
+      "sourceFile": "FJ3309.obj",
+      "representationId": "BP10180"
+    },
+    {
+      "fmaId": "FMA52736",
+      "name": "蝶骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "脑颅骨",
+      "nameEn": "Sphenoid bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3394.obj",
+          "representationId": "BP9806",
+          "sourceConceptId": "FMA52736",
+          "nameEn": "Sphenoid bone"
+        }
+      ],
+      "vertexCount": 4957,
+      "triangleCount": 8154,
+      "sourceFile": "FJ3394.obj",
+      "representationId": "BP9806"
+    },
+    {
+      "fmaId": "FMA52740",
+      "name": "筛骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "脑颅骨",
+      "nameEn": "Ethmoid",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3199.obj",
+          "representationId": "BP10084",
+          "sourceConceptId": "FMA52740",
+          "nameEn": "Ethmoid"
+        }
+      ],
+      "vertexCount": 12484,
+      "triangleCount": 22276,
+      "sourceFile": "FJ3199.obj",
+      "representationId": "BP10084"
+    },
+    {
+      "fmaId": "FMA52789",
+      "name": "顶骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "脑颅骨",
+      "nameEn": "Left parietal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3274.obj",
+          "representationId": "BP10199",
+          "sourceConceptId": "FMA52789",
+          "nameEn": "Left parietal bone"
+        }
+      ],
+      "vertexCount": 8367,
+      "triangleCount": 13210,
+      "sourceFile": "FJ3274.obj",
+      "representationId": "BP10199"
+    },
+    {
+      "fmaId": "FMA52788",
+      "name": "顶骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "脑颅骨",
+      "nameEn": "Right parietal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3380.obj",
+          "representationId": "BP10121",
+          "sourceConceptId": "FMA52788",
+          "nameEn": "Right parietal bone"
+        }
+      ],
+      "vertexCount": 8028,
+      "triangleCount": 13002,
+      "sourceFile": "FJ3380.obj",
+      "representationId": "BP10121"
+    },
+    {
+      "fmaId": "FMA52739",
+      "name": "颞骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "脑颅骨",
+      "nameEn": "Left temporal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3281.obj",
+          "representationId": "BP9536",
+          "sourceConceptId": "FMA52739",
+          "nameEn": "Left temporal bone"
+        }
+      ],
+      "vertexCount": 3013,
+      "triangleCount": 4936,
+      "sourceFile": "FJ3281.obj",
+      "representationId": "BP9536"
+    },
+    {
+      "fmaId": "FMA52738",
+      "name": "颞骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "脑颅骨",
+      "nameEn": "Right temporal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3386.obj",
+          "representationId": "BP10032",
+          "sourceConceptId": "FMA52738",
+          "nameEn": "Right temporal bone"
+        }
+      ],
+      "vertexCount": 3102,
+      "triangleCount": 4928,
+      "sourceFile": "FJ3386.obj",
+      "representationId": "BP10032"
+    },
+    {
+      "fmaId": "FMA9710",
+      "name": "犁骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Vomer",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3395.obj",
+          "representationId": "BP9960",
+          "sourceConceptId": "FMA9710",
+          "nameEn": "Vomer"
+        }
+      ],
+      "vertexCount": 3660,
+      "triangleCount": 7218,
+      "sourceFile": "FJ3395.obj",
+      "representationId": "BP9960"
+    },
+    {
+      "fmaId": "FMA52748",
+      "name": "下颌骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Mandible",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3289.obj",
+          "representationId": "BP9617",
+          "sourceConceptId": "FMA52748",
+          "nameEn": "Mandible"
+        }
+      ],
+      "vertexCount": 2845,
+      "triangleCount": 5576,
+      "sourceFile": "FJ3289.obj",
+      "representationId": "BP9617"
+    },
+    {
+      "fmaId": "FMA53650",
+      "name": "上颌骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Left maxilla",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3269.obj",
+          "representationId": "BP10118",
+          "sourceConceptId": "FMA53650",
+          "nameEn": "Left maxilla"
+        }
+      ],
+      "vertexCount": 3577,
+      "triangleCount": 5198,
+      "sourceFile": "FJ3269.obj",
+      "representationId": "BP10118"
+    },
+    {
+      "fmaId": "FMA53649",
+      "name": "上颌骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Right maxilla",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3375.obj",
+          "representationId": "BP9705",
+          "sourceConceptId": "FMA53649",
+          "nameEn": "Right maxilla"
+        }
+      ],
+      "vertexCount": 3513,
+      "triangleCount": 5324,
+      "sourceFile": "FJ3375.obj",
+      "representationId": "BP9705"
+    },
+    {
+      "fmaId": "FMA53656",
+      "name": "腭骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Left palatine bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3273.obj",
+          "representationId": "BP9484",
+          "sourceConceptId": "FMA53656",
+          "nameEn": "Left palatine bone"
+        }
+      ],
+      "vertexCount": 1164,
+      "triangleCount": 1938,
+      "sourceFile": "FJ3273.obj",
+      "representationId": "BP9484"
+    },
+    {
+      "fmaId": "FMA53655",
+      "name": "腭骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Right palatine bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3379.obj",
+          "representationId": "BP9748",
+          "sourceConceptId": "FMA53655",
+          "nameEn": "Right palatine bone"
+        }
+      ],
+      "vertexCount": 1132,
+      "triangleCount": 1736,
+      "sourceFile": "FJ3379.obj",
+      "representationId": "BP9748"
+    },
+    {
+      "fmaId": "FMA52893",
+      "name": "颧骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Left zygomatic bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3287.obj",
+          "representationId": "BP9801",
+          "sourceConceptId": "FMA52893",
+          "nameEn": "Left zygomatic bone"
+        }
+      ],
+      "vertexCount": 929,
+      "triangleCount": 1434,
+      "sourceFile": "FJ3287.obj",
+      "representationId": "BP9801"
+    },
+    {
+      "fmaId": "FMA52892",
+      "name": "颧骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Right zygomatic bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3392.obj",
+          "representationId": "BP9965",
+          "sourceConceptId": "FMA52892",
+          "nameEn": "Right zygomatic bone"
+        }
+      ],
+      "vertexCount": 934,
+      "triangleCount": 1556,
+      "sourceFile": "FJ3392.obj",
+      "representationId": "BP9965"
+    },
+    {
+      "fmaId": "FMA53648",
+      "name": "鼻骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Left nasal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3272.obj",
+          "representationId": "BP9837",
+          "sourceConceptId": "FMA53648",
+          "nameEn": "Left nasal bone"
+        }
+      ],
+      "vertexCount": 263,
+      "triangleCount": 438,
+      "sourceFile": "FJ3272.obj",
+      "representationId": "BP9837"
+    },
+    {
+      "fmaId": "FMA53647",
+      "name": "鼻骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Right nasal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3378.obj",
+          "representationId": "BP10124",
+          "sourceConceptId": "FMA53647",
+          "nameEn": "Right nasal bone"
+        }
+      ],
+      "vertexCount": 265,
+      "triangleCount": 416,
+      "sourceFile": "FJ3378.obj",
+      "representationId": "BP10124"
+    },
+    {
+      "fmaId": "FMA53646",
+      "name": "泪骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Left lacrimal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3265.obj",
+          "representationId": "BP9614",
+          "sourceConceptId": "FMA53646",
+          "nameEn": "Left lacrimal bone"
+        }
+      ],
+      "vertexCount": 366,
+      "triangleCount": 640,
+      "sourceFile": "FJ3265.obj",
+      "representationId": "BP9614"
+    },
+    {
+      "fmaId": "FMA53645",
+      "name": "泪骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Right lacrimal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3371.obj",
+          "representationId": "BP9936",
+          "sourceConceptId": "FMA53645",
+          "nameEn": "Right lacrimal bone"
+        }
+      ],
+      "vertexCount": 401,
+      "triangleCount": 702,
+      "sourceFile": "FJ3371.obj",
+      "representationId": "BP9936"
+    },
+    {
+      "fmaId": "FMA54738",
+      "name": "下鼻甲",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Left inferior nasal concha",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3263.obj",
+          "representationId": "BP10109",
+          "sourceConceptId": "FMA54738",
+          "nameEn": "Left inferior nasal concha"
+        }
+      ],
+      "vertexCount": 482,
+      "triangleCount": 738,
+      "sourceFile": "FJ3263.obj",
+      "representationId": "BP10109"
+    },
+    {
+      "fmaId": "FMA54737",
+      "name": "下鼻甲",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "面颅骨",
+      "nameEn": "Right inferior nasal concha",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3369.obj",
+          "representationId": "BP9752",
+          "sourceConceptId": "FMA54737",
+          "nameEn": "Right inferior nasal concha"
+        }
+      ],
+      "vertexCount": 572,
+      "triangleCount": 714,
+      "sourceFile": "FJ3369.obj",
+      "representationId": "BP9752"
+    },
+    {
+      "fmaId": "FMA52749",
+      "name": "舌骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "舌骨",
+      "nameEn": "Hyoid bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ2772.obj",
+          "representationId": "BP10003",
+          "sourceConceptId": "FMA52749",
+          "nameEn": "Hyoid bone"
+        }
+      ],
+      "vertexCount": 687,
+      "triangleCount": 1196,
+      "sourceFile": "FJ2772.obj",
+      "representationId": "BP10003",
+      "equivalentSourceFiles": [
+        "FJ3201.obj"
+      ]
+    },
+    {
+      "fmaId": "FMA12519",
+      "name": "第1颈椎（C1）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "颈椎",
+      "nameEn": "Atlas",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3176.obj",
+          "representationId": "BP9997",
+          "sourceConceptId": "FMA12519",
+          "nameEn": "Atlas"
+        }
+      ],
+      "vertexCount": 1433,
+      "triangleCount": 2094,
+      "sourceFile": "FJ3176.obj",
+      "representationId": "BP9997"
+    },
+    {
+      "fmaId": "FMA12520",
+      "name": "第2颈椎（C2）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "颈椎",
+      "nameEn": "Axis",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3177.obj",
+          "representationId": "BP9781",
+          "sourceConceptId": "FMA12520",
+          "nameEn": "Axis"
+        }
+      ],
+      "vertexCount": 1540,
+      "triangleCount": 2288,
+      "sourceFile": "FJ3177.obj",
+      "representationId": "BP9781"
+    },
+    {
+      "fmaId": "FMA12521",
+      "name": "第3颈椎（C3）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "颈椎",
+      "nameEn": "Third cervical vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3161.obj",
+          "representationId": "BP10151",
+          "sourceConceptId": "FMA12521",
+          "nameEn": "Third cervical vertebra"
+        }
+      ],
+      "vertexCount": 1323,
+      "triangleCount": 2030,
+      "sourceFile": "FJ3161.obj",
+      "representationId": "BP10151"
+    },
+    {
+      "fmaId": "FMA12522",
+      "name": "第4颈椎（C4）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "颈椎",
+      "nameEn": "Fourth cervical vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3164.obj",
+          "representationId": "BP9546",
+          "sourceConceptId": "FMA12522",
+          "nameEn": "Fourth cervical vertebra"
+        }
+      ],
+      "vertexCount": 1469,
+      "triangleCount": 2410,
+      "sourceFile": "FJ3164.obj",
+      "representationId": "BP9546"
+    },
+    {
+      "fmaId": "FMA12523",
+      "name": "第5颈椎（C5）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "颈椎",
+      "nameEn": "Fifth cervical vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3167.obj",
+          "representationId": "BP10002",
+          "sourceConceptId": "FMA12523",
+          "nameEn": "Fifth cervical vertebra"
+        }
+      ],
+      "vertexCount": 1539,
+      "triangleCount": 2196,
+      "sourceFile": "FJ3167.obj",
+      "representationId": "BP10002"
+    },
+    {
+      "fmaId": "FMA12524",
+      "name": "第6颈椎（C6）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "颈椎",
+      "nameEn": "Sixth cervical vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3170.obj",
+          "representationId": "BP9368",
+          "sourceConceptId": "FMA12524",
+          "nameEn": "Sixth cervical vertebra"
+        }
+      ],
+      "vertexCount": 1498,
+      "triangleCount": 2374,
+      "sourceFile": "FJ3170.obj",
+      "representationId": "BP9368"
+    },
+    {
+      "fmaId": "FMA12525",
+      "name": "第7颈椎（C7）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "颈椎",
+      "nameEn": "Seventh cervical vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3172.obj",
+          "representationId": "BP9522",
+          "sourceConceptId": "FMA12525",
+          "nameEn": "Seventh cervical vertebra"
+        }
+      ],
+      "vertexCount": 1324,
+      "triangleCount": 1820,
+      "sourceFile": "FJ3172.obj",
+      "representationId": "BP9522"
+    },
+    {
+      "fmaId": "FMA9165",
+      "name": "第1胸椎（T1）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "First thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3158.obj",
+          "representationId": "BP10080",
+          "sourceConceptId": "FMA9165",
+          "nameEn": "First thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1078,
+      "triangleCount": 1700,
+      "sourceFile": "FJ3158.obj",
+      "representationId": "BP10080"
+    },
+    {
+      "fmaId": "FMA9187",
+      "name": "第2胸椎（T2）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Second thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3160.obj",
+          "representationId": "BP9790",
+          "sourceConceptId": "FMA9187",
+          "nameEn": "Second thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1161,
+      "triangleCount": 1938,
+      "sourceFile": "FJ3160.obj",
+      "representationId": "BP9790"
+    },
+    {
+      "fmaId": "FMA9209",
+      "name": "第3胸椎（T3）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Third thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3163.obj",
+          "representationId": "BP9927",
+          "sourceConceptId": "FMA9209",
+          "nameEn": "Third thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1175,
+      "triangleCount": 2038,
+      "sourceFile": "FJ3163.obj",
+      "representationId": "BP9927"
+    },
+    {
+      "fmaId": "FMA9248",
+      "name": "第4胸椎（T4）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Fourth thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3166.obj",
+          "representationId": "BP10174",
+          "sourceConceptId": "FMA9248",
+          "nameEn": "Fourth thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1210,
+      "triangleCount": 2066,
+      "sourceFile": "FJ3166.obj",
+      "representationId": "BP10174"
+    },
+    {
+      "fmaId": "FMA9922",
+      "name": "第5胸椎（T5）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Fifth thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3169.obj",
+          "representationId": "BP9883",
+          "sourceConceptId": "FMA9922",
+          "nameEn": "Fifth thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1321,
+      "triangleCount": 2280,
+      "sourceFile": "FJ3169.obj",
+      "representationId": "BP9883"
+    },
+    {
+      "fmaId": "FMA9945",
+      "name": "第6胸椎（T6）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Sixth thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3171.obj",
+          "representationId": "BP9703",
+          "sourceConceptId": "FMA9945",
+          "nameEn": "Sixth thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1353,
+      "triangleCount": 2248,
+      "sourceFile": "FJ3171.obj",
+      "representationId": "BP9703"
+    },
+    {
+      "fmaId": "FMA9968",
+      "name": "第7胸椎（T7）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Seventh thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3173.obj",
+          "representationId": "BP10006",
+          "sourceConceptId": "FMA9968",
+          "nameEn": "Seventh thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1478,
+      "triangleCount": 2574,
+      "sourceFile": "FJ3173.obj",
+      "representationId": "BP10006"
+    },
+    {
+      "fmaId": "FMA9991",
+      "name": "第8胸椎（T8）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Eighth thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3174.obj",
+          "representationId": "BP10205",
+          "sourceConceptId": "FMA9991",
+          "nameEn": "Eighth thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1392,
+      "triangleCount": 2424,
+      "sourceFile": "FJ3174.obj",
+      "representationId": "BP10205"
+    },
+    {
+      "fmaId": "FMA10014",
+      "name": "第9胸椎（T9）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Ninth thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3175.obj",
+          "representationId": "BP9656",
+          "sourceConceptId": "FMA10014",
+          "nameEn": "Ninth thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1443,
+      "triangleCount": 2586,
+      "sourceFile": "FJ3175.obj",
+      "representationId": "BP9656"
+    },
+    {
+      "fmaId": "FMA10037",
+      "name": "第10胸椎（T10）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Tenth thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3154.obj",
+          "representationId": "BP9751",
+          "sourceConceptId": "FMA10037",
+          "nameEn": "Tenth thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1584,
+      "triangleCount": 2790,
+      "sourceFile": "FJ3154.obj",
+      "representationId": "BP9751"
+    },
+    {
+      "fmaId": "FMA10059",
+      "name": "第11胸椎（T11）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Eleventh thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3155.obj",
+          "representationId": "BP9561",
+          "sourceConceptId": "FMA10059",
+          "nameEn": "Eleventh thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1593,
+      "triangleCount": 2674,
+      "sourceFile": "FJ3155.obj",
+      "representationId": "BP9561"
+    },
+    {
+      "fmaId": "FMA10081",
+      "name": "第12胸椎（T12）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸椎",
+      "nameEn": "Twelfth thoracic vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3156.obj",
+          "representationId": "BP10217",
+          "sourceConceptId": "FMA10081",
+          "nameEn": "Twelfth thoracic vertebra"
+        }
+      ],
+      "vertexCount": 1593,
+      "triangleCount": 2772,
+      "sourceFile": "FJ3156.obj",
+      "representationId": "BP10217"
+    },
+    {
+      "fmaId": "FMA13072",
+      "name": "第1腰椎（L1）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "腰椎",
+      "nameEn": "First lumbar vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3157.obj",
+          "representationId": "BP10066",
+          "sourceConceptId": "FMA13072",
+          "nameEn": "First lumbar vertebra"
+        }
+      ],
+      "vertexCount": 1682,
+      "triangleCount": 2972,
+      "sourceFile": "FJ3157.obj",
+      "representationId": "BP10066"
+    },
+    {
+      "fmaId": "FMA13073",
+      "name": "第2腰椎（L2）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "腰椎",
+      "nameEn": "Second lumbar vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3159.obj",
+          "representationId": "BP10088",
+          "sourceConceptId": "FMA13073",
+          "nameEn": "Second lumbar vertebra"
+        }
+      ],
+      "vertexCount": 1875,
+      "triangleCount": 3214,
+      "sourceFile": "FJ3159.obj",
+      "representationId": "BP10088"
+    },
+    {
+      "fmaId": "FMA13074",
+      "name": "第3腰椎（L3）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "腰椎",
+      "nameEn": "Third lumbar vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3162.obj",
+          "representationId": "BP9675",
+          "sourceConceptId": "FMA13074",
+          "nameEn": "Third lumbar vertebra"
+        }
+      ],
+      "vertexCount": 1849,
+      "triangleCount": 3272,
+      "sourceFile": "FJ3162.obj",
+      "representationId": "BP9675"
+    },
+    {
+      "fmaId": "FMA13075",
+      "name": "第4腰椎（L4）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "腰椎",
+      "nameEn": "Fourth lumbar vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3165.obj",
+          "representationId": "BP9632",
+          "sourceConceptId": "FMA13075",
+          "nameEn": "Fourth lumbar vertebra"
+        }
+      ],
+      "vertexCount": 1968,
+      "triangleCount": 3512,
+      "sourceFile": "FJ3165.obj",
+      "representationId": "BP9632"
+    },
+    {
+      "fmaId": "FMA13076",
+      "name": "第5腰椎（L5）",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "腰椎",
+      "nameEn": "Fifth lumbar vertebra",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3168.obj",
+          "representationId": "BP9697",
+          "sourceConceptId": "FMA13076",
+          "nameEn": "Fifth lumbar vertebra"
+        }
+      ],
+      "vertexCount": 2115,
+      "triangleCount": 3892,
+      "sourceFile": "FJ3168.obj",
+      "representationId": "BP9697"
+    },
+    {
+      "fmaId": "FMA16202",
+      "name": "骶骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "脊柱（融合骨）",
+      "nameEn": "Sacrum",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3393.obj",
+          "representationId": "BP10178",
+          "sourceConceptId": "FMA16202",
+          "nameEn": "Sacrum"
+        }
+      ],
+      "vertexCount": 5293,
+      "triangleCount": 9922,
+      "sourceFile": "FJ3393.obj",
+      "representationId": "BP10178"
+    },
+    {
+      "fmaId": "FMA7485",
+      "name": "胸骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "胸廓（骨性部分）",
+      "nameEn": "Sternum",
+      "sourceStatus": "composite",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3290.obj",
+          "representationId": "BP9840",
+          "sourceConceptId": "FMA7486",
+          "nameEn": "Manubrium"
+        },
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3178.obj",
+          "representationId": "BP10083",
+          "sourceConceptId": "FMA7487",
+          "nameEn": "Body of sternum"
+        },
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3153.obj",
+          "representationId": "BP9391",
+          "sourceConceptId": "FMA7488",
+          "nameEn": "Xiphoid process"
+        }
+      ],
+      "vertexCount": 5632,
+      "triangleCount": 8114
+    },
+    {
+      "fmaId": "FMA7987",
+      "name": "第1肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left first rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3228.obj",
+          "representationId": "BP9978",
+          "sourceConceptId": "FMA7987",
+          "nameEn": "Left first rib"
+        }
+      ],
+      "vertexCount": 1641,
+      "triangleCount": 3276,
+      "sourceFile": "FJ3228.obj",
+      "representationId": "BP9978"
+    },
+    {
+      "fmaId": "FMA7857",
+      "name": "第1肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right first rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3334.obj",
+          "representationId": "BP9714",
+          "sourceConceptId": "FMA7857",
+          "nameEn": "Right first rib"
+        }
+      ],
+      "vertexCount": 1642,
+      "triangleCount": 3276,
+      "sourceFile": "FJ3334.obj",
+      "representationId": "BP9714"
+    },
+    {
+      "fmaId": "FMA8012",
+      "name": "第2肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left second rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3229.obj",
+          "representationId": "BP10089",
+          "sourceConceptId": "FMA8012",
+          "nameEn": "Left second rib"
+        }
+      ],
+      "vertexCount": 2862,
+      "triangleCount": 5594,
+      "sourceFile": "FJ3229.obj",
+      "representationId": "BP10089"
+    },
+    {
+      "fmaId": "FMA7882",
+      "name": "第2肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right second rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3336.obj",
+          "representationId": "BP10229",
+          "sourceConceptId": "FMA7882",
+          "nameEn": "Right second rib"
+        }
+      ],
+      "vertexCount": 2861,
+      "triangleCount": 5594,
+      "sourceFile": "FJ3336.obj",
+      "representationId": "BP10229"
+    },
+    {
+      "fmaId": "FMA8039",
+      "name": "第3肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left third rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3230.obj",
+          "representationId": "BP9720",
+          "sourceConceptId": "FMA8039",
+          "nameEn": "Left third rib"
+        }
+      ],
+      "vertexCount": 3637,
+      "triangleCount": 7254,
+      "sourceFile": "FJ3230.obj",
+      "representationId": "BP9720"
+    },
+    {
+      "fmaId": "FMA7909",
+      "name": "第3肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right third rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3338.obj",
+          "representationId": "BP10077",
+          "sourceConceptId": "FMA7909",
+          "nameEn": "Right third rib"
+        }
+      ],
+      "vertexCount": 3634,
+      "triangleCount": 7254,
+      "sourceFile": "FJ3338.obj",
+      "representationId": "BP10077"
+    },
+    {
+      "fmaId": "FMA8148",
+      "name": "第4肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left fourth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3231.obj",
+          "representationId": "BP9589",
+          "sourceConceptId": "FMA8148",
+          "nameEn": "Left fourth rib"
+        }
+      ],
+      "vertexCount": 4445,
+      "triangleCount": 8850,
+      "sourceFile": "FJ3231.obj",
+      "representationId": "BP9589"
+    },
+    {
+      "fmaId": "FMA7957",
+      "name": "第4肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right fourth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3340.obj",
+          "representationId": "BP10139",
+          "sourceConceptId": "FMA7957",
+          "nameEn": "Right fourth rib"
+        }
+      ],
+      "vertexCount": 4435,
+      "triangleCount": 8832,
+      "sourceFile": "FJ3340.obj",
+      "representationId": "BP10139"
+    },
+    {
+      "fmaId": "FMA8093",
+      "name": "第5肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left fifth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3232.obj",
+          "representationId": "BP9794",
+          "sourceConceptId": "FMA8093",
+          "nameEn": "Left fifth rib"
+        }
+      ],
+      "vertexCount": 4912,
+      "triangleCount": 9710,
+      "sourceFile": "FJ3232.obj",
+      "representationId": "BP9794"
+    },
+    {
+      "fmaId": "FMA8066",
+      "name": "第5肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right fifth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3342.obj",
+          "representationId": "BP9975",
+          "sourceConceptId": "FMA8066",
+          "nameEn": "Right fifth rib"
+        }
+      ],
+      "vertexCount": 4910,
+      "triangleCount": 9710,
+      "sourceFile": "FJ3342.obj",
+      "representationId": "BP9975"
+    },
+    {
+      "fmaId": "FMA8202",
+      "name": "第6肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left sixth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3233.obj",
+          "representationId": "BP10114",
+          "sourceConceptId": "FMA8202",
+          "nameEn": "Left sixth rib"
+        }
+      ],
+      "vertexCount": 5172,
+      "triangleCount": 10264,
+      "sourceFile": "FJ3233.obj",
+      "representationId": "BP10114"
+    },
+    {
+      "fmaId": "FMA8175",
+      "name": "第6肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right sixth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3344.obj",
+          "representationId": "BP10033",
+          "sourceConceptId": "FMA8175",
+          "nameEn": "Right sixth rib"
+        }
+      ],
+      "vertexCount": 5168,
+      "triangleCount": 10246,
+      "sourceFile": "FJ3344.obj",
+      "representationId": "BP10033"
+    },
+    {
+      "fmaId": "FMA8256",
+      "name": "第7肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left seventh rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3234.obj",
+          "representationId": "BP10209",
+          "sourceConceptId": "FMA8256",
+          "nameEn": "Left seventh rib"
+        }
+      ],
+      "vertexCount": 5054,
+      "triangleCount": 10032,
+      "sourceFile": "FJ3234.obj",
+      "representationId": "BP10209"
+    },
+    {
+      "fmaId": "FMA8229",
+      "name": "第7肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right seventh rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3346.obj",
+          "representationId": "BP9669",
+          "sourceConceptId": "FMA8229",
+          "nameEn": "Right seventh rib"
+        }
+      ],
+      "vertexCount": 5058,
+      "triangleCount": 10032,
+      "sourceFile": "FJ3346.obj",
+      "representationId": "BP9669"
+    },
+    {
+      "fmaId": "FMA8310",
+      "name": "第8肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left eighth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3235.obj",
+          "representationId": "BP9918",
+          "sourceConceptId": "FMA8310",
+          "nameEn": "Left eighth rib"
+        }
+      ],
+      "vertexCount": 4211,
+      "triangleCount": 8336,
+      "sourceFile": "FJ3235.obj",
+      "representationId": "BP9918"
+    },
+    {
+      "fmaId": "FMA8283",
+      "name": "第8肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right eighth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3347.obj",
+          "representationId": "BP10133",
+          "sourceConceptId": "FMA8283",
+          "nameEn": "Right eighth rib"
+        }
+      ],
+      "vertexCount": 4199,
+      "triangleCount": 8336,
+      "sourceFile": "FJ3347.obj",
+      "representationId": "BP10133"
+    },
+    {
+      "fmaId": "FMA8391",
+      "name": "第9肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left ninth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3236.obj",
+          "representationId": "BP9773",
+          "sourceConceptId": "FMA8391",
+          "nameEn": "Left ninth rib"
+        }
+      ],
+      "vertexCount": 3805,
+      "triangleCount": 7576,
+      "sourceFile": "FJ3236.obj",
+      "representationId": "BP9773"
+    },
+    {
+      "fmaId": "FMA8364",
+      "name": "第9肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right ninth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3348.obj",
+          "representationId": "BP10184",
+          "sourceConceptId": "FMA8364",
+          "nameEn": "Right ninth rib"
+        }
+      ],
+      "vertexCount": 3808,
+      "triangleCount": 7576,
+      "sourceFile": "FJ3348.obj",
+      "representationId": "BP10184"
+    },
+    {
+      "fmaId": "FMA8472",
+      "name": "第10肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left tenth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3225.obj",
+          "representationId": "BP10173",
+          "sourceConceptId": "FMA8472",
+          "nameEn": "Left tenth rib"
+        }
+      ],
+      "vertexCount": 3419,
+      "triangleCount": 6826,
+      "sourceFile": "FJ3225.obj",
+      "representationId": "BP10173"
+    },
+    {
+      "fmaId": "FMA8445",
+      "name": "第10肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right tenth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3330.obj",
+          "representationId": "BP9749",
+          "sourceConceptId": "FMA8445",
+          "nameEn": "Right tenth rib"
+        }
+      ],
+      "vertexCount": 3415,
+      "triangleCount": 6820,
+      "sourceFile": "FJ3330.obj",
+      "representationId": "BP9749"
+    },
+    {
+      "fmaId": "FMA8532",
+      "name": "第11肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left eleventh rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3226.obj",
+          "representationId": "BP10142",
+          "sourceConceptId": "FMA8532",
+          "nameEn": "Left eleventh rib"
+        }
+      ],
+      "vertexCount": 2435,
+      "triangleCount": 4866,
+      "sourceFile": "FJ3226.obj",
+      "representationId": "BP10142"
+    },
+    {
+      "fmaId": "FMA8531",
+      "name": "第11肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right eleventh rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3331.obj",
+          "representationId": "BP10071",
+          "sourceConceptId": "FMA8531",
+          "nameEn": "Right eleventh rib"
+        }
+      ],
+      "vertexCount": 2437,
+      "triangleCount": 4866,
+      "sourceFile": "FJ3331.obj",
+      "representationId": "BP10071"
+    },
+    {
+      "fmaId": "FMA8534",
+      "name": "第12肋骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Left twelfth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3227.obj",
+          "representationId": "BP10125",
+          "sourceConceptId": "FMA8534",
+          "nameEn": "Left twelfth rib"
+        }
+      ],
+      "vertexCount": 1411,
+      "triangleCount": 2818,
+      "sourceFile": "FJ3227.obj",
+      "representationId": "BP10125"
+    },
+    {
+      "fmaId": "FMA8533",
+      "name": "第12肋骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "肋骨",
+      "nameEn": "Right twelfth rib",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3332.obj",
+          "representationId": "BP10213",
+          "sourceConceptId": "FMA8533",
+          "nameEn": "Right twelfth rib"
+        }
+      ],
+      "vertexCount": 1412,
+      "triangleCount": 2818,
+      "sourceFile": "FJ3332.obj",
+      "representationId": "BP10213"
+    },
+    {
+      "fmaId": "FMA13323",
+      "name": "锁骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "肩带",
+      "nameEn": "Left clavicle",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3237.obj",
+          "representationId": "BP10007",
+          "sourceConceptId": "FMA13323",
+          "nameEn": "Left clavicle"
+        }
+      ],
+      "vertexCount": 602,
+      "triangleCount": 1176,
+      "sourceFile": "FJ3237.obj",
+      "representationId": "BP10007"
+    },
+    {
+      "fmaId": "FMA13396",
+      "name": "肩胛骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "肩带",
+      "nameEn": "Left scapula",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3279.obj",
+          "representationId": "BP10159",
+          "sourceConceptId": "FMA13396",
+          "nameEn": "Left scapula"
+        }
+      ],
+      "vertexCount": 14068,
+      "triangleCount": 28106,
+      "sourceFile": "FJ3279.obj",
+      "representationId": "BP10159"
+    },
+    {
+      "fmaId": "FMA23131",
+      "name": "肱骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "上臂",
+      "nameEn": "Left humerus",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3262.obj",
+          "representationId": "BP10189",
+          "sourceConceptId": "FMA23131",
+          "nameEn": "Left humerus"
+        }
+      ],
+      "vertexCount": 2073,
+      "triangleCount": 3844,
+      "sourceFile": "FJ3262.obj",
+      "representationId": "BP10189"
+    },
+    {
+      "fmaId": "FMA23465",
+      "name": "桡骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "前臂",
+      "nameEn": "Left radius",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3277.obj",
+          "representationId": "BP10123",
+          "sourceConceptId": "FMA23465",
+          "nameEn": "Left radius"
+        }
+      ],
+      "vertexCount": 368,
+      "triangleCount": 632,
+      "sourceFile": "FJ3277.obj",
+      "representationId": "BP10123"
+    },
+    {
+      "fmaId": "FMA23468",
+      "name": "尺骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "前臂",
+      "nameEn": "Left ulna",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3286.obj",
+          "representationId": "BP10130",
+          "sourceConceptId": "FMA23468",
+          "nameEn": "Left ulna"
+        }
+      ],
+      "vertexCount": 496,
+      "triangleCount": 824,
+      "sourceFile": "FJ3286.obj",
+      "representationId": "BP10130"
+    },
+    {
+      "fmaId": "FMA24436",
+      "name": "手舟骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Left scaphoid",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3278.obj",
+          "representationId": "BP9627",
+          "sourceConceptId": "FMA24436",
+          "nameEn": "Left scaphoid"
+        }
+      ],
+      "vertexCount": 176,
+      "triangleCount": 312,
+      "sourceFile": "FJ3278.obj",
+      "representationId": "BP9627"
+    },
+    {
+      "fmaId": "FMA24438",
+      "name": "月骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Left lunate",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3268.obj",
+          "representationId": "BP9800",
+          "sourceConceptId": "FMA24438",
+          "nameEn": "Left lunate"
+        }
+      ],
+      "vertexCount": 187,
+      "triangleCount": 314,
+      "sourceFile": "FJ3268.obj",
+      "representationId": "BP9800"
+    },
+    {
+      "fmaId": "FMA24440",
+      "name": "三角骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Left triquetral",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3285.obj",
+          "representationId": "BP9859",
+          "sourceConceptId": "FMA24440",
+          "nameEn": "Left triquetral"
+        }
+      ],
+      "vertexCount": 180,
+      "triangleCount": 304,
+      "sourceFile": "FJ3285.obj",
+      "representationId": "BP9859"
+    },
+    {
+      "fmaId": "FMA24442",
+      "name": "豌豆骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Left pisiform",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3276.obj",
+          "representationId": "BP10072",
+          "sourceConceptId": "FMA24442",
+          "nameEn": "Left pisiform"
+        }
+      ],
+      "vertexCount": 116,
+      "triangleCount": 210,
+      "sourceFile": "FJ3276.obj",
+      "representationId": "BP10072"
+    },
+    {
+      "fmaId": "FMA24444",
+      "name": "大多角骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Left trapezium",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3283.obj",
+          "representationId": "BP10102",
+          "sourceConceptId": "FMA24444",
+          "nameEn": "Left trapezium"
+        }
+      ],
+      "vertexCount": 226,
+      "triangleCount": 356,
+      "sourceFile": "FJ3283.obj",
+      "representationId": "BP10102"
+    },
+    {
+      "fmaId": "FMA24445",
+      "name": "小多角骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Left trapezoid",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3284.obj",
+          "representationId": "BP10228",
+          "sourceConceptId": "FMA24445",
+          "nameEn": "Left trapezoid"
+        }
+      ],
+      "vertexCount": 279,
+      "triangleCount": 398,
+      "sourceFile": "FJ3284.obj",
+      "representationId": "BP10228"
+    },
+    {
+      "fmaId": "FMA24447",
+      "name": "头状骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Left capitate",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3257.obj",
+          "representationId": "BP9504",
+          "sourceConceptId": "FMA24447",
+          "nameEn": "Left capitate"
+        }
+      ],
+      "vertexCount": 237,
+      "triangleCount": 402,
+      "sourceFile": "FJ3257.obj",
+      "representationId": "BP9504"
+    },
+    {
+      "fmaId": "FMA24449",
+      "name": "钩骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Left hamate",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3261.obj",
+          "representationId": "BP10034",
+          "sourceConceptId": "FMA24449",
+          "nameEn": "Left hamate"
+        }
+      ],
+      "vertexCount": 280,
+      "triangleCount": 452,
+      "sourceFile": "FJ3261.obj",
+      "representationId": "BP10034"
+    },
+    {
+      "fmaId": "FMA24465",
+      "name": "第一掌骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Left first metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3240.obj",
+          "representationId": "BP10035",
+          "sourceConceptId": "FMA24465",
+          "nameEn": "Left first metacarpal bone"
+        }
+      ],
+      "vertexCount": 304,
+      "triangleCount": 578,
+      "sourceFile": "FJ3240.obj",
+      "representationId": "BP10035"
+    },
+    {
+      "fmaId": "FMA24467",
+      "name": "第二掌骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Left second metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3243.obj",
+          "representationId": "BP10048",
+          "sourceConceptId": "FMA24467",
+          "nameEn": "Left second metacarpal bone"
+        }
+      ],
+      "vertexCount": 420,
+      "triangleCount": 774,
+      "sourceFile": "FJ3243.obj",
+      "representationId": "BP10048"
+    },
+    {
+      "fmaId": "FMA24469",
+      "name": "第三掌骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Left third metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3246.obj",
+          "representationId": "BP10021",
+          "sourceConceptId": "FMA24469",
+          "nameEn": "Left third metacarpal bone"
+        }
+      ],
+      "vertexCount": 392,
+      "triangleCount": 708,
+      "sourceFile": "FJ3246.obj",
+      "representationId": "BP10021"
+    },
+    {
+      "fmaId": "FMA24471",
+      "name": "第四掌骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Left fourth metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3249.obj",
+          "representationId": "BP10196",
+          "sourceConceptId": "FMA24471",
+          "nameEn": "Left fourth metacarpal bone"
+        }
+      ],
+      "vertexCount": 316,
+      "triangleCount": 528,
+      "sourceFile": "FJ3249.obj",
+      "representationId": "BP10196"
+    },
+    {
+      "fmaId": "FMA24473",
+      "name": "第五掌骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Left fifth metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3252.obj",
+          "representationId": "BP9543",
+          "sourceConceptId": "FMA24473",
+          "nameEn": "Left fifth metacarpal bone"
+        }
+      ],
+      "vertexCount": 282,
+      "triangleCount": 500,
+      "sourceFile": "FJ3252.obj",
+      "representationId": "BP9543"
+    },
+    {
+      "fmaId": "FMA65470",
+      "name": "拇指近节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of left thumb",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3318.obj",
+          "representationId": "BP9437",
+          "sourceConceptId": "FMA65470",
+          "nameEn": "Proximal phalanx of left thumb"
+        }
+      ],
+      "vertexCount": 202,
+      "triangleCount": 346,
+      "sourceFile": "FJ3318.obj",
+      "representationId": "BP9437"
+    },
+    {
+      "fmaId": "FMA23951",
+      "name": "拇指远节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of left thumb",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3188.obj",
+          "representationId": "BP10158",
+          "sourceConceptId": "FMA23951",
+          "nameEn": "Distal phalanx of left thumb"
+        }
+      ],
+      "vertexCount": 189,
+      "triangleCount": 270,
+      "sourceFile": "FJ3188.obj",
+      "representationId": "BP10158"
+    },
+    {
+      "fmaId": "FMA71915",
+      "name": "食指近节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of left index finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3313.obj",
+          "representationId": "BP9710",
+          "sourceConceptId": "FMA71915",
+          "nameEn": "Proximal phalanx of left index finger"
+        }
+      ],
+      "vertexCount": 222,
+      "triangleCount": 392,
+      "sourceFile": "FJ3313.obj",
+      "representationId": "BP9710"
+    },
+    {
+      "fmaId": "FMA23938",
+      "name": "食指中节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Middle phalanx of left index finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3296.obj",
+          "representationId": "BP10126",
+          "sourceConceptId": "FMA23938",
+          "nameEn": "Middle phalanx of left index finger"
+        }
+      ],
+      "vertexCount": 188,
+      "triangleCount": 306,
+      "sourceFile": "FJ3296.obj",
+      "representationId": "BP10126"
+    },
+    {
+      "fmaId": "FMA23953",
+      "name": "食指远节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of left index finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3183.obj",
+          "representationId": "BP9700",
+          "sourceConceptId": "FMA23953",
+          "nameEn": "Distal phalanx of left index finger"
+        }
+      ],
+      "vertexCount": 204,
+      "triangleCount": 328,
+      "sourceFile": "FJ3183.obj",
+      "representationId": "BP9700"
+    },
+    {
+      "fmaId": "FMA71908",
+      "name": "中指近节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of left middle finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3316.obj",
+          "representationId": "BP10022",
+          "sourceConceptId": "FMA71908",
+          "nameEn": "Proximal phalanx of left middle finger"
+        }
+      ],
+      "vertexCount": 264,
+      "triangleCount": 460,
+      "sourceFile": "FJ3316.obj",
+      "representationId": "BP10022"
+    },
+    {
+      "fmaId": "FMA23940",
+      "name": "中指中节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Middle phalanx of left middle finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3299.obj",
+          "representationId": "BP9779",
+          "sourceConceptId": "FMA23940",
+          "nameEn": "Middle phalanx of left middle finger"
+        }
+      ],
+      "vertexCount": 229,
+      "triangleCount": 384,
+      "sourceFile": "FJ3299.obj",
+      "representationId": "BP9779"
+    },
+    {
+      "fmaId": "FMA23955",
+      "name": "中指远节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of left middle finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3186.obj",
+          "representationId": "BP10012",
+          "sourceConceptId": "FMA23955",
+          "nameEn": "Distal phalanx of left middle finger"
+        }
+      ],
+      "vertexCount": 173,
+      "triangleCount": 266,
+      "sourceFile": "FJ3186.obj",
+      "representationId": "BP10012"
+    },
+    {
+      "fmaId": "FMA71916",
+      "name": "无名指近节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of left ring finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3317.obj",
+          "representationId": "BP9493",
+          "sourceConceptId": "FMA71916",
+          "nameEn": "Proximal phalanx of left ring finger"
+        }
+      ],
+      "vertexCount": 205,
+      "triangleCount": 376,
+      "sourceFile": "FJ3317.obj",
+      "representationId": "BP9493"
+    },
+    {
+      "fmaId": "FMA23942",
+      "name": "无名指中节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Middle phalanx of left ring finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3291.obj",
+          "representationId": "BP9872",
+          "sourceConceptId": "FMA23942",
+          "nameEn": "Middle phalanx of left ring finger"
+        }
+      ],
+      "vertexCount": 216,
+      "triangleCount": 340,
+      "sourceFile": "FJ3291.obj",
+      "representationId": "BP9872"
+    },
+    {
+      "fmaId": "FMA23957",
+      "name": "无名指远节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of left ring finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3187.obj",
+          "representationId": "BP10127",
+          "sourceConceptId": "FMA23957",
+          "nameEn": "Distal phalanx of left ring finger"
+        }
+      ],
+      "vertexCount": 140,
+      "triangleCount": 196,
+      "sourceFile": "FJ3187.obj",
+      "representationId": "BP10127"
+    },
+    {
+      "fmaId": "FMA66791",
+      "name": "小指近节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of left little finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3314.obj",
+          "representationId": "BP9919",
+          "sourceConceptId": "FMA66791",
+          "nameEn": "Proximal phalanx of left little finger"
+        }
+      ],
+      "vertexCount": 164,
+      "triangleCount": 274,
+      "sourceFile": "FJ3314.obj",
+      "representationId": "BP9919"
+    },
+    {
+      "fmaId": "FMA23944",
+      "name": "小指中节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Middle phalanx of left little finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3297.obj",
+          "representationId": "BP9865",
+          "sourceConceptId": "FMA23944",
+          "nameEn": "Middle phalanx of left little finger"
+        }
+      ],
+      "vertexCount": 192,
+      "triangleCount": 254,
+      "sourceFile": "FJ3297.obj",
+      "representationId": "BP9865"
+    },
+    {
+      "fmaId": "FMA23959",
+      "name": "小指远节指骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of left little finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3184.obj",
+          "representationId": "BP9977",
+          "sourceConceptId": "FMA23959",
+          "nameEn": "Distal phalanx of left little finger"
+        }
+      ],
+      "vertexCount": 154,
+      "triangleCount": 198,
+      "sourceFile": "FJ3184.obj",
+      "representationId": "BP9977"
+    },
+    {
+      "fmaId": "FMA13322",
+      "name": "锁骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "肩带",
+      "nameEn": "Right clavicle",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3362.obj",
+          "representationId": "BP10225",
+          "sourceConceptId": "FMA13322",
+          "nameEn": "Right clavicle"
+        }
+      ],
+      "vertexCount": 583,
+      "triangleCount": 1146,
+      "sourceFile": "FJ3362.obj",
+      "representationId": "BP10225"
+    },
+    {
+      "fmaId": "FMA13395",
+      "name": "肩胛骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "肩带",
+      "nameEn": "Right scapula",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3384.obj",
+          "representationId": "BP10144",
+          "sourceConceptId": "FMA13395",
+          "nameEn": "Right scapula"
+        }
+      ],
+      "vertexCount": 13118,
+      "triangleCount": 26172,
+      "sourceFile": "FJ3384.obj",
+      "representationId": "BP10144"
+    },
+    {
+      "fmaId": "FMA23130",
+      "name": "肱骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "上臂",
+      "nameEn": "Right humerus",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3368.obj",
+          "representationId": "BP10197",
+          "sourceConceptId": "FMA23130",
+          "nameEn": "Right humerus"
+        }
+      ],
+      "vertexCount": 2233,
+      "triangleCount": 3784,
+      "sourceFile": "FJ3368.obj",
+      "representationId": "BP10197"
+    },
+    {
+      "fmaId": "FMA23464",
+      "name": "桡骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "前臂",
+      "nameEn": "Right radius",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3349.obj",
+          "representationId": "BP9783",
+          "sourceConceptId": "FMA23464",
+          "nameEn": "Right radius"
+        }
+      ],
+      "vertexCount": 388,
+      "triangleCount": 672,
+      "sourceFile": "FJ3349.obj",
+      "representationId": "BP9783"
+    },
+    {
+      "fmaId": "FMA23467",
+      "name": "尺骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "前臂",
+      "nameEn": "Right ulna",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3391.obj",
+          "representationId": "BP9679",
+          "sourceConceptId": "FMA23467",
+          "nameEn": "Right ulna"
+        }
+      ],
+      "vertexCount": 500,
+      "triangleCount": 834,
+      "sourceFile": "FJ3391.obj",
+      "representationId": "BP9679"
+    },
+    {
+      "fmaId": "FMA24435",
+      "name": "手舟骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Right scaphoid",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3383.obj",
+          "representationId": "BP9926",
+          "sourceConceptId": "FMA24435",
+          "nameEn": "Right scaphoid"
+        }
+      ],
+      "vertexCount": 195,
+      "triangleCount": 322,
+      "sourceFile": "FJ3383.obj",
+      "representationId": "BP9926"
+    },
+    {
+      "fmaId": "FMA24437",
+      "name": "月骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Right lunate",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3374.obj",
+          "representationId": "BP10233",
+          "sourceConceptId": "FMA24437",
+          "nameEn": "Right lunate"
+        }
+      ],
+      "vertexCount": 196,
+      "triangleCount": 332,
+      "sourceFile": "FJ3374.obj",
+      "representationId": "BP10233"
+    },
+    {
+      "fmaId": "FMA24439",
+      "name": "三角骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Right triquetral",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3390.obj",
+          "representationId": "BP9704",
+          "sourceConceptId": "FMA24439",
+          "nameEn": "Right triquetral"
+        }
+      ],
+      "vertexCount": 139,
+      "triangleCount": 170,
+      "sourceFile": "FJ3390.obj",
+      "representationId": "BP9704"
+    },
+    {
+      "fmaId": "FMA24441",
+      "name": "豌豆骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Right pisiform",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3382.obj",
+          "representationId": "BP9957",
+          "sourceConceptId": "FMA24441",
+          "nameEn": "Right pisiform"
+        }
+      ],
+      "vertexCount": 110,
+      "triangleCount": 190,
+      "sourceFile": "FJ3382.obj",
+      "representationId": "BP9957"
+    },
+    {
+      "fmaId": "FMA24443",
+      "name": "大多角骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Right trapezium",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3388.obj",
+          "representationId": "BP9841",
+          "sourceConceptId": "FMA24443",
+          "nameEn": "Right trapezium"
+        }
+      ],
+      "vertexCount": 277,
+      "triangleCount": 434,
+      "sourceFile": "FJ3388.obj",
+      "representationId": "BP9841"
+    },
+    {
+      "fmaId": "FMA23725",
+      "name": "小多角骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Right trapezoid",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3389.obj",
+          "representationId": "BP9408",
+          "sourceConceptId": "FMA23725",
+          "nameEn": "Right trapezoid"
+        }
+      ],
+      "vertexCount": 271,
+      "triangleCount": 360,
+      "sourceFile": "FJ3389.obj",
+      "representationId": "BP9408"
+    },
+    {
+      "fmaId": "FMA24446",
+      "name": "头状骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Right capitate",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3361.obj",
+          "representationId": "BP9824",
+          "sourceConceptId": "FMA24446",
+          "nameEn": "Right capitate"
+        }
+      ],
+      "vertexCount": 256,
+      "triangleCount": 428,
+      "sourceFile": "FJ3361.obj",
+      "representationId": "BP9824"
+    },
+    {
+      "fmaId": "FMA24448",
+      "name": "钩骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "腕骨",
+      "nameEn": "Right hamate",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3367.obj",
+          "representationId": "BP10220",
+          "sourceConceptId": "FMA24448",
+          "nameEn": "Right hamate"
+        }
+      ],
+      "vertexCount": 335,
+      "triangleCount": 522,
+      "sourceFile": "FJ3367.obj",
+      "representationId": "BP10220"
+    },
+    {
+      "fmaId": "FMA24464",
+      "name": "第一掌骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Right first metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3350.obj",
+          "representationId": "BP9833",
+          "sourceConceptId": "FMA24464",
+          "nameEn": "Right first metacarpal bone"
+        }
+      ],
+      "vertexCount": 307,
+      "triangleCount": 566,
+      "sourceFile": "FJ3350.obj",
+      "representationId": "BP9833"
+    },
+    {
+      "fmaId": "FMA24466",
+      "name": "第二掌骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Right second metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3352.obj",
+          "representationId": "BP9671",
+          "sourceConceptId": "FMA24466",
+          "nameEn": "Right second metacarpal bone"
+        }
+      ],
+      "vertexCount": 418,
+      "triangleCount": 748,
+      "sourceFile": "FJ3352.obj",
+      "representationId": "BP9671"
+    },
+    {
+      "fmaId": "FMA24468",
+      "name": "第三掌骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Right third metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3354.obj",
+          "representationId": "BP9877",
+          "sourceConceptId": "FMA24468",
+          "nameEn": "Right third metacarpal bone"
+        }
+      ],
+      "vertexCount": 404,
+      "triangleCount": 702,
+      "sourceFile": "FJ3354.obj",
+      "representationId": "BP9877"
+    },
+    {
+      "fmaId": "FMA24470",
+      "name": "第四掌骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Right fourth metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3356.obj",
+          "representationId": "BP9775",
+          "sourceConceptId": "FMA24470",
+          "nameEn": "Right fourth metacarpal bone"
+        }
+      ],
+      "vertexCount": 340,
+      "triangleCount": 536,
+      "sourceFile": "FJ3356.obj",
+      "representationId": "BP9775"
+    },
+    {
+      "fmaId": "FMA24472",
+      "name": "第五掌骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "掌骨",
+      "nameEn": "Right fifth metacarpal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3358.obj",
+          "representationId": "BP10056",
+          "sourceConceptId": "FMA24472",
+          "nameEn": "Right fifth metacarpal bone"
+        }
+      ],
+      "vertexCount": 279,
+      "triangleCount": 506,
+      "sourceFile": "FJ3358.obj",
+      "representationId": "BP10056"
+    },
+    {
+      "fmaId": "FMA24450",
+      "name": "拇指近节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of right thumb",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3327.obj",
+          "representationId": "BP9557",
+          "sourceConceptId": "FMA24450",
+          "nameEn": "Proximal phalanx of right thumb"
+        }
+      ],
+      "vertexCount": 197,
+      "triangleCount": 318,
+      "sourceFile": "FJ3327.obj",
+      "representationId": "BP9557"
+    },
+    {
+      "fmaId": "FMA24459",
+      "name": "拇指远节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of right thumb",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3198.obj",
+          "representationId": "BP9772",
+          "sourceConceptId": "FMA24459",
+          "nameEn": "Distal phalanx of right thumb"
+        }
+      ],
+      "vertexCount": 187,
+      "triangleCount": 240,
+      "sourceFile": "FJ3198.obj",
+      "representationId": "BP9772"
+    },
+    {
+      "fmaId": "FMA24451",
+      "name": "食指近节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of right index finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3322.obj",
+          "representationId": "BP10051",
+          "sourceConceptId": "FMA24451",
+          "nameEn": "Proximal phalanx of right index finger"
+        }
+      ],
+      "vertexCount": 226,
+      "triangleCount": 386,
+      "sourceFile": "FJ3322.obj",
+      "representationId": "BP10051"
+    },
+    {
+      "fmaId": "FMA24455",
+      "name": "食指中节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Middle phalanx of right index finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3303.obj",
+          "representationId": "BP9821",
+          "sourceConceptId": "FMA24455",
+          "nameEn": "Middle phalanx of right index finger"
+        }
+      ],
+      "vertexCount": 190,
+      "triangleCount": 264,
+      "sourceFile": "FJ3303.obj",
+      "representationId": "BP9821"
+    },
+    {
+      "fmaId": "FMA24460",
+      "name": "食指远节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of right index finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3193.obj",
+          "representationId": "BP10064",
+          "sourceConceptId": "FMA24460",
+          "nameEn": "Distal phalanx of right index finger"
+        }
+      ],
+      "vertexCount": 188,
+      "triangleCount": 210,
+      "sourceFile": "FJ3193.obj",
+      "representationId": "BP10064"
+    },
+    {
+      "fmaId": "FMA24452",
+      "name": "中指近节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of right middle finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3325.obj",
+          "representationId": "BP10103",
+          "sourceConceptId": "FMA24452",
+          "nameEn": "Proximal phalanx of right middle finger"
+        }
+      ],
+      "vertexCount": 271,
+      "triangleCount": 458,
+      "sourceFile": "FJ3325.obj",
+      "representationId": "BP10103"
+    },
+    {
+      "fmaId": "FMA24456",
+      "name": "中指中节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Middle phalanx of right middle finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3306.obj",
+          "representationId": "BP10170",
+          "sourceConceptId": "FMA24456",
+          "nameEn": "Middle phalanx of right middle finger"
+        }
+      ],
+      "vertexCount": 227,
+      "triangleCount": 342,
+      "sourceFile": "FJ3306.obj",
+      "representationId": "BP10170"
+    },
+    {
+      "fmaId": "FMA24461",
+      "name": "中指远节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of right middle finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3196.obj",
+          "representationId": "BP9795",
+          "sourceConceptId": "FMA24461",
+          "nameEn": "Distal phalanx of right middle finger"
+        }
+      ],
+      "vertexCount": 143,
+      "triangleCount": 174,
+      "sourceFile": "FJ3196.obj",
+      "representationId": "BP9795"
+    },
+    {
+      "fmaId": "FMA24453",
+      "name": "无名指近节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of right ring finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3326.obj",
+          "representationId": "BP9711",
+          "sourceConceptId": "FMA24453",
+          "nameEn": "Proximal phalanx of right ring finger"
+        }
+      ],
+      "vertexCount": 209,
+      "triangleCount": 376,
+      "sourceFile": "FJ3326.obj",
+      "representationId": "BP9711"
+    },
+    {
+      "fmaId": "FMA24457",
+      "name": "无名指中节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Middle phalanx of right ring finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3292.obj",
+          "representationId": "BP9777",
+          "sourceConceptId": "FMA24457",
+          "nameEn": "Middle phalanx of right ring finger"
+        }
+      ],
+      "vertexCount": 219,
+      "triangleCount": 316,
+      "sourceFile": "FJ3292.obj",
+      "representationId": "BP9777"
+    },
+    {
+      "fmaId": "FMA24462",
+      "name": "无名指远节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of right ring finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3197.obj",
+          "representationId": "BP9506",
+          "sourceConceptId": "FMA24462",
+          "nameEn": "Distal phalanx of right ring finger"
+        }
+      ],
+      "vertexCount": 114,
+      "triangleCount": 112,
+      "sourceFile": "FJ3197.obj",
+      "representationId": "BP9506"
+    },
+    {
+      "fmaId": "FMA24454",
+      "name": "小指近节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Proximal phalanx of right little finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3323.obj",
+          "representationId": "BP9612",
+          "sourceConceptId": "FMA24454",
+          "nameEn": "Proximal phalanx of right little finger"
+        }
+      ],
+      "vertexCount": 187,
+      "triangleCount": 314,
+      "sourceFile": "FJ3323.obj",
+      "representationId": "BP9612"
+    },
+    {
+      "fmaId": "FMA24458",
+      "name": "小指中节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Middle phalanx of right little finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3304.obj",
+          "representationId": "BP9799",
+          "sourceConceptId": "FMA24458",
+          "nameEn": "Middle phalanx of right little finger"
+        }
+      ],
+      "vertexCount": 169,
+      "triangleCount": 208,
+      "sourceFile": "FJ3304.obj",
+      "representationId": "BP9799"
+    },
+    {
+      "fmaId": "FMA24463",
+      "name": "小指远节指骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "指骨",
+      "nameEn": "Distal phalanx of right little finger",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3194.obj",
+          "representationId": "BP9881",
+          "sourceConceptId": "FMA24463",
+          "nameEn": "Distal phalanx of right little finger"
+        }
+      ],
+      "vertexCount": 140,
+      "triangleCount": 188,
+      "sourceFile": "FJ3194.obj",
+      "representationId": "BP9881"
+    },
+    {
+      "fmaId": "FMA16587",
+      "name": "髋骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "髋带",
+      "nameEn": "Left hip bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3288.obj",
+          "representationId": "BP10067",
+          "sourceConceptId": "FMA16587",
+          "nameEn": "Left hip bone"
+        }
+      ],
+      "vertexCount": 1257,
+      "triangleCount": 2332,
+      "sourceFile": "FJ3288.obj",
+      "representationId": "BP10067"
+    },
+    {
+      "fmaId": "FMA24475",
+      "name": "股骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "大腿",
+      "nameEn": "Left femur",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3259.obj",
+          "representationId": "BP10115",
+          "sourceConceptId": "FMA24475",
+          "nameEn": "Left femur"
+        }
+      ],
+      "vertexCount": 1623,
+      "triangleCount": 3204,
+      "sourceFile": "FJ3259.obj",
+      "representationId": "BP10115"
+    },
+    {
+      "fmaId": "FMA24487",
+      "name": "髌骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "膝部",
+      "nameEn": "Left patella",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3275.obj",
+          "representationId": "BP9728",
+          "sourceConceptId": "FMA24487",
+          "nameEn": "Left patella"
+        }
+      ],
+      "vertexCount": 180,
+      "triangleCount": 310,
+      "sourceFile": "FJ3275.obj",
+      "representationId": "BP9728"
+    },
+    {
+      "fmaId": "FMA24478",
+      "name": "胫骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "小腿",
+      "nameEn": "Left tibia",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3282.obj",
+          "representationId": "BP10195",
+          "sourceConceptId": "FMA24478",
+          "nameEn": "Left tibia"
+        }
+      ],
+      "vertexCount": 880,
+      "triangleCount": 1692,
+      "sourceFile": "FJ3282.obj",
+      "representationId": "BP10195"
+    },
+    {
+      "fmaId": "FMA24481",
+      "name": "腓骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "小腿",
+      "nameEn": "Left fibula",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3260.obj",
+          "representationId": "BP9685",
+          "sourceConceptId": "FMA24481",
+          "nameEn": "Left fibula"
+        }
+      ],
+      "vertexCount": 577,
+      "triangleCount": 1124,
+      "sourceFile": "FJ3260.obj",
+      "representationId": "BP9685"
+    },
+    {
+      "fmaId": "FMA24483",
+      "name": "距骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Left talus",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3280.obj",
+          "representationId": "BP10186",
+          "sourceConceptId": "FMA24483",
+          "nameEn": "Left talus"
+        }
+      ],
+      "vertexCount": 776,
+      "triangleCount": 1356,
+      "sourceFile": "FJ3280.obj",
+      "representationId": "BP10186"
+    },
+    {
+      "fmaId": "FMA24498",
+      "name": "跟骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Left calcaneus",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3256.obj",
+          "representationId": "BP9825",
+          "sourceConceptId": "FMA24498",
+          "nameEn": "Left calcaneus"
+        }
+      ],
+      "vertexCount": 719,
+      "triangleCount": 1288,
+      "sourceFile": "FJ3256.obj",
+      "representationId": "BP9825"
+    },
+    {
+      "fmaId": "FMA24529",
+      "name": "骰骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Left cuboid bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3258.obj",
+          "representationId": "BP9828",
+          "sourceConceptId": "FMA24529",
+          "nameEn": "Left cuboid bone"
+        }
+      ],
+      "vertexCount": 494,
+      "triangleCount": 886,
+      "sourceFile": "FJ3258.obj",
+      "representationId": "BP9828"
+    },
+    {
+      "fmaId": "FMA24522",
+      "name": "内侧楔骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Left medial cuneiform bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3271.obj",
+          "representationId": "BP9959",
+          "sourceConceptId": "FMA24522",
+          "nameEn": "Left medial cuneiform bone"
+        }
+      ],
+      "vertexCount": 582,
+      "triangleCount": 996,
+      "sourceFile": "FJ3271.obj",
+      "representationId": "BP9959"
+    },
+    {
+      "fmaId": "FMA24524",
+      "name": "中间楔骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Left intermediate cuneiform bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3264.obj",
+          "representationId": "BP9820",
+          "sourceConceptId": "FMA24524",
+          "nameEn": "Left intermediate cuneiform bone"
+        }
+      ],
+      "vertexCount": 305,
+      "triangleCount": 466,
+      "sourceFile": "FJ3264.obj",
+      "representationId": "BP9820"
+    },
+    {
+      "fmaId": "FMA24526",
+      "name": "外侧楔骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Left lateral cuneiform bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3267.obj",
+          "representationId": "BP9717",
+          "sourceConceptId": "FMA24526",
+          "nameEn": "Left lateral cuneiform bone"
+        }
+      ],
+      "vertexCount": 405,
+      "triangleCount": 680,
+      "sourceFile": "FJ3267.obj",
+      "representationId": "BP9717"
+    },
+    {
+      "fmaId": "FMA24501",
+      "name": "足舟骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Navicular bone of left foot",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3307.obj",
+          "representationId": "BP9866",
+          "sourceConceptId": "FMA24501",
+          "nameEn": "Navicular bone of left foot"
+        }
+      ],
+      "vertexCount": 459,
+      "triangleCount": 744,
+      "sourceFile": "FJ3307.obj",
+      "representationId": "BP9866"
+    },
+    {
+      "fmaId": "FMA24508",
+      "name": "第一跖骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Left first metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3241.obj",
+          "representationId": "BP9649",
+          "sourceConceptId": "FMA24508",
+          "nameEn": "Left first metatarsal bone"
+        }
+      ],
+      "vertexCount": 614,
+      "triangleCount": 1172,
+      "sourceFile": "FJ3241.obj",
+      "representationId": "BP9649"
+    },
+    {
+      "fmaId": "FMA24510",
+      "name": "第二跖骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Left second metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3244.obj",
+          "representationId": "BP10052",
+          "sourceConceptId": "FMA24510",
+          "nameEn": "Left second metatarsal bone"
+        }
+      ],
+      "vertexCount": 487,
+      "triangleCount": 774,
+      "sourceFile": "FJ3244.obj",
+      "representationId": "BP10052"
+    },
+    {
+      "fmaId": "FMA24512",
+      "name": "第三跖骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Left third metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3247.obj",
+          "representationId": "BP10076",
+          "sourceConceptId": "FMA24512",
+          "nameEn": "Left third metatarsal bone"
+        }
+      ],
+      "vertexCount": 429,
+      "triangleCount": 742,
+      "sourceFile": "FJ3247.obj",
+      "representationId": "BP10076"
+    },
+    {
+      "fmaId": "FMA24514",
+      "name": "第四跖骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Left fourth metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3250.obj",
+          "representationId": "BP9814",
+          "sourceConceptId": "FMA24514",
+          "nameEn": "Left fourth metatarsal bone"
+        }
+      ],
+      "vertexCount": 437,
+      "triangleCount": 772,
+      "sourceFile": "FJ3250.obj",
+      "representationId": "BP9814"
+    },
+    {
+      "fmaId": "FMA24516",
+      "name": "第五跖骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Left fifth metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3253.obj",
+          "representationId": "BP10214",
+          "sourceConceptId": "FMA24516",
+          "nameEn": "Left fifth metatarsal bone"
+        }
+      ],
+      "vertexCount": 447,
+      "triangleCount": 864,
+      "sourceFile": "FJ3253.obj",
+      "representationId": "BP10214"
+    },
+    {
+      "fmaId": "FMA43254",
+      "name": "第1趾近节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of left big toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3329.obj",
+          "representationId": "BP9891",
+          "sourceConceptId": "FMA43254",
+          "nameEn": "Proximal phalanx of left big toe"
+        }
+      ],
+      "vertexCount": 318,
+      "triangleCount": 516,
+      "sourceFile": "FJ3329.obj",
+      "representationId": "BP9891"
+    },
+    {
+      "fmaId": "FMA32651",
+      "name": "第1趾远节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of left big toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3182.obj",
+          "representationId": "BP10216",
+          "sourceConceptId": "FMA32651",
+          "nameEn": "Distal phalanx of left big toe"
+        }
+      ],
+      "vertexCount": 256,
+      "triangleCount": 378,
+      "sourceFile": "FJ3182.obj",
+      "representationId": "BP10216"
+    },
+    {
+      "fmaId": "FMA32635",
+      "name": "第2趾近节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of left second toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3328.obj",
+          "representationId": "BP10137",
+          "sourceConceptId": "FMA32635",
+          "nameEn": "Proximal phalanx of left second toe"
+        }
+      ],
+      "vertexCount": 233,
+      "triangleCount": 380,
+      "sourceFile": "FJ3328.obj",
+      "representationId": "BP10137"
+    },
+    {
+      "fmaId": "FMA32643",
+      "name": "第2趾中节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Middle phalanx of left second toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3293.obj",
+          "representationId": "BP9398",
+          "sourceConceptId": "FMA32643",
+          "nameEn": "Middle phalanx of left second toe"
+        }
+      ],
+      "vertexCount": 197,
+      "triangleCount": 324,
+      "sourceFile": "FJ3293.obj",
+      "representationId": "BP9398"
+    },
+    {
+      "fmaId": "FMA32653",
+      "name": "第2趾远节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of left second toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3179.obj",
+          "representationId": "BP9622",
+          "sourceConceptId": "FMA32653",
+          "nameEn": "Distal phalanx of left second toe"
+        }
+      ],
+      "vertexCount": 169,
+      "triangleCount": 240,
+      "sourceFile": "FJ3179.obj",
+      "representationId": "BP9622"
+    },
+    {
+      "fmaId": "FMA32637",
+      "name": "第3趾近节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of left third toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3311.obj",
+          "representationId": "BP10004",
+          "sourceConceptId": "FMA32637",
+          "nameEn": "Proximal phalanx of left third toe"
+        }
+      ],
+      "vertexCount": 248,
+      "triangleCount": 408,
+      "sourceFile": "FJ3311.obj",
+      "representationId": "BP10004"
+    },
+    {
+      "fmaId": "FMA32645",
+      "name": "第3趾中节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Middle phalanx of left third toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3294.obj",
+          "representationId": "BP9292",
+          "sourceConceptId": "FMA32645",
+          "nameEn": "Middle phalanx of left third toe"
+        }
+      ],
+      "vertexCount": 185,
+      "triangleCount": 294,
+      "sourceFile": "FJ3294.obj",
+      "representationId": "BP9292"
+    },
+    {
+      "fmaId": "FMA32655",
+      "name": "第3趾远节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of left third toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3180.obj",
+          "representationId": "BP9503",
+          "sourceConceptId": "FMA32655",
+          "nameEn": "Distal phalanx of left third toe"
+        }
+      ],
+      "vertexCount": 188,
+      "triangleCount": 336,
+      "sourceFile": "FJ3180.obj",
+      "representationId": "BP9503"
+    },
+    {
+      "fmaId": "FMA32639",
+      "name": "第4趾近节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of left fourth toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3312.obj",
+          "representationId": "BP9715",
+          "sourceConceptId": "FMA32639",
+          "nameEn": "Proximal phalanx of left fourth toe"
+        }
+      ],
+      "vertexCount": 255,
+      "triangleCount": 438,
+      "sourceFile": "FJ3312.obj",
+      "representationId": "BP9715"
+    },
+    {
+      "fmaId": "FMA32647",
+      "name": "第4趾中节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Middle phalanx of left fourth toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3295.obj",
+          "representationId": "BP10091",
+          "sourceConceptId": "FMA32647",
+          "nameEn": "Middle phalanx of left fourth toe"
+        }
+      ],
+      "vertexCount": 183,
+      "triangleCount": 284,
+      "sourceFile": "FJ3295.obj",
+      "representationId": "BP10091"
+    },
+    {
+      "fmaId": "FMA32657",
+      "name": "第4趾远节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of left fourth toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3181.obj",
+          "representationId": "BP9974",
+          "sourceConceptId": "FMA32657",
+          "nameEn": "Distal phalanx of left fourth toe"
+        }
+      ],
+      "vertexCount": 146,
+      "triangleCount": 226,
+      "sourceFile": "FJ3181.obj",
+      "representationId": "BP9974"
+    },
+    {
+      "fmaId": "FMA32641",
+      "name": "第5趾近节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of left little toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3315.obj",
+          "representationId": "BP9863",
+          "sourceConceptId": "FMA32641",
+          "nameEn": "Proximal phalanx of left little toe"
+        }
+      ],
+      "vertexCount": 231,
+      "triangleCount": 396,
+      "sourceFile": "FJ3315.obj",
+      "representationId": "BP9863"
+    },
+    {
+      "fmaId": "FMA230988",
+      "name": "第5趾中节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Middle phalanx of left little toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3298.obj",
+          "representationId": "BP10111",
+          "sourceConceptId": "FMA230988",
+          "nameEn": "Middle phalanx of left little toe"
+        }
+      ],
+      "vertexCount": 143,
+      "triangleCount": 226,
+      "sourceFile": "FJ3298.obj",
+      "representationId": "BP10111"
+    },
+    {
+      "fmaId": "FMA32659",
+      "name": "第5趾远节趾骨",
+      "side": "左",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of left little toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3185.obj",
+          "representationId": "BP9986",
+          "sourceConceptId": "FMA32659",
+          "nameEn": "Distal phalanx of left little toe"
+        }
+      ],
+      "vertexCount": 160,
+      "triangleCount": 220,
+      "sourceFile": "FJ3185.obj",
+      "representationId": "BP9986"
+    },
+    {
+      "fmaId": "FMA16586",
+      "name": "髋骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "髋带",
+      "nameEn": "Right hip bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3152.obj",
+          "representationId": "BP9949",
+          "sourceConceptId": "FMA16586",
+          "nameEn": "Right hip bone"
+        }
+      ],
+      "vertexCount": 1282,
+      "triangleCount": 2374,
+      "sourceFile": "FJ3152.obj",
+      "representationId": "BP9949"
+    },
+    {
+      "fmaId": "FMA24474",
+      "name": "股骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "大腿",
+      "nameEn": "Right femur",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3365.obj",
+          "representationId": "BP10053",
+          "sourceConceptId": "FMA24474",
+          "nameEn": "Right femur"
+        }
+      ],
+      "vertexCount": 1574,
+      "triangleCount": 3102,
+      "sourceFile": "FJ3365.obj",
+      "representationId": "BP10053"
+    },
+    {
+      "fmaId": "FMA24486",
+      "name": "髌骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "膝部",
+      "nameEn": "Right patella",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3381.obj",
+          "representationId": "BP9739",
+          "sourceConceptId": "FMA24486",
+          "nameEn": "Right patella"
+        }
+      ],
+      "vertexCount": 178,
+      "triangleCount": 306,
+      "sourceFile": "FJ3381.obj",
+      "representationId": "BP9739"
+    },
+    {
+      "fmaId": "FMA24477",
+      "name": "胫骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "小腿",
+      "nameEn": "Right tibia",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3387.obj",
+          "representationId": "BP9559",
+          "sourceConceptId": "FMA24477",
+          "nameEn": "Right tibia"
+        }
+      ],
+      "vertexCount": 857,
+      "triangleCount": 1664,
+      "sourceFile": "FJ3387.obj",
+      "representationId": "BP9559"
+    },
+    {
+      "fmaId": "FMA24480",
+      "name": "腓骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "小腿",
+      "nameEn": "Right fibula",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3366.obj",
+          "representationId": "BP9550",
+          "sourceConceptId": "FMA24480",
+          "nameEn": "Right fibula"
+        }
+      ],
+      "vertexCount": 593,
+      "triangleCount": 1142,
+      "sourceFile": "FJ3366.obj",
+      "representationId": "BP9550"
+    },
+    {
+      "fmaId": "FMA24482",
+      "name": "距骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Right talus",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3385.obj",
+          "representationId": "BP9560",
+          "sourceConceptId": "FMA24482",
+          "nameEn": "Right talus"
+        }
+      ],
+      "vertexCount": 812,
+      "triangleCount": 1380,
+      "sourceFile": "FJ3385.obj",
+      "representationId": "BP9560"
+    },
+    {
+      "fmaId": "FMA24497",
+      "name": "跟骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Right calcaneus",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3360.obj",
+          "representationId": "BP10113",
+          "sourceConceptId": "FMA24497",
+          "nameEn": "Right calcaneus"
+        }
+      ],
+      "vertexCount": 739,
+      "triangleCount": 1262,
+      "sourceFile": "FJ3360.obj",
+      "representationId": "BP10113"
+    },
+    {
+      "fmaId": "FMA24528",
+      "name": "骰骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Right cuboid bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3364.obj",
+          "representationId": "BP10031",
+          "sourceConceptId": "FMA24528",
+          "nameEn": "Right cuboid bone"
+        }
+      ],
+      "vertexCount": 543,
+      "triangleCount": 932,
+      "sourceFile": "FJ3364.obj",
+      "representationId": "BP10031"
+    },
+    {
+      "fmaId": "FMA24521",
+      "name": "内侧楔骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Right medial cuneiform bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3377.obj",
+          "representationId": "BP9996",
+          "sourceConceptId": "FMA24521",
+          "nameEn": "Right medial cuneiform bone"
+        }
+      ],
+      "vertexCount": 615,
+      "triangleCount": 952,
+      "sourceFile": "FJ3377.obj",
+      "representationId": "BP9996"
+    },
+    {
+      "fmaId": "FMA24523",
+      "name": "中间楔骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Right intermediate cuneiform bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3370.obj",
+          "representationId": "BP10153",
+          "sourceConceptId": "FMA24523",
+          "nameEn": "Right intermediate cuneiform bone"
+        }
+      ],
+      "vertexCount": 288,
+      "triangleCount": 450,
+      "sourceFile": "FJ3370.obj",
+      "representationId": "BP10153"
+    },
+    {
+      "fmaId": "FMA24525",
+      "name": "外侧楔骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Right lateral cuneiform bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3373.obj",
+          "representationId": "BP9929",
+          "sourceConceptId": "FMA24525",
+          "nameEn": "Right lateral cuneiform bone"
+        }
+      ],
+      "vertexCount": 395,
+      "triangleCount": 626,
+      "sourceFile": "FJ3373.obj",
+      "representationId": "BP9929"
+    },
+    {
+      "fmaId": "FMA24500",
+      "name": "足舟骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跗骨",
+      "nameEn": "Navicular bone of right foot",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3308.obj",
+          "representationId": "BP10162",
+          "sourceConceptId": "FMA24500",
+          "nameEn": "Navicular bone of right foot"
+        }
+      ],
+      "vertexCount": 455,
+      "triangleCount": 716,
+      "sourceFile": "FJ3308.obj",
+      "representationId": "BP10162"
+    },
+    {
+      "fmaId": "FMA24507",
+      "name": "第一跖骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Right first metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3351.obj",
+          "representationId": "BP9677",
+          "sourceConceptId": "FMA24507",
+          "nameEn": "Right first metatarsal bone"
+        }
+      ],
+      "vertexCount": 602,
+      "triangleCount": 1122,
+      "sourceFile": "FJ3351.obj",
+      "representationId": "BP9677"
+    },
+    {
+      "fmaId": "FMA24509",
+      "name": "第二跖骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Right second metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3353.obj",
+          "representationId": "BP9876",
+          "sourceConceptId": "FMA24509",
+          "nameEn": "Right second metatarsal bone"
+        }
+      ],
+      "vertexCount": 515,
+      "triangleCount": 752,
+      "sourceFile": "FJ3353.obj",
+      "representationId": "BP9876"
+    },
+    {
+      "fmaId": "FMA24511",
+      "name": "第三跖骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Right third metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3355.obj",
+          "representationId": "BP9980",
+          "sourceConceptId": "FMA24511",
+          "nameEn": "Right third metatarsal bone"
+        }
+      ],
+      "vertexCount": 423,
+      "triangleCount": 700,
+      "sourceFile": "FJ3355.obj",
+      "representationId": "BP9980"
+    },
+    {
+      "fmaId": "FMA24513",
+      "name": "第四跖骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Right fourth metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3357.obj",
+          "representationId": "BP10160",
+          "sourceConceptId": "FMA24513",
+          "nameEn": "Right fourth metatarsal bone"
+        }
+      ],
+      "vertexCount": 397,
+      "triangleCount": 674,
+      "sourceFile": "FJ3357.obj",
+      "representationId": "BP10160"
+    },
+    {
+      "fmaId": "FMA24515",
+      "name": "第五跖骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "跖骨",
+      "nameEn": "Right fifth metatarsal bone",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3359.obj",
+          "representationId": "BP9463",
+          "sourceConceptId": "FMA24515",
+          "nameEn": "Right fifth metatarsal bone"
+        }
+      ],
+      "vertexCount": 436,
+      "triangleCount": 794,
+      "sourceFile": "FJ3359.obj",
+      "representationId": "BP9463"
+    },
+    {
+      "fmaId": "FMA43253",
+      "name": "第1趾近节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of right big toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3310.obj",
+          "representationId": "BP9970",
+          "sourceConceptId": "FMA43253",
+          "nameEn": "Proximal phalanx of right big toe"
+        }
+      ],
+      "vertexCount": 281,
+      "triangleCount": 486,
+      "sourceFile": "FJ3310.obj",
+      "representationId": "BP9970"
+    },
+    {
+      "fmaId": "FMA32650",
+      "name": "第1趾远节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of right big toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3192.obj",
+          "representationId": "BP10230",
+          "sourceConceptId": "FMA32650",
+          "nameEn": "Distal phalanx of right big toe"
+        }
+      ],
+      "vertexCount": 289,
+      "triangleCount": 440,
+      "sourceFile": "FJ3192.obj",
+      "representationId": "BP10230"
+    },
+    {
+      "fmaId": "FMA32634",
+      "name": "第2趾近节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of right second toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3319.obj",
+          "representationId": "BP10191",
+          "sourceConceptId": "FMA32634",
+          "nameEn": "Proximal phalanx of right second toe"
+        }
+      ],
+      "vertexCount": 236,
+      "triangleCount": 414,
+      "sourceFile": "FJ3319.obj",
+      "representationId": "BP10191"
+    },
+    {
+      "fmaId": "FMA32642",
+      "name": "第2趾中节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Middle phalanx of right second toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3300.obj",
+          "representationId": "BP9798",
+          "sourceConceptId": "FMA32642",
+          "nameEn": "Middle phalanx of right second toe"
+        }
+      ],
+      "vertexCount": 192,
+      "triangleCount": 264,
+      "sourceFile": "FJ3300.obj",
+      "representationId": "BP9798"
+    },
+    {
+      "fmaId": "FMA32652",
+      "name": "第2趾远节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of right second toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3189.obj",
+          "representationId": "BP9786",
+          "sourceConceptId": "FMA32652",
+          "nameEn": "Distal phalanx of right second toe"
+        }
+      ],
+      "vertexCount": 170,
+      "triangleCount": 200,
+      "sourceFile": "FJ3189.obj",
+      "representationId": "BP9786"
+    },
+    {
+      "fmaId": "FMA32636",
+      "name": "第3趾近节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of right third toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3320.obj",
+          "representationId": "BP9947",
+          "sourceConceptId": "FMA32636",
+          "nameEn": "Proximal phalanx of right third toe"
+        }
+      ],
+      "vertexCount": 276,
+      "triangleCount": 422,
+      "sourceFile": "FJ3320.obj",
+      "representationId": "BP9947"
+    },
+    {
+      "fmaId": "FMA32644",
+      "name": "第3趾中节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Middle phalanx of right third toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3301.obj",
+          "representationId": "BP10119",
+          "sourceConceptId": "FMA32644",
+          "nameEn": "Middle phalanx of right third toe"
+        }
+      ],
+      "vertexCount": 190,
+      "triangleCount": 292,
+      "sourceFile": "FJ3301.obj",
+      "representationId": "BP10119"
+    },
+    {
+      "fmaId": "FMA32654",
+      "name": "第3趾远节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of right third toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3190.obj",
+          "representationId": "BP10092",
+          "sourceConceptId": "FMA32654",
+          "nameEn": "Distal phalanx of right third toe"
+        }
+      ],
+      "vertexCount": 162,
+      "triangleCount": 260,
+      "sourceFile": "FJ3190.obj",
+      "representationId": "BP10092"
+    },
+    {
+      "fmaId": "FMA32638",
+      "name": "第4趾近节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of right fourth toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3321.obj",
+          "representationId": "BP9698",
+          "sourceConceptId": "FMA32638",
+          "nameEn": "Proximal phalanx of right fourth toe"
+        }
+      ],
+      "vertexCount": 254,
+      "triangleCount": 438,
+      "sourceFile": "FJ3321.obj",
+      "representationId": "BP9698"
+    },
+    {
+      "fmaId": "FMA32646",
+      "name": "第4趾中节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Middle phalanx of right fourth toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3302.obj",
+          "representationId": "BP9858",
+          "sourceConceptId": "FMA32646",
+          "nameEn": "Middle phalanx of right fourth toe"
+        }
+      ],
+      "vertexCount": 220,
+      "triangleCount": 350,
+      "sourceFile": "FJ3302.obj",
+      "representationId": "BP9858"
+    },
+    {
+      "fmaId": "FMA32656",
+      "name": "第4趾远节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of right fourth toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3191.obj",
+          "representationId": "BP10218",
+          "sourceConceptId": "FMA32656",
+          "nameEn": "Distal phalanx of right fourth toe"
+        }
+      ],
+      "vertexCount": 144,
+      "triangleCount": 244,
+      "sourceFile": "FJ3191.obj",
+      "representationId": "BP10218"
+    },
+    {
+      "fmaId": "FMA32640",
+      "name": "第5趾近节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Proximal phalanx of right little toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3324.obj",
+          "representationId": "BP9762",
+          "sourceConceptId": "FMA32640",
+          "nameEn": "Proximal phalanx of right little toe"
+        }
+      ],
+      "vertexCount": 238,
+      "triangleCount": 406,
+      "sourceFile": "FJ3324.obj",
+      "representationId": "BP9762"
+    },
+    {
+      "fmaId": "FMA230986",
+      "name": "第5趾中节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Middle phalanx of right little toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3305.obj",
+          "representationId": "BP10212",
+          "sourceConceptId": "FMA230986",
+          "nameEn": "Middle phalanx of right little toe"
+        }
+      ],
+      "vertexCount": 102,
+      "triangleCount": 136,
+      "sourceFile": "FJ3305.obj",
+      "representationId": "BP10212"
+    },
+    {
+      "fmaId": "FMA32658",
+      "name": "第5趾远节趾骨",
+      "side": "右",
+      "group": "附肢骨骼",
+      "parent": "趾骨",
+      "nameEn": "Distal phalanx of right little toe",
+      "sourceStatus": "individual",
+      "sourceFiles": [
+        {
+          "archive": "PART-OF",
+          "sourceFile": "FJ3195.obj",
+          "representationId": "BP9914",
+          "sourceConceptId": "FMA32658",
+          "nameEn": "Distal phalanx of right little toe"
+        }
+      ],
+      "vertexCount": 178,
+      "triangleCount": 210,
+      "sourceFile": "FJ3195.obj",
+      "representationId": "BP9914"
+    }
+  ],
+  "missing": [
+    {
+      "name": "锤骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "听小骨",
+      "sourceStatus": "missing",
+      "reason": "No independently selectable mesh verified in BodyParts3D 4.0.",
+      "candidateSourceUrl": "https://doi.org/10.1038/sdata.2018.297"
+    },
+    {
+      "name": "砧骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "听小骨",
+      "sourceStatus": "missing",
+      "reason": "No independently selectable mesh verified in BodyParts3D 4.0.",
+      "candidateSourceUrl": "https://doi.org/10.1038/sdata.2018.297"
+    },
+    {
+      "name": "镫骨",
+      "side": "左",
+      "group": "中轴骨骼",
+      "parent": "听小骨",
+      "sourceStatus": "missing",
+      "reason": "No independently selectable mesh verified in BodyParts3D 4.0.",
+      "candidateSourceUrl": "https://doi.org/10.1038/sdata.2018.297"
+    },
+    {
+      "name": "锤骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "听小骨",
+      "sourceStatus": "missing",
+      "reason": "No independently selectable mesh verified in BodyParts3D 4.0.",
+      "candidateSourceUrl": "https://doi.org/10.1038/sdata.2018.297"
+    },
+    {
+      "name": "砧骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "听小骨",
+      "sourceStatus": "missing",
+      "reason": "No independently selectable mesh verified in BodyParts3D 4.0.",
+      "candidateSourceUrl": "https://doi.org/10.1038/sdata.2018.297"
+    },
+    {
+      "name": "镫骨",
+      "side": "右",
+      "group": "中轴骨骼",
+      "parent": "听小骨",
+      "sourceStatus": "missing",
+      "reason": "No independently selectable mesh verified in BodyParts3D 4.0.",
+      "candidateSourceUrl": "https://doi.org/10.1038/sdata.2018.297"
+    },
+    {
+      "name": "尾骨",
+      "side": "正中",
+      "group": "中轴骨骼",
+      "parent": "脊柱（融合骨）",
+      "sourceStatus": "missing",
+      "reason": "No independently selectable mesh verified in BodyParts3D 4.0.",
+      "candidateSourceUrl": "https://digitalcommons.du.edu/visiblehuman/"
+    }
+  ]
+}
